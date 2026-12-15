@@ -277,9 +277,9 @@ TRACKS: list[dict[str, Any]] = [
         "新增方向。关注 AI 科学家/共科学家、多智能体与工具调用、假设生成、实验规划、闭环与高通量实验、机器人液体处理及自驱动实验室；临床应用型智能体归入相应临床方向。",
         "flask", "#0F766E", "#2DD4BF",
         [
-            (r"\b(?:ai|llm|large language model|scientific) agents?\b.{0,100}\b(?:scientific|biomedical|drug|protein|genom\w*|chemical|chemistry|laborator\w*|experiment\w*|discovery|benchmark|materials|molecular|bioinformatics|omics)\b", 9),
-            (r"\b(?:multi[- ]agent|agentic)\b.{0,100}\b(?:scientific|biomedical|drug|protein|genom\w*|chemical|chemistry|laborator\w*|experiment\w*|discovery|benchmark|materials|molecular|bioinformatics|omics)\b", 9),
-            (r"\b(?:scientific|biomedical|drug|protein|genom\w*|chemical|chemistry|laborator\w*|experiment\w*|discovery|materials|molecular|bioinformatics|omics)\b.{0,100}\b(?:ai|llm|language model|biomedical|scientific) agents?\b", 9),
+            (r"\b(?:ai|llm|large language model|scientific) agents?\b.{0,100}\b(?:scientific|biomedical|drug|protein|genom\w*|chemical|chemistry|laborator\w*|discovery|materials|molecular|bioinformatics|omics)\b", 9),
+            (r"\b(?:multi[- ]agent|agentic)\b.{0,100}\b(?:scientific|biomedical|drug|protein|genom\w*|chemical|chemistry|laborator\w*|discovery|materials|molecular|bioinformatics|omics)\b", 9),
+            (r"\b(?:scientific|biomedical|drug|protein|genom\w*|chemical|chemistry|laborator\w*|discovery|materials|molecular|bioinformatics|omics)\b.{0,100}\b(?:ai|llm|language model|biomedical|scientific) agents?\b", 9),
             (r"\bautonomous (?:ai |llm[- ]guided |llm[- ]based )?agents?\b", 9),
             (r"\bai[- ]enabled (?:scientific )?agents?\b", 3),
             (r"\b(?:ai for science|ai4science|ai4sci)\b", 8),
