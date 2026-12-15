@@ -24,7 +24,8 @@ AI_STRONG: list[re.Pattern[str]] = [
 MEDICAL_CONTEXT = re.compile(
     r"\b(?:medicine|medical|clinical|clinician|patient|patients|disease|diseases|diagnosis|diagnostic|therapy|therapeutic|treatment|treatments|"
     r"hospital|healthcare|health|screening|cancer|tumou?rs?|oncology|cardiolog\w*|cardiac|heart|brain|neurolog\w*|stroke|dementia|"
-    r"radiology|pathology|histopatholog\w*|protein|proteins|gene|genes|genetic|genomic|genomics|variant|variants|cell|cells|single-cell|"
+    r"radiology|pathology|histopatholog\w*|protein|proteins|gene|genes|genetic|genomic|genomics|variant|variants|single-cell|"
+    r"cellular|cell line|cell lines|cell state|cell states|cell type|cell types|cell atlas|virtual cell|cell-free|cell therapy|"
     r"drug|drugs|pharmac\w*|vaccine|vaccines|cohort|trial|trials|clinic|prognosis|survival|mortality|infection|diabetes|copd|sepsis|"
     r"alzheimer\w*|parkinson\w*|colorectal|liver|kidney|lung|breast|prostate|ophthalm\w*|retina|ehr|radiotherapy|immunotherapy)\b",
     re.IGNORECASE,
@@ -59,6 +60,12 @@ METHODS: list[tuple[str, re.Pattern[str]]] = [
     ("迁移学习", re.compile(r"\btransfer learning\b", re.I)),
     ("自然语言处理", re.compile(r"\bnatural language processing\b|\bnlp\b", re.I)),
     ("自动机器学习", re.compile(r"\bdeep learning\b|\bmachine learning\b", re.I)),
+    ("虚拟细胞", re.compile(r"\bvirtual cells?\b", re.I)),
+    ("单细胞组学", re.compile(r"\bsingle[- ]cell\b|\bscrna[- ]?seq\b", re.I)),
+    ("扰动预测", re.compile(r"\bperturb[- ]?seq\b|\bcellular perturb\w*\b|\bperturbation prediction\b", re.I)),
+    ("蛋白质设计", re.compile(r"\b(?:protein|antibody|enzyme) (?:design|engineering)\b|\bde novo protein\b", re.I)),
+    ("科研智能体", re.compile(r"\b(?:ai|llm|scientific) (?:co-?scientist|scientist|agent|agents)\b|\bself[- ]driving lab\w*\b", re.I)),
+    ("空间组学", re.compile(r"\bspatial (?:transcriptomics|proteomics|omics)\b", re.I)),
 ]
 
 LANDMARK_JOURNALS = [
@@ -79,9 +86,72 @@ HIGH_SPECIALTY_JOURNALS = [
 ]
 
 NON_RESEARCH_TITLE = re.compile(
-    r"^\s*(?:author correction|publisher correction|correction(?: to)?|erratum|retraction note|retraction|expression of concern)\b",
+    r"^\s*(?:author correction|publisher correction|correction(?: to)?|erratum|retraction note|retraction|retracted(?: article)?|withdraw(?:n|al)|notice of retraction|expression of concern)\b",
     re.IGNORECASE,
 )
+
+NARRATIVE_REVIEW = re.compile(
+    r"\b(?:narrative|comprehensive|literature|scoping|traditional|unsystematic)\s+review\b|"
+    r"\b(?:a|an|this|the|our)\s+(?:brief\s+|narrative\s+|comprehensive\s+|scoping\s+)?(?:review|overview)\b|"
+    r"\b(?:we|here)\s+review\b|\bthis article reviews\b|"
+    r"\b(?:current applications|applications|opportunities|challenges|future directions|future perspectives)\b.{0,80}\b(?:review|overview|perspectives?)\b|"
+    r"\b(?:review|overview)\b.{0,50}\b(?:applications|challenges|future directions|perspectives?)\b|"
+    r"\bcomprehensive review\b|\bmachine learning and deep learning: emerging techniques\b",
+    re.IGNORECASE,
+)
+
+DATA_REPOSITORY_HOSTS = ("zenodo", "figshare", "dryad", "osf.io", "dataverse", "mendeley data", "kaggle datasets")
+PREPRINT_HOSTS = ("arxiv", "medrxiv", "biorxiv", "research square", "ssrn", "preprints.org", "techrxiv", "chemrxiv")
+RESOURCE_URL = re.compile(r"https?://[^\s<>\"')]+", re.I)
+
+
+def detect_research_status(title: str, meta: dict[str, Any]) -> str:
+    """Detect corrections/retractions/concerns from metadata and title."""
+    low = (title or "").lower()
+    pubtypes = " ".join(str(p) for p in (meta.get("publication_types") or [])).lower()
+    if "retract" in low or "retraction" in pubtypes or "retracted publication" in pubtypes:
+        return "retracted"
+    if "expression of concern" in low or "expression of concern" in pubtypes:
+        return "concern"
+    if re.search(r"\b(?:erratum|correction|corrected|corrigendum)\b", low) or "published erratum" in pubtypes or "correction" in pubtypes:
+        return "correction"
+    return ""
+
+
+def is_non_research_item(raw: dict[str, Any]) -> bool:
+    title = raw.get("title") or ""
+    meta = raw.get("meta") or {}
+    if is_non_research_title(title) or detect_research_status(title, meta):
+        return True
+    if raw.get("item_type") != "paper":
+        return False
+    pubtypes = " ".join(str(p) for p in (meta.get("publication_types") or [])).lower()
+    return any(t in pubtypes for t in ("editorial", "comment", "letter", "news", "published erratum", "expression of concern", "retraction of publication"))
+
+
+def is_narrative_review(title: str, abstract: str, meta: dict[str, Any]) -> bool:
+    text = f"{title}\n{abstract}".lower()
+    pubtypes = " ".join(str(p) for p in (meta.get("publication_types") or [])).lower()
+    if "meta-analysis" in pubtypes or "meta-analysis" in text or "systematic review" in pubtypes or "systematic review" in text:
+        return False
+    return bool(NARRATIVE_REVIEW.search(title or "") or re.search(r"\breview\b|\boverview\b", pubtypes))
+
+
+def is_broad_low_value_review(title: str, abstract: str, meta: dict[str, Any], venue_tier: str) -> bool:
+    if venue_tier in ("landmark", "specialty"):
+        return False
+    text = f"{title}\n{abstract}".lower()
+    return bool(NARRATIVE_REVIEW.search(title or "") or re.search(r"\breview\b|\boverview\b", " ".join(meta.get("publication_types") or []).lower()))
+
+
+def venue_tier(meta: dict[str, Any]) -> str:
+    venue = " ".join(str(meta.get(k) or "") for k in ("journal", "venue", "journal_abbrev")).lower().strip()
+    venue = re.sub(r"\s+", " ", venue)
+    if any(j in venue for j in LANDMARK_JOURNALS):
+        return "landmark"
+    if any(j in venue for j in HIGH_SPECIALTY_JOURNALS):
+        return "specialty"
+    return "standard"
 
 
 def is_non_research_title(title: str) -> bool:
@@ -137,6 +207,8 @@ def detect_study_type(title: str, abstract: str, meta: dict[str, Any], item_type
         return "预印本（未经同行评议）"
     if item_type == "news":
         return "公开新闻 / 机构动态"
+    if is_narrative_review(title, abstract, meta):
+        return "叙述性综述"
     if "randomized controlled trial" in pubtypes or "randomised controlled trial" in pubtypes or "randomized controlled trial" in low or "randomised controlled trial" in low:
         return "随机对照试验"
     if "meta-analysis" in low:
@@ -200,22 +272,24 @@ def relevance_score(text: str, title: str, topic_conf: float, item_type: str) ->
 
 
 def evidence_score(item_type: str, source: str, meta: dict[str, Any], title: str, abstract: str) -> float:
-    venue = " ".join(str(meta.get(k) or "") for k in ("journal", "venue", "journal_abbrev")).lower().strip()
-    venue = re.sub(r"\s+", " ", venue)
+    tier = venue_tier(meta)
+    narrative = is_narrative_review(title, abstract, meta)
     if item_type == "paper":
-        score = 68.0
-        if any(j in venue for j in LANDMARK_JOURNALS):
-            score += 17.0
-        elif any(j in venue for j in HIGH_SPECIALTY_JOURNALS):
+        score = 64.0
+        if tier == "landmark":
+            score += 18.0
+        elif tier == "specialty":
             score += 10.0
+        if narrative:
+            score -= 12.0
         commentary = any(p.lower() in COMMENTARY_TYPES for p in (meta.get("publication_types") or []))
         if commentary:
             score -= 28.0
         else:
             score += detect_publication_boost(meta, title, abstract, item_type)
     elif item_type == "news":
-        score = 70.0
-        if any(j in venue for j in LANDMARK_JOURNALS + HIGH_SPECIALTY_JOURNALS):
+        score = 60.0
+        if tier in ("landmark", "specialty"):
             score += 8.0
     elif item_type == "trial":
         score = 50.0
@@ -224,6 +298,69 @@ def evidence_score(item_type: str, source: str, meta: dict[str, Any], title: str
     else:
         score = 55.0
     return round(clamp(score), 1)
+
+
+def type_label(item_type: str) -> str:
+    return {"paper": "同行评议论文", "preprint": "预印本", "trial": "在研试验登记", "news": "新闻动态"}.get(item_type, "研究记录")
+
+
+def extract_openness(title: str, abstract: str, meta: dict[str, Any]) -> list[str]:
+    text = f"{title}\n{abstract}"
+    low = text.lower()
+    labels: list[str] = []
+    explicit = " ".join(str(meta.get(k) or "") for k in ("code_url", "data_url", "github", "data_availability", "code_availability")).lower()
+    probe = low + "\n" + explicit
+    urls = RESOURCE_URL.findall(f"{text}\n{explicit}")
+    joined = " ".join(urls).lower()
+    if "github" in probe or "gitlab" in probe or "huggingface" in probe or "hugging face" in probe:
+        labels.append("代码/模型：GitHub / Hugging Face 等公开链接")
+    elif re.search(r"\b(?:code|source code|software)\b.{0,40}\b(?:available|released|open[- ]source)\b|\bopen[- ]source\b", low):
+        labels.append("摘要提及代码开源")
+    if "zenodo" in joined or "figshare" in joined or "dryad" in joined or "osf.io" in joined or re.search(r"\bdata\b.{0,40}\b(?:available|released|publicly)\b|\bdata availability\b", low):
+        labels.append("数据：Zenodo / Figshare 等公开数据")
+    if re.search(r"\bbenchmarks?\b|\bbenchmarking\b", low):
+        labels.append("含基准评测")
+    if re.search(r"\bexternal (?:validation|cohort)\b|\bexternally validated\b", low):
+        labels.append("外部验证")
+    return labels[:4]
+
+
+def extract_data_scale(title: str, abstract: str) -> str:
+    text = f"{title}\n{abstract}"
+    m = re.search(r"\b(\d[\d,]{1,})\s*(patients|participants|subjects|individuals|scans|images|slides|cells|samples|records|hospitals|centers|sites|pairs)\b", text, re.I)
+    if m:
+        return f"{m.group(1)} {m.group(2).lower()}"
+    m = re.search(r"\b[nN]\s*=\s*(\d[\d,]{1,})\b", text)
+    return f"n={m.group(1)}" if m else ""
+
+
+def extract_diseases(title: str, abstract: str, meta: dict[str, Any]) -> list[str]:
+    out: list[str] = []
+    for c in meta.get("conditions") or []:
+        c = str(c).strip()
+        if c and c.lower() not in out:
+            out.append(c)
+        if len(out) >= 4:
+            return out
+    text = f"{title}\n{abstract}".lower()
+    mapping = [
+        ("肿瘤", r"\bcancer|\btumou?r|\bneoplas|\boncolog|\bcarcinoma|\bleukemia|\blymphoma|\bmetasta"),
+        ("神经退行性疾病", r"\balzheimer|\bparkinson|\bdementia|\bneurodegener|\bamyotrophic"),
+        ("心脑血管疾病", r"\bcardio|\bheart failure|\bstroke|\batrial fibrillation|\bhypertension|\bcoronary"),
+        ("感染 / 脓毒症", r"\bsepsis|\binfection|\bpneumonia|\bcovid|\bantimicrobial|\bviral|\bhepatitis"),
+        ("代谢疾病", r"\bdiabet|\bobesity|\bmetabolic|\bthyroid|\binsulin"),
+        ("呼吸系统疾病", r"\bcopd|\basthma|\blung cancer|\bpulmonary|\brespiratory"),
+        ("眼科疾病", r"\bretina|\bophthalm|\bglaucoma|\bmyopia|\bdiabetic retinopathy",
+        ),
+        ("罕见病", r"\brare disease|\brare diseases|\bgenetic disorder|\bmonogenic"),
+        ("免疫与炎症", r"\bimmune|\bimmunotherapy|\bautoimmun|\binflammat|\barthritis"),
+    ]
+    for label, rx in mapping:
+        if re.search(rx, text, re.I) and label not in out:
+            out.append(label)
+        if len(out) >= 5:
+            break
+    return out
 
 
 def enrich_item(
@@ -246,24 +383,40 @@ def enrich_item(
     ai_methods_text = " ".join(methods)
     relevance = relevance_score(f"{text}\n{ai_methods_text}", title, topic_conf, item_type)
     evidence = evidence_score(item_type, item.get("source", ""), meta, title, abstract)
+    tier = venue_tier(meta)
     published = item.get("published_at")
     age_h = max(0.0, hours_since(published, now))
     novelty = clamp(100.0 - age_h * 1.45, 12, 100)
     study_type = detect_study_type(title, abstract, meta, item_type)
+    narrative_review = item_type == "paper" and is_narrative_review(title, abstract, meta)
+    research_status = detect_research_status(title, meta)
     # Selection score is independent of wall-clock time so a routine refresh
     # with unchanged records does not churn scores or retrigger client swaps.
     # Freshness still gates eligibility and drives the heat index.
     editorial = clamp(0.60 * relevance + 0.40 * evidence)
     clinical_anchor = has_clinical_anchor(f"{title}\n{abstract}")
     is_commentary = item_type == "paper" and any(p.lower() in COMMENTARY_TYPES for p in (meta.get("publication_types") or []))
-    fresh_featured = age_h <= 14 * 24 and relevance >= 52 and evidence >= 60 and editorial >= 71.0 and not is_commentary and (item_type != "preprint" or clinical_anchor)
-    # Very recent, highly relevant preprints/trials can enter the brief without
-    # pretending that they are peer-reviewed results.
-    if item_type in ("preprint", "trial") and age_h <= 7 * 24 and relevance >= 68 and editorial >= 67.0 and (item_type == "trial" or clinical_anchor):
+    broad_review = is_broad_low_value_review(title, abstract, meta, tier)
+    # Selection is deliberately conservative ("宁缺毋滥"). Peer-reviewed
+    # research needs a strong topic match, evidence signal and recency;
+    # preprints only qualify as clearly labeled leads; trial registrations and
+    # news never compete for the selected research slots.
+    fresh_featured = (
+        item_type == "paper" and age_h <= 10 * 24 and relevance >= 62 and evidence >= 72
+        and editorial >= 76.0 and topic_conf >= 0.55 and not is_commentary and not narrative_review
+        and not broad_review and research_status == ""
+    )
+    if (
+        item_type == "preprint" and age_h <= 5 * 24 and relevance >= 78 and evidence >= 54
+        and editorial >= 72.0 and topic_conf >= 0.62 and clinical_anchor
+        and not broad_review and research_status == ""
+    ):
         fresh_featured = True
     source_count = int(item.get("source_count") or len(item.get("sources") or []) or 1)
     evidence_bonus = {"trial": 0.0, "preprint": -2.0, "news": 0.0}.get(item_type, 4.0)
-    heat_base = clamp(0.56 * evidence + 0.4 * relevance + 7.0 * max(0, source_count - 1) + evidence_bonus, 10, 112)
+    # Database/index duplicates are retained for provenance only. They are not
+    # independent scientific evidence and must not inflate ranking heat.
+    heat_base = clamp(0.56 * evidence + 0.4 * relevance + evidence_bonus, 10, 100)
     heat = round(clamp(heat_base * (0.5 ** (min(age_h, 24 * 60) / 24.0)), 0, 100), 1)
     since_first_h = max(0.0, (now - first_seen).total_seconds() / 3600.0)
     if since_first_h <= 14 and age_h <= 72:
@@ -283,6 +436,7 @@ def enrich_item(
             "ai_relevance": relevance,
             "evidence_score": evidence,
             "novelty_score": round(novelty, 1),
+            "freshness_score": round(novelty, 1),
             "editorial_score": round(editorial, 1),
             "featured": bool(fresh_featured),
             "study_type": study_type,
@@ -294,6 +448,20 @@ def enrich_item(
             "heat_reason": build_heat_reason(item, source_count),
             "age_hours": round(age_h, 1),
             "first_seen_at": item.get("first_seen_at") or iso(first_seen),
+            "research_status": research_status,
+            "review_type": "narrative" if narrative_review else ("systematic" if "systematic review" in study_type else ("meta-analysis" if "荟萃分析" in study_type else "")),
+            "venue_tier": tier,
+            "openness": extract_openness(title, abstract, meta),
+            "data_scale": extract_data_scale(title, abstract),
+            "diseases": extract_diseases(title, abstract, meta),
+            "dimensions": {
+                "disease": extract_diseases(title, abstract, meta),
+                "methods": methods[:5],
+                "research_goal": [track["short"]],
+                "evidence_stage": [study_type, "同行评议" if item_type == "paper" else type_label(item_type)],
+                "evidence_quality": evidence,
+                "reproducibility": extract_openness(title, abstract, meta),
+            },
         }
     )
     tags = [track["name"], study_type]
@@ -317,36 +485,16 @@ def build_heat_reason(item: dict[str, Any], source_count: int) -> str:
         bits.append("期刊新闻或观点")
     bits.append(f"设计线索：{design}")
     if source_count > 1:
-        bits.append(f"已由 {source_count} 个来源相互印证")
+        bits.append(f"另被 {source_count - 1} 个数据库或索引收录（仅用于溯源，不计作独立证据）")
     bits.append("指数随发表时间和证据强度衰减")
     return "；".join(bits) + "。"
 
 
 def build_reading_cue(item: dict[str, Any], track: dict[str, Any], methods: list[str], study_type: str) -> str:
     item_type = item.get("item_type", "paper")
-    methods_text = "、".join(methods[:3]) if methods else "数据驱动模型"
-    date_text = (item.get("published_at") or "")[:10] or "近期"
     if item_type == "trial":
-        status = {"RECRUITING": "招募中", "ACTIVE_NOT_RECRUITING": "进行中、暂不招募", "NOT_YET_RECRUITING": "尚未开始招募", "ENROLLING_BY_INVITATION": "邀请入组"}.get(
-            (item.get("meta") or {}).get("status", ""), "在研"
-        )
-        conditions = "、".join((item.get("meta") or {}).get("conditions") or []) or "相关疾病"
-        sponsor = (item.get("meta") or {}).get("sponsor") or "登记机构"
-        return (
-            f"这是登记在 ClinicalTrials.gov 的{status}项目，由{sponsor}发起，面向{conditions}。"
-            f"登记信息把它归入「{track['name']}」；方法线索包括{methods_text}。"
-            "在研登记不等于疗效证据，可继续核对研究设计、入组标准与预计完成时间。"
-        )
-    if item_type == "preprint":
-        caveat = "本条为预印本，尚未经同行评议；阅读时请重点核对样本来源、对照设置与外部验证。"
-    elif item_type == "news":
-        caveat = "这是公开新闻或机构动态，适合作为线索，不等同于原始研究证据。"
-    else:
-        caveat = "阅读原文时可重点核对研究设计、样本来源、外部验证与适用人群。"
-    return (
-        f"{date_text} 收录的「{track['name']}」方向记录，设计线索为{study_type}。"
-        f"研究涉及{methods_text}，可与下方摘要结论句和原文对照阅读。{caveat}"
-    )
+        return "在研登记，不代表疗效结论。"
+    return ""
 
 
 def _best_sentence(text: str) -> str:

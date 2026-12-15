@@ -11,7 +11,7 @@ from ai4s.config import iso, now_utc
 from ai4s.digest import build_digest
 from ai4s.pipeline import build_snapshot, load_digest_archive, merge_items, save_state_and_archive
 from ai4s.publish import publish
-from ai4s.scoring import extract_key_finding, has_ai, is_non_research_title, is_relevant
+from ai4s.scoring import extract_data_scale, extract_diseases, extract_key_finding, extract_openness, has_ai, is_non_research_title, is_relevant
 from ai4s.taxonomy import TRACK_BY_ID, classify
 from tests.fixtures import sample_raw_items
 
@@ -53,6 +53,18 @@ class ClassificationTests(unittest.TestCase):
         self.assertTrue(is_non_research_title("Retraction Note: Machine learning model"))
         self.assertFalse(is_non_research_title("Large language models for rare disease diagnosis"))
 
+    def test_battery_cells_are_not_a_medical_context(self):
+        self.assertFalse(is_relevant("Machine learning for leakage-aware testing of battery cells and module conditions"))
+        self.assertTrue(is_relevant("Single-cell Perturb-seq deep learning model for cellular perturbation response"))
+
+    def test_research_attributes_are_extracted_from_text(self):
+        abstract = "We evaluated 1,248 patients with breast cancer. Code is available at https://github.com/example/model. External validation data are available at https://zenodo.org/record/1"
+        self.assertEqual(extract_data_scale("A cohort study", abstract), "1,248 patients")
+        self.assertIn("肿瘤", extract_diseases("A cohort study", abstract, {}))
+        labels = extract_openness("A cohort study", abstract, {})
+        self.assertTrue(any("代码" in x for x in labels))
+        self.assertTrue(any("数据" in x for x in labels))
+
 
 class PipelineTests(unittest.TestCase):
     def setUp(self):
@@ -77,6 +89,28 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(target["source_count"], 2)
         self.assertEqual({s["source"] for s in target["sources"]}, {"pubmed", "medrxiv"})
 
+    def test_repository_records_and_commentary_are_not_peer_reviewed_papers(self):
+        raw = list(self.raw)
+        repo = dict(raw[0]); repo.update({"external_id": "zenodo.1", "venue": "Zenodo (CERN European Organization)", "source": "openalex", "url": "https://zenodo.org/records/1", "source_name": "OpenAlex 学术索引"})
+        raw.append(repo)
+        raw.append({**raw[0], "external_id": "editorial-1", "title": "Editorial: AI in clinical practice", "meta": {"journal": "The Lancet", "publication_types": ["Editorial"]}})
+        merged = merge_items(raw)
+        self.assertEqual(len(merged), 4)
+        self.assertFalse(any("Zenodo" in (i.get("venue") or "") for i in merged))
+
+    def test_duplicate_index_records_do_not_inflate_heat(self):
+        single = build_snapshot(self.now, raw_items=list(self.raw), run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
+        raw = list(self.raw)
+        dup = dict(raw[0]); dup.update({"source": "openalex", "source_name": "OpenAlex 学术索引", "external_id": "oa-dup", "url": "https://openalex.org/dup"})
+        raw.append(dup)
+        twice = build_snapshot(self.now, raw_items=raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
+        a = next(i for i in single["items"] if i["id"] == next(x["id"] for x in single["items"] if x["title"].startswith("A deep learning model for multi-cancer")))
+        b = next(i for i in twice["items"] if i["title"].startswith("A deep learning model for multi-cancer"))
+        self.assertEqual(a["heat"], b["heat"])
+        self.assertEqual(b["evidence_score"], a["evidence_score"])
+        self.assertEqual(b["source_count"], 2)
+        self.assertIn("不计作独立证据", b["heat_reason"])
+
     def test_build_snapshot_enriches_and_is_deterministic(self):
         data = build_snapshot(self.now, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
         self.assertEqual(data["run"]["status"], "partial")
@@ -84,7 +118,9 @@ class PipelineTests(unittest.TestCase):
         self.assertGreaterEqual(data["meta"]["stats"]["featured"], 1)
         trial = next(i for i in data["items"] if i["item_type"] == "trial")
         self.assertEqual(trial["topic_id"], "visual-diagnosis")
-        self.assertIn("不等于疗效证据", trial["summary_cn"])
+        self.assertIn("不代表疗效", trial["summary_cn"])
+        self.assertFalse(trial["featured"])
+        self.assertNotIn("阅读时请重点", trial["summary_cn"])
         self.assertTrue(all(i["heat"] >= 0 and i["editorial_score"] <= 100 for i in data["items"]))
         self.assertEqual(len(data["meta"]["tracks"]), 12)
 
@@ -103,8 +139,8 @@ class PipelineTests(unittest.TestCase):
         raw[0]["title"] = "A commentary on AI in clinical practice"
         raw[0]["published_at"] = iso(self.now)
         data = build_snapshot(self.now, raw_items=raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
-        self.assertFalse(data["items"][0]["featured"])
-        self.assertLess(data["items"][0]["evidence_score"], 60)
+        # Commentary/editorial metadata is not a research record and is excluded.
+        self.assertEqual(data["items"], [])
 
     def test_digest_fallback_does_not_count_old_items_as_new(self):
         old = self.now - timedelta(days=2)
@@ -114,6 +150,14 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(digest["fallback_used"])
         self.assertGreater(len(digest["items"]), 0)
         self.assertIn("不计入今日新增", digest["overview"])
+
+    def test_digest_does_not_pad_with_unfeatured_records(self):
+        data = build_snapshot(self.now, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
+        weak = [{**i, "featured": False} for i in data["items"]]
+        digest = build_digest(weak, self.now, data["health"])
+        self.assertEqual(digest["selected_count"], 0)
+        self.assertEqual(digest["items"], [])
+        self.assertIn("没有达到推荐标准", digest["overview"])
 
     def test_publish_creates_parseable_rss_and_json(self):
         data = build_snapshot(self.now, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
@@ -146,6 +190,7 @@ class PipelineTests(unittest.TestCase):
             root = Path(tmp); state = root / "state"; archive = root / "archive"; dist = root / "dist"
             first = build_snapshot(self.now, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
             save_state_and_archive(first, state_dir=state, archive_dir=archive, dist_dir=dist, previous_seen={"items": {}})
+            self.assertTrue((archive / "research_history.json").exists())
             seen1 = json.loads((state / "seen.json").read_text(encoding="utf-8"))
             archive1 = load_digest_archive(archive)
             second = build_snapshot(self.now + timedelta(minutes=2), raw_items=self.raw, run_info=self.run_info, previous_seen=seen1, digests=archive1, verbose=False)

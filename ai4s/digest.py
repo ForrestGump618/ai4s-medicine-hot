@@ -9,7 +9,8 @@ from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
 SNAPSHOT_FIELDS = [
     "id", "title", "venue", "item_type", "source", "source_name", "url", "doi", "published_at",
     "first_seen_at", "topic_id", "study_type", "ai_methods", "featured", "editorial_score", "heat",
-    "summary_cn", "key_finding", "authors", "tags",
+    "summary_cn", "key_finding", "authors", "tags", "openness", "data_scale", "diseases", "research_status",
+    "review_type", "topic_confidence",
 ]
 
 
@@ -62,16 +63,16 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
             recent_72.append(i)
     recent_72.sort(key=_rank, reverse=True)
 
-    fallback_used = False
-    if len(new_today) >= 4:
-        pool = new_today
+    # Only records that passed the strict editorial gate enter the brief.
+    # Quiet days produce a shorter brief (or no brief) instead of padding it
+    # with low-signal records just to reach a fixed count.
+    eligible_new = [i for i in new_today if i.get("featured")]
+    eligible_recent = [i for i in recent_72 if i.get("featured")]
+    if eligible_new:
+        pool = eligible_new
+        fallback_used = False
     else:
-        # Weekends and holidays can be quiet. Keep the brief useful by looking
-        # back over 72 hours, but never count those old records as today's new.
-        fallback_used = True
-        pool = sorted(new_today + [i for i in recent_72 if i not in new_today], key=_rank, reverse=True)
-    if not pool:
-        pool = sorted(items, key=_rank, reverse=True)
+        pool = eligible_recent
         fallback_used = bool(pool)
 
     lead: list[dict[str, Any]] = []
@@ -80,17 +81,17 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
     # Lead with the strongest record, then surface the strongest record from
     # different directions so the front page is not ten copies of one theme.
     remaining = list(pool)
-    if remaining:
-        lead.append(remaining.pop(0))
-    while remaining and len(lead) < 3:
-        idx = next((k for k, item in enumerate(remaining) if all(item["topic_id"] != x["topic_id"] for x in lead)), 0)
-        lead.append(remaining.pop(idx))
+    for item in remaining:
+        if len(lead) >= 3:
+            break
+        if all(item["topic_id"] != x["topic_id"] for x in lead):
+            lead.append(item)
     for item in lead:
         selected.append(item)
         selected_ids.add(item["id"])
-    # Then make the brief cover as many distinct directions as possible.
+    # Add other distinct directions up to six. Never force additional seats.
     for item in pool:
-        if len(selected) >= 8:
+        if len(selected) >= 6:
             break
         if item["id"] in selected_ids:
             continue
@@ -98,14 +99,6 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
             continue
         selected.append(item)
         selected_ids.add(item["id"])
-    # Fill remaining seats with the strongest remaining records.
-    for item in pool:
-        if len(selected) >= 8:
-            break
-        if item["id"] not in selected_ids:
-            selected.append(item)
-            selected_ids.add(item["id"])
-
     # Avoid showing the same records twice under "今日必读" and "按方向".
     selected_set = set(selected_ids)
     lead_ids = {x["id"] for x in lead}
@@ -131,41 +124,34 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
     covered_new = len(topic_counts)
     used_tracks = sorted({x["topic_id"] for x in selected}, key=lambda tid: TRACK_BY_ID[tid]["num"])
     if new_today:
-        headline = f"本次新收录 {len(new_today)} 条记录，覆盖 {covered_new} 个研究方向"
+        headline = f"今日新收录 {len(new_today)} 条，覆盖 {covered_new} 个研究方向"
+    elif selected:
+        headline = "今日暂无新收录，回看近 72 小时"
     elif items:
-        headline = f"今日暂无新收录，回看近 72 小时值得关注的研究"
+        headline = "今日暂无达到推荐标准的新研究"
     else:
         headline = "等待第一批研究记录"
     overview_bits = []
     if new_today:
-        overview_bits.append(f"本次更新新收录 {len(new_today)} 条，覆盖 {covered_new}/12 个方向。")
+        overview_bits.append(f"今日新收录 {len(new_today)} 条，覆盖 {covered_new}/12 个方向。")
         if top_topics:
             top_text = "、".join(f"{t['short']}（{t['count']} 条）" for t in top_topics[:2])
-            overview_bits.append(f"最活跃：{top_text}。")
+            overview_bits.append(f"数量最多：{top_text}。")
     else:
-        overview_bits.append("本次更新尚无新收录记录。")
+        overview_bits.append("今日尚无新收录记录。")
     if fallback_used and selected:
-        overview_bits.append(f"本期从近 72 小时记录中回看 {len(selected)} 条，不计入今日新增。")
+        overview_bits.append(f"回看近 72 小时入选 {len(selected)} 条，不计入今日新增。")
     elif selected:
-        overview_bits.append(f"本期从新增中择优选取 {len(selected)} 条，覆盖 {len(used_tracks)} 个方向。")
+        overview_bits.append(f"本期入选 {len(selected)} 条，覆盖 {len(used_tracks)} 个方向。")
     else:
-        overview_bits.append("本轮尚未取到可用记录，待下一轮更新补齐。")
+        overview_bits.append("本期没有达到推荐标准的记录。")
     overview = "".join(overview_bits)
 
-    if selected:
-        if new_today and not fallback_used:
-            analysis = (
-                f"本期共展示 {len(selected)} 条记录，其中预印本或在研试验 "
-                f"{sum(1 for x in selected if x.get('item_type') in ('preprint', 'trial'))} 条。"
-                "它们是待验证的线索，建议与同行评议论文分开阅读。"
-            )
-        else:
-            analysis = (
-                "回看池按编辑评分、证据强度与发表时间综合排序，"
-                "预印本与在研临床试验均不作为疗效结论引用。"
-            )
-    else:
-        analysis = "当前没有可展示的记录，待下一轮采集完成后自动生成。"
+    counts = {kind: sum(1 for x in selected if x.get("item_type") == kind) for kind in ("paper", "preprint", "trial", "news")}
+    analysis = (
+        f"本期入选 {len(selected)} 条：同行评议论文 {counts['paper']} 条，预印本 {counts['preprint']} 条，"
+        f"在研试验 {counts['trial']} 条，机构/媒体动态 {counts['news']} 条。"
+    ) if selected else ""
     return {
         "date": day,
         "date_label": f"{local.month}月{local.day}日 · 周{weekday}",
@@ -185,10 +171,9 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
         "sections": sections,
         "items": [snapshot(x) for x in selected],
         "caveats": [
-            "简报由可复核的规则根据公开元数据聚合，未调用生成式大模型。",
-            "“热度”由来源类型、证据线索、跨源印证与发表时间计算，不代表社交媒体讨论量或临床疗效。",
-            "预印本未经同行评议；在研临床试验登记不等同于研究结果。",
-            "请以论文原文、试验注册页与期刊发布信息为准；本页不构成医疗建议。",
+            "规则聚合公开元数据，未调用生成式模型。",
+            "热度为站内排序，不代表引用量、社交媒体声量或临床疗效。",
+            "预印本未经同行评议，在研登记不代表疗效；请以原文与注册平台为准。",
         ],
     }
 

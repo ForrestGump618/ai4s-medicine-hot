@@ -61,6 +61,7 @@ jobs:
           test -s dist/data/meta.json
           test -s dist/data/items.json
           test -s dist/data/digest.json
+          test -s dist/data/research-history.json
           test -s dist/feed.xml
           python - <<'PY'
           import json

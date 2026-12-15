@@ -14,7 +14,7 @@ NS = {"a": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/ato
 QUERY = (
     "(cat:cs.CL OR cat:cs.AI OR cat:cs.LG OR cat:stat.ML OR cat:q-bio.BM OR cat:q-bio.GN OR cat:q-bio.QM) "
     'AND (all:medical OR all:medicine OR all:clinical OR all:patient OR all:health OR all:protein OR '
-    "all:genomic OR all:gene OR all:cell OR all:drug OR all:histopathology OR all:radiology OR all:ECG)"
+    'all:genomic OR all:gene OR all:"single-cell" OR all:"virtual cell" OR all:"cell-free" OR all:drug OR all:protein OR all:histopathology OR all:radiology OR all:ECG)'
 )
 AGENT_QUERY = (
     "(cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.RO OR cat:q-bio.BM OR cat:q-bio.QM) "

@@ -210,7 +210,7 @@
     const h = Math.max(0, Math.min(100, Number(item.heat) || 0));
     const c = 2 * Math.PI * 18.5;
     const dash = (c * (1 - h / 100)).toFixed(2);
-    return `<div class="heat-orb ${cls}" style="${trackVars(track)}" title="AI4S 热度指数 ${Math.round(h)} / 100：新鲜度 × 证据线索 × 跨源印证" aria-label="热度指数 ${Math.round(h)}"><svg viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-bg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none"/><circle class="ring-fg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-dasharray="${c.toFixed(2)}" stroke-dashoffset="${dash}"/></svg><strong>${Math.round(h)}</strong><small>热度</small></div>`;
+    return `<div class="heat-orb ${cls}" style="${trackVars(track)}" title="站内热度 ${Math.round(h)} / 100：证据、主题相关性与时效性" aria-label="热度指数 ${Math.round(h)}"><svg viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-bg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none"/><circle class="ring-fg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-dasharray="${c.toFixed(2)}" stroke-dashoffset="${dash}"/></svg><strong>${Math.round(h)}</strong><small>热度</small></div>`;
   }
   function topicTag(track) {
     return `<span class="topic-tag" style="${trackVars(track)}"><span class="dot"></span>${esc(track.num)} · ${esc(track.short || track.name)}</span>`;
@@ -476,7 +476,7 @@
       <div class="feed-main">
         <div class="feed-top">${topicTag(track)}<span class="type-badge">${icon(typeIcon(item), 12)}${typeLabel(item)}</span>${trendBadge(item)}${item.featured ? '<span class="type-badge" style="color:var(--accent-ink)">精选</span>' : ''}</div>
         <a class="feed-title" href="${href}" data-item-link="1" lang="en">${esc(item.title)}</a>
-        ${item.key_finding ? `<div class="feed-finding"><span class="finding-label">摘要结论</span><span lang="en">${esc(item.key_finding)}</span></div>` : (item.summary_cn ? `<p class="feed-cue">${esc(item.summary_cn)}</p>` : '')}
+        ${item.key_finding ? `<div class="feed-finding"><span class="finding-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span></div>` : ''}
         <div class="feed-foot">
           <span class="meta-item venue" title="${esc(item.venue || '')}">${icon('building', 12)}${esc(item.venue || item.source_name || '')}</span>
           <span class="meta-item">${icon('clock', 12)}${timeAgo(item.published_at)}</span>
@@ -492,13 +492,11 @@
     const track = trackOf(item.topic_id);
     const href = hashForItem(item.id);
     const variant = index === 0 ? ' lead' : ' compact';
-    const cue = item.key_finding
-      ? `<span class="cue-label">摘要结论</span><span lang="en">${esc(item.key_finding)}</span>`
-      : esc(item.summary_cn || '');
+    const cue = item.key_finding ? `<span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span>` : '';
     return `<article class="spotlight-card${variant}" data-href="${href}" style="${trackVars(track)}">
       <div class="spotlight-top"><div class="left">${topicTag(track)}${trendBadge(item)}</div>${bookmarkBtn(item)}</div>
       <h3 class="spotlight-title"><a href="${href}" data-item-link="1" lang="en">${esc(item.title)}</a></h3>
-      <p class="spotlight-cue">${cue}</p>
+      ${cue ? `<p class="spotlight-cue">${cue}</p>` : ''}
       <div class="spotlight-foot">
         <div class="meta-line"><span class="venue" title="${esc(item.venue || '')}">${esc(item.venue || item.source_name || '')}</span><span class="date">${icon('clock', 11)}${timeAgo(item.published_at)} · ${esc(item.study_type || typeLabel(item))}</span></div>
         ${heatOrb(item)}
@@ -547,7 +545,7 @@
         </div>
         <div class="hero-actions">
           <a class="btn btn-light" href="#/daily">${icon('daily', 16)}阅读今日简报${icon('arrowRight', 16)}</a>
-          <a class="btn btn-ghost" href="#/topics">探索 12 个方向${icon('arrowRight', 16)}</a>
+          <a class="btn btn-ghost" href="#/topics">查看研究方向${icon('arrowRight', 16)}</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -564,7 +562,7 @@
       </div>
     </section>`;
     const spotlightSection = `<section class="section">
-      ${sectionHead('', '近期值得关注', `按主题相关性、证据线索与时效性选出 · ${num(featured.length || spotlights.length)} 条`, `<a class="section-link" href="#/all">全部动态${icon('arrowRight', 15)}</a>`)}
+      ${sectionHead('', '精选研究', `通过证据与相关性门槛 · ${num(featured.length || spotlights.length)} 条`, `<a class="section-link" href="#/all">全部动态${icon('arrowRight', 15)}</a>`)}
       ${spotlights.length ? `<div class="spotlight-grid">${spotlights.map(spotlightCard).join('')}</div>` : emptyState('sparkles', '等待本期精选', '采集器正在等待第一批同时满足相关性与证据门槛的记录。', `<button class="btn btn-primary btn-sm" data-action="reload-data" type="button">${icon('refresh', 14)}刷新数据</button>`)}
     </section>`;
     const topicsSection = `<section class="section">
@@ -597,7 +595,7 @@
       <section class="rail-card digest-promo">
         <div class="promo-eyebrow"><span>AI4S MEDICINE · DAILY</span><span class="promo-mark">${icon('daily', 15)}</span></div>
         <h3>${esc(dp.headline || '今日简报生成中')}</h3>
-        <p>${esc(dp.overview || '规则聚合当天值得读的研究记录。')}</p>
+        <p>${esc(dp.overview || '按规则汇总当日入选研究。')}</p>
         <a href="#/daily"><span>${esc(dp.date_label || '阅读日报')} · 打开简报</span>${icon('arrowRight', 15)}</a>
       </section>
       <section class="rail-card">
@@ -617,9 +615,9 @@
     pool.sort(f.allSort === 'heat' ? byHeat : byLatest);
     const total = pool.length;
     const visible = pool.slice(0, f.allLimit);
-    const typeCounts = { all: state.items.length, paper: 0, preprint: 0, trial: 0 };
+    const typeCounts = { all: state.items.length, paper: 0, preprint: 0, trial: 0, news: 0 };
     for (const i of state.items) if (typeCounts[i.item_type] !== undefined) typeCounts[i.item_type]++;
-    const segType = [['all', '全部'], ['paper', '期刊论文'], ['preprint', '预印本'], ['trial', '在研试验']].map(([v, l]) => `<button class="seg-btn${f.allType === v ? ' active' : ''}" data-action="set-all-type" data-value="${v}" type="button" aria-pressed="${f.allType === v}">${l}</button>`).join('');
+    const segType = [['all', '全部'], ['paper', '期刊论文'], ['preprint', '预印本'], ['trial', '在研试验'], ['news', '动态']].map(([v, l]) => `<button class="seg-btn${f.allType === v ? ' active' : ''}" data-action="set-all-type" data-value="${v}" type="button" aria-pressed="${f.allType === v}">${l}</button>`).join('');
     const segSort = [['latest', '最新'], ['heat', '热度']].map(([v, l]) => `<button class="seg-btn${f.allSort === v ? ' active' : ''}" data-action="set-all-sort" data-value="${v}" type="button" aria-pressed="${f.allSort === v}">${l}</button>`).join('');
     const topicChips = [`<button class="chip${f.allTopic === 'all' ? ' active' : ''}" data-action="set-all-topic" data-value="all" type="button" aria-pressed="${f.allTopic === 'all'}">全部方向<span class="chip-count">${state.items.length}</span></button>`]
       .concat((state.meta.tracks || []).map((t) => `<button class="chip${f.allTopic === t.id ? ' active' : ''}" data-action="set-all-topic" data-value="${esc(t.id)}" type="button" aria-pressed="${f.allTopic === t.id}">${esc(t.short)}<span class="chip-count">${t.count}</span></button>`)).join('');
@@ -627,12 +625,12 @@
       <div class="filter-row"><div class="toolbar-group" role="group" aria-label="按内容类型筛选"><span class="toolbar-label">类型</span><div class="segmented">${segType}</div></div><div class="toolbar-group" role="group" aria-label="排序方式"><span class="toolbar-label">排序</span><div class="segmented">${segSort}</div></div></div>
       <div class="filter-row filter-row-topics"><div class="chip-scroll" role="group" aria-label="按研究方向筛选">${topicChips}</div></div>
     </div>`;
-    const list = visible.length ? `<div class="feed-list">${visible.map(feedCard).join('')}</div>` : emptyState('filter', '当前筛选下没有记录', '试试放宽类型或切换另一个研究方向。', '<button class="btn btn-secondary btn-sm" type="button" data-action="reset-all-filters">清除筛选</button>');
+    const list = visible.length ? `<div class="feed-list">${visible.map(feedCard).join('')}</div>` : emptyState('filter', '当前筛选下没有记录', '换个类型或方向。', '<button class="btn btn-secondary btn-sm" type="button" data-action="reset-all-filters">清除筛选</button>');
     const more = visible.length < total ? `<div class="load-more"><button class="btn btn-secondary btn-sm" type="button" data-action="load-more-all">再看 ${Math.min(12, total - visible.length)} 条${icon('chevronDown', 14)}</button></div>` : '';
     return `<div class="all-layout view-enter">
-      <header class="page-header"><span class="kicker">LIBRARY</span><h1 class="page-title">全部动态</h1><p class="page-subtitle">期刊论文、预印本、在研临床试验与机构动态。共 ${num(state.items.length)} 条记录，当前筛选 ${num(total)} 条。</p></header>
+      <header class="page-header"><span class="kicker">LIBRARY</span><h1 class="page-title">全部动态</h1><p class="page-subtitle">期刊论文、预印本、在研试验与机构动态，共 ${num(state.items.length)} 条。</p></header>
       ${filters}
-      <div class="feed-summary-line"><span>显示 ${Math.min(visible.length, total)} / ${num(total)} 条${f.allTopic !== 'all' ? ` · ${esc(trackOf(f.allTopic).name)}` : ''}</span><span>${f.allSort === 'heat' ? '按 AI4S 热度排序' : '按发表 / 登记更新时间倒序'}</span></div>
+      <div class="feed-summary-line"><span>显示 ${Math.min(visible.length, total)} / ${num(total)} 条${f.allTopic !== 'all' ? ` · ${esc(trackOf(f.allTopic).name)}` : ''}</span><span>${f.allSort === 'heat' ? '按站内热度排序' : '按发表 / 登记更新时间倒序'}</span></div>
       ${list}${more}
     </div>`;
   }
@@ -691,16 +689,16 @@
 
   function renderHot() {
     const ranked = hotPool().slice(0, 12);
-    if (!ranked.length) return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE</span><h1 class="page-title">热点榜</h1></header>${emptyState('hot', '等待第一批热度信号', '采集到足够的新鲜研究记录后，热度榜会自动出现。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}</div>`;
+    if (!ranked.length) return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE</span><h1 class="page-title">热度参考</h1></header>${emptyState('hot', '暂无热度记录', '有符合条件的新记录后，这里会显示站内排序。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}</div>`;
     const top = ranked[0];
     const maxHeat = Math.max(...ranked.map((i) => Number(i.heat) || 0), 1);
     const topTrack = trackOf(top.topic_id);
     const topHref = hashForItem(top.id);
     const hero = `<article class="hot-hero-card" data-href="${topHref}" style="${trackVars(topTrack)}">
-      <div class="hot-hero-top"><span class="hot-hero-badge">${icon('flame', 12)}本期热度领跑</span>${topicTag(topTrack)}</div>
+      <div class="hot-hero-top"><span class="hot-hero-badge">${icon('flame', 12)}排序第一</span>${topicTag(topTrack)}</div>
       <h2 class="hot-hero-title"><a href="${topHref}" data-item-link="1" lang="en">${esc(top.title)}</a></h2>
-      <p class="hot-hero-cue"><span class="cue-label">摘要结论</span><span lang="en">${esc(top.key_finding || top.summary_cn || '')}</span></p>
-      <div class="hot-hero-bottom"><div class="hot-hero-meta"><strong>${esc(top.venue || top.source_name || '')}</strong>${esc(top.study_type || typeLabel(top))} · ${timeAgo(top.published_at)}${top.source_count > 1 ? ` · ${top.source_count} 个来源` : ''}</div><div class="hot-hero-heat"><span class="hot-heat-number">${Math.round(Number(top.heat) || 0)}</span><small>热度 / 100</small></div></div>
+      ${top.key_finding ? `<p class="hot-hero-cue"><span class="cue-label">结论摘录</span><span lang="en">${esc(top.key_finding)}</span></p>` : ''}
+      <div class="hot-hero-bottom"><div class="hot-hero-meta"><strong>${esc(top.venue || top.source_name || '')}</strong>${esc(top.study_type || typeLabel(top))} · ${timeAgo(top.published_at)}${top.source_count > 1 ? ` · ${top.source_count} 个平台收录` : ''}</div><div class="hot-hero-heat"><span class="hot-heat-number">${Math.round(Number(top.heat) || 0)}</span><small>热度 / 100</small></div></div>
     </article>`;
     const rows = ranked.slice(1).map((item, idx) => {
       const tr = trackOf(item.topic_id);
@@ -711,17 +709,17 @@
         <div class="hot-row-side"><span class="bar-track"><span class="bar-fill" style="width:${width}%"></span></span><span class="hot-row-heat"><strong>${Math.round(Number(item.heat) || 0)}</strong><small>热度</small></span>${bookmarkBtn(item)}</div>
       </div>`;
     }).join('');
-      const side = `<aside class="hot-side-card"><h3>${icon('sparkles', 16)}热度指数怎么算？</h3><p>这是适配学术记录的可复核指数。榜单只从通过本期相关性门槛的记录中产生；所有信号来自当前元数据，不是引用量、影响因子或社交媒体声量。</p>
+      const side = `<aside class="hot-side-card"><h3>${icon('sparkles', 16)}热度计算</h3><p>仅统计站内证据、相关性与时效信号，不代表引用量、影响因子或临床效果。</p>
       <div class="factor-list">
         <div class="factor"><span class="factor-num">01</span><div><strong>证据线索</strong><span>同行评议期刊、研究设计类型与期刊类别决定基础分。</span></div></div>
         <div class="factor"><span class="factor-num">02</span><div><strong>主题相关性</strong><span>标题与摘要中 AI 方法术语、方向领域词的匹配强度。</span></div></div>
-        <div class="factor"><span class="factor-num">03</span><div><strong>跨源印证</strong><span>同一 DOI 或规范化标题被多个来源收录时获得加成。</span></div></div>
-        <div class="factor"><span class="factor-num">04</span><div><strong>新鲜度衰减</strong><span>以 24 小时为半衰期；预印本与在研试验有类型折减。</span></div></div>
+        <div class="factor"><span class="factor-num">03</span><div><strong>类型校正</strong><span>新闻不加论文分；预印本与在研试验分别按较低基线计分。</span></div></div>
+        <div class="factor"><span class="factor-num">04</span><div><strong>时效衰减</strong><span>按发表时间、以 24 小时为半衰期衰减。</span></div></div>
       </div>
-      <div class="formula-box">heatBase = 0.56 × evidence + 0.40 × relevance + 7 × extraSources + typeBonus<br>heat = heatBase × 0.5 ^ (ageHours / 24)</div>
-      <p class="hot-note">这是编辑排序工具，不是对研究质量、临床有效性或传播规模的断言。请把它当作发现入口，而非结论。</p>
+      <div class="formula-box">heatBase = 0.56 × evidence + 0.40 × relevance + typeBonus<br>heat = heatBase × 0.5 ^ (ageHours / 24)</div>
+      <p class="hot-note">数据库或索引重复收录只保留来源，不计入热度，也不计为独立证据。</p>
     </aside>`;
-    return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE</span><h1 class="page-title">热点榜</h1><p class="page-subtitle">此刻最值得点开的 AI4S 研究信号。在通过相关性与证据门槛的本期记录中，按“证据线索 × 新鲜度 × 跨源印证”的规则指数排序，而非社交媒体讨论量。</p></header><div class="hot-layout"><div class="hot-main">${hero}<div class="hot-list-card">${rows}</div></div>${side}</div></div>`;
+    return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE</span><h1 class="page-title">热度参考</h1><p class="page-subtitle">按证据、主题相关性与时效性计算的站内排序，不代表引用量或临床效果。</p></header><div class="hot-layout"><div class="hot-main">${hero}<div class="hot-list-card">${rows}</div></div>${side}</div></div>`;
   }
 
   function digestTargetAttrs(item) {
@@ -753,7 +751,7 @@
           <div class="digest-lead-main">
             <div class="digest-item-meta">${topicTag(tr)}<span>${typeLabel(item)} · ${esc(item.study_type || '')}</span></div>
             <h3><a class="digest-item-title" ${digestLinkAttrs(item)} lang="en">${esc(item.title)}</a></h3>
-            ${(item.key_finding || item.summary_cn) ? `<p class="digest-item-cue"><span class="cue-label">摘要结论</span><span lang="en">${esc(item.key_finding || item.summary_cn)}</span></p>` : ''}
+            ${item.key_finding ? `<p class="digest-item-cue"><span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span></p>` : ''}
           </div>
         </article>`;
       }).join('');
@@ -783,13 +781,13 @@
         <div class="digest-footmark"><span>${icon('refresh', 12)}生成于 ${esc(d.generated_at_local || '')}（北京时间）</span><span>${icon('shield', 12)}规则聚合 · 不调用生成式模型</span></div>
       </article>`;
     }
-    return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">汇总当日新增记录与值得回看的研究，由可复核的规则生成，不调用生成式模型，不补写摘要中不存在的事实。</p></header>${dates.length ? `<div class="date-scroller" aria-label="选择简报日期">${dateChips}</div>` : ''}${body}</div>`;
+    return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">当日通过编辑门槛的研究记录。规则筛选，不调用生成式模型。</p></header>${dates.length ? `<div class="date-scroller" aria-label="选择简报日期">${dateChips}</div>` : ''}${body}</div>`;
   }
 
   function renderBookmarks() {
     const saved = state.bookmarkOrder.map((id) => state.itemMap.get(id)).filter(Boolean);
-    const header = `<header class="page-header"><span class="kicker">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">只保存在当前浏览器的 localStorage，不上传服务器。换设备或清除站点数据后不会同步，请保存好原文链接或 DOI。当前已收藏 ${saved.length} 条。</p></header>`;
-    if (!saved.length) return `<div class="all-layout view-enter">${header}${emptyState('bookmark', '还没有收藏', '遇到想回头细读的论文、预印本或临床试验，点一下书签，它会留在这里。', '<a class="btn btn-primary btn-sm" href="#/">去发现值得读的研究</a>')}</div>`;
+    const header = `<header class="page-header"><span class="kicker">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">保存在当前浏览器，不上传。已收藏 ${saved.length} 条。</p></header>`;
+    if (!saved.length) return `<div class="all-layout view-enter">${header}${emptyState('bookmark', '还没有收藏', '点击书签会保存在当前浏览器。', '<a class="btn btn-primary btn-sm" href="#/">查看全部动态</a>')}</div>`;
     return `<div class="all-layout view-enter">${header}<div class="feed-summary-line"><span>共 ${saved.length} 条 · 最近收藏在前</span><span>保存在本机</span></div><div class="feed-list">${saved.map(feedCard).join('')}</div></div>`;
   }
 
@@ -802,19 +800,20 @@
       ['全部条目 JSON', './data/items.json', 'data/items.json'], ['站点元数据', './data/meta.json', 'data/meta.json'],
       ['最新简报', './data/digest.json', 'data/digest.json'], ['简报索引', './data/digests.json', 'data/digests.json'],
       ['RSS 订阅', './feed.xml', 'feed.xml'], ['纯文本索引', './llms.txt', 'llms.txt'],
+      ['长期研究目录', './data/research-history.json', 'data/research-history.json'],
     ].map(([title, href, path]) => `<a class="api-link-card" href="${href}" target="_blank" rel="noopener noreferrer"><strong>${title}</strong><code>${path}</code></a>`).join('');
     return `<div class="view-enter">
-      <section class="about-hero"><span class="kicker"></span><h1>关于这个索引</h1><p>AI4S Medicine 汇总公开的期刊论文、预印本、临床试验注册与机构动态，按研究方向整理 AI 在医学与临床研究中的进展。每条记录保留原始链接与可追溯标识。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.topics_covered)}/12</b>方向活跃</span><span class="about-stat"><b>${num(stats.sources_ok)}/${num(stats.sources)}</b>信源在线</span><span class="about-stat"><b>v${esc(meta.site.version || '1.0.0')}</b></span></div></section>
+      <section class="about-hero"><span class="kicker"></span><h1>关于这个索引</h1><p>AI4S Medicine 汇总公开期刊论文、预印本、临床试验注册与机构动态，按研究方向整理医学与临床研究中的 AI 进展。每条记录保留原始链接与标识。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.topics_covered)}/12</b>方向活跃</span><span class="about-stat"><b>${num(stats.sources_ok)}/${num(stats.sources)}</b>信源在线</span><span class="about-stat"><b>v${esc(meta.site.version || '1.0.0')}</b></span></div></section>
       <div class="about-grid">
         <div>
-          <section class="prose-card"><h2>${icon('compass', 18)}内容如何组织</h2><p>网站按研究问题和证据阶段划分 3 个板块、12 个方向。每条记录只有一个主方向；大语言模型、图神经网络、多模态等方法另存为标签，因此一项技术可以出现在不同方向中，而不会把所有专科研究混入同一类。</p><div class="factor-grid">${layersHtml}</div><p style="font-size:11.5px;color:var(--text-3)">发现与实验覆盖分子、组学、药物与自主实验；临床诊疗与监测覆盖视觉/病理、分子诊断、生理设备与疾病轨迹；证据与健康系统覆盖临床推理、研究与真实世界证据、安全治理和卫生系统实施。</p></section>
-          <section class="prose-card" style="margin-top:16px"><h2>${icon('target', 18)}筛选与排序</h2><div class="factor-grid"><div class="factor-card"><div class="f-head"><span>${icon('sparkles', 13)}</span>主题相关性</div><p>AI 方法词、医学语境与方向领域词共同决定；标题命中权重更高，避免把偶然提及当成核心内容。</p></div><div class="factor-card"><div class="f-head"><span>${icon('shield', 13)}</span>证据线索</div><p>区分同行评议期刊、预印本、在研试验与新闻动态，并参考研究设计类型；评论与通讯不进入精选。</p></div><div class="factor-card"><div class="f-head"><span>${icon('clock', 13)}</span>时效与热度</div><p>越新发表的记录越靠前；热度按 24 小时半衰期衰减，并受证据、主题相关性与跨源印证影响。</p></div><div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>跨源印证</div><p>按 DOI、PMID、arXiv 标识与规范化标题合并同一记录；多来源收录会保留来源列表并增加热度。</p></div></div><p style="font-size:11.5px;color:var(--text-3)">编辑评分 = 0.60 × 主题相关性 + 0.40 × 证据线索，与页面刷新时钟无关。分数只用于本站筛选与排序，不是权威评价。</p></section>
-          <section class="prose-card" style="margin-top:16px"><h2>${icon('refresh', 18)}更新机制</h2><ul><li>后台由 GitHub Actions 约每 5 分钟尝试拉取公开来源；每个来源独立记录状态，部分来源异常时保留已有内容。</li><li>浏览器每分钟比较一次数据版本。只有内容变化时才在后台替换数据；桌面列表保持滚动位置与筛选条件，阅读详情或正在输入时不会自动重绘页面。</li><li>右上角刷新按钮可立即检查一次更新；每日简报按北京时间编排，新增不足时回看近 72 小时并明确不计入当日新增。</li></ul></section>
+          <section class="prose-card"><h2>${icon('compass', 18)}内容组织</h2><p>按研究问题和证据阶段划分 3 个板块、12 个方向。每条记录只有一个主方向；方法标签跨方向保留。</p><div class="factor-grid">${layersHtml}</div></section>
+          <section class="prose-card" style="margin-top:16px"><h2>${icon('target', 18)}筛选与排序</h2><div class="factor-grid"><div class="factor-card"><div class="f-head"><span>${icon('sparkles', 13)}</span>主题相关性</div><p>AI 方法词、医学语境与方向领域词加权匹配；标题命中权重更高。</p></div><div class="factor-card"><div class="f-head"><span>${icon('shield', 13)}</span>证据线索</div><p>区分期刊论文、预印本、在研试验与新闻动态，并参考研究设计。评论、更正与低信号综述不进入精选。</p></div><div class="factor-card"><div class="f-head"><span>${icon('clock', 13)}</span>时效</div><p>精选限近 10 天论文；热度按 24 小时半衰期衰减。</p></div><div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>研究身份</div><p>按 DOI、PMID、arXiv、NCT 与规范化标题合并。索引重复仅用于溯源，不计入热度或独立证据。</p></div></div><p style="font-size:11.5px;color:var(--text-3)">编辑评分 = 0.60 × 主题相关性 + 0.40 × 证据线索；只用于站内排序。</p></section>
+          <section class="prose-card" style="margin-top:16px"><h2>${icon('refresh', 18)}更新机制</h2><ul><li>GitHub Actions 约每 5 分钟拉取公开来源；部分来源异常时合并线上已有记录。</li><li>浏览器每分钟检查数据版本。仅内容变化时静默更新；详情阅读、输入或已滚动时不重绘当前页面。</li><li>每日简报只收录达到门槛的记录，数量不足时不补齐；无新收录时回看近 72 小时并明确标注。</li></ul></section>
         </div>
         <div>
           <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)}/${num(stats.sources)} 正常</small></h2><p>每个来源独立重试与失败隔离，单一接口异常不阻塞其他记录。抓取的是近期有界窗口，并非全量系统综述检索。</p><div style="margin-top:10px">${sourcesHtml}</div></section>
-          <section class="prose-card" style="margin-top:16px"><h2>${icon('code', 18)}开放数据</h2><p>公开数据为匿名只读静态 JSON、XML 与 Markdown，不需要 API Key。</p><div class="api-grid">${apiCards}</div><div class="endpoint-list"><div class="endpoint"><code>feed.xml</code><span>综合 RSS，适合阅读器订阅。</span></div><div class="endpoint"><code>feeds/&lt;方向&gt;.xml</code><span>12 个方向各自的 RSS。</span></div><div class="endpoint"><code>data/digests/YYYY-MM-DD.json</code><span>按日归档的简报快照。</span></div></div></section>
-          <section class="prose-card" style="margin-top:16px"><h2>${icon('shield', 18)}使用边界</h2><ul><li>本站是个人科研信息工具，不构成医疗建议，也不替代系统综述、临床指南或医生判断。</li><li>预印本未经同行评议；在研临床试验登记不代表疗效；新闻动态需回到原始发布核对。</li><li>自动阅读提示、方向标签与摘要结论句来自规则或原文摘录，可能有误差；请以原始来源为准。</li><li>标题、摘要、作者与期刊元数据的版权属于原作者与出版方；本站不转载全文。</li></ul></section>
+          <section class="prose-card" style="margin-top:16px"><h2>${icon('code', 18)}开放数据</h2><p>只读静态 JSON、XML 与 Markdown，无需 API Key。</p><div class="api-grid">${apiCards}</div><div class="endpoint-list"><div class="endpoint"><code>feed.xml</code><span>综合 RSS。</span></div><div class="endpoint"><code>feeds/&lt;方向&gt;.xml</code><span>12 个方向 RSS。</span></div><div class="endpoint"><code>data/digests/YYYY-MM-DD.json</code><span>按日归档的简报。</span></div><div class="endpoint"><code>data/research-history.json</code><span>长期研究目录（紧凑元数据）。</span></div></div></section>
+          <section class="prose-card" style="margin-top:16px"><h2>${icon('shield', 18)}使用边界</h2><ul><li>科研信息工具，不构成医疗建议。</li><li>预印本未经同行评议；在研登记不代表疗效；新闻动态以原始发布为准。</li><li>方向标签由规则生成，可能有误判；结论摘录直接取自摘要。</li><li>标题、摘要与元数据版权属于原作者与出版方；本站不转载全文。</li></ul></section>
         </div>
       </div>
       <footer class="about-footer"><span>AI4S Medicine · 数据生成于 ${esc(meta.site.generated_at_local || '')}（北京时间）</span><span><a href="https://github.com/ForrestGump618/ai4s-medicine-hot" target="_blank" rel="noopener noreferrer">GitHub 仓库</a></span></footer>
@@ -833,14 +832,17 @@
     if (item.nct_id) ids.push(['NCT 编号', item.nct_id, `https://clinicaltrials.gov/study/${item.nct_id}`]);
     if (item.arxiv_id) ids.push(['arXiv', item.arxiv_id, `https://arxiv.org/abs/${item.arxiv_id}`]);
     const metaCells = [
-      `<div class="meta-cell"><small>研究设计线索</small><p>${esc(item.study_type || typeLabel(item))}</p></div>`,
+      `<div class="meta-cell"><small>研究设计</small><p>${esc(item.study_type || typeLabel(item))}</p></div>`,
       `<div class="meta-cell"><small>来源期刊 / 机构</small><p>${esc(item.venue || item.source_name || '—')}</p></div>`,
       `<div class="meta-cell"><small>${item.item_type === 'trial' ? '登记更新' : '发表 / 收录日期'}</small><p>${esc(formatDate(item.published_at, true))}</p></div>`,
       `<div class="meta-cell"><small>首次被本站收录</small><p>${esc(formatDateTime(item.first_seen_at))}</p></div>`,
+      ...(item.data_scale ? [`<div class="meta-cell"><small>数据规模（摘要提及）</small><p>${esc(item.data_scale)}</p></div>`] : []),
+      ...(item.openness && item.openness.length ? [`<div class="meta-cell"><small>开放资源（摘要 / 元数据）</small><p>${item.openness.map((x) => esc(x)).join('；')}</p></div>`] : []),
+      ...(item.diseases && item.diseases.length ? [`<div class="meta-cell"><small>疾病 / 条件</small><p>${item.diseases.map((x) => esc(x)).join('、')}</p></div>`] : []),
     ].concat(ids.map(([label, value, href]) => `<div class="meta-cell"><small>${esc(label)}</small><a href="${esc(safeUrl(href))}" target="_blank" rel="noopener noreferrer">${esc(value)}</a></div>`)).join('');
     if (item.source_count > 1) {
       const sources = (item.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.source_name || s.source)}</a>`).join(' · ');
-      metaCells.push(`<div class="meta-cell"><small>跨源印证</small><p>${sources}</p></div>`);
+      metaCells.push(`<div class="meta-cell"><small>收录平台（${item.source_count} 个，仅用于溯源）</small><p>${sources}</p></div>`);
     }
     const tri = (label, value) => {
       const v = Math.max(0, Math.min(100, Number(value) || 0));
@@ -859,12 +861,11 @@
           <div class="detail-meta"><span class="venue">${icon('building', 13)}${esc(item.venue || item.source_name || '')}</span><span>${icon('calendar', 13)}${esc(formatDate(item.published_at, true))}</span><span>${icon('clock', 13)}${timeAgo(item.published_at)}</span><span>${icon('layers', 13)}${esc(item.study_type || typeLabel(item))}</span></div>
           ${authors.length ? `<p class="detail-authors">${esc(authors.join(', '))}</p>` : ''}
         </header>
-        <div class="callout"><div class="callout-label">${icon('sparkles', 14)}AI4S 阅读提示<small>由元数据与规则生成 · 中文</small></div><p>${esc(item.summary_cn || '')}</p></div>
-        ${item.key_finding ? `<div class="finding-quote"><div class="label">摘要结论句 · 原文摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
-        <section class="detail-section"><h2 class="detail-section-title">摘要原文<small>${item.abstract ? `${abstractText.length} 字符 · 来源公开元数据` : '源记录未提供摘要'}</small></h2><div class="abstract-text${abstractText ? '' : ' empty'}"${abstractText ? ' lang="en"' : ''}>${abstractText ? esc(abstractText) : '这条记录没有可用的摘要文本。请通过“阅读原文”查看出版方或登记平台的完整信息。'}</div>${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
-        <section class="detail-section"><h2 class="detail-section-title">证据与上下文<small>可追溯的字段与来源</small></h2><div class="meta-grid">${metaCells}</div></section>
-        <section class="detail-section"><h2 class="detail-section-title">AI4S 指标<small>规则评分，不是权威评价</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div></section>
-        <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分是怎么来的？</summary><p>${esc(item.heat_reason || '')}</p><p>热度指数只反映新鲜度 × 证据线索 × 跨源印证 × 主题相关性的启发式排序，不代表传播量、引用量、影响因子或临床有效性。${item.source_count > 1 ? `本条已由 ${item.source_count} 个来源印证。` : ''}</p></details>
+        ${item.key_finding ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
+        <section class="detail-section"><h2 class="detail-section-title">摘要<small>${item.abstract ? `${abstractText.length} 字符 · 公开元数据` : '源记录未提供摘要'}</small></h2><div class="abstract-text${abstractText ? '' : ' empty'}"${abstractText ? ' lang="en"' : ''}>${abstractText ? esc(abstractText) : '源记录未提供摘要。'}</div>${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
+        <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells}</div></section>
+        <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div></section>
+        <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分</summary><p>${esc(item.heat_reason || '')}</p><p>热度只由证据、主题相关性与时效性计算；数据库或索引重复收录不计入热度或独立证据。</p></details>
         <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a><span class="spacer"></span><span style="font-size:11px;color:var(--text-3)">以原文与正式发表版本为准</span></div>
       </article>
       ${related.length ? `<section class="related-block"><h2 class="related-title">同方向的更多记录</h2><div class="feed-list">${related.map(feedCard).join('')}</div></section>` : ''}
@@ -873,7 +874,7 @@
   }
 
   function renderNotFound(message) {
-    return `<div class="error-state view-enter"><div class="empty-icon">${icon('compass', 28)}</div><h2>这个页面不在证据地图里</h2><p>${esc(message || '链接可能已经失效，或记录在更新后的快照之外。')}</p><a class="btn btn-primary btn-sm" href="#/">${icon('compass', 15)}回到前沿精选</a></div>`;
+    return `<div class="error-state view-enter"><div class="empty-icon">${icon('compass', 28)}</div><h2>页面不存在</h2><p>${esc(message || '链接可能已经失效，或记录不在当前快照中。')}</p><a class="btn btn-primary btn-sm" href="#/">${icon('compass', 15)}回到首页</a></div>`;
   }
 
   function render(options = {}) {
@@ -911,16 +912,21 @@
      Search
      ============================================================ */
   const SEARCH_SUGGESTIONS = ['大语言模型', '液体活检', '单细胞', '计算病理', '医学影像', '临床研究', '科研智能体', '算法公平'];
+  const searchCache = new WeakMap();
   function searchIndexFor(item) {
+    const cached = searchCache.get(item);
+    if (cached) return cached;
     const tr = trackOf(item.topic_id);
-    return {
+    const idx = {
       title: String(item.title || '').toLowerCase(),
       venue: String(item.venue || '').toLowerCase(),
       authors: (item.authors || []).join(' ').toLowerCase(),
       track: `${tr.name} ${tr.short || ''} ${tr.description || ''}`.toLowerCase(),
-      tags: `${(item.tags || []).join(' ')} ${(item.ai_methods || []).join(' ')} ${item.study_type || ''}`.toLowerCase(),
+      tags: `${(item.tags || []).join(' ')} ${(item.ai_methods || []).join(' ')} ${item.study_type || ''} ${(item.diseases || []).join(' ')}`.toLowerCase(),
       abstract: `${item.abstract || ''} ${item.summary_cn || ''} ${item.key_finding || ''} ${item.doi || ''} ${item.pmid || ''} ${item.nct_id || ''}`.toLowerCase()
     };
+    searchCache.set(item, idx);
+    return idx;
   }
   function renderSearchResults() {
     const input = $('#search-input');
@@ -931,8 +937,8 @@
     const query = state.searchQuery.trim();
     if (clear) clear.hidden = !query;
     if (!query) {
-      meta.textContent = `输入关键词，在全部 ${num(state.items.length)} 条记录中即时检索`;
-      results.innerHTML = `<div class="search-empty"><div class="empty-icon">${icon('search', 22)}</div><strong>搜索整个证据库</strong><p>可以搜疾病、方法、期刊、作者，或直接输入方向名称。</p><div class="search-suggestions">${SEARCH_SUGGESTIONS.map((s) => `<button type="button" class="search-suggestion" data-search-suggestion="${esc(s)}">${esc(s)}</button>`).join('')}</div></div>`;
+      meta.textContent = `在 ${num(state.items.length)} 条记录中搜索`;
+      results.innerHTML = `<div class="search-empty"><div class="empty-icon">${icon('search', 22)}</div><strong>搜索</strong><p>题名、摘要、期刊、作者或方向。</p><div class="search-suggestions">${SEARCH_SUGGESTIONS.map((s) => `<button type="button" class="search-suggestion" data-search-suggestion="${esc(s)}">${esc(s)}</button>`).join('')}</div></div>`;
       return;
     }
     const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
@@ -1139,7 +1145,11 @@
       }
     });
     const searchInput = $('#search-input');
-    if (searchInput) searchInput.addEventListener('input', () => { state.searchQuery = searchInput.value; renderSearchResults(); });
+    if (searchInput) searchInput.addEventListener('input', () => {
+      state.searchQuery = searchInput.value;
+      clearTimeout(state.searchTimer);
+      state.searchTimer = setTimeout(renderSearchResults, 65);
+    });
     window.addEventListener('hashchange', () => { handleHashChange(); });
     window.addEventListener('storage', (event) => {
       if (event.key === 'ai4s-bookmarks-v1') {

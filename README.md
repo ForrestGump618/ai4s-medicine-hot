@@ -11,10 +11,12 @@
 
 - **16 个公开来源**：PubMed、medRxiv、bioRxiv、arXiv、ClinicalTrials.gov、OpenAlex、Europe PMC、Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、世界卫生组织新闻、美国 FDA 新闻稿、Medical Xpress、STAT News。
 - **3 个板块、12 个研究方向**：发现与实验、临床诊疗与监测、证据与健康系统；每个板块 4 个方向。
-- **内容分层**：区分同行评议论文、预印本、在研临床试验与新闻动态；预印本、在研试验有明确限制提示；评论/通讯不进入精选。
-- **规则精选与证据合并**：主题相关性、证据线索、时效与跨源印证四类信号；DOI、PMID、arXiv 标识与规范化标题合并同一记录并保留来源列表。
-- **可追溯阅读**：每条记录保留原始链接、DOI/PMID/NCT/arXiv 标识；详情页提供阅读提示、原文结论句摘录、摘要原文、证据上下文与指标解释。
-- **每日简报**：按北京时间汇总当日新增、选出领读与延展记录，新增不足时回看近 72 小时并明确不计入当日新增；历史简报按期归档。
+- **内容分层**：区分同行评议论文、预印本、在研临床试验与新闻动态；预印本、在研试验有明确限制提示；评论、更正、撤稿声明与数据存储平台记录不进入发布快照。
+- **规则精选与证据合并**：主题相关性、证据线索与时效性；DOI、PMID、arXiv、NCT 与规范化标题合并同一记录；数据库/索引重复只保留来源，不计为独立证据或热度。
+- **可追溯阅读**：每条记录保留原始链接、DOI/PMID/NCT/arXiv 标识；详情页提供结论摘录、摘要原文、研究设计、数据规模、开放资源与指标解释，不生成泛化的阅读提示。
+- **每日简报**：只从通过严格精选门槛的记录中选稿，不强制凑数；无新入选时回看近 72 小时并明确不计入当日新增；历史简报按期归档。
+- **长期研究目录**：`data/research-history.json` 保留曾收录研究的紧凑元数据，不随滚动新闻窗口或快照容量被清除。
+- **研究级去重**：DOI、PMID、arXiv、NCT 与作者/年份标题相似度联合去重；数据存储平台记录不会被标为同行评议论文。
 - **搜索与收藏**：`⌘/Ctrl + K` 或 `/` 打开搜索面板，可按题名、摘要、方向、期刊、方法检索；收藏仅保存在当前浏览器。
 - **蓝色半透明 iOS 玻璃界面**：系统字体、浮动玻璃侧栏、玻璃顶栏与底部导航、通透分组卡片、渐变光感 Hero、右侧速览栏、深色模式、PWA 安装与离线壳；不使用第三方 UI 框架。
 - **无干扰刷新**：后台约每 5 分钟拉取公开来源；浏览器每分钟检查一次数据版本，仅内容变化时才静默替换，不重载页面、不出现白屏/消失动画；阅读详情、滚动超过 160px 或正在输入时只更新内存快照，下一次导航生效。
@@ -74,12 +76,12 @@ GitHub Actions（约每 5 分钟）→ 有新材料变化才部署 GitHub Pages
 | [ai4s/taxonomy.py](ai4s/taxonomy.py) | 3 个板块、12 个方向、关键词权重、检索式与方向门槛 |
 | [ai4s/scoring.py](ai4s/scoring.py) | 相关性、证据、评分、研究设计、结论句抽取、阅读提示 |
 | [ai4s/sources/](ai4s/sources/) | 各公开来源适配器 |
-| [ai4s/pipeline.py](ai4s/pipeline.py) | 采集编排、跨源合并、版本稳定性、状态与归档 |
+| [ai4s/pipeline.py](ai4s/pipeline.py) | 采集编排、研究级去重、准入过滤、版本稳定性、状态与长期历史 |
 | [ai4s/digest.py](ai4s/digest.py) | 每日简报生成 |
 | [ai4s/publish.py](ai4s/publish.py) | JSON、RSS、`llms.txt`、sitemap 与静态发布 |
 | [scripts/refresh.py](scripts/refresh.py) | 刷新入口（`--offline-fixture` 可离线演示） |
 | [web/](web/) | 原生 HTML/CSS/JS 前端（蓝色 iOS 玻璃风格）与 PWA 资源 |
-| [tests/test_core.py](tests/test_core.py) | 15 项单元测试 |
+| [tests/test_core.py](tests/test_core.py) | 20 项单元测试 |
 | [.github/workflows/refresh.yml](.github/workflows/refresh.yml) | 定时采集、条件提交与条件部署 |
 | [docs/taxonomy.md](docs/taxonomy.md) | 方向体系设计原则与边界 |
 | [docs/architecture.md](docs/architecture.md) | 数据流、评分、刷新、部署与 QA |
@@ -112,10 +114,10 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 
 ## 验证
 
-- 单元测试：15 项通过，覆盖 3×4 方向结构、分类、跨源合并、结论句抽取、评论过滤、日报兜底、RSS、`seen`/版本稳定性。
+- 单元测试：20 项通过，覆盖 3×4 方向结构、分类、跨源合并、去重与热度独立性、数据仓库误判防护、结论句抽取、评论过滤、日报不凑数、RSS、`seen`/版本稳定性与研究属性提取。
 - 浏览器 QA：桌面与手机视口验证首页、全部筛选/排序、方向地图、方向详情、热度、简报、说明、搜索、收藏、深色模式。
 - 无障碍：axe-core 4.10.3 扫描 16 个桌面/移动视图全部通过（含对比度、ARIA、标题层级、焦点和控件名称）。
-- 文字碰撞：在 320–1440px 的 8 个宽度 × 9 个路由上检测可见文本行盒重叠与无容器裁切，结果为 0。
+- 功能与布局：11 个视口/缩放等效宽度（960–2400px） × 9 个路由的文本碰撞、横向溢出与控件遮挡扫描结果为 0；搜索、筛选组合、分页、收藏持久化、深链接、前进/后退与深色主题通过。
 - 线上 HTTP：首页、CSS、JS、图标、数据 JSON、RSS 与 `llms.txt` 均通过 GitHub Pages HTTPS 返回 200。
 
 ## 使用边界

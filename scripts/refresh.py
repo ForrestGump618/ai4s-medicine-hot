@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
+import shutil
 import sys
 import time
 from pathlib import Path
@@ -100,6 +101,9 @@ def main() -> int:
 
     publish(data, dist_dir)
     save_state_and_archive(data, state_dir=state_dir, archive_dir=archive_dir, dist_dir=dist_dir, previous_seen=previous_seen)
+    history_file = archive_dir / "research_history.json"
+    if history_file.exists():
+        shutil.copyfile(history_file, dist_dir / "data" / "research-history.json")
     print(
         f"[ai4s] done in {time.monotonic() - t0:.1f}s: status={data['run']['status']} "
         f"items={len(data['items'])} featured={data['meta']['stats']['featured']} "

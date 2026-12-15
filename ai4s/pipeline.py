@@ -7,6 +7,7 @@ import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta
+from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
 
@@ -15,7 +16,10 @@ from .config import (
     local_dt, now_utc, parse_iso, read_json, write_json,
 )
 from .digest import build_digest, digest_index
-from .scoring import enrich_item, is_non_research_title
+from .scoring import (
+    DATA_REPOSITORY_HOSTS, PREPRINT_HOSTS, enrich_item, has_ai, is_broad_low_value_review, is_non_research_item,
+    is_non_research_title, venue_tier,
+)
 from .sources import ADAPTERS, SOURCE_CATALOG
 from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
 
@@ -49,12 +53,24 @@ def source_ref(item: dict[str, Any]) -> dict[str, Any]:
 def merge_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     entries: dict[str, dict[str, Any]] = {}
     aliases: dict[str, str] = {}
+    author_year_blocks: dict[tuple[str, str], list[str]] = {}
     for raw in raw_items:
         if not raw.get("title") or not raw.get("url"):
             continue
-        if is_non_research_title(raw.get("title") or ""):
+        if is_non_research_title(raw.get("title") or "") or is_non_research_item(raw):
             continue
         item = dict(raw)
+        venue_low = str(item.get("venue") or "").lower()
+        url_low = str(item.get("url") or "").lower()
+        # Zenodo/Figshare/Dryad/OSF are data or document repositories, not
+        # journals. Never present their records as peer-reviewed papers.
+        if any(host in venue_low or host in url_low for host in DATA_REPOSITORY_HOSTS):
+            continue
+        if item.get("item_type") == "paper" and any(host in venue_low or host in url_low for host in PREPRINT_HOSTS):
+            item["item_type"] = "preprint"
+            meta = dict(item.get("meta") or {})
+            meta["publication_types"] = []
+            item["meta"] = meta
         item["abstract"] = item.get("abstract") or ""
         item["authors"] = item.get("authors") or []
         item["meta"] = item.get("meta") or {}
@@ -77,7 +93,24 @@ def merge_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 keys.append(f"a:{item['arxiv_id']}")
             iid = next((aliases[k] for k in keys if k in aliases), None)
             if not iid:
-                iid = make_id("t:" + th, "m")
+                # Near-duplicate fallback catches a preprint/published pair
+                # whose title changed slightly. Prefer matching against a block
+                # of the same first-author surname and publication year.
+                first_author = ""
+                if item.get("authors"):
+                    first_author = re.sub(r"[^a-z]", "", str(item["authors"][0]).lower().split()[-1]) if str(item["authors"][0]).strip() else ""
+                year = str(item.get("published_at") or "")[:4]
+                norm_title = normalise_title(item["title"])
+                for candidate_id in author_year_blocks.get((first_author, year), []):
+                    if first_author and candidate_id in entries:
+                        ratio = SequenceMatcher(None, norm_title, normalise_title(entries[candidate_id]["title"])).ratio()
+                        if ratio >= 0.94:
+                            iid = candidate_id
+                            break
+                if not iid:
+                    iid = make_id("t:" + th, "m")
+                    blocks = author_year_blocks.setdefault((first_author, year), [])
+                    blocks.append(iid)
             for k in keys:
                 aliases[k] = iid
             item["title_hash"] = th
@@ -122,14 +155,17 @@ def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True) -> t
     run_info: dict[str, dict[str, Any]] = {}
     started = time.monotonic()
     with ThreadPoolExecutor(max_workers=max_workers, thread_name_prefix="ai4s-fetch") as pool:
+        adapter_started = {a.source_id: time.monotonic() for a in ADAPTERS}
         futures = {pool.submit(a.fetch, now): a for a in ADAPTERS}
         for fut in as_completed(futures):
             adapter = futures[fut]
-            t0 = time.monotonic()
+            # Measure from submission, not from as_completed(): otherwise every
+            # healthy source reports ~0 ms and slow feeds are indistinguishable.
+            duration_ms = int((time.monotonic() - adapter_started.get(adapter.source_id, started)) * 1000)
             try:
                 fetched = fut.result()
                 run_info[adapter.source_id] = {
-                    "status": "ok", "fetched": len(fetched), "error": "", "duration_ms": int((time.monotonic() - t0) * 1000),
+                    "status": "ok", "fetched": len(fetched), "error": "", "duration_ms": duration_ms,
                 }
                 raw.extend(fetched)
                 if verbose:
@@ -137,7 +173,7 @@ def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True) -> t
             except Exception as exc:  # isolate failures: one bad feed never blocks the others
                 detail = f"{type(exc).__name__}: {exc}"
                 run_info[adapter.source_id] = {
-                    "status": "error", "fetched": 0, "error": detail[:360], "duration_ms": int((time.monotonic() - t0) * 1000),
+                    "status": "error", "fetched": 0, "error": detail[:360], "duration_ms": duration_ms,
                 }
                 if verbose:
                     print(f"  [!!] {adapter.source_id}: {detail[:240]}", flush=True)
@@ -234,7 +270,25 @@ def build_snapshot(
         days = 180 if x.get("item_type") == "trial" else 75
         return (now - dt) <= timedelta(days=days) and dt <= now + timedelta(days=2)
     enriched = [x for x in enriched if _within_retention(x)][:900]
+    before_signal_filter = len(enriched)
+    def _admitted(x: dict[str, Any]) -> bool:
+        tc = float(x.get("topic_confidence") or 0)
+        if x.get("item_type") in ("trial", "news") and tc < 0.5:
+            return False
+        if tc < 0.42:
+            return False
+        if x.get("item_type") == "paper" and x.get("review_type") == "narrative":
+            if is_broad_low_value_review(x.get("title") or "", x.get("abstract") or "", x.get("meta") or {}, x.get("venue_tier") or "standard"):
+                return False
+        return True
+    enriched = [x for x in enriched if _admitted(x)]
+    excluded_low_signal = before_signal_filter - len(enriched)
     health = _source_health(run_info, previous_health, now)
+    for s in health:
+        retained = sum(1 for x in enriched if any(src.get("source") == s["id"] for src in x.get("sources") or []) or x.get("source") == s["id"])
+        s["retained"] = retained
+        s["fetched"] = s.get("fetched", s.get("count", 0))
+        s["count"] = retained
     errors = [
         {"source": meta["id"], "name": meta["name"], "error": run_info.get(meta["id"], {}).get("error", "")}
         for meta in SOURCE_CATALOG.values()
@@ -277,7 +331,8 @@ def build_snapshot(
         "topics": 12, "topics_covered": sum(1 for t in tracks_meta if t["count"] > 0),
         "topics_today": sum(1 for t in tracks_meta if t["today_count"] > 0),
         "sources": len(ADAPTERS), "sources_ok": sum(1 for s in health if s["status"] == "ok"),
-        "sources_with_data": sum(1 for s in health if s.get("count", 0) > 0),
+        "sources_with_data": sum(1 for s in health if s.get("retained", 0) > 0),
+        "excluded_low_signal": excluded_low_signal,
         "digests": len(archive), "trials": sum(1 for x in enriched if x.get("item_type") == "trial"),
         "preprints": sum(1 for x in enriched if x.get("item_type") == "preprint"),
         "papers": sum(1 for x in enriched if x.get("item_type") == "paper"),
@@ -340,16 +395,17 @@ def save_state_and_archive(data: dict[str, Any], *, state_dir: Path, archive_dir
         # Existing entries stay byte-for-byte stable across no-op refreshes.
         # That keeps seen.json unchanged so CI does not commit every minute.
     # Keep recently disappeared records so they are not labelled "new" if they
-    # reappear; drop entries absent for more than 60 days and cap at 2,500.
+    # reappear. Long-term history lives in archive/research_history.json; seen
+    # memory is wider than before (2 years / 20k IDs) but still bounded.
     kept: list[tuple[str, str, dict[str, Any]]] = []
     for iid, entry in new_seen.items():
         last_dt = parse_iso(entry.get("last_seen"))
-        if iid in active_ids or (last_dt and (now - last_dt) <= timedelta(days=60)):
+        if iid in active_ids or (last_dt and (now - last_dt) <= timedelta(days=730)):
             kept.append((entry.get("last_seen") or "", iid, entry))
         else:
             material_changed = True
     kept.sort(key=lambda x: x[0], reverse=True)
-    new_seen = {iid: entry for _, iid, entry in kept[:2500]}
+    new_seen = {iid: entry for _, iid, entry in kept[:20000]}
     if material_changed or old_seen_doc.get("items") != new_seen or not (state_dir / "seen.json").exists():
         write_json(state_dir / "seen.json", {"version": 1, "updated_at": now_s, "items": new_seen})
     write_json(state_dir / "source_health.json", {"updated_at": now_s, "sources": data["health"]})
@@ -361,6 +417,31 @@ def save_state_and_archive(data: dict[str, Any], *, state_dir: Path, archive_dir
         "data_version": data["meta"]["site"]["data_version"],
     }
     write_json(state_dir / "heartbeat.json", heartbeat, indent=2)
+    # Append-only research catalogue: compact metadata is retained even after
+    # a study leaves the rolling new-record window. Existing rows stay stable,
+    # so no-op refreshes produce no history diff.
+    history_path = archive_dir / "research_history.json"
+    history_doc = read_json(history_path, {"version": 1, "items": {}})
+    history: dict[str, dict[str, Any]] = dict(history_doc.get("items") or {}) if isinstance(history_doc, dict) else {}
+    history_changed = False
+    for item in data["items"]:
+        iid = item["id"]
+        row = {
+            "id": iid, "title": item.get("title"), "doi": item.get("doi"), "pmid": item.get("pmid"),
+            "arxiv_id": item.get("arxiv_id"), "nct_id": item.get("nct_id"), "item_type": item.get("item_type"),
+            "venue": item.get("venue"), "published_at": item.get("published_at"), "first_seen_at": item.get("first_seen_at"),
+            "topic_id": item.get("topic_id"), "study_type": item.get("study_type"), "source_name": item.get("source_name"),
+            "url": item.get("url"),
+        }
+        old_row = history.get(iid)
+        if old_row is None:
+            history[iid] = row
+            history_changed = True
+        elif any(old_row.get(k) != row.get(k) for k in ("topic_id", "study_type", "doi", "pmid", "nct_id", "arxiv_id", "title")):
+            history[iid] = {**old_row, **row}
+            history_changed = True
+    if history_changed or not history_path.exists():
+        write_json(history_path, {"version": 1, "updated_at": now_s, "items": history})
     archive = data.get("archive") or {data["digest"]["date"]: data["digest"]}
     recent = sorted(archive)[-120:]
     for day in recent:

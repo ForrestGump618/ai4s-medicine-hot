@@ -39,6 +39,10 @@ class ClinicalTrialsAdapter(BaseAdapter):
         title = clean_text(ident.get("briefTitle") or ident.get("officialTitle"))
         if not nct or not title:
             return None
+        # Trial registrations only qualify when the trial itself is explicitly
+        # AI-focused. An incidental AI mention in a long summary is not enough.
+        if not has_ai(title):
+            return None
         status_mod = p.get("statusModule") or {}
         status = clean_text(status_mod.get("overallStatus")).upper()
         if status not in ACTIVE_STATUSES:
