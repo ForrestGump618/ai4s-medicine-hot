@@ -27,8 +27,17 @@ SOURCE_PRIORITY = {
     "pubmed": 100, "nature_medicine": 96, "nature_biotech": 95, "npj_digital_medicine": 94,
     "nature_biomedical_engineering": 95, "nature_machine_intelligence": 95,
     "europepmc": 92, "openalex": 86, "fda_press": 91, "who_news": 88, "statnews": 80, "medicalxpress": 76,
+    "github_repos": 78, "microsoft_research_blog": 84, "huggingface_blog": 82, "openai_news": 81,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
+TRUSTED_NEWS_SOURCES = {
+    "who_news", "fda_press", "statnews", "medicalxpress", "microsoft_research_blog", "huggingface_blog", "openai_news",
+}
+NEWS_NOISE_TITLE = re.compile(
+    r"\b(?:acquires?|acquisition|subscriptions?|pricing|funding|raises?|valuation|partnership|partners? with|enterprise|"
+    r"brand|marketing|sales|customer|retail|e-?commerce|adoption|advertis\w*)\b|\bhow\s+.+\s+uses\b",
+    re.IGNORECASE,
+)
 
 
 def normalise_title(title: str) -> str:
@@ -267,7 +276,10 @@ def build_snapshot(
         dt = parse_iso(x.get("published_at"))
         if not dt:
             return False
-        days = 180 if x.get("item_type") == "trial" else 75
+        if x.get("item_type") == "repository":
+            days = 3650
+        else:
+            days = 180 if x.get("item_type") == "trial" else 75
         return (now - dt) <= timedelta(days=days) and dt <= now + timedelta(days=2)
     enriched = [x for x in enriched if _within_retention(x)][:900]
     before_signal_filter = len(enriched)
@@ -280,8 +292,17 @@ def build_snapshot(
         itype = x.get("item_type")
         rel = float(x.get("ai_relevance") or 0)
         ev = float(x.get("evidence_score") or 0)
-        if itype == "news" or x.get("research_status"):
+        if x.get("research_status"):
             return False
+        if itype == "news":
+            # High-value biomedical AI news/industry blogs only; no generic
+            # headlines, opinion pieces or clickbait.
+            return (
+                x.get("source") in TRUSTED_NEWS_SOURCES and has_ai(title) and tc >= 0.55 and rel >= 72
+                and not is_low_value_title(title) and not NEWS_NOISE_TITLE.search(title)
+            )
+        if itype == "repository":
+            return int(meta.get("stars") or 0) >= 20 and not is_low_value_title(title)
         # Opinion, education, nursing/social surveys, mini pilot reports and
         # generic reviews are not the high-signal research this radar curates.
         if is_low_value_title(title):

@@ -9,7 +9,7 @@
 
 ## 功能概览
 
-- **16 个公开来源**：PubMed、medRxiv、bioRxiv、arXiv、ClinicalTrials.gov、OpenAlex、Europe PMC、Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、世界卫生组织新闻、美国 FDA 新闻稿、Medical Xpress、STAT News。
+- **20 个公开来源**：PubMed、medRxiv、bioRxiv、arXiv、ClinicalTrials.gov、OpenAlex、Europe PMC、Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、世界卫生组织新闻、美国 FDA 新闻稿、Medical Xpress、STAT News、GitHub 精选生物医学 AI 开源项目（21 个经人工筛选的仓库）、Microsoft Research 博客、Hugging Face 博客、OpenAI 新闻。GitHub 仓库与机构新闻作为独立内容类型展示，不进入研究精选与简报，也不伪装成论文证据。
 - **3 个板块、12 个研究方向**：发现与实验、临床诊疗与监测、证据与健康系统；每个板块 4 个方向。
 - **内容分层**：只保留有原始方法/结果的同行评议论文、达到门槛的预印本与干预性在研试验；新闻观点、教育/护理调查、小规模 pilot、低价值综述、更正/撤稿声明与数据存储平台记录不进入发布快照。普通期刊中的常规回顾性 ML 应用需具备前沿 AI 方法或更强研究设计，系统综述仅在顶级/高影响力专科期刊保留。
 - **规则精选与证据合并**：主题相关性、证据线索与时效性；DOI、PMID、arXiv、NCT 与规范化标题合并同一记录；数据库/索引重复只保留来源，不计为独立证据或热度。
@@ -49,7 +49,7 @@
 ## 架构
 
 ```text
-16 个公开来源（并行、各自重试与失败隔离）
+20 个公开来源（并行、各自重试与失败隔离；含 curated GitHub 与官方研究博客）
         │
         ▼
 scripts/refresh.py（Python 3.12 + requests）

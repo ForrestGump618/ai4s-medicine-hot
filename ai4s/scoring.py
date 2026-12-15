@@ -22,7 +22,7 @@ AI_STRONG: list[re.Pattern[str]] = [
 ]
 
 MEDICAL_CONTEXT = re.compile(
-    r"\b(?:medicine|medical|clinical|clinician|patient|patients|disease|diseases|diagnosis|diagnostic|therapy|therapeutic|treatment|treatments|"
+    r"\b(?:medicine|medical|biomedical|biomedicine|biomarkers?|clinical|clinician|patient|patients|disease|diseases|diagnosis|diagnostic|therapy|therapeutic|treatment|treatments|"
     r"hospital|healthcare|health|screening|cancer|tumou?rs?|oncology|cardiolog\w*|cardiac|heart|brain|neurolog\w*|stroke|dementia|"
     r"radiology|pathology|histopatholog\w*|protein|proteins|gene|genes|genetic|genomic|genomics|variant|variants|single-cell|"
     r"cellular|cell line|cell lines|cell state|cell states|cell type|cell types|cell atlas|virtual cell|cell-free|cell therapy|"
@@ -272,6 +272,8 @@ def detect_study_type(title: str, abstract: str, meta: dict[str, Any], item_type
     text = f"{title}\n{abstract}"
     low = text.lower()
     pubtypes = " ".join(meta.get("publication_types") or []).lower()
+    if item_type == "repository":
+        return "开源代码仓库"
     if item_type == "trial":
         phase = str(meta.get("phase") or "").strip()
         if phase and phase.upper() not in ("NA", "N/A"):
@@ -369,13 +371,15 @@ def evidence_score(item_type: str, source: str, meta: dict[str, Any], title: str
         score = 50.0
     elif item_type == "preprint":
         score = {"medrxiv": 54.0, "biorxiv": 50.0, "arxiv": 43.0}.get(source, 48.0)
+    elif item_type == "repository":
+        score = 46.0
     else:
         score = 55.0
     return round(clamp(score), 1)
 
 
 def type_label(item_type: str) -> str:
-    return {"paper": "同行评议论文", "preprint": "预印本", "trial": "在研试验登记", "news": "新闻动态"}.get(item_type, "研究记录")
+    return {"paper": "同行评议论文", "preprint": "预印本", "trial": "在研试验登记", "news": "新闻动态", "repository": "开源项目"}.get(item_type, "研究记录")
 
 
 def extract_openness(title: str, abstract: str, meta: dict[str, Any]) -> list[str]:
@@ -503,6 +507,14 @@ def enrich_item(
     else:
         trend = "flat"
     finding = extract_key_finding(abstract)
+    openness = extract_openness(title, abstract, meta)
+    if item_type == "repository":
+        stars = int(meta.get("stars") or 0)
+        language = str(meta.get("language") or "").strip()
+        repo_bits = ["GitHub 开源项目", f"{stars} stars" if stars else "", language]
+        openness = [" · ".join(x for x in repo_bits if x)] + openness
+    diseases = extract_diseases(title, abstract, meta)
+    data_scale = extract_data_scale(title, abstract)
     item.update(
         {
             "topic_id": topic_id,
@@ -526,16 +538,16 @@ def enrich_item(
             "research_status": research_status,
             "review_type": "narrative" if narrative_review else ("systematic" if ("系统综述" in study_type or "systematic review" in study_type.lower()) else ("meta-analysis" if "荟萃分析" in study_type else "")),
             "venue_tier": tier,
-            "openness": extract_openness(title, abstract, meta),
-            "data_scale": extract_data_scale(title, abstract),
-            "diseases": extract_diseases(title, abstract, meta),
+            "openness": openness,
+            "data_scale": data_scale,
+            "diseases": diseases,
             "dimensions": {
-                "disease": extract_diseases(title, abstract, meta),
+                "disease": diseases,
                 "methods": methods[:5],
                 "research_goal": [track["short"]],
                 "evidence_stage": [study_type, "同行评议" if item_type == "paper" else type_label(item_type)],
                 "evidence_quality": evidence,
-                "reproducibility": extract_openness(title, abstract, meta),
+                "reproducibility": openness,
             },
         }
     )

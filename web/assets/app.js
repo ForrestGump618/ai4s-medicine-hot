@@ -110,21 +110,24 @@
       'Nature Biotechnology': 'Nature Biotech', 'npj Digital Medicine': 'npj Digital Med',
       'Nature Biomedical Engineering': 'Nature Biomed Eng', 'Nature Machine Intelligence': 'Nature Mach Intell',
       'OpenAlex 学术索引': 'OpenAlex', 'Europe PMC 文献索引': 'Europe PMC', '世界卫生组织 · 新闻': 'WHO',
-      '美国 FDA · 新闻稿': 'FDA', 'Medical Xpress': 'Medical Xpress', 'STAT News': 'STAT'
+      '美国 FDA · 新闻稿': 'FDA', 'Medical Xpress': 'Medical Xpress', 'STAT News': 'STAT',
+      'GitHub 精选生物医学 AI 项目': 'GitHub', 'Microsoft Research · 研究博客': 'Microsoft Research',
+      'Hugging Face · 博客': 'Hugging Face', 'OpenAI · 新闻': 'OpenAI'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
   }
   function sourceKindLabel(kind) {
     return {
       literature_index: '同行评议文献索引', preprint_server: '预印本服务器', trial_registry: '在研临床试验登记',
-      journal_feed: '期刊官方 RSS', journal: '期刊', news_feed: '机构 / 媒体新闻源'
+      journal_feed: '期刊官方 RSS', journal: '期刊', news_feed: '机构 / 媒体新闻源',
+      code_repository: 'GitHub 开源代码', institution_blog: '机构研究博客'
     }[kind] || '公开信源';
   }
   function typeLabel(item) {
-    return { paper: '期刊论文', preprint: '预印本', trial: '在研试验', news: '新闻动态' }[item.item_type] || '研究记录';
+    return { paper: '期刊论文', preprint: '预印本', trial: '在研试验', news: '新闻动态', repository: '开源项目' }[item.item_type] || '研究记录';
   }
   function typeIcon(item) {
-    return { paper: 'book', preprint: 'flask', trial: 'trial', news: 'daily' }[item.item_type] || 'book';
+    return { paper: 'book', preprint: 'flask', trial: 'trial', news: 'daily', repository: 'code' }[item.item_type] || 'book';
   }
   function trendBadge(item) {
     if (item.trend === 'new') return '<span class="trend-badge new">NEW</span>';
@@ -222,7 +225,7 @@
     // Only AI-centric records that cleared an editorial gate compete for the
     // heat board. A passing mention of machine learning in a review should not
     // outrank a paper whose main contribution is an AI method.
-    const eligible = state.items.filter((i) => i.featured || (Number(i.ai_relevance) >= 68 && Number(i.editorial_score) >= 68));
+    const eligible = state.items.filter((i) => i.item_type !== 'news' && i.item_type !== 'repository' && (i.featured || (Number(i.ai_relevance) >= 68 && Number(i.editorial_score) >= 68)));
     return (eligible.length ? eligible : state.items).slice().sort(byHeat);
   }
   function pickDiverse(items, n, sorter = byScore) {
@@ -531,7 +534,7 @@
       <h1 class="sr-only">医学 AI 研究索引</h1>
       <div class="hero-compact-main">
         <div class="hero-metrics">
-          <div class="metric"><span class="metric-value num">${num(stats.total)}</span><span class="metric-label">在库研究记录</span></div>
+          <div class="metric"><span class="metric-value num">${num(stats.total)}</span><span class="metric-label">在库记录</span></div>
           <div class="metric"><span class="metric-value num">${num(stats.featured)}</span><span class="metric-label">本期精选</span></div>
           <div class="metric"><span class="metric-value num">${num(stats.topics_covered)}<small>/12</small></span><span class="metric-label">活跃研究方向</span></div>
         </div>
@@ -601,9 +604,9 @@
     pool.sort(f.allSort === 'heat' ? byHeat : byLatest);
     const total = pool.length;
     const visible = pool.slice(0, f.allLimit);
-    const typeCounts = { all: state.items.length, paper: 0, preprint: 0, trial: 0, news: 0 };
+    const typeCounts = { all: state.items.length, paper: 0, preprint: 0, trial: 0, news: 0, repository: 0 };
     for (const i of state.items) if (typeCounts[i.item_type] !== undefined) typeCounts[i.item_type]++;
-    const segType = [['all', '全部'], ['paper', '期刊论文'], ['preprint', '预印本'], ['trial', '在研试验'], ['news', '动态']].map(([v, l]) => `<button class="seg-btn${f.allType === v ? ' active' : ''}" data-action="set-all-type" data-value="${v}" type="button" aria-pressed="${f.allType === v}">${l}</button>`).join('');
+    const segType = [['all', '全部'], ['paper', '论文'], ['preprint', '预印本'], ['trial', '试验'], ['news', '动态'], ['repository', '项目']].map(([v, l]) => `<button class="seg-btn${f.allType === v ? ' active' : ''}" data-action="set-all-type" data-value="${v}" type="button" aria-pressed="${f.allType === v}">${l}</button>`).join('');
     const segSort = [['latest', '最新'], ['heat', '热度']].map(([v, l]) => `<button class="seg-btn${f.allSort === v ? ' active' : ''}" data-action="set-all-sort" data-value="${v}" type="button" aria-pressed="${f.allSort === v}">${l}</button>`).join('');
     const topicChips = [`<button class="chip${f.allTopic === 'all' ? ' active' : ''}" data-action="set-all-topic" data-value="all" type="button" aria-pressed="${f.allTopic === 'all'}">全部方向<span class="chip-count">${state.items.length}</span></button>`]
       .concat((state.meta.tracks || []).map((t) => `<button class="chip${f.allTopic === t.id ? ' active' : ''}" data-action="set-all-topic" data-value="${esc(t.id)}" type="button" aria-pressed="${f.allTopic === t.id}">${esc(t.short)}<span class="chip-count">${t.count}</span></button>`)).join('');
@@ -656,7 +659,7 @@
     pool.sort(f.topicSort === 'heat' ? byHeat : byLatest);
     const filteredTotal = pool.length;
     const visible = pool.slice(0, f.topicLimit);
-    const segType = [['all', '全部'], ['paper', '论文'], ['preprint', '预印本'], ['trial', '在研试验']].map(([v, l]) => `<button class="seg-btn${f.topicType === v ? ' active' : ''}" data-action="set-topic-type" data-value="${v}" type="button" aria-pressed="${f.topicType === v}">${l}</button>`).join('');
+    const segType = [['all', '全部'], ['paper', '论文'], ['preprint', '预印本'], ['trial', '试验'], ['news', '动态'], ['repository', '项目']].map(([v, l]) => `<button class="seg-btn${f.topicType === v ? ' active' : ''}" data-action="set-topic-type" data-value="${v}" type="button" aria-pressed="${f.topicType === v}">${l}</button>`).join('');
     const segSort = [['latest', '最新'], ['heat', '热度']].map(([v, l]) => `<button class="seg-btn${f.topicSort === v ? ' active' : ''}" data-action="set-topic-sort" data-value="${v}" type="button" aria-pressed="${f.topicSort === v}">${l}</button>`).join('');
     const list = visible.length ? `<div class="feed-list">${visible.map(feedCard).join('')}</div>` : emptyState('filter', '这个类型下暂时没有记录', '切换类型查看该方向的其他研究。', '<button class="btn btn-secondary btn-sm" type="button" data-action="reset-topic-filter">显示全部类型</button>');
     const more = visible.length < filteredTotal ? `<div class="load-more"><button class="btn btn-secondary btn-sm" type="button" data-action="load-more-topic">再看 ${Math.min(10, filteredTotal - visible.length)} 条${icon('chevronDown', 14)}</button></div>` : '';

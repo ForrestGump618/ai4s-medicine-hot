@@ -3,6 +3,7 @@ from __future__ import annotations
 from .arxiv import ArxivAdapter
 from .clinicaltrials import ClinicalTrialsAdapter
 from .europepmc import EuropePMCAdapter
+from .github_repos import GitHubReposAdapter
 from .journals import NatureAdapter
 from .openalex import OpenAlexAdapter
 from .preprints import PreprintAdapter
@@ -25,6 +26,10 @@ ADAPTERS = [
     NatureAdapter("fda_press", "美国 FDA · 新闻稿", "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml", item_type="news", kind="news_feed", homepage="https://www.fda.gov/news-events/fda-newsroom/press-announcements"),
     NatureAdapter("medicalxpress", "Medical Xpress", "https://medicalxpress.com/rss-feed/", item_type="news", kind="news_feed", homepage="https://medicalxpress.com/"),
     NatureAdapter("statnews", "STAT News", "https://www.statnews.com/feed/", item_type="news", kind="news_feed", homepage="https://www.statnews.com/"),
+    GitHubReposAdapter(),
+    NatureAdapter("microsoft_research_blog", "Microsoft Research · 研究博客", "https://www.microsoft.com/en-us/research/feed/", item_type="news", kind="institution_blog", homepage="https://www.microsoft.com/en-us/research/blog/"),
+    NatureAdapter("huggingface_blog", "Hugging Face · 博客", "https://huggingface.co/blog/feed.xml", item_type="news", kind="institution_blog", homepage="https://huggingface.co/blog"),
+    NatureAdapter("openai_news", "OpenAI · 新闻", "https://openai.com/news/rss.xml", item_type="news", kind="institution_blog", homepage="https://openai.com/news/"),
 ]
 
 SOURCE_CATALOG = {a.source_id: a.describe() for a in ADAPTERS}

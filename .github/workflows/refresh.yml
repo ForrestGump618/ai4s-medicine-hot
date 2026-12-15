@@ -54,6 +54,7 @@ jobs:
         env:
           PYTHONIOENCODING: utf-8
           AI4S_SITE_URL: https://forrestgump618.github.io/ai4s-medicine-hot/
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check generated site
         run: |
