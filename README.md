@@ -81,7 +81,7 @@ GitHub Actions（约每 5 分钟）→ 有新材料变化才部署 GitHub Pages
 | [ai4s/publish.py](ai4s/publish.py) | JSON、RSS、`llms.txt`、sitemap 与静态发布 |
 | [scripts/refresh.py](scripts/refresh.py) | 刷新入口（`--offline-fixture` 可离线演示） |
 | [web/](web/) | 原生 HTML/CSS/JS 前端（蓝色 iOS 玻璃风格）与 PWA 资源 |
-| [tests/test_core.py](tests/test_core.py) | 20 项单元测试 |
+| [tests/test_core.py](tests/test_core.py) | 22 项单元测试 |
 | [.github/workflows/refresh.yml](.github/workflows/refresh.yml) | 定时采集、条件提交与条件部署 |
 | [docs/taxonomy.md](docs/taxonomy.md) | 方向体系设计原则与边界 |
 | [docs/architecture.md](docs/architecture.md) | 数据流、评分、刷新、部署与 QA |
@@ -114,7 +114,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 
 ## 验证
 
-- 单元测试：20 项通过，覆盖 3×4 方向结构、分类、跨源合并、去重与热度独立性、数据仓库误判防护、结论句抽取、评论过滤、日报不凑数、RSS、`seen`/版本稳定性与研究属性提取。
+- 单元测试：22 项通过，覆盖 3×4 方向结构、分类、跨源合并、去重与热度独立性、数据仓库误判防护、期刊层级防误判、原始研究/低价值内容筛选、结论句抽取、评论过滤、日报不凑数、RSS、`seen`/版本稳定性与研究属性提取。
 - 浏览器 QA：桌面与手机视口验证首页、全部筛选/排序、方向地图、方向详情、热度、简报、说明、搜索、收藏、深色模式。
 - 无障碍：axe-core 4.10.3 扫描 16 个桌面/移动视图全部通过（含对比度、ARIA、标题层级、焦点和控件名称）。
 - 功能与布局：11 个视口/缩放等效宽度（960–2400px） × 9 个路由的文本碰撞、横向溢出与控件遮挡扫描结果为 0；搜索、筛选组合、分页、收藏持久化、深链接、前进/后退与深色主题通过。
