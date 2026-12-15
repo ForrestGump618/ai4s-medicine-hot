@@ -1444,6 +1444,7 @@ body { font-family: var(--font-sans); font-size: 14.5px; line-height: 1.68; font
 
 /* Source registry now has 20+ entries; keep the About page compact with an
    internal scroll region instead of an excessively long page. */
+html { overflow-anchor: none; }
 .source-list {
   max-height: 430px;
   overflow-y: auto;

@@ -1,6 +1,6 @@
 /* Network-first tiny service worker: fresh Pages snapshots when online,
    a readable cached copy when offline. All routes are hash routes. */
-const CACHE = 'ai4s-medicine-v8';
+const CACHE = 'ai4s-medicine-v10';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

@@ -523,7 +523,9 @@ def enrich_item(
         trend = "down"
     else:
         trend = "flat"
-    finding = extract_key_finding(abstract)
+    # A conclusion excerpt is meaningful for research papers/preprints only.
+    # News, registrations and repositories are not scientific evidence.
+    finding = extract_key_finding(abstract) if item_type in ("paper", "preprint") else ""
     openness = extract_openness(title, abstract, meta)
     if item_type == "repository":
         stars = int(meta.get("stars") or 0)

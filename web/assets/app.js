@@ -480,11 +480,12 @@
     const track = trackOf(item.topic_id);
     const href = hashForItem(item.id);
     const authors = item.item_type === 'trial' ? '' : shortAuthors(item.authors);
+    const finding = ['paper', 'preprint'].includes(item.item_type) ? item.key_finding : '';
     return `<article class="feed-card" data-href="${href}" style="${trackVars(track)}">
       <div class="feed-main">
         <div class="feed-top">${topicTag(track)}<span class="type-badge">${icon(typeIcon(item), 12)}${typeLabel(item)}</span>${trendBadge(item)}${item.featured ? '<span class="type-badge" style="color:var(--accent-ink)">精选</span>' : ''}</div>
         <a class="feed-title" href="${href}" data-item-link="1" lang="en">${esc(item.title)}</a>
-        ${item.key_finding ? `<div class="feed-finding"><span class="finding-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span></div>` : ''}
+        ${finding ? `<div class="feed-finding"><span class="finding-label">结论摘录</span><span lang="en">${esc(finding)}</span></div>` : ''}
         <div class="feed-foot">
           <span class="meta-item venue" title="${esc(item.venue || '')}">${icon('building', 12)}${esc(item.venue || item.source_name || '')}</span>
           <span class="meta-item">${icon('clock', 12)}${timeAgo(item.published_at)}</span>
@@ -500,7 +501,7 @@
     const track = trackOf(item.topic_id);
     const href = hashForItem(item.id);
     const variant = index === 0 ? ' lead' : ' compact';
-    const cue = item.key_finding ? `<span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span>` : '';
+    const cue = ['paper', 'preprint'].includes(item.item_type) && item.key_finding ? `<span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span>` : '';
     return `<article class="spotlight-card${variant}" data-href="${href}" style="${trackVars(track)}">
       <div class="spotlight-top"><div class="left">${topicTag(track)}${trendBadge(item)}</div>${bookmarkBtn(item)}</div>
       <h3 class="spotlight-title"><a href="${href}" data-item-link="1" lang="en">${esc(item.title)}</a></h3>
@@ -855,7 +856,7 @@
           <div class="detail-meta"><span class="venue">${icon('building', 13)}${esc(item.venue || item.source_name || '')}</span><span>${icon('calendar', 13)}${esc(formatDate(item.published_at, true))}</span><span>${icon('clock', 13)}${timeAgo(item.published_at)}</span><span>${icon('layers', 13)}${esc(item.study_type || typeLabel(item))}</span></div>
           ${authors.length ? `<p class="detail-authors">${esc(authors.join(', '))}</p>` : ''}
         </header>
-        ${item.key_finding ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
+        ${item.key_finding && ['paper', 'preprint'].includes(item.item_type) ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
         <section class="detail-section"><h2 class="detail-section-title">摘要<small>${item.abstract ? `${abstractText.length} 字符 · 公开元数据` : '源记录未提供摘要'}</small></h2><div class="abstract-text${abstractText ? '' : ' empty'}"${abstractText ? ' lang="en"' : ''}>${abstractText ? esc(abstractText) : '源记录未提供摘要。'}</div>${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
         <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells}</div></section>
         <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div></section>
@@ -895,6 +896,9 @@
     if (silent) document.documentElement.classList.add('silent-render');
     view.innerHTML = html;
     if (silent) {
+      // A silent update should never replay the page entrance animation or
+      // shift the reader's viewport (especially when appending list pages).
+      view.querySelectorAll('.view-enter').forEach((node) => node.classList.remove('view-enter'));
       window.scrollTo(0, scrollY);
       requestAnimationFrame(() => document.documentElement.classList.remove('silent-render'));
     }
@@ -1054,6 +1058,28 @@
     if (state.previousHash && state.previousHash !== location.hash) { location.hash = fallback; }
     else { location.hash = '#/'; }
   }
+  function renderMore(actionName) {
+    // Preserve the scroll position and keyboard focus when appending a page.
+    // The old render() replayed the entrance animation and dropped the focused
+    // button, which made the browser jump back to the top of the list.
+    const scrollY = window.scrollY;
+    render({ silent: true });
+    window.scrollTo(0, scrollY);
+    requestAnimationFrame(() => {
+      const next = document.querySelector(`[data-action="${actionName}"]`);
+      if (next) {
+        next.focus({ preventScroll: true });
+      } else {
+        const cards = document.querySelectorAll('.feed-card');
+        const last = cards[cards.length - 1];
+        if (last) { last.tabIndex = -1; last.focus({ preventScroll: true }); }
+      }
+      // Restore once more after focus/layout settles so browser scroll
+      // anchoring cannot pull the reader away from newly appended cards.
+      window.scrollTo(0, scrollY);
+      requestAnimationFrame(() => window.scrollTo(0, scrollY));
+    });
+  }
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
     if (action === 'open-search') return openSearch();
@@ -1066,14 +1092,14 @@
     if (action === 'copy-link') { copyLink(); return; }
     if (action === 'go-back') { goBack(); return; }
     if (action === 'set-home-mode' && ['featured', 'all'].includes(value)) { f.homeMode = value; render(); return; }
-    if (action === 'set-all-type' && ['all', 'paper', 'preprint', 'trial'].includes(value)) { f.allType = value; f.allLimit = 12; render(); return; }
+    if (action === 'set-all-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.allType = value; f.allLimit = 12; render(); return; }
     if (action === 'set-all-sort' && ['latest', 'heat'].includes(value)) { f.allSort = value; render(); return; }
     if (action === 'set-all-topic') { f.allTopic = value === 'all' || state.trackMap[value] ? value : 'all'; f.allLimit = 12; render(); return; }
-    if (action === 'load-more-all') { f.allLimit = Math.min(f.allLimit + 12, 500); render(); return; }
+    if (action === 'load-more-all') { f.allLimit = Math.min(f.allLimit + 12, 500); renderMore('load-more-all'); return; }
     if (action === 'reset-all-filters') { f.allType = 'all'; f.allTopic = 'all'; f.allSort = 'latest'; f.allLimit = 12; render(); return; }
-    if (action === 'set-topic-type' && ['all', 'paper', 'preprint', 'trial'].includes(value)) { f.topicType = value; f.topicLimit = 10; render(); return; }
+    if (action === 'set-topic-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.topicType = value; f.topicLimit = 10; render(); return; }
     if (action === 'set-topic-sort' && ['latest', 'heat'].includes(value)) { f.topicSort = value; render(); return; }
-    if (action === 'load-more-topic') { f.topicLimit = Math.min(f.topicLimit + 10, 500); render(); return; }
+    if (action === 'load-more-topic') { f.topicLimit = Math.min(f.topicLimit + 10, 500); renderMore('load-more-topic'); return; }
     if (action === 'reset-topic-filter') { f.topicType = 'all'; f.topicLimit = 10; render(); return; }
     if (action === 'set-layer') { f.layer = value === 'all' || layerOf(value).id ? value : 'all'; render(); return; }
   }
@@ -1165,7 +1191,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=8'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=10'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and
