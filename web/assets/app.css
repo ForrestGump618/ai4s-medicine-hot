@@ -1043,6 +1043,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   --tab-solid: rgba(15, 22, 36, .96);
   --glass-border: rgba(255, 255, 255, .09);
 }
+body { isolation: isolate; }
+.ambient { z-index: -1; }
+.app-frame { position: static; z-index: auto; }
 .btn-primary { background: var(--action-bg); color: #fff; }
 .btn-primary:hover { background: var(--action-bg-hover); }
 .topbar { background: var(--nav-solid); -webkit-backdrop-filter: blur(30px) saturate(180%); backdrop-filter: blur(30px) saturate(180%); box-shadow: 0 10px 34px -20px rgba(12, 33, 64, .35), inset 0 1px 0 rgba(255, 255, 255, .7); }
@@ -1088,12 +1091,25 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .feed-cue { line-height: 1.72; }
 .topic-tag { line-height: 1.35; }
 .hot-side-card .hot-note, .digest-caveats li, .prose-card li { font-size: 11.5px; }
+.hot-side-card .factor .factor-num { color: var(--accent-ink); background: var(--accent-soft); font-weight: 700; }
+.empty-title { display: block; }
+.chip .chip-count { opacity: 1; color: inherit; font-weight: 650; }
+.hot-mini-row:nth-child(1) .rank { color: #8f5100; }
+.hot-mini-row:nth-child(2) .rank { color: #286091; }
+.hot-mini-row:nth-child(3) .rank { color: #804a33; }
+[data-theme="dark"] .hot-mini-row:nth-child(1) .rank { color: #ffbf70; }
+[data-theme="dark"] .hot-mini-row:nth-child(2) .rank { color: #9cc8f6; }
+[data-theme="dark"] .hot-mini-row:nth-child(3) .rank { color: #dda583; }
 .factor span, .factor-card p { font-size: 11.5px; }
 .source-card p { font-size: 11.5px; }
 .api-link-card code, .endpoint code { font-size: 11px; }
 
 /* Discover: an editorial deck on desktop, iOS snap cards on phones */
 .spotlight-grid { display: grid; gap: 14px; grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr); align-items: stretch; }
+@media (min-width: 1181px), (min-width: 821px) and (max-width: 1024px) {
+  .track-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .track-card { min-height: 232px; }
+}
 .spotlight-grid > .spotlight-card { min-height: 0; }
 .spotlight-grid > .spotlight-card:first-child { grid-row: span 2; min-height: 336px; padding: 23px 23px 19px; }
 .spotlight-grid > .spotlight-card:nth-child(2), .spotlight-grid > .spotlight-card:nth-child(3) { min-height: 161px; padding: 15px 17px 13px; }
@@ -1241,7 +1257,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .topic-toolbar .segmented { width: 100%; justify-content: space-between; }
   .topic-toolbar .seg-btn { flex: 1; padding-inline: 8px; }
   .detail-toolbar { margin-bottom: 10px; }
-  .detail-toolbar .bookmark-label { display: none; }
+  .detail-toolbar .bookmark-label { display: inline; }
   .detail-toolbar .detail-bookmark { padding-inline: 12px; }
   .detail-card { padding: 24px 18px 21px; border-radius: 27px; }
   .detail-badges { margin-bottom: 12px; gap: 6px; }
@@ -1261,6 +1277,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hot-hero-meta { max-width: 68%; line-height: 1.65; }
   .hot-row { align-items: flex-start; gap: 9px; padding: 14px 0; }
   .hot-row-rank { width: 24px; font-size: 15px; padding-top: 2px; }
+  .hot-row:nth-child(1) .hot-row-rank { color: #935400; }
+  .hot-row:nth-child(2) .hot-row-rank { color: #286091; }
+  [data-theme="dark"] .hot-row:nth-child(1) .hot-row-rank { color: #ffbf70; }
+  [data-theme="dark"] .hot-row:nth-child(2) .hot-row-rank { color: #9cc8f6; }
   .hot-row-title { font-size: 13.5px; line-height: 1.55; }
   .hot-row-meta { font-size: 11px; line-height: 1.6; }
   .hot-row-side { padding-top: 1px; gap: 4px; }
@@ -1274,7 +1294,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .digest-brandline { gap: 7px; }
   .digest-brand { font-size: 10px; }
   .digest-date { font-size: 11px; }
-  .digest-headline { margin-top: 14px; font-size: clamp(23px, 6.7vw, 27px); line-height: 1.34; letter-spacing: -.03em; }
+  .digest-headline { margin-top: 14px; font-size: clamp(22px, 6.3vw, 25px); line-height: 1.36; letter-spacing: -.03em; word-break: auto-phrase; }
   .digest-overview { margin-top: 11px; font-size: 13px; line-height: 1.84; }
   .digest-topics { margin-top: 14px; gap: 6px; }
   .digest-topic-pill { font-size: 11px; padding: 5px 8px; }

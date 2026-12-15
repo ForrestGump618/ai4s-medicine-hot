@@ -430,7 +430,7 @@
     return `<div class="error-state view-enter"><div class="empty-icon">${icon('search', 28)}</div><h2>数据暂时没有抵达</h2><p>读取公开数据快照失败（${esc(message || '网络异常')}）。检查网络后重试；页面本身已随 GitHub Pages 发布。</p><button class="btn btn-primary" type="button" data-action="reload-data">${icon('refresh', 16)}重新加载</button></div>`;
   }
   function emptyState(iconName, title, desc, actionHtml = '') {
-    return `<div class="empty-state"><div class="empty-icon">${icon(iconName, 28)}</div><h3 class="empty-title">${esc(title)}</h3><p class="empty-desc">${esc(desc)}</p>${actionHtml}</div>`;
+    return `<div class="empty-state"><div class="empty-icon">${icon(iconName, 28)}</div><p class="empty-title">${esc(title)}</p><p class="empty-desc">${esc(desc)}</p>${actionHtml}</div>`;
   }
   function sectionHead(kicker, title, subtitle, linkHtml = '') {
     return `<div class="section-head"><div><span class="kicker">${esc(kicker)}</span><h2 class="section-title">${esc(title)}</h2>${subtitle ? `<p class="section-subtitle">${esc(subtitle)}</p>` : ''}</div>${linkHtml}</div>`;
@@ -833,8 +833,8 @@
         <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a><span class="spacer"></span><span style="font-size:11px;color:var(--text-3)">以原文与正式发表版本为准</span></div>
       </article>
       ${related.length ? `<section class="related-block"><h2 class="related-title">同方向的更多记录</h2><div class="feed-list">${related.map(feedCard).join('')}</div></section>` : ''}
-      <div class="detail-dock glass" aria-label="文章快捷操作"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文</a>${detailBookmarkBtn(item)}</div>
-    </div>`;
+    </div>
+    <div class="detail-dock glass" aria-label="文章快捷操作"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文</a>${detailBookmarkBtn(item)}</div>`;
   }
 
   function renderNotFound(message) {
@@ -975,8 +975,8 @@
       btn.setAttribute('aria-pressed', String(active));
       btn.setAttribute('aria-label', label);
       btn.setAttribute('title', active ? '取消收藏' : '收藏');
-      const label = $('.bookmark-label', btn);
-      if (label) label.textContent = active ? '已收藏' : '收藏';
+      const labelEl = $('.bookmark-label', btn);
+      if (labelEl) labelEl.textContent = active ? '已收藏' : '收藏';
     });
   }
   function toggleBookmark(id) {

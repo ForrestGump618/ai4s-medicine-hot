@@ -5,7 +5,7 @@
 **在线地址（GitHub Pages）**：<https://forrestgump618.github.io/ai4s-medicine-hot/>  
 **代码仓库**：<https://github.com/ForrestGump618/ai4s-medicine-hot>
 
-一个参考 AIHOT「多源采集 → 筛选评分 → 热点/日报 → 公开出口」思路、围绕 AI for Science · 医学与临床研究 12 个方向构建的静态研究雷达。前端为 iOS 风格的原生 Web App（磨砂玻璃、圆角卡片、深浅色、移动端底部 Tab Bar、可安装到桌面），后端为 Python 规则管线 + GitHub Actions 定时刷新 + GitHub Pages。**不需要服务器常开、数据库或大模型 API Key。**
+一个参考 AIHOT「多源采集 → 筛选评分 → 热点/日报 → 公开出口」思路、面向 AI for Science · 医学与临床研究的静态研究雷达。**方向体系不是照搬参考材料：已重组为 4 个主题域 × 3 个方向，合并重叠主题并新增“生物医学智能体与实验室自动化”“医疗 AI 治理、安全与公平”。** 前端为 iOS 风格的原生 Web App（磨砂玻璃、圆角卡片、深浅色、移动端底部 Tab Bar、可安装到桌面），后端为 Python 规则管线 + GitHub Actions 定时刷新 + GitHub Pages。**不需要服务器常开、数据库或大模型 API Key。**
 
 ![桌面端预览](docs/assets/home-desktop.png)
 
@@ -14,12 +14,12 @@
 ## 已实现什么
 
 - **8 个公开信源 / 7 类数据库与期刊**：PubMed、ClinicalTrials.gov、medRxiv、bioRxiv、arXiv、Nature Medicine、Nature Biotechnology、npj Digital Medicine 官方 RSS。
-- **12 个研究方向、3 个层级**：来自所提供的《AI for Science｜医学与临床研究的 12 个方向》，不是照搬 AIHOT 的 AI 行业分类。
+- **重组的 12 个研究方向、4 个主题域**：以所给医学导读为素材，按临床问题重组为“发现与转化 / 诊断与监测 / 精准医疗与临床研究 / 临床智能与健康系统”四个主题域，每域 3 个方向；详见 [docs/taxonomy-rationale.md](docs/taxonomy-rationale.md)。
 - **规则化精选**：AI 相关性门槛、方向分类、证据线索评分、新鲜度、预印本与在研试验单独标记；编辑部评论/通讯不进入精选。
 - **跨源合并**：同一 DOI、PMID、arXiv 标识或规范化标题合并，保留全部来源列表，用于跨源印证加成。
 - **AI4S 热度榜**：以证据线索、主题相关性、跨源加成和 24 小时半衰期新鲜度计算；只在通过相关性门槛的记录中排序，明确不等同于引用量、影响因子或社交媒体讨论量。
 - **每日简报**：自动生成当日新增、方向活跃度、3 条跨方向领读与延展记录；新增不足时回看近 72 小时且明确不计入今日新增。旧日报按日期归档。
-- **iOS 风格前端**：桌面侧栏 + 移动端悬浮 Tab Bar、CSS 玻璃材质、圆角大卡片、渐变 Hero 与轨道插画、Spring 动效、深色模式、PWA manifest、离线回退 Service Worker。
+- **iOS 风格前端（二次精修）**：桌面侧栏 + 移动端悬浮 Tab Bar、半透明导航与底部渐隐遮罩、圆角大卡片、桌面编辑式精选主卡、移动端横向 Snap 卡片、深色模式、PWA manifest、离线回退 Service Worker；48/44px 触控目标、语义化按钮/链接、焦点陷阱、`reduced-motion`，axe-core 多路由 WCAG A/AA 扫描已通过（16 个桌面/移动视图）。
 - **完整阅读体验**：首页精选轮播、全部动态筛选排序、按层/方向浏览、热点榜、日报日期切换、文章详情与摘要原文、规则生成的阅读提示、原文结论句摘录、相关记录。
 - **检索与收藏**：`⌘/Ctrl + K` 或 `/` 打开 Spotlight 式即时搜索（标题、摘要、方向、期刊、作者、方法）；收藏保存在当前浏览器 localStorage，不上传。
 - **面向 Agent 的开放出口**：静态 JSON、RSS、分方向 RSS、`llms.txt`、日报归档；无需 API Key，无跨域依赖。
@@ -51,24 +51,24 @@
 | pg-boss 调度与 Docker Compose | GitHub Actions schedule + Pages artifact 部署 | 定时可能被 GitHub 延迟；无 SLA |
 | 付费调用回执与预算熔断 | 无付费调用；每个信源异常隔离 | 从设计上消除模型与采集 API 费用 |
 
-## 12 个研究方向
+## 重组后的 12 个研究方向（4 个主题域 × 3）
 
-| 层级 | 方向 | 代码 ID |
-|---|---|---|
-| I 基础医学与科学发现 | 01 蛋白质结构预测与分子设计 | `protein-design` |
-| | 02 基因变异解读与遗传病 | `genomic-variants` |
-| | 03 单细胞组学与虚拟细胞 | `single-cell` |
-| | 04 药物发现与临床转化 | `drug-discovery` |
-| II 疾病识别与临床预测 | 05 液体活检与多癌种早筛 | `liquid-biopsy` |
-| | 06 医学影像、内镜与辅助筛查 | `medical-imaging` |
-| | 07 数字病理与分子标志物 | `digital-pathology` |
-| | 08 术中生理预测与心电预警 | `physiology-monitoring` |
-| III 精准治疗与临床研究 | 09 精准治疗与个体化获益预测 | `precision-treatment` |
-| | 10 器官数字孪生与病程预测 | `digital-twin` |
-| | 11 医学大模型与临床诊断 | `medical-llm` |
-| | 12 临床试验预筛与真实世界研究 | `clinical-trials` |
+| 主题域 | 方向 | 代码 ID | 调整说明 |
+|---|---|---|---|
+| I 发现与转化 | 01 分子设计、药物发现与转化 | `molecular-drug` | 合并原“蛋白质结构预测与分子设计”和“药物发现与临床转化”，贯通结构、生成、筛选、重定位与临床转化 |
+| | 02 基因组与变异解读 | `genomic-variants` | 保留并扩展到非编码/剪接变异、变异分类与多基因风险 |
+| | 03 细胞组学与虚拟细胞 | `single-cell` | 保留单细胞/空间组学、虚拟细胞与扰动预测 |
+| II 诊断与监测 | 04 医学影像、内镜与筛查 | `medical-imaging` | 保留并强调临床效果、工作流与外部验证 |
+| | 05 数字病理、液体活检与分子诊断 | `digital-pathology` | 合并原“液体活检与多癌种早筛”和“数字病理与分子标志物”，同为组织/血液分子诊断 |
+| | 06 生理监测、可穿戴与器械预警 | `physiology-monitoring` | 由单纯心电/围术期扩展为心电、PPG/可穿戴、EEG、连续监测与 AI 器械 |
+| III 精准医疗与临床研究 | 07 疾病建模、数字孪生与预后 | `digital-twin` | 纳入一般预后、进展与风险建模，避免与治疗获益混淆 |
+| | 08 精准治疗与个体化获益预测 | `precision-treatment` | 更聚焦治疗反应、个体化获益、剂量与治疗选择 |
+| | 09 临床试验、真实世界证据 | `clinical-trials` | 保留试验匹配/设计、RWE、目标试验模拟与外推性 |
+| IV 临床智能与健康系统 | 10 临床决策支持与医学大模型 | `medical-llm` | 保留临床推理、诊断、分诊与决策支持；LLM/基础模型另作跨方向方法标签 |
+| | 11 生物医学智能体与实验室自动化 | `biomedical-agents` | **新增**：AI 科学家/共科学家、多智能体、实验规划、闭环实验、机器人液体处理与自驱动实验室 |
+| | 12 医疗 AI 治理、安全与公平 | `ai-governance` | **新增**：监管与问责、患者安全、上市后监测、算法偏见与公平、隐私、卫生经济学、可及性 |
 
-分类由 [ai4s/taxonomy.py](ai4s/taxonomy.py) 中每个方向的关键词权重和 PubMed 检索式驱动；12 个方向的名称、描述与层级参考了用户提供的静态 HTML，未复制其中论文正文或大段文字。
+分类由 [ai4s/taxonomy.py](ai4s/taxonomy.py) 中每个方向的关键词权重和 PubMed 检索式驱动；新的治理与智能体方向设置了更高的最低命中门槛，避免普通临床研究中偶然出现的 “bias / cost-effectiveness / automated” 被误分。新方向同时有定向 PubMed 与 arXiv 检索保障覆盖。LLM、基础模型、图神经网络等仍通过 `ai_methods` 作为**跨方向的方法标签**保留，不再让单一技术吞掉所有临床专科主题。
 
 ## 架构
 
@@ -77,6 +77,7 @@
   ├─ PubMed：宽检索 + 核心期刊 + 12 个方向定向检索（近 21–45 天）
   ├─ ClinicalTrials.gov v2：招募中/活跃/尚未招募的 AI 相关研究
   ├─ medRxiv / bioRxiv / arXiv：近几日相关预印本
+  ├─ arXiv：通用医学 AI + 生物医学智能体/自驱实验室定向查询
   └─ Nature Medicine / Nature Biotechnology / npj Digital Medicine RSS
              │
              ▼
@@ -104,7 +105,7 @@ scripts/refresh.py（GitHub Actions ubuntu-latest，Python 3.12）
 
 | 路径 | 内容 |
 |---|---|
-| [ai4s/taxonomy.py](ai4s/taxonomy.py) | 3 个层级、12 个方向、关键词权重、PubMed 检索式 |
+| [ai4s/taxonomy.py](ai4s/taxonomy.py) | 4 个主题域、12 个方向、关键词权重、PubMed 检索式、方向门槛 |
 | [ai4s/scoring.py](ai4s/scoring.py) | AI 相关性门槛、方法抽取、研究设计识别、证据/相关/编辑/热度评分、结论句抽取、中文阅读提示 |
 | [ai4s/sources/](ai4s/sources/) | PubMed、medRxiv/bioRxiv、ClinicalTrials.gov、arXiv、Nature RSS 采集器 |
 | [ai4s/pipeline.py](ai4s/pipeline.py) | 并发采集、跨源合并、快照构建、状态与源健康 |
@@ -115,6 +116,7 @@ scripts/refresh.py（GitHub Actions ubuntu-latest，Python 3.12）
 | [tests/test_core.py](tests/test_core.py) | 相关性、分类、合并、日报兜底、RSS 发布等单元测试 |
 | [.github/workflows/refresh.yml](.github/workflows/refresh.yml) | 每 3 小时刷新、测试、提交小状态、部署 Pages |
 | [docs/aihot-analysis.md](docs/aihot-analysis.md) | AIHOT 深入分析、对本站的映射、借鉴与差异 |
+| [docs/taxonomy-rationale.md](docs/taxonomy-rationale.md) | 为什么重排 12 个方向、合并/新增逻辑与边界规则 |
 | [state/](state/)、[archive/](archive/) | CI 维护的小状态与日报归档 |
 
 ## 本地开发与测试
@@ -169,5 +171,5 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT)（MIT）：开源引擎与公开设计文档，启发了多源聚合、证据化热度、日报、Agent 读本等产品结构。
 - [AIHOT 线上站](https://aihot.news)：用于对照分析公开页面与 API 行为。
-- 用户提供的 `AI4S-Medicine.html`：12 个方向的三层框架、标题与描述。
+- 用户提供的 `AI4S-Medicine.html`：原始三层 12 方向导读，作为重组的素材与参照，而不是最终目录。
 - 各公开信源：NCBI PubMed / E-utilities、ClinicalTrials.gov、medRxiv、bioRxiv、arXiv、Nature Portfolio 官方 RSS。

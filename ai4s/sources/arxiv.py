@@ -21,7 +21,7 @@ AGENT_QUERY = (
     'AND (all:"AI agent" OR all:"LLM agent" OR all:"multi-agent" OR all:"AI scientist" OR all:"self-driving lab" OR '
     'all:"autonomous laboratory" OR all:"laboratory automation" OR all:"autonomous experimentation" OR '
     'all:"closed-loop experimentation" OR all:"robotic liquid handling") '
-    'AND (all:biomedical OR all:protein OR all:drug OR all:cell OR all:genomic OR all:clinical OR all:biomedicine OR all:biomolecular)'
+    'AND (all:biomedical OR all:protein OR all:drug OR all:genomic OR all:clinical OR all:biomedicine OR all:biomolecular OR all:therapeutics OR all:"life sciences" OR all:bioinformatics OR all:disease OR all:RNA)'
 )
 
 
