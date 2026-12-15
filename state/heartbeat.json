@@ -1,10 +1,10 @@
 {
-  "last_run_at": "2026-12-15T15:03:33Z",
-  "last_run_local": "2026-12-15 23:03",
+  "last_run_at": "2026-12-15T15:17:12Z",
+  "last_run_local": "2026-12-15 23:17",
   "status": "partial",
-  "duration_ms": 5892,
-  "total": 152,
-  "featured": 9,
+  "duration_ms": 6175,
+  "total": 271,
+  "featured": 10,
   "errors": [
     {
       "source": "fda_press",
@@ -18,5 +18,5 @@
     }
   ],
   "digest_date": "2026-12-15",
-  "data_version": "20261215-4b9c9df456"
+  "data_version": "20261215-d8fc11ff87"
 }
