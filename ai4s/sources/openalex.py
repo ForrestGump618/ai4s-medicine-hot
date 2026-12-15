@@ -18,6 +18,8 @@ QUERIES = [
     ("digital pathology foundation model medical imaging", 12),
     ("liquid biopsy cell-free dna methylation early detection", 10),
     ("digital twin electronic health record longitudinal precision medicine", 10),
+    ("clinical decision support machine learning electronic health record", 10),
+    ("wearable artificial intelligence digital health monitoring", 10),
 ]
 
 
@@ -107,4 +109,4 @@ class OpenAlexAdapter(BaseAdapter):
                 }
         # Keep a bounded, relevant slice sorted by recency.
         out = sorted(found.values(), key=lambda i: i.get("published_at") or "", reverse=True)
-        return out[:36]
+        return out[:50]

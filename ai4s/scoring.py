@@ -41,6 +41,13 @@ CLINICAL_ANCHOR = re.compile(
     re.IGNORECASE,
 )
 
+SCIENCE_CONTEXT = re.compile(
+    r"\b(?:biolog\w*|biotech\w*|biomed\w*|pharma\w*|molecul\w*|chemistr\w*|chemical|genom\w*|protein\w*|drugs?|"
+    r"medic\w*|health\w*|clinic\w*|disease\w*|cancer|cell\w*|science|scientific|research|laborator\w*|lab|"
+    r"neuroscience|immunolog\w*|microbi\w*|therapeut\w*|diagnos\w*|vaccine\w*|epidemiolog\w*|biomarker\w*)\b",
+    re.IGNORECASE,
+)
+
 COMMENTARY_TYPES = {"editorial", "comment", "letter", "news", "published erratum", "expression of concern", "retraction of publication"}
 
 METHODS: list[tuple[str, re.Pattern[str]]] = [
@@ -222,6 +229,11 @@ def is_non_research_title(title: str) -> bool:
 
 def is_medical(text: str) -> bool:
     return bool(MEDICAL_CONTEXT.search(text or ""))
+
+
+def is_research_context(text: str) -> bool:
+    """Broader health/science context for official blogs and vetted news."""
+    return bool(SCIENCE_CONTEXT.search(text or ""))
 
 
 def has_frontier_ai(text: str) -> bool:

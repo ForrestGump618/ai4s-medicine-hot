@@ -11,7 +11,7 @@
 
 - **30 个公开来源**：PubMed、medRxiv、bioRxiv、arXiv、ClinicalTrials.gov、OpenAlex、Europe PMC、Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、世界卫生组织新闻、美国 FDA 新闻稿、Medical Xpress、STAT News、GitHub 精选生物医学 AI 开源项目（21 个经人工筛选的仓库）、Microsoft Research 博客、Hugging Face 博客、OpenAI 新闻、Google DeepMind 博客、Google Research 博客、Berkeley AI Research 博客、量子位 QbitAI、Ars Technica AI、The Verge AI、TechCrunch AI、The Decoder、Science News、OpenAlex 高水平会议论文。GitHub 仓库与机构新闻作为独立内容类型展示，不进入研究精选与简报，也不伪装成论文证据。
 - **3 个板块、12 个研究方向**：发现与实验、临床诊疗与监测、证据与健康系统；每个板块 4 个方向。
-- **内容分层**：只保留有原始方法/结果的同行评议论文、达到门槛的预印本与干预性在研试验；新闻观点、教育/护理调查、小规模 pilot、低价值综述、更正/撤稿声明与数据存储平台记录不进入发布快照。普通期刊中的常规回顾性 ML 应用需具备前沿 AI 方法或更强研究设计，系统综述仅在顶级/高影响力专科期刊保留。
+- **内容分层**：研究层只保留有原始方法/结果的同行评议论文、达到门槛的预印本与干预性在研试验；新闻观点、教育/护理调查、小规模 pilot、低价值综述、更正/撤稿声明与数据存储平台记录不进入发布快照。普通期刊中的常规回顾性 ML 应用需具备前沿 AI 方法或更强研究设计，系统综述仅在顶级/高影响力专科期刊保留。资讯层、开源项目与中水平来源按较宽的相关性门槛独立展示，并继续排除融资/订阅等商业噪声；它们不会进入研究精选、每日简报或热度榜。
 - **规则精选与证据合并**：主题相关性、证据线索与时效性；DOI、PMID、arXiv、NCT 与规范化标题合并同一记录；数据库/索引重复只保留来源，不计为独立证据或热度。
 - **可追溯阅读**：每条记录保留原始链接、DOI/PMID/NCT/arXiv 标识；详情页提供结论摘录、摘要原文、研究设计、数据规模、开放资源与指标解释，不生成泛化的阅读提示。
 - **每日简报**：只从通过严格精选门槛的记录中选稿，不强制凑数；无新入选时回看近 72 小时并明确不计入当日新增；历史简报按期归档。

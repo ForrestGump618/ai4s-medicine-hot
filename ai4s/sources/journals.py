@@ -7,7 +7,7 @@ from email.utils import parsedate_to_datetime
 from typing import Any
 
 from ..config import iso
-from ..scoring import has_ai, is_medical
+from ..scoring import has_ai, is_medical, is_research_context
 from .base import BaseAdapter, clean_multiline, clean_text
 
 
@@ -65,7 +65,8 @@ class NatureAdapter(BaseAdapter):
                 cut = abstract[:5000]
                 abstract = cut[: cut.rfind(" ")].rstrip(",;: ") + "…"
             text = f"{title}\n{abstract}"
-            if not (has_ai(text) and is_medical(text)):
+            relevant_context = is_medical(text) or (self.item_type == "news" and is_research_context(text))
+            if not (has_ai(text) and relevant_context):
                 continue
             date_raw = first(fields, ["pubdate", "date", "published", "updated"])
             published = parse_feed_date(date_raw)
