@@ -114,7 +114,9 @@
       'GitHub 精选生物医学 AI 项目': 'GitHub', 'Microsoft Research · 研究博客': 'Microsoft Research',
       'Hugging Face · 博客': 'Hugging Face', 'OpenAI · 新闻': 'OpenAI',
       '高水平会议论文（OpenAlex）': '高水平会议', 'Google DeepMind · 研究博客': 'DeepMind',
-      'Google Research · 研究博客': 'Google Research'
+      'Google Research · 研究博客': 'Google Research', '量子位 · QbitAI': '量子位',
+      'Berkeley AI Research · 博客': 'BAIR', 'Fierce Healthcare': 'Fierce Healthcare', 'Ars Technica · AI': 'Ars Technica',
+      'The Verge · AI': 'The Verge', 'TechCrunch · AI': 'TechCrunch', 'The Decoder · AI': 'The Decoder', 'Science · News': 'Science News'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
   }
@@ -123,6 +125,7 @@
       literature_index: '同行评议文献索引', preprint_server: '预印本服务器', trial_registry: '在研临床试验登记',
       journal_feed: '期刊官方 RSS', journal: '期刊', news_feed: '机构 / 媒体新闻源',
       code_repository: 'GitHub 开源代码', institution_blog: '机构研究博客', conference_index: '会议论文索引'
+      , tech_media: 'AI / 科技媒体', health_media: '医疗健康资讯', science_news: '科学资讯'
     }[kind] || '公开信源';
   }
   function typeLabel(item) {
@@ -785,7 +788,7 @@
   function renderAbout() {
     const meta = state.meta, stats = meta.stats, tracks = meta.tracks || [];
     const health = meta.source_health || [];
-    const sourcesHtml = health.map((s) => `<div class="source-card"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${sourceKindLabel(s.kind)} · ${s.status === 'ok' ? '本次采集正常' : '本次抓取异常：' + esc(s.error || '未知错误')}${s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : ''}</p></div><div class="source-card-count"><b>${s.status === 'ok' ? num(s.count) : '—'}</b>${s.status === 'ok' ? '条相关记录' : '待恢复'}</div></div>`).join('');
+    const sourcesHtml = health.map((s) => `<div class="source-card"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)} · ${s.status === 'ok' ? '本次采集正常' : '本次抓取异常：' + esc(s.error || '未知错误')}${s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : ''}</p></div><div class="source-card-count"><b>${s.status === 'ok' ? num(s.count) : '—'}</b>${s.status === 'ok' ? '条相关记录' : '待恢复'}</div></div>`).join('');
     const layersHtml = (meta.layers || []).map((l) => `<div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>${esc(l.num)} ${esc(l.name)}</div><p>${tracks.filter((t) => t.layer === l.id).sort((a, b) => a.num.localeCompare(b.num)).map((t) => esc(t.name)).join(' · ')}</p></div>`).join('');
     const apiCards = [
       ['全部条目 JSON', './data/items.json', 'data/items.json'], ['站点元数据', './data/meta.json', 'data/meta.json'],
@@ -1162,7 +1165,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=6'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=7'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

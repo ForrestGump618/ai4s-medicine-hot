@@ -34,6 +34,29 @@ ADAPTERS = [
     NatureAdapter("openai_news", "OpenAI · 新闻", "https://openai.com/news/rss.xml", item_type="news", kind="institution_blog", homepage="https://openai.com/news/"),
     NatureAdapter("deepmind_blog", "Google DeepMind · 研究博客", "https://deepmind.google/blog/rss.xml", item_type="news", kind="institution_blog", homepage="https://deepmind.google/discover/blog/"),
     NatureAdapter("google_research_blog", "Google Research · 研究博客", "https://research.google/blog/rss/", item_type="news", kind="institution_blog", homepage="https://research.google/blog/"),
+    NatureAdapter("qbitai", "量子位 · QbitAI", "https://www.qbitai.com/feed/", item_type="news", kind="tech_media", homepage="https://www.qbitai.com/"),
+    NatureAdapter("bair_blog", "Berkeley AI Research · 博客", "https://bair.berkeley.edu/blog/feed.xml", item_type="news", kind="institution_blog", homepage="https://bair.berkeley.edu/blog/"),
+    NatureAdapter("fierce_healthcare", "Fierce Healthcare", "https://www.fiercehealthcare.com/rss/xml", item_type="news", kind="health_media", homepage="https://www.fiercehealthcare.com/"),
+    NatureAdapter("ars_ai", "Ars Technica · AI", "https://arstechnica.com/ai/feed/", item_type="news", kind="tech_media", homepage="https://arstechnica.com/ai/"),
+    NatureAdapter("verge_ai", "The Verge · AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", item_type="news", kind="tech_media", homepage="https://www.theverge.com/ai-artificial-intelligence"),
+    NatureAdapter("techcrunch_ai", "TechCrunch · AI", "https://techcrunch.com/category/artificial-intelligence/feed/", item_type="news", kind="tech_media", homepage="https://techcrunch.com/category/artificial-intelligence/"),
+    NatureAdapter("the_decoder", "The Decoder · AI", "https://the-decoder.com/feed/", item_type="news", kind="tech_media", homepage="https://the-decoder.com/"),
+    NatureAdapter("science_news", "Science · News", "https://www.science.org/rss/news_current.xml", item_type="news", kind="science_news", homepage="https://www.science.org/news"),
 ]
 
-SOURCE_CATALOG = {a.source_id: a.describe() for a in ADAPTERS}
+SOURCE_LEVELS = {
+    "pubmed": "同行评议文献库", "medrxiv": "预印本", "biorxiv": "预印本", "arxiv": "预印本", "clinicaltrials": "试验注册",
+    "nature_medicine": "顶级期刊", "nature_biotech": "顶级期刊", "npj_digital_medicine": "高影响力专科期刊",
+    "nature_biomedical_engineering": "顶级期刊", "nature_machine_intelligence": "顶级期刊",
+    "openalex": "高水平期刊", "openalex_conferences": "高水平会议", "europepmc": "高水平期刊",
+    "who_news": "官方机构", "fda_press": "官方机构", "statnews": "专业医疗资讯", "medicalxpress": "医疗科技媒体",
+    "github_repos": "精选开源项目", "microsoft_research_blog": "优秀研究博客", "huggingface_blog": "优秀研究博客",
+    "openai_news": "优秀研究博客", "deepmind_blog": "优秀研究博客", "google_research_blog": "优秀研究博客", "bair_blog": "优秀研究博客",
+    "qbitai": "国内 AI 媒体", "fierce_healthcare": "医疗健康资讯", "ars_ai": "科技媒体", "verge_ai": "科技媒体",
+    "techcrunch_ai": "科技媒体", "the_decoder": "科技媒体", "science_news": "科学资讯",
+}
+SOURCE_CATALOG = {}
+for _adapter in ADAPTERS:
+    _meta = _adapter.describe()
+    _meta["level"] = SOURCE_LEVELS.get(_adapter.source_id, "公开来源")
+    SOURCE_CATALOG[_adapter.source_id] = _meta

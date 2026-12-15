@@ -51,16 +51,25 @@ OpenAlex 会议论文只在来源类型为 conference 且会议名通过上述�
 
 ## 官方与机构资讯源
 
-- Microsoft Research 博客
-- Hugging Face 博客
-- OpenAI 新闻
-- Google DeepMind 博客
-- Google Research 博客
+- 优秀研究博客：Microsoft Research、Hugging Face、OpenAI、Google DeepMind、Google Research、Berkeley AI Research (BAIR)
+- 国内 AI 媒体：量子位 QbitAI
+- 医疗健康资讯：STAT News、Medical Xpress、Fierce Healthcare
+- 科学/科技资讯：Science News、Ars Technica AI、The Verge AI、TechCrunch AI、The Decoder
 - 世界卫生组织新闻
 - 美国 FDA 新闻稿
-- STAT News、Medical Xpress（仅保留标题明确为生物医学 AI 的研究/医疗资讯）
 
 排除融资、收购、订阅、企业采用案例、产品营销、教育/培训、泛化观点等低价值内容。
+
+## 来源层级
+
+本站为所有来源维护 `level` 字段，在“方法与信源”页展示，分为：
+
+- 顶级期刊 / 高影响力专科期刊 / 高水平会议 / 高水平期刊数据库
+- 同行评议文献库 / 预印本 / 试验注册
+- 精选开源项目（GitHub）
+- 优秀研究博客 / 官方机构 / 国内 AI 媒体 / 专业医疗资讯 / 医疗科技媒体 / 科学资讯 / 综合科技媒体
+
+高、中、低不同层级来源均可进入采集，但文章准入门槛与来源定位分开：只有原始研究能被标为精选；博客、新闻与开源项目按各自类型展示，不会伪装成论文证据。
 
 ## 学术数据库与预印本源
 

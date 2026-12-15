@@ -5,7 +5,7 @@
 `scripts/refresh.py` 是唯一刷新入口：
 
 1. 读取 `state/seen.json`、`state/source_health.json` 与 `archive/digests/*.json`。
-2. `ai4s.pipeline.fetch_all` 并发调用 23 个来源适配器（4 线程），每个来源独立重试与隔离失败，耗时从提交任务开始计时；采集后把当前线上 `data/items.json` 作为 carry-forward 合并进本轮原始记录，经去重、准入过滤与保留期裁剪后再发布，避免个别来源短暂超时导致内容减少。低置信度记录、叙述性低价值综述、更正/撤稿/评论与数据存储平台记录不进入发布快照。GitHub 精选仓库采用人工维护的 `CURATED_REPOS` 名单，记录 stars、语言、主题与最近 push 日期，`item_type=repository`；只有官方来源且标题明确属于生物医学 AI 的新闻动态进入资讯层，不能进入精选或简报：
+2. `ai4s.pipeline.fetch_all` 并发调用 31 个来源适配器（4 线程），每个来源独立重试与隔离失败，耗时从提交任务开始计时；采集后把当前线上 `data/items.json` 作为 carry-forward 合并进本轮原始记录，经去重、准入过滤与保留期裁剪后再发布，避免个别来源短暂超时导致内容减少。低置信度记录、叙述性低价值综述、更正/撤稿/评论与数据存储平台记录不进入发布快照。GitHub 精选仓库采用人工维护的 `CURATED_REPOS` 名单，记录 stars、语言、主题与最近 push 日期，`item_type=repository`；只有官方来源且标题明确属于生物医学 AI 的新闻动态进入资讯层，不能进入精选或简报：
    - 期刊/预印本：PubMed、Europe PMC、OpenAlex、medRxiv、bioRxiv、arXiv；
    - 试验：ClinicalTrials.gov v2；
    - 官方 RSS：Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、WHO 新闻、美国 FDA 新闻稿、Medical Xpress、STAT News。
