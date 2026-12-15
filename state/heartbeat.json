@@ -1,17 +1,11 @@
 {
-  "last_run_at": "2026-12-15T12:43:03Z",
-  "last_run_local": "2026-12-15 20:43",
-  "status": "partial",
-  "duration_ms": 3426,
+  "last_run_at": "2026-12-15T12:46:21Z",
+  "last_run_local": "2026-12-15 20:46",
+  "status": "ok",
+  "duration_ms": 2514,
   "total": 102,
   "featured": 9,
-  "errors": [
-    {
-      "source": "qbitai",
-      "name": "量子位 · QbitAI",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.qbitai.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.qbitai.com', port=443) at 0x7175e0773140>, 'Connection to www.qbitai.com timed out. (connect timeout=8)'))"
-    }
-  ],
+  "errors": [],
   "digest_date": "2026-12-15",
-  "data_version": "20261215-c606b82b9d"
+  "data_version": "20261215-f25e9c778a"
 }
