@@ -225,8 +225,8 @@
     const eligible = state.items.filter((i) => i.featured || (Number(i.ai_relevance) >= 68 && Number(i.editorial_score) >= 68));
     return (eligible.length ? eligible : state.items).slice().sort(byHeat);
   }
-  function pickDiverse(items, n) {
-    const sorted = items.slice().sort(byScore);
+  function pickDiverse(items, n, sorter = byScore) {
+    const sorted = items.slice().sort(sorter);
     const out = [], used = new Set(), topics = new Set();
     for (const item of sorted) {
       if (out.length >= n) break;
@@ -501,7 +501,9 @@
     const meta = state.meta, stats = meta.stats, items = state.items, dp = state.digest || {};
     const allTracks = meta.tracks || [];
     const featured = items.filter((i) => i.featured);
-    const spotlights = pickDiverse(featured.length ? featured : items, 4);
+    const recentBuzz = (a, b) => ((Number(b.heat) || 0) + (Number(b.editorial_score) || 0) * 0.15)
+      - ((Number(a.heat) || 0) + (Number(a.editorial_score) || 0) * 0.15) || byScore(a, b);
+    const spotlights = pickDiverse(featured.length ? featured : items, 4, recentBuzz);
     const mode = state.filters.homeMode;
     let feedPool = mode === 'featured' && featured.length ? featured : items;
     let feed = feedPool.slice().sort(mode === 'featured' ? byScore : byLatest).slice(0, 8);
