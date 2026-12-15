@@ -30,6 +30,17 @@ MEDICAL_CONTEXT = re.compile(
     re.IGNORECASE,
 )
 
+CLINICAL_ANCHOR = re.compile(
+    r"\b(?:patients?|clinicians?|clinical|clinics?|medicine|medical|diagnosis|diagnostic|prognosis|disease|diseases|disorders?|"
+    r"syndromes?|cancer|tumou?rs?|oncology|cardiology|cardiac|neurolog\w*|stroke|dementia|alzheimer\w*|parkinson\w*|"
+    r"ophthalm\w*|retina|radiology|pathology|histopatholog\w*|screening|therapy|treatments?|therapeutic|hospital|healthcare|"
+    r"cohorts?|trials?|mortality|survival|infection|infections|diabetes|copd|sepsis|liver|kidney|lung|breast|prostate|"
+    r"colorectal|radiotherapy|immunotherapy|chemotherapy|vaccines?|drugs?|antibod(?:y|ies)|pharmacolog\w*|rehabilitation|nursing|epidemiolog\w*)\b",
+    re.IGNORECASE,
+)
+
+COMMENTARY_TYPES = {"editorial", "comment", "letter", "news", "published erratum", "expression of concern", "retraction of publication"}
+
 METHODS: list[tuple[str, re.Pattern[str]]] = [
     ("蛋白质语言模型", re.compile(r"\bprotein language models?\b|\besm[- ]?[23]?\b", re.I)),
     ("大语言模型", re.compile(r"\blarge language models?\b|\bllms?\b|\bchatgpt\b|\bgpt[- ]?[45]\w*\b|\bclaude\b|\bgemini\b|\bdeepseek\b|\bqwen\b", re.I)),
@@ -92,6 +103,10 @@ def has_ai(text: str) -> bool:
 
 def is_relevant(text: str) -> bool:
     return has_ai(text) and is_medical(text)
+
+
+def has_clinical_anchor(text: str) -> bool:
+    return bool(CLINICAL_ANCHOR.search(text or ""))
 
 
 def extract_methods(text: str, *, max_n: int = 5) -> list[str]:
@@ -193,7 +208,11 @@ def evidence_score(item_type: str, source: str, meta: dict[str, Any], title: str
             score += 17.0
         elif any(j in venue for j in HIGH_SPECIALTY_JOURNALS):
             score += 10.0
-        score += detect_publication_boost(meta, title, abstract, item_type)
+        commentary = any(p.lower() in COMMENTARY_TYPES for p in (meta.get("publication_types") or []))
+        if commentary:
+            score -= 28.0
+        else:
+            score += detect_publication_boost(meta, title, abstract, item_type)
     elif item_type == "news":
         score = 70.0
         if any(j in venue for j in LANDMARK_JOURNALS + HIGH_SPECIALTY_JOURNALS):
@@ -218,26 +237,29 @@ def enrich_item(
     title = item.get("title") or ""
     abstract = item.get("abstract") or ""
     meta = item.get("meta") or {}
+    item_type = item.get("item_type", "paper")
     mesh = " ".join(meta.get("mesh_terms") or meta.get("keywords") or [])
     text = f"{title}\n{abstract}\n{mesh}"
-    topic_id, topic_conf, _raw = classify(text, title, item_type=item.get("item_type", "paper"))
+    topic_id, topic_conf, _raw = classify(text, title, item_type=item_type)
     track = TRACK_BY_ID[topic_id]
     methods = extract_methods(text)
     ai_methods_text = " ".join(methods)
-    relevance = relevance_score(f"{text}\n{ai_methods_text}", title, topic_conf, item.get("item_type", "paper"))
-    evidence = evidence_score(item.get("item_type", "paper"), item.get("source", ""), meta, title, abstract)
+    relevance = relevance_score(f"{text}\n{ai_methods_text}", title, topic_conf, item_type)
+    evidence = evidence_score(item_type, item.get("source", ""), meta, title, abstract)
     published = item.get("published_at")
     age_h = max(0.0, hours_since(published, now))
     novelty = clamp(100.0 - age_h * 1.45, 12, 100)
-    study_type = detect_study_type(title, abstract, meta, item.get("item_type", "paper"))
+    study_type = detect_study_type(title, abstract, meta, item_type)
     editorial = clamp(0.5 * relevance + 0.32 * evidence + 0.18 * novelty)
-    fresh_featured = age_h <= 14 * 24 and relevance >= 52 and editorial >= 71.0
+    clinical_anchor = has_clinical_anchor(f"{title}\n{abstract}")
+    is_commentary = item_type == "paper" and any(p.lower() in COMMENTARY_TYPES for p in (meta.get("publication_types") or []))
+    fresh_featured = age_h <= 14 * 24 and relevance >= 52 and evidence >= 60 and editorial >= 71.0 and not is_commentary and (item_type != "preprint" or clinical_anchor)
     # Very recent, highly relevant preprints/trials can enter the brief without
     # pretending that they are peer-reviewed results.
-    if item.get("item_type") in ("preprint", "trial") and age_h <= 7 * 24 and relevance >= 68 and editorial >= 67.0:
+    if item_type in ("preprint", "trial") and age_h <= 7 * 24 and relevance >= 68 and editorial >= 67.0 and (item_type == "trial" or clinical_anchor):
         fresh_featured = True
     source_count = int(item.get("source_count") or len(item.get("sources") or []) or 1)
-    evidence_bonus = {"trial": 0.0, "preprint": -2.0, "news": 0.0}.get(item.get("item_type", "paper"), 4.0)
+    evidence_bonus = {"trial": 0.0, "preprint": -2.0, "news": 0.0}.get(item_type, 4.0)
     heat_base = clamp(0.56 * evidence + 0.4 * relevance + 7.0 * max(0, source_count - 1) + evidence_bonus, 10, 112)
     heat = round(clamp(heat_base * (0.5 ** (min(age_h, 24 * 60) / 24.0)), 0, 100), 1)
     since_first_h = max(0.0, (now - first_seen).total_seconds() / 3600.0)
@@ -324,34 +346,65 @@ def build_reading_cue(item: dict[str, Any], track: dict[str, Any], methods: list
     )
 
 
+def _best_sentence(text: str) -> str:
+    """Pick an explicit results/conclusion sentence without matching the word
+    'conclusions' in the middle of ordinary prose."""
+    work = " ".join(text.split())
+    # Dots inside frequent abbreviations are not sentence boundaries.
+    for abbr in ("e.g.", "i.e.", "et al.", "vs.", "Dr.", "Mr.", "Mrs.", "U.S.", "No.", "Fig.", "approx.", "etc."):
+        work = work.replace(abbr, abbr.replace(".", "\u2024"))
+    sentences = [s.strip().replace("\u2024", ".") for s in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"“(])", work) if s.strip()]
+    priority = [
+        r"\bwe found\b", r"\bour (?:results|findings|study) (?:show|showed|demonstrate|demonstrated|suggest|suggested)\b",
+        r"\b(?:these|the) results (?:show|showed|demonstrate|demonstrated|suggest|suggested|indicate|indicated)\b",
+        r"\bthis study (?:shows|showed|demonstrates|demonstrated|found|suggests|suggested)\b",
+        r"\b(?:significantly|substantially) (?:improved|increased|reduced|outperformed)\b", r"\bachieved an auc\b",
+        r"\bwas associated with\b", r"\bconcluded that\b", r"\bconclusion[s]? (?:is|are|was|were)\b",
+    ]
+    for pat in priority:
+        for sentence in sentences:
+            if len(sentence) >= 35 and re.search(pat, sentence, re.IGNORECASE):
+                return sentence
+    # Otherwise prefer a complete, substantive sentence rather than fragments
+    # such as headings or a lone abbreviation.
+    return next((s for s in sentences if 60 <= len(s) <= 520), next((s for s in sentences if len(s) >= 35), sentences[0] if sentences else ""))
+
+
 def extract_key_finding(abstract: str, max_len: int = 430) -> str:
     if not abstract:
         return ""
-    text = re.sub(r"\s+", " ", abstract).strip()
-    # Prefer labelled conclusion sections from structured abstracts.
-    m = re.search(r"(?:^|\s)(?:CONCLUSIONS?|INTERPRETATION|CONCLUSION AND RELEVANCE|DISCUSSION AND CONCLUSION|CONCLUSIONS AND RELEVANCE)\s*:?\s*(.+)$", text, re.IGNORECASE)
-    if m:
-        candidate = m.group(1)
-    else:
-        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", text)
-        priority = [
-            r"\bwe found\b", r"\bour (?:results|findings|study) (?:show|showed|demonstrate|demonstrated|suggest|suggested)\b",
-            r"\b(?:these|the) results (?:show|showed|demonstrate|demonstrated|suggest|suggested)\b", r"\bthis study (?:shows|showed|demonstrates|demonstrated)\b",
-            r"\b(?:significantly|substantially) (?:improved|increased|reduced|outperformed)\b", r"\bachieved an auc\b", r"\bwas associated with\b",
-        ]
-        candidate = ""
-        for pat in priority:
-            for s in sentences:
-                if re.search(pat, s, re.IGNORECASE) and 35 <= len(s):
-                    candidate = s
-                    break
+    text = abstract.replace("\r\n", "\n").strip()
+    # Some feeds flatten structured headings onto one line; restore a boundary
+    # only when an ALL-CAPS heading with a colon follows sentence punctuation.
+    text = re.sub(r"(?<=[.!?])\s+(?=[A-Z][A-Z0-9 /&_-]{2,40}:)", "\n", text)
+    blocks = [
+        (m.group(1).strip().upper(), " ".join(m.group(2).split()))
+        for m in re.finditer(r"(?m)^([A-Z][A-Z0-9 /&_-]{2,40}):[ \t]*(.*?)(?=^[A-Z][A-Z0-9 /&_-]{2,40}:|\Z)", text, re.S)
+    ]
+    candidate = ""
+    # Only a label at the start of its own structured-abstract line counts.
+    preferred = [
+        "CONCLUSIONS AND RELEVANCE", "CONCLUSION AND RELEVANCE", "CONCLUSIONS", "CONCLUSION",
+        "INTERPRETATION", "SUMMARY", "DISCUSSION AND CONCLUSION", "CONCLUSIONS AND IMPLICATIONS",
+    ]
+    for label in preferred:
+        match = next((body for lab, body in blocks if lab == label and body), "")
+        if match:
+            candidate = _best_sentence(match)
             if candidate:
                 break
-        if not candidate:
-            # The first sentence of a structured abstract is often a headings
-            # fragment; pick the first complete sentence with enough context.
-            candidate = next((s for s in sentences if len(s) >= 60), sentences[0] if sentences else "")
-    candidate = re.sub(r"^(?:CONCLUSIONS?|INTERPRETATION|FINDINGS|RESULTS)\s*:?\s*", "", candidate, flags=re.I).strip()
+    if not candidate:
+        for label in ("RESULTS", "FINDINGS", "RECENT FINDINGS"):
+            match = next((body for lab, body in blocks if lab == label and body), "")
+            if match:
+                candidate = _best_sentence(match)
+                if candidate:
+                    break
+    if not candidate:
+        # Unstructured abstract: drop a leading label only when it has a colon.
+        flat = re.sub(r"^(?:OBJECTIVE|BACKGROUND|AIM|AIMS|PURPOSE|INTRODUCTION|METHODS|RESULTS|FINDINGS)\s*:\s*", "", text, flags=re.I)
+        candidate = _best_sentence(flat)
+    candidate = re.sub(r"^[\s,.;:]+", "", candidate).strip()
     if len(candidate) > max_len:
         cut = candidate[:max_len]
         cut = cut[: cut.rfind(" ")] if " " in cut else cut

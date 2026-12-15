@@ -1,7 +1,7 @@
 # Local build artefacts and generated runtime state. On CI the state and
 # archive additions are force-added in a separate commit so the scheduled
 # radar keeps its history and repository activity.
-dist/
+dist*/
 dist-smoke/
 state-smoke/
 archive-smoke/
@@ -15,3 +15,4 @@ __pycache__/
 .DS_Store
 node_modules/
 *.log
+qa/

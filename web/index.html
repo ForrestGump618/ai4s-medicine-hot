@@ -2,7 +2,8 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f2f4f8">
   <meta name="description" content="AI4S Medicine：从分子机制到患者结局，追踪人工智能驱动的医学与临床研究新证据。覆盖 12 个方向，自动汇集论文、预印本、在研试验与每日简报。">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -125,7 +126,7 @@
         </div>
       </header>
 
-      <main id="view" class="view" tabindex="-1" aria-live="polite">
+      <main id="view" class="view" tabindex="-1" aria-busy="true">
         <!-- Server-free initial skeleton; replaced by app.js after data loads. -->
         <section class="skeleton-page" aria-label="正在加载">
           <div class="skeleton skeleton-hero"></div>
@@ -171,11 +172,11 @@
     <section class="search-panel glass" role="dialog" aria-modal="true" aria-label="搜索">
       <div class="search-bar">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/></svg>
-        <input id="search-input" type="search" placeholder="搜索论文、方向、期刊、方法…" autocomplete="off" spellcheck="false" aria-label="搜索关键词">
+        <input id="search-input" type="search" placeholder="搜索论文、方向、期刊、方法…" autocomplete="off" spellcheck="false" aria-label="搜索论文、方向、期刊或方法" aria-controls="search-results">
         <button type="button" class="search-clear" data-action="clear-search" aria-label="清空搜索" hidden>×</button>
         <button type="button" class="search-close" data-action="close-search">取消</button>
       </div>
-      <div id="search-meta" class="search-meta">输入关键词，在全部 {N} 条记录中即时检索</div>
+      <div id="search-meta" class="search-meta" aria-live="polite">输入关键词，在全部记录中即时检索</div>
       <div id="search-results" class="search-results"></div>
     </section>
   </div>

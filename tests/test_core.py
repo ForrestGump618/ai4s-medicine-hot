@@ -21,11 +21,24 @@ class ClassificationTests(unittest.TestCase):
         self.assertEqual(len(TRACK_BY_ID), 12)
 
     def test_domain_tracks_do_not_collapse_to_llm(self):
-        self.assertEqual(classify("A deep learning model from cell-free DNA methylation for multi-cancer early detection")[0], "liquid-biopsy")
+        self.assertEqual(classify("A deep learning model from cell-free DNA methylation for multi-cancer early detection")[0], "digital-pathology")
         self.assertEqual(classify("Single-cell RNA sequencing and Perturb-seq reveal cellular response to perturbation in a virtual cell model")[0], "single-cell")
         self.assertEqual(classify("Digital pathology whole-slide image foundation model predicts HER2 status in histopathology")[0], "digital-pathology")
         self.assertEqual(classify("Electrocardiogram deep learning for intraoperative hypotension and hemodynamic monitoring")[0], "physiology-monitoring")
         self.assertEqual(classify("Clinical trial eligibility screening with electronic health records and real-world evidence")[0], "clinical-trials")
+
+    def test_rewritten_taxonomy_adds_new_directions(self):
+        self.assertEqual(classify("AlphaFold protein structure prediction and generative antibody design for drug discovery")[0], "molecular-drug")
+        self.assertEqual(classify("AI agents autonomously plan experiments and control robotic liquid handling in a self-driving laboratory")[0], "biomedical-agents")
+        self.assertEqual(classify("Algorithmic bias, patient safety and health equity: governance and regulation of clinical AI")[0], "ai-governance")
+        self.assertEqual(classify("A digital twin heart model for disease progression and prognostic risk prediction")[0], "digital-twin")
+        self.assertEqual(classify("Individualized radiotherapy response prediction for treatment selection")[0], "precision-treatment")
+
+    def test_four_layers_of_three_tracks(self):
+        from ai4s.taxonomy import LAYERS, TRACKS
+        self.assertEqual(len(LAYERS), 4)
+        for layer in LAYERS:
+            self.assertEqual(len([t for t in TRACKS if t["layer"] == layer["id"]]), 3)
 
     def test_relevance_gate_does_not_treat_every_ai_paper_as_medicine(self):
         self.assertTrue(is_relevant("Deep learning predicts protein structure from sequence."))
@@ -76,6 +89,21 @@ class PipelineTests(unittest.TestCase):
     def test_key_finding_uses_labelled_conclusion(self):
         self.assertEqual(extract_key_finding("Background: x. RESULTS: y. CONCLUSIONS: Deep learning improved detection."), "Deep learning improved detection.")
 
+    def test_key_finding_ignores_word_conclusions_in_prose(self):
+        abstract = "RECENT FINDINGS: Two reviews reached opposing conclusions. Controlled data argue against nebulized heparin in inhalation injury. Machine learning models are emerging."
+        finding = extract_key_finding(abstract)
+        self.assertTrue(finding.startswith("Controlled data argue"))
+        self.assertNotIn("RECENT FINDINGS", finding)
+
+    def test_editorial_commentary_is_not_featured(self):
+        raw = [dict(self.raw[0])]
+        raw[0]["meta"] = {"journal": "The Lancet Digital Health", "publication_types": ["Editorial"]}
+        raw[0]["title"] = "A commentary on AI in clinical practice"
+        raw[0]["published_at"] = iso(self.now)
+        data = build_snapshot(self.now, raw_items=raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
+        self.assertFalse(data["items"][0]["featured"])
+        self.assertLess(data["items"][0]["evidence_score"], 60)
+
     def test_digest_fallback_does_not_count_old_items_as_new(self):
         old = self.now - timedelta(days=2)
         data = build_snapshot(old, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
@@ -99,7 +127,9 @@ class PipelineTests(unittest.TestCase):
             root = ET.fromstring((out / "feed.xml").read_text(encoding="utf-8"))
             self.assertEqual(root.tag, "rss")
             self.assertGreaterEqual(len(root.findall("./channel/item")), 4)
-            self.assertTrue((out / ("feeds/liquid-biopsy.xml")).exists())
+            self.assertTrue((out / "feeds/digital-pathology.xml").exists())
+            self.assertTrue((out / "feeds/biomedical-agents.xml").exists())
+            self.assertTrue((out / "feeds/ai-governance.xml").exists())
 
     def test_previous_seen_preserves_first_seen_and_trend_memory(self):
         first = build_snapshot(self.now, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)

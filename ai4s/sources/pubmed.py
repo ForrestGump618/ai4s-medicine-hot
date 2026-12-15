@@ -22,7 +22,10 @@ AI_QUERY = (
     '"generative AI"[tiab] OR "generative artificial intelligence"[tiab] OR LLM[tiab] OR LLMs[tiab] OR '
     'AlphaFold[tiab] OR AlphaMissense[tiab] OR RFdiffusion[tiab] OR radiomics[tiab] OR '
     '"digital twin"[tiab] OR "digital twins"[tiab] OR "protein language model"[tiab] OR '
-    '"graph neural network"[tiab] OR "reinforcement learning"[tiab] OR "federated learning"[tiab])'
+    '"graph neural network"[tiab] OR "reinforcement learning"[tiab] OR "federated learning"[tiab] OR '
+    '"AI agent"[tiab] OR "AI agents"[tiab] OR "AI-based"[tiab] OR "AI-driven"[tiab] OR "multi-agent"[tiab] OR '
+    '"LLM agent"[tiab] OR "LLM agents"[tiab] OR "self-driving lab"[tiab] OR "autonomous laboratory"[tiab] OR '
+    '"laboratory automation"[tiab] OR "closed-loop experimentation"[tiab] OR "PROBAST"[tiab])'
 )
 
 BROAD_CONTEXT = (

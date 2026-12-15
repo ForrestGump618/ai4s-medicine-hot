@@ -77,13 +77,15 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
     lead: list[dict[str, Any]] = []
     selected: list[dict[str, Any]] = []
     selected_ids: set[str] = set()
-    # Lead with the strongest three records regardless of direction.
-    for item in pool:
-        if len(lead) >= 3:
-            break
-        if item["id"] in selected_ids:
-            continue
-        lead.append(item)
+    # Lead with the strongest record, then surface the strongest record from
+    # different directions so the front page is not ten copies of one theme.
+    remaining = list(pool)
+    if remaining:
+        lead.append(remaining.pop(0))
+    while remaining and len(lead) < 3:
+        idx = next((k for k, item in enumerate(remaining) if all(item["topic_id"] != x["topic_id"] for x in lead)), 0)
+        lead.append(remaining.pop(idx))
+    for item in lead:
         selected.append(item)
         selected_ids.add(item["id"])
     # Then make the brief cover as many distinct directions as possible.
@@ -128,30 +130,26 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
     ]
     covered_new = len(topic_counts)
     used_tracks = sorted({x["topic_id"] for x in selected}, key=lambda tid: TRACK_BY_ID[tid]["num"])
-    source_names = sorted({s.get("name") or s.get("source_name") or s.get("id", "") for s in (sources or []) if s.get("count", 0) > 0})
-    source_count = len({x.get("source") for x in selected})
     if new_today:
-        headline = f"捕捉到 {len(new_today)} 条新动态，覆盖 {covered_new} 个研究方向"
+        headline = f"本次新收录 {len(new_today)} 条记录，覆盖 {covered_new} 个研究方向"
     elif items:
         headline = f"今日暂无新收录，回看近 72 小时值得关注的研究"
     else:
         headline = "等待第一批研究记录"
     overview_bits = []
     if new_today:
-        overview_bits.append(f"截至北京时间 {local.strftime('%H:%M')}，本次更新新收录 {len(new_today)} 条记录，覆盖 {covered_new}/12 个方向。")
+        overview_bits.append(f"北京时间 {local.strftime('%H:%M')} 更新：本次新收录 {len(new_today)} 条，覆盖 {covered_new}/12 个方向。")
         if top_topics:
-            top_text = "、".join(f"{t['short']}（{t['count']} 条）" for t in top_topics[:3])
-            overview_bits.append(f"新增记录最活跃的方向是：{top_text}。")
+            top_text = "、".join(f"{t['short']}（{t['count']} 条）" for t in top_topics[:2])
+            overview_bits.append(f"最活跃：{top_text}。")
     else:
-        overview_bits.append(f"截至北京时间 {local.strftime('%H:%M')}，本次更新尚无新收录记录。")
+        overview_bits.append(f"北京时间 {local.strftime('%H:%M')} 更新：今日尚无新收录。")
     if fallback_used and selected:
-        overview_bits.append(f"为避免空版，本期从近期记录中择优回看 {len(selected)} 条；回看内容不计入今日新增。")
+        overview_bits.append(f"本期从近 72 小时记录中回看 {len(selected)} 条，不计入今日新增。")
     elif selected:
-        overview_bits.append(f"本期从本次新增中择优选取 {len(selected)} 条，覆盖 {len(used_tracks)} 个方向。")
-    if source_names:
-        overview_bits.append(f"当前有数据的公开信源：{'、'.join(source_names)}。")
+        overview_bits.append(f"本期从新增中择优选取 {len(selected)} 条，覆盖 {len(used_tracks)} 个方向。")
     else:
-        overview_bits.append("本次未能从公开信源取到数据，日报保留上一运行时刻的快照。")
+        overview_bits.append("本轮尚未取到可用记录，待下一轮更新补齐。")
     overview = "".join(overview_bits)
 
     if selected:
