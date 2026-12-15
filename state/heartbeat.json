@@ -1,11 +1,17 @@
 {
-  "last_run_at": "2026-12-15T08:33:39Z",
-  "last_run_local": "2026-12-15 16:33",
-  "status": "ok",
-  "duration_ms": 2305,
-  "total": 205,
-  "featured": 54,
-  "errors": [],
+  "last_run_at": "2026-12-15T09:22:14Z",
+  "last_run_local": "2026-12-15 17:22",
+  "status": "partial",
+  "duration_ms": 2328,
+  "total": 165,
+  "featured": 14,
+  "errors": [
+    {
+      "source": "fda_press",
+      "name": "美国 FDA · 新闻稿",
+      "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+    }
+  ],
   "digest_date": "2026-12-15",
-  "data_version": "20261215-7ae92dd55c"
+  "data_version": "20261215-c4e239d7b6"
 }
