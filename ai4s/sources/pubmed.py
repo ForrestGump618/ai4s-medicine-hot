@@ -45,7 +45,13 @@ CORE_JOURNALS = (
     '"Nat Commun"[ta] OR "Sci Adv"[ta] OR "Cell Rep Med"[ta] OR "Clin Cancer Res"[ta] OR '
     '"J Hepatol"[ta] OR "Eur Heart J"[ta] OR "JACC"[ta] OR "Nat Comput Sci"[ta] OR '
     '"Nat Mach Intell"[ta] OR "Genome Med"[ta] OR "Nat Genet"[ta] OR "Am J Respir Crit Care Med"[ta] OR '
-    '"Intensive Care Med"[ta] OR "Nature"[ta] OR "N Engl J Med"[ta])'
+    '"Intensive Care Med"[ta] OR "Nature"[ta] OR "N Engl J Med"[ta] OR "Ann Intern Med"[ta] OR '
+    '"Lancet Neurol"[ta] OR "Lancet Infect Dis"[ta] OR "Lancet Respir Med"[ta] OR '
+    '"Lancet Diabetes Endocrinol"[ta] OR "Lancet Glob Health"[ta] OR "Nat Cell Biol"[ta] OR '
+    '"Nat Immunol"[ta] OR "Nat Neurosci"[ta] OR "Sci Robot"[ta] OR "Cancer Discov"[ta] OR '
+    '"Cell Metab"[ta] OR "Cell Stem Cell"[ta] OR "Cell Res"[ta] OR "Hepatology"[ta] OR '
+    '"Immunity"[ta] OR "Neuron"[ta] OR "Genome Biol"[ta] OR "Nat Rev Cancer"[ta] OR '
+    '"Nat Rev Immunol"[ta] OR "Nat Rev Drug Discov"[ta] OR "Sci Robot"[ta])'
 )
 
 MONTHS = {
@@ -77,7 +83,7 @@ class PubMedAdapter(BaseAdapter):
             start = today - timedelta(days=lookback)
             params = {
                 "db": "pubmed", "term": query, "retmode": "json", "sort": "date",
-                "retmax": 55 if label == "broad" else (35 if label == "core-journals" else 6),
+                "retmax": 55 if label == "broad" else (45 if label == "core-journals" else 6),
                 "datetype": "pdat", "mindate": start.strftime("%Y/%m/%d"),
                 "maxdate": today.strftime("%Y/%m/%d"), "tool": "ai4s_medicine_radar",
             }

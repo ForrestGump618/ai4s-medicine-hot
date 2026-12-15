@@ -28,10 +28,12 @@ SOURCE_PRIORITY = {
     "nature_biomedical_engineering": 95, "nature_machine_intelligence": 95,
     "europepmc": 92, "openalex": 86, "fda_press": 91, "who_news": 88, "statnews": 80, "medicalxpress": 76,
     "github_repos": 78, "microsoft_research_blog": 84, "huggingface_blog": 82, "openai_news": 81,
+    "openalex_conferences": 90, "deepmind_blog": 85, "google_research_blog": 83,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
 TRUSTED_NEWS_SOURCES = {
     "who_news", "fda_press", "statnews", "medicalxpress", "microsoft_research_blog", "huggingface_blog", "openai_news",
+    "deepmind_blog", "google_research_blog",
 }
 NEWS_NOISE_TITLE = re.compile(
     r"\b(?:acquires?|acquisition|subscriptions?|pricing|funding|raises?|valuation|partnership|partners? with|enterprise|"

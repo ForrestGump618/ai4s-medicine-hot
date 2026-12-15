@@ -6,6 +6,7 @@ from typing import Any
 
 from .config import clamp, hours_since, iso
 from .taxonomy import TRACK_BY_ID, classify
+from .venue_registry import is_high_level_conference
 
 AI_STRONG: list[re.Pattern[str]] = [
     re.compile(rx, re.IGNORECASE)
@@ -189,6 +190,10 @@ def is_broad_low_value_review(title: str, abstract: str, meta: dict[str, Any], v
 
 
 def venue_tier(meta: dict[str, Any]) -> str:
+    pubtypes = " ".join(str(x) for x in (meta.get("publication_types") or [])).lower()
+    if "conference" in pubtypes or str(meta.get("openalex_source_type") or "").lower() == "conference":
+        venue_name = str(meta.get("venue") or meta.get("journal") or "")
+        return "specialty" if is_high_level_conference(venue_name) else "standard"
     fields = [str(meta.get(k) or "").strip().lower() for k in ("journal", "venue", "journal_abbrev")]
     venue = " ".join(dict.fromkeys(x for x in fields if x))
     venue = re.sub(r"\s+", " ", venue)

@@ -112,7 +112,9 @@
       'OpenAlex 学术索引': 'OpenAlex', 'Europe PMC 文献索引': 'Europe PMC', '世界卫生组织 · 新闻': 'WHO',
       '美国 FDA · 新闻稿': 'FDA', 'Medical Xpress': 'Medical Xpress', 'STAT News': 'STAT',
       'GitHub 精选生物医学 AI 项目': 'GitHub', 'Microsoft Research · 研究博客': 'Microsoft Research',
-      'Hugging Face · 博客': 'Hugging Face', 'OpenAI · 新闻': 'OpenAI'
+      'Hugging Face · 博客': 'Hugging Face', 'OpenAI · 新闻': 'OpenAI',
+      '高水平会议论文（OpenAlex）': '高水平会议', 'Google DeepMind · 研究博客': 'DeepMind',
+      'Google Research · 研究博客': 'Google Research'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
   }
@@ -120,7 +122,7 @@
     return {
       literature_index: '同行评议文献索引', preprint_server: '预印本服务器', trial_registry: '在研临床试验登记',
       journal_feed: '期刊官方 RSS', journal: '期刊', news_feed: '机构 / 媒体新闻源',
-      code_repository: 'GitHub 开源代码', institution_blog: '机构研究博客'
+      code_repository: 'GitHub 开源代码', institution_blog: '机构研究博客', conference_index: '会议论文索引'
     }[kind] || '公开信源';
   }
   function typeLabel(item) {
@@ -1160,7 +1162,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=4'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=5'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and
