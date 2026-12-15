@@ -8,8 +8,8 @@
     compass: '<circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.2 5-5 2.2 2.2-5z"/>',
     all: '<path d="M4 7h16M4 12h16M4 17h10"/>',
     topics: '<rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/>',
-    hot: '<path d="M12.4 3.2c.7 3.7 4.8 5.2 4.8 9.7a5.2 5.2 0 0 1-10.4 0c0-1.8.8-3.3 2-4.4.1 1.6.8 2.6 1.5 3.1-.1-3 .7-5.8 2.1-8.4Z"/><path d="M12 20.8c-1.6 0-2.8-1.2-2.8-2.7 0-1.4.9-2.4 2.1-3.5.8 1.2 3 2 3 4.1 0 1.2-1 2.1-2.3 2.1Z" opacity=".55"/>',
-    daily: '<rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M7.5 9h5M7.5 13h3M7.5 16.5h3M15 9h2M15 13h2M15 16.5h2"/>',
+    hot: '<path d="M5.5 19v-5.5M12 19V5.5M18.5 19V9.8"/>',
+    daily: '<path d="M6 3.8h9a2.4 2.4 0 0 1 2.4 2.4v14H8.4A2.4 2.4 0 0 1 6 17.8V3.8Z"/><path d="M6 17.8a2.4 2.4 0 0 1 2.4-2.4h9"/><path d="M9 7.5h5.4M9 11h4"/>',
     bookmark: '<path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-4-6 4V5.5a1 1 0 0 1 1-1Z"/>',
     about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/>',
     search: '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/>',
@@ -38,7 +38,7 @@
     code: '<path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>',
     github: '<path d="M9 19c-4 1.2-4-2-6-2.5M15 21v-3.4c0-1 .1-1.4-.5-2 2.8-.3 5.7-1.3 5.7-6a4.7 4.7 0 0 0-1.3-3.3c.1-1 .2-2.3-.2-3.3 0 0-1.3-.4-4.4 1.6a12 12 0 0 0-6.1 0C4.1 2.5 2.8 3 2.8 3c-.4 1-.3 2.3-.2 3.3A4.7 4.7 0 0 0 1.3 9.6c0 4.7 2.9 5.7 5.7 6-.6.6-.6 1.2-.5 2V21"/>',
     layers: '<path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/>',
-    flame: '<path d="M12.4 3.2c.7 3.7 4.8 5.2 4.8 9.7a5.2 5.2 0 0 1-10.4 0c0-1.8.8-3.3 2-4.4.1 1.6.8 2.6 1.5 3.1-.1-3 .7-5.8 2.1-8.4Z"/>',
+    flame: '<path d="M5.5 19v-5.5M12 19V5.5M18.5 19V9.8"/>',
     protein: '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="17" r="2.2"/><circle cx="19" cy="17" r="2.2"/><path d="m10.7 6.9-4.3 8.1M13.3 6.9l4.3 8.1M7.3 17h9.4"/>',
     dna: '<path d="M7 3c9 4.5 9 13.5 0 18M17 3c-9 4.5-9 13.5 0 18M8.5 7H15M7 11h10M8.5 15H15"/>',
     cell: '<circle cx="12" cy="12" r="8.2"/><circle cx="12.5" cy="11.5" r="2.6"/><path d="M5.8 8.5c1.8-.5 3.2.2 4 1M14.5 17.5c.2-1.7 1-2.5 3-2.8"/>',
@@ -527,32 +527,18 @@
     if (!feed.length) feed = items.slice(0, 6);
     const hot = hotPool().slice(0, 5);
     const sources = (meta.source_health || []).slice().sort((a, b) => (Number(b.count) || 0) - (Number(a.count) || 0));
-    const orbitDots = allTracks.map((t, i) => {
-      const angle = (-90 + i * 30) * Math.PI / 180;
-      const radius = i % 2 === 0 ? 160 : 154;
-      return `<span class="orbit-dot" style="left:calc(50% + ${(Math.cos(angle) * radius).toFixed(1)}px);top:calc(50% + ${(Math.sin(angle) * radius).toFixed(1)}px);--dc:${safeColor(t.accent2)}"></span>`;
-    }).join('');
-    const hero = `<section class="hero-card">
-      <span class="hero-ambient a"></span><span class="hero-ambient b"></span>
-      <div class="hero-copy">
-        <div class="hero-eyebrow"><span class="dot"></span>公开学术索引 · 医学与临床研究</div>
-        <h1 class="hero-title">医学 AI<br><span class="gradient-text">研究索引</span></h1>
-        <p class="hero-lead">汇总公开期刊、预印本、在研临床试验与机构动态，按 12 个研究方向整理 AI 在医学与临床研究中的最新进展。</p>
+    const hero = `<section class="hero-card hero-compact" aria-label="站内概览">
+      <h1 class="sr-only">医学 AI 研究索引</h1>
+      <div class="hero-compact-main">
         <div class="hero-metrics">
           <div class="metric"><span class="metric-value num">${num(stats.total)}</span><span class="metric-label">在库研究记录</span></div>
           <div class="metric"><span class="metric-value num">${num(stats.featured)}</span><span class="metric-label">本期精选</span></div>
           <div class="metric"><span class="metric-value num">${num(stats.topics_covered)}<small>/12</small></span><span class="metric-label">活跃研究方向</span></div>
         </div>
         <div class="hero-actions">
-          <a class="btn btn-light" href="#/daily">${icon('daily', 16)}阅读今日简报${icon('arrowRight', 16)}</a>
-          <a class="btn btn-ghost" href="#/topics">查看研究方向${icon('arrowRight', 16)}</a>
+          <a class="btn btn-light" href="#/daily">${icon('daily', 16)}今日简报</a>
+          <a class="btn btn-ghost" href="#/topics">研究方向${icon('arrowRight', 16)}</a>
         </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <span class="orbit ring-1"></span><span class="orbit ring-2">${orbitDots}</span><span class="orbit ring-3"></span>
-        <div class="orbit-core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 4.2c8.8 3.8 8.8 11.8 0 15.6M17.8 4.2c-8.8 3.8-8.8 11.8 0 15.6"/><path d="M8.6 7h6.8M7.8 10.4h8.4M8 13.7h8M8.6 17h6.8" opacity=".82"/></svg></div>
-        <div class="float-chip chip-a"><span class="mini-icon">${icon('sparkles', 13)}</span><span><strong>本次新收录 ${num(stats.today)} 条</strong><small>论文 · 预印本 · 临床试验</small></span></div>
-        <div class="float-chip chip-b"><span class="mini-icon">${icon('shield', 13)}</span><span><strong>${stats.sources_ok}/${stats.sources} 公开信源在线</strong><small>来自原始公开索引</small></span></div>
       </div>
       <div class="hero-footer">
         <span class="footer-update">${icon('clock', 13)}更新于 ${esc(meta.site.generated_at_local || '')}（北京时间）</span>
