@@ -11,7 +11,10 @@ from ai4s.config import iso, now_utc
 from ai4s.digest import build_digest
 from ai4s.pipeline import build_snapshot, load_digest_archive, merge_items, save_state_and_archive
 from ai4s.publish import publish
-from ai4s.scoring import extract_data_scale, extract_diseases, extract_key_finding, extract_openness, has_ai, is_non_research_title, is_relevant
+from ai4s.scoring import (
+    extract_data_scale, extract_diseases, extract_key_finding, extract_openness, has_ai, has_primary_research_signal,
+    is_low_value_title, is_non_research_title, is_relevant, venue_tier,
+)
 from ai4s.taxonomy import TRACK_BY_ID, classify
 from tests.fixtures import sample_raw_items
 
@@ -64,6 +67,24 @@ class ClassificationTests(unittest.TestCase):
         labels = extract_openness("A cohort study", abstract, {})
         self.assertTrue(any("代码" in x for x in labels))
         self.assertTrue(any("数据" in x for x in labels))
+
+    def test_venue_tier_does_not_match_generic_substrings(self):
+        self.assertEqual(venue_tier({"journal": "Military Medical Science Letters"}), "standard")
+        self.assertEqual(venue_tier({"journal": "Journal of Medical and Multidisciplinary Healthcare Research"}), "standard")
+        self.assertEqual(venue_tier({"journal": "Nature Machine Intelligence"}), "landmark")
+        self.assertEqual(venue_tier({"journal": "Nature Communications"}), "landmark")
+        self.assertEqual(venue_tier({"journal": "BMJ Open Ophthalmology"}), "specialty")
+
+    def test_primary_research_and_low_value_screens(self):
+        self.assertFalse(has_primary_research_signal(
+            "Generative Artificial Intelligence in Internal Medicine",
+            "Objective: To synthesize evidence. Methodology: This systematic review was conducted following PRISMA guidelines.",
+            "系统综述",
+        ))
+        self.assertFalse(has_primary_research_signal("Boltzmann Is All You Need", "Boltzmann defined entropy as the logarithm of physical microstates.", "预印本"))
+        self.assertTrue(has_primary_research_signal("A clinical model", "We trained a model on 1,000 patients. Results: AUC 0.91.", "队列研究"))
+        self.assertTrue(is_low_value_title("Artificial Intelligence in Pharmacology Education: A Narrative Review"))
+        self.assertTrue(is_low_value_title("AI-Supported Patient Safety Training"))
 
 
 class PipelineTests(unittest.TestCase):

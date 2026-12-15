@@ -17,8 +17,8 @@ from .config import (
 )
 from .digest import build_digest, digest_index
 from .scoring import (
-    DATA_REPOSITORY_HOSTS, PREPRINT_HOSTS, enrich_item, has_ai, is_broad_low_value_review, is_non_research_item,
-    is_non_research_title, venue_tier,
+    DATA_REPOSITORY_HOSTS, PREPRINT_HOSTS, enrich_item, has_ai, has_clinical_anchor, has_frontier_ai, is_broad_low_value_review,
+    has_primary_research_signal, is_low_value_title, is_non_research_item, is_non_research_title, venue_tier,
 )
 from .sources import ADAPTERS, SOURCE_CATALOG
 from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
@@ -273,14 +273,64 @@ def build_snapshot(
     before_signal_filter = len(enriched)
     def _admitted(x: dict[str, Any]) -> bool:
         tc = float(x.get("topic_confidence") or 0)
-        if x.get("item_type") in ("trial", "news") and tc < 0.5:
+        title = x.get("title") or ""
+        abstract = x.get("abstract") or ""
+        meta = x.get("meta") or {}
+        tier = x.get("venue_tier") or "standard"
+        itype = x.get("item_type")
+        rel = float(x.get("ai_relevance") or 0)
+        ev = float(x.get("evidence_score") or 0)
+        if itype == "news" or x.get("research_status"):
             return False
-        if tc < 0.42:
-            return False
-        if x.get("item_type") == "paper" and x.get("review_type") == "narrative":
-            if is_broad_low_value_review(x.get("title") or "", x.get("abstract") or "", x.get("meta") or {}, x.get("venue_tier") or "standard"):
+        # Opinion, education, nursing/social surveys, mini pilot reports and
+        # generic reviews are not the high-signal research this radar curates.
+        if is_low_value_title(title):
+            if tier == "standard" or itype in ("trial", "preprint"):
                 return False
-        return True
+        review_like = bool(x.get("review_type"))
+        if itype == "trial":
+            return (
+                tc >= 0.6 and rel >= 75 and has_ai(title)
+                and str(meta.get("study_type") or "").upper() == "INTERVENTIONAL"
+                and not is_low_value_title(title)
+            )
+        if itype == "paper":
+            if review_like:
+                # Narrative reviews stay out; systematic reviews/meta-analyses
+                # qualify only with strong venue + signal + editorial score.
+                if x.get("review_type") == "narrative":
+                    return tier == "landmark" and rel >= 75 and float(x.get("editorial_score") or 0) >= 78
+                return tier in ("landmark", "specialty") and rel >= 75 and float(x.get("editorial_score") or 0) >= 76
+            if not has_primary_research_signal(title, abstract, str(x.get("study_type") or "")):
+                return False
+            if tier == "standard":
+                if tc < 0.55 or rel < 68 or ev < 67:
+                    return False
+                # In ordinary journals, frontier AI methods or a strong study
+                # design are required; routine retrospective ML is dropped.
+                if not has_frontier_ai(f"{title}\n{abstract}") and ev < 72:
+                    return False
+            elif tier == "specialty":
+                if tc < 0.5 or rel < 64:
+                    return False
+            elif tc < 0.45:
+                return False
+            return True
+        if itype == "preprint":
+            if review_like or is_low_value_title(title) or tc < 0.6:
+                return False
+            if x.get("source") == "arxiv":
+                categories = meta.get("categories") or []
+                qbio = any(str(c).startswith("q-bio") for c in categories)
+                core = x.get("topic_id") in ("molecular-design", "multiomics-modeling", "autonomous-lab")
+                if not core and not has_clinical_anchor(f"{title}\n{abstract}"):
+                    return False
+                return qbio or (core and rel >= 78 and tc >= 0.65)
+            if rel < 62:
+                return False
+            core = x.get("topic_id") in ("molecular-design", "multiomics-modeling", "autonomous-lab")
+            return (core and tc >= 0.75) or rel >= 72
+        return False
     enriched = [x for x in enriched if _admitted(x)]
     excluded_low_signal = before_signal_filter - len(enriched)
     health = _source_health(run_info, previous_health, now)

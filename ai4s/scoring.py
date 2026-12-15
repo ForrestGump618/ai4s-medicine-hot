@@ -69,13 +69,17 @@ METHODS: list[tuple[str, re.Pattern[str]]] = [
 ]
 
 LANDMARK_JOURNALS = [
-    "n engl j med", "new england journal of medicine", "lancet", "jama", "british medical journal", "bmj",
-    "nature medicine", "nature biotechnology", "nature methods", "nature biomedical engineering", "nature",
-    "science", "cell", "science translational medicine", "cancer cell", "immunity", "neuron", "nature genetics",
-    "nature cancer", "nature immunology", "nature medicine", "lancet oncology", "the lancet",
+    "new england journal of medicine", "n engl j med", "nejm", "lancet", "the lancet", "lancet oncology", "lancet digital health",
+    "jama", "british medical journal", "bmj",
+    "nature", "science", "cell",
+    "nature medicine", "nature biotechnology", "nature methods", "nature biomedical engineering", "nature machine intelligence",
+    "nature genetics", "nature cancer", "nature immunology", "nature communications", "nature cancer",
+    "science translational medicine", "science advances", "cell genomics", "cell reports medicine", "cancer cell", "immunity", "neuron",
+    "nat med", "nat biotechnol", "nat methods", "nat biomed eng", "nat mach intell", "nat genet", "nat cancer", "nat immunol",
+    "nat commun", "sci transl med", "sci adv", "cell genom", "cell rep med", "nejm",
 ]
 HIGH_SPECIALTY_JOURNALS = [
-    "lancet digital health", "the lancet digital health", "npj digital medicine", "npj digital health",
+    "npj digital medicine", "npj digital health", "npj digit med",
     "radiology", "circulation", "european heart journal", "jacc", "gut", "gastroenterology", "hepatology",
     "journal of clinical oncology", "annals of oncology", "jama oncology", "jama internal medicine",
     "jama network open", "clinical cancer research", "cancer discovery", "genome medicine", "genome biology",
@@ -83,6 +87,17 @@ HIGH_SPECIALTY_JOURNALS = [
     "journal of hepatology", "nature reviews", "signal transduction and targeted therapy", "molecular cancer",
     "american journal of respiratory and critical care medicine", "intensive care medicine", "critical care",
     "european urology", "journal of the national cancer institute", "jacc", "european radiology", "jmir",
+    "modern pathology", "mod pathol", "bioinformatics", "briefings in bioinformatics", "brief bioinform",
+    "journal of chemical information and modeling", "j chem inf model", "ultrasound in medicine & biology", "ultrasound med biol",
+    "radiotherapy and oncology", "radiother oncol", "bone", "journal of neural engineering", "j neural eng",
+    "journal of hepatology", "nature reviews", "signal transduction and targeted therapy", "molecular cancer", "chest", "thorax",
+    "ophthalmology", "bmj open ophthalmology", "bmj open ophthalmol", "jmir ai", "jmir cancer", "jmir mental health", "jmir ment health",
+    "journal of cranio-maxillofacial surgery", "journal of craniomaxillofacial surgery", "j craniomaxillofac surg",
+    "computers in biology and medicine", "computers in methods and programs in biomedicine", "comput biol med", "comput methods programs biomed",
+    "mathematical biosciences", "math biosci", "asian-pacific journal of ophthalmology", "asia pac j ophthalmol", "academic radiology", "acad radiol",
+    "ieee journal of biomedical and health informatics", "ieee j biomed health inform", "ieee reviews in biomedical engineering",
+    "european journal of pharmaceutical sciences", "eur j pharm sci", "medicina intensiva", "med intensiva",
+    "jacc", "jmir",
 ]
 
 NON_RESEARCH_TITLE = re.compile(
@@ -103,6 +118,35 @@ NARRATIVE_REVIEW = re.compile(
 DATA_REPOSITORY_HOSTS = ("zenodo", "figshare", "dryad", "osf.io", "dataverse", "mendeley data", "kaggle datasets")
 PREPRINT_HOSTS = ("arxiv", "medrxiv", "biorxiv", "research square", "ssrn", "preprints.org", "techrxiv", "chemrxiv")
 RESOURCE_URL = re.compile(r"https?://[^\s<>\"')]+", re.I)
+
+FRONTIER_AI = re.compile(
+    r"\b(?:large language models?|llms?|foundation models?|generative (?:ai|models?|artificial intelligence)|diffusion models?|"
+    r"transformers?|graph neural networks?|multi[- ]?agent|agentic|(?:ai|llm|scientific|autonomous) agents?|protein language models?|alphafold\w*|rfdiffusion\w*|esmfold|"
+    r"federated learning|digital twins?|virtual cells?|perturb[- ]?seq|single[- ]cell foundation|multi[- ]omics?|multimodal|spatial transcriptomics|"
+    r"self[- ]supervised|contrastive learning|world models?|retrieval[- ]augmented|\brag\b)\b",
+    re.IGNORECASE,
+)
+
+LOW_VALUE_TITLE = re.compile(
+    r"\b(?:medical education|pharmacy education|nursing education|education|curriculum|students?|nurses?|nursing|"
+    r"bibliometric|scoping review|questionnaire|well[- ]?being|happiness|cognitive games?|social prescribing|"
+    r"health ai usage|training|attitudes?|perceptions?|proof[- ]of[- ]concept|feasibility study|pilot study|"
+    r"readmission|cost[- ]effectiveness|systematic review|meta[- ]analysis|narrative review|overview|perspectives?|commentary|editorial)\b",
+    re.IGNORECASE,
+)
+
+PRIMARY_SIGNAL = re.compile(
+    r"\b(?:we|our)\s+(?:developed|evaluated|trained|tested|compared|analy[sz]ed|propose|present|introduce|describe|conducted|built|constructed|report|show|demonstrate|found|identified|estimate|model(?:ed)?|simulat(?:e|ed)|designed?)\b|"
+    r"\bhere[, ]+we\b|\bthis (?:study|work|paper|analysis|trial|cohort)\b|\b(?:methods?|results?|conclusions?|findings?)\s*:",
+    re.IGNORECASE,
+)
+
+REVIEW_SIGNAL = re.compile(
+    r"\b(?:this|our|the|an?)\s+(?:[a-z-]+\s+){0,2}(?:review|overview|perspective|commentary)\b|"
+    r"\bwe\s+(?:review|summari[sz]e|discuss)\b|\b(?:narrative|systematic|scoping|literature)\s+review\b|"
+    r"\bbriefly summari[sz]es\b|\breview briefly\b|\bmeta-analysis\b",
+    re.IGNORECASE,
+)
 
 
 def detect_research_status(title: str, meta: dict[str, Any]) -> str:
@@ -145,11 +189,23 @@ def is_broad_low_value_review(title: str, abstract: str, meta: dict[str, Any], v
 
 
 def venue_tier(meta: dict[str, Any]) -> str:
-    venue = " ".join(str(meta.get(k) or "") for k in ("journal", "venue", "journal_abbrev")).lower().strip()
+    fields = [str(meta.get(k) or "").strip().lower() for k in ("journal", "venue", "journal_abbrev")]
+    venue = " ".join(dict.fromkeys(x for x in fields if x))
     venue = re.sub(r"\s+", " ", venue)
-    if any(j in venue for j in LANDMARK_JOURNALS):
+    # Match full titles as substrings, but never let a single generic word
+    # ("science", "nature", "cell", "bone", …) turn an unrelated journal into a
+    # top-tier venue. Single-word titles must match exactly.
+    def matches(names: list[str]) -> bool:
+        for name in names:
+            if len(name.split()) >= 2:
+                if name in venue:
+                    return True
+            elif venue == name:
+                return True
+        return False
+    if matches(LANDMARK_JOURNALS):
         return "landmark"
-    if any(j in venue for j in HIGH_SPECIALTY_JOURNALS):
+    if matches(HIGH_SPECIALTY_JOURNALS):
         return "specialty"
     return "standard"
 
@@ -161,6 +217,24 @@ def is_non_research_title(title: str) -> bool:
 
 def is_medical(text: str) -> bool:
     return bool(MEDICAL_CONTEXT.search(text or ""))
+
+
+def has_frontier_ai(text: str) -> bool:
+    return bool(FRONTIER_AI.search(text or ""))
+
+
+def is_low_value_title(title: str) -> bool:
+    return bool(LOW_VALUE_TITLE.search(title or ""))
+
+
+def has_primary_research_signal(title: str, abstract: str, study_type: str = "") -> bool:
+    """Conservative test that a paper reports primary methods/results, not just prose."""
+    text = f"{title}\n{abstract}"
+    if REVIEW_SIGNAL.search(text):
+        return False
+    if any(x in study_type for x in ("系统综述", "荟萃分析", "叙述性综述")):
+        return False
+    return bool(PRIMARY_SIGNAL.search(text))
 
 
 def ai_hits(text: str) -> int:
@@ -389,6 +463,7 @@ def enrich_item(
     novelty = clamp(100.0 - age_h * 1.45, 12, 100)
     study_type = detect_study_type(title, abstract, meta, item_type)
     narrative_review = item_type == "paper" and is_narrative_review(title, abstract, meta)
+    review_like = narrative_review or any(x in study_type for x in ("系统综述", "荟萃分析"))
     research_status = detect_research_status(title, meta)
     # Selection score is independent of wall-clock time so a routine refresh
     # with unchanged records does not churn scores or retrigger client swaps.
@@ -403,13 +478,13 @@ def enrich_item(
     # news never compete for the selected research slots.
     fresh_featured = (
         item_type == "paper" and age_h <= 10 * 24 and relevance >= 62 and evidence >= 72
-        and editorial >= 76.0 and topic_conf >= 0.55 and not is_commentary and not narrative_review
+        and editorial >= 76.0 and topic_conf >= 0.55 and not is_commentary and not review_like
         and not broad_review and research_status == ""
     )
     if (
         item_type == "preprint" and age_h <= 5 * 24 and relevance >= 78 and evidence >= 54
         and editorial >= 72.0 and topic_conf >= 0.62 and clinical_anchor
-        and not broad_review and research_status == ""
+        and not broad_review and not review_like and research_status == ""
     ):
         fresh_featured = True
     source_count = int(item.get("source_count") or len(item.get("sources") or []) or 1)
@@ -449,7 +524,7 @@ def enrich_item(
             "age_hours": round(age_h, 1),
             "first_seen_at": item.get("first_seen_at") or iso(first_seen),
             "research_status": research_status,
-            "review_type": "narrative" if narrative_review else ("systematic" if "systematic review" in study_type else ("meta-analysis" if "荟萃分析" in study_type else "")),
+            "review_type": "narrative" if narrative_review else ("systematic" if ("系统综述" in study_type or "systematic review" in study_type.lower()) else ("meta-analysis" if "荟萃分析" in study_type else "")),
             "venue_tier": tier,
             "openness": extract_openness(title, abstract, meta),
             "data_scale": extract_data_scale(title, abstract),
