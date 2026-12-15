@@ -80,8 +80,8 @@ def llms_txt(data: dict[str, Any]) -> str:
         "",
         f"- 全部条目（JSON）：{SITE_URL}data/items.json",
         f"- 站点元数据、12 个方向、统计与信源健康状态：{SITE_URL}data/meta.json",
-        f"- 最新日报：{SITE_URL}data/digest.json",
-        f"- 日报索引：{SITE_URL}data/digests.json",
+        f"- 最新简报：{SITE_URL}data/digest.json",
+        f"- 简报索引：{SITE_URL}data/digests.json",
         f"- RSS：{SITE_URL}feed.xml",
         f"- 分方向 RSS：{SITE_URL}feeds/<topic-id>.xml",
         f"- 最近一期：{digest['date_label']} · {digest['headline']}",
@@ -94,18 +94,18 @@ def llms_txt(data: dict[str, Any]) -> str:
         "- “热度指数”是新鲜度、证据线索、跨源印证与来源类型的启发式排序，不是引用量、影响因子或临床试验有效性结论。",
         "- 自动中文“阅读提示”和结论句抽取可能有误差；不要把它当作用户未提供的新事实或医疗建议。",
         "- 预印本未经同行评议；在研试验登记没有提供疗效结论；期刊新闻/观点不等同于原始研究。",
-        "- 日报由计数与规则模板生成，未调用大模型；若用于学术综述，请自行完成系统检索、质量评价与证据分级。",
+        "- 简报由计数与规则模板生成，未调用大模型；若用于学术综述，请自行完成系统检索、质量评价与证据分级。",
         "",
         "## 12 个方向",
         "",
     ]
     for t in meta["tracks"]:
         lines.append(f"- [{t['num']} {t['name']}]({SITE_URL}#/topic/{t['id']})：{t['description']}（当前 {t['count']} 条）")
-    lines += ["", "## 最新日报速览", "", digest["overview"], ""]
+    lines += ["", "## 最新简报速览", "", digest["overview"], ""]
     for i, item in enumerate(digest.get("items", [])[:10], 1):
         track = TRACK_BY_ID.get(item.get("topic_id", ""), {})
         lines.append(f"{i}. **{track.get('short', '')}** · [{item.get('title')}]({item.get('url')}) — {item.get('venue', '')}")
-    lines += ["", "## 更新与局限", "", "- 由 GitHub Actions 每 3 小时尝试刷新并发布到 GitHub Pages。", "- 采集的是公开索引/订阅源的最新有界窗口，不是系统综述或全量检索；各源可用性见 data/meta.json 的 source_health。", "- 本项目不是 AIHOT 官方部署，也未使用其线上私有信源、提示词或运营数据。", ""]
+    lines += ["", "## 更新与局限", "", "- 后台约每 5 分钟尝试拉取公开来源；浏览器每分钟检查版本，仅在内容变化时静默更新。", "- 采集的是公开索引/订阅源的最新有界窗口，不是系统综述或全量检索；各源可用性见 data/meta.json 的 source_health。", "- 所有记录均保留原始链接；标题、摘要与元数据版权属于原作者与出版方。", ""]
     return "\n".join(lines)
 
 
@@ -141,7 +141,7 @@ def publish(data: dict[str, Any], dist_dir: Path) -> None:
     for day in sorted(archive)[-120:]:
         write_json(data_dir / "digests" / f"{day}.json", archive[day])
     (dist_dir / "feed.xml").write_text(
-        rss_feed(items, now, title=f"{SITE_NAME} · 前沿精选", link=SITE_URL, description=TAGLINE), encoding="utf-8"
+        rss_feed(items, now, title=f"{SITE_NAME} · 精选研究", link=SITE_URL, description=TAGLINE), encoding="utf-8"
     )
     for track in TRACKS:
         track_items = [x for x in items if x.get("topic_id") == track["id"]]

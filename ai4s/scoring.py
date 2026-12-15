@@ -136,7 +136,7 @@ def detect_study_type(title: str, abstract: str, meta: dict[str, Any], item_type
     if item_type == "preprint":
         return "预印本（未经同行评议）"
     if item_type == "news":
-        return "期刊新闻 / 观点"
+        return "公开新闻 / 机构动态"
     if "randomized controlled trial" in pubtypes or "randomised controlled trial" in pubtypes or "randomized controlled trial" in low or "randomised controlled trial" in low:
         return "随机对照试验"
     if "meta-analysis" in low:
@@ -250,7 +250,10 @@ def enrich_item(
     age_h = max(0.0, hours_since(published, now))
     novelty = clamp(100.0 - age_h * 1.45, 12, 100)
     study_type = detect_study_type(title, abstract, meta, item_type)
-    editorial = clamp(0.5 * relevance + 0.32 * evidence + 0.18 * novelty)
+    # Selection score is independent of wall-clock time so a routine refresh
+    # with unchanged records does not churn scores or retrigger client swaps.
+    # Freshness still gates eligibility and drives the heat index.
+    editorial = clamp(0.60 * relevance + 0.40 * evidence)
     clinical_anchor = has_clinical_anchor(f"{title}\n{abstract}")
     is_commentary = item_type == "paper" and any(p.lower() in COMMENTARY_TYPES for p in (meta.get("publication_types") or []))
     fresh_featured = age_h <= 14 * 24 and relevance >= 52 and evidence >= 60 and editorial >= 71.0 and not is_commentary and (item_type != "preprint" or clinical_anchor)
@@ -337,7 +340,7 @@ def build_reading_cue(item: dict[str, Any], track: dict[str, Any], methods: list
     if item_type == "preprint":
         caveat = "本条为预印本，尚未经同行评议；阅读时请重点核对样本来源、对照设置与外部验证。"
     elif item_type == "news":
-        caveat = "这是期刊发布的新闻或观点，适合作为了解方向的线索，不等同于原始研究证据。"
+        caveat = "这是公开新闻或机构动态，适合作为线索，不等同于原始研究证据。"
     else:
         caveat = "阅读原文时可重点核对研究设计、样本来源、外部验证与适用人群。"
     return (

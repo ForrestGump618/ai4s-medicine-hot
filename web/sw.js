@@ -1,6 +1,6 @@
 /* Network-first tiny service worker: fresh Pages snapshots when online,
    a readable cached copy when offline. All routes are hash routes. */
-const CACHE = 'ai4s-medicine-v1';
+const CACHE = 'ai4s-medicine-v3';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -18,6 +18,9 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // Live data is versioned and fetched directly; never let an offline cache
+  // serve an older snapshot behind the page's back.
+  if (url.pathname.includes('/data/')) return;
   event.respondWith((async () => {
     try {
       const fresh = await fetch(req);

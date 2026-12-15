@@ -138,12 +138,12 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
         headline = "等待第一批研究记录"
     overview_bits = []
     if new_today:
-        overview_bits.append(f"北京时间 {local.strftime('%H:%M')} 更新：本次新收录 {len(new_today)} 条，覆盖 {covered_new}/12 个方向。")
+        overview_bits.append(f"本次更新新收录 {len(new_today)} 条，覆盖 {covered_new}/12 个方向。")
         if top_topics:
             top_text = "、".join(f"{t['short']}（{t['count']} 条）" for t in top_topics[:2])
             overview_bits.append(f"最活跃：{top_text}。")
     else:
-        overview_bits.append(f"北京时间 {local.strftime('%H:%M')} 更新：今日尚无新收录。")
+        overview_bits.append("本次更新尚无新收录记录。")
     if fallback_used and selected:
         overview_bits.append(f"本期从近 72 小时记录中回看 {len(selected)} 条，不计入今日新增。")
     elif selected:
@@ -172,7 +172,7 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
         "weekday": weekday,
         "generated_at": iso(now),
         "generated_at_local": local.strftime("%Y-%m-%d %H:%M"),
-        "title": "AI4S 医学日报",
+        "title": "AI4S Medicine · 每日简报",
         "headline": headline,
         "overview": overview,
         "analysis": analysis,
@@ -185,7 +185,7 @@ def build_digest(items: list[dict[str, Any]], now: datetime, sources: list[dict[
         "sections": sections,
         "items": [snapshot(x) for x in selected],
         "caveats": [
-            "日报由可复核的规则根据公开元数据聚合，未调用生成式大模型。",
+            "简报由可复核的规则根据公开元数据聚合，未调用生成式大模型。",
             "“热度”由来源类型、证据线索、跨源印证与发表时间计算，不代表社交媒体讨论量或临床疗效。",
             "预印本未经同行评议；在研临床试验登记不等同于研究结果。",
             "请以论文原文、试验注册页与期刊发布信息为准；本页不构成医疗建议。",

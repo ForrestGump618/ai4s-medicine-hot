@@ -1,27 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071C3A"/>
-      <stop offset=".52" stop-color="#0A4E78"/>
-      <stop offset="1" stop-color="#0BB6AD"/>
-    </linearGradient>
-    <radialGradient id="glow" cx=".8" cy=".12" r=".7">
-      <stop offset="0" stop-color="#9BFFE8" stop-opacity=".62"/>
-      <stop offset="1" stop-color="#9BFFE8" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#001426" flood-opacity=".35"/>
-    </filter>
-  </defs>
-  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
-  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
-  <circle cx="256" cy="256" r="164" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
-  <circle cx="256" cy="256" r="126" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="1.5" stroke-dasharray="4 12"/>
-  <g filter="url(#shadow)" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M152 108c148 64 148 232 0 296"/>
-    <path d="M360 108c-148 64-148 232 0 296"/>
-    <path d="M184 154h144M174 212h164M178 300h156M184 358h144" stroke="#B7FFF1"/>
-  </g>
-  <circle cx="365" cy="128" r="27" fill="#FFD267"/>
-  <circle cx="365" cy="128" r="12" fill="#FFF8E3"/>
+  <rect width="512" height="512" rx="108" fill="#e6f1ef"/>
+  <rect x="94" y="94" width="146" height="146" rx="36" fill="#176b69"/>
+  <rect x="272" y="94" width="146" height="146" rx="36" fill="#176b69" opacity=".38"/>
+  <rect x="94" y="272" width="146" height="146" rx="36" fill="#176b69" opacity=".64"/>
+  <path d="M272 345h146M345 272v146" fill="none" stroke="#176b69" stroke-width="34" stroke-linecap="round"/>
 </svg>

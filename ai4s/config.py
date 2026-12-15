@@ -10,8 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB_DIR = ROOT / "web"
 
 SITE_NAME = "AI4S Medicine"
-SITE_SHORT = "AI4S Med"
-TAGLINE = "从分子机制，到患者结局。追踪 AI 驱动的医学新证据。"
+SITE_SHORT = "AI4S Medicine"
+TAGLINE = "整理公开文献、预印本、在研试验与机构动态，追踪医学与临床研究中的 AI 进展。"
 GITHUB_REPO = "ForrestGump618/ai4s-medicine-hot"
 SITE_URL = os.environ.get(
     "AI4S_SITE_URL", "https://forrestgump618.github.io/ai4s-medicine-hot/"

@@ -12,14 +12,20 @@ from .base import BaseAdapter, clean_multiline, clean_text
 
 
 class NatureAdapter(BaseAdapter):
+    """Generic RSS/RDF/Atom adapter used for journal and institution feeds."""
+
     source_kind = "journal_feed"
     item_type = "paper"
 
-    def __init__(self, source_id: str, display_name: str, feed_url: str):
+    def __init__(self, source_id: str, display_name: str, feed_url: str, *, item_type: str | None = None, kind: str | None = None, homepage: str | None = None):
         self.source_id = source_id
         self.source_name = display_name
         self.feed_url = feed_url
-        self.homepage = feed_url.removesuffix(".rss")
+        self.homepage = homepage or feed_url.removesuffix(".rss")
+        if item_type:
+            self.item_type = item_type
+        if kind:
+            self.source_kind = kind
 
     def collect(self, session, now: datetime) -> list[dict[str, Any]]:
         xml = self.get_text(session, self.feed_url, timeout=(8, 25))
@@ -55,12 +61,17 @@ class NatureAdapter(BaseAdapter):
                 abstract = clean_multiline(content_text if len(content_text) > len(summary) else summary)
             if not abstract:
                 abstract = clean_multiline(title)
+            if len(abstract) > 5000:
+                cut = abstract[:5000]
+                abstract = cut[: cut.rfind(" ")].rstrip(",;: ") + "…"
             text = f"{title}\n{abstract}"
             if not (has_ai(text) and is_medical(text)):
                 continue
-            date_raw = first(fields, ["date", "published", "updated"])
+            date_raw = first(fields, ["pubdate", "date", "published", "updated"])
             published = parse_feed_date(date_raw)
             if not published:
+                continue
+            if self.item_type == "news" and (now - published).days > 60:
                 continue
             doi = first(fields, ["doi"]) or ""
             if not doi:
@@ -75,9 +86,9 @@ class NatureAdapter(BaseAdapter):
                             authors.append(name)
             item = {
                 "source": self.source_id, "source_name": self.source_name, "source_kind": self.source_kind,
-                "external_id": doi or link, "item_type": "paper", "title": title, "abstract": abstract,
+                "external_id": doi or link, "item_type": self.item_type, "title": title, "abstract": abstract,
                 "authors": authors[:24], "venue": self.source_name, "published_at": iso(published), "url": link,
-                "doi": doi.lower() or None, "meta": {"journal": self.source_name, "publication_types": []},
+                "doi": doi.lower() or None, "meta": {"journal": self.source_name, "publication_types": [], "feed_url": self.feed_url},
             }
             results.append(item)
         return results

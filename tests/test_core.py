@@ -9,7 +9,7 @@ from pathlib import Path
 
 from ai4s.config import iso, now_utc
 from ai4s.digest import build_digest
-from ai4s.pipeline import build_snapshot, merge_items
+from ai4s.pipeline import build_snapshot, load_digest_archive, merge_items, save_state_and_archive
 from ai4s.publish import publish
 from ai4s.scoring import extract_key_finding, has_ai, is_non_research_title, is_relevant
 from ai4s.taxonomy import TRACK_BY_ID, classify
@@ -21,24 +21,26 @@ class ClassificationTests(unittest.TestCase):
         self.assertEqual(len(TRACK_BY_ID), 12)
 
     def test_domain_tracks_do_not_collapse_to_llm(self):
-        self.assertEqual(classify("A deep learning model from cell-free DNA methylation for multi-cancer early detection")[0], "digital-pathology")
-        self.assertEqual(classify("Single-cell RNA sequencing and Perturb-seq reveal cellular response to perturbation in a virtual cell model")[0], "single-cell")
-        self.assertEqual(classify("Digital pathology whole-slide image foundation model predicts HER2 status in histopathology")[0], "digital-pathology")
-        self.assertEqual(classify("Electrocardiogram deep learning for intraoperative hypotension and hemodynamic monitoring")[0], "physiology-monitoring")
-        self.assertEqual(classify("Clinical trial eligibility screening with electronic health records and real-world evidence")[0], "clinical-trials")
+        self.assertEqual(classify("A deep learning model from cell-free DNA methylation for multi-cancer early detection")[0], "molecular-diagnostics")
+        self.assertEqual(classify("Single-cell RNA sequencing and Perturb-seq reveal cellular response to perturbation in a virtual cell model")[0], "multiomics-modeling")
+        self.assertEqual(classify("Digital pathology whole-slide image foundation model predicts HER2 status in histopathology")[0], "visual-diagnosis")
+        self.assertEqual(classify("Electrocardiogram deep learning for intraoperative hypotension and hemodynamic monitoring")[0], "physiological-devices")
+        self.assertEqual(classify("Clinical trial eligibility screening with electronic health records and real-world evidence")[0], "trials-realworld")
 
-    def test_rewritten_taxonomy_adds_new_directions(self):
-        self.assertEqual(classify("AlphaFold protein structure prediction and generative antibody design for drug discovery")[0], "molecular-drug")
-        self.assertEqual(classify("AI agents autonomously plan experiments and control robotic liquid handling in a self-driving laboratory")[0], "biomedical-agents")
-        self.assertEqual(classify("Algorithmic bias, patient safety and health equity: governance and regulation of clinical AI")[0], "ai-governance")
-        self.assertEqual(classify("A digital twin heart model for disease progression and prognostic risk prediction")[0], "digital-twin")
-        self.assertEqual(classify("Individualized radiotherapy response prediction for treatment selection")[0], "precision-treatment")
+    def test_taxonomy_covers_new_and_combined_directions(self):
+        self.assertEqual(classify("AlphaFold protein structure prediction and generative antibody design")[0], "molecular-design")
+        self.assertEqual(classify("QSAR and ADMET modeling for drug repurposing and virtual screening")[0], "drug-pharmacology")
+        self.assertEqual(classify("AI agents autonomously plan experiments and control robotic liquid handling in a self-driving laboratory")[0], "autonomous-lab")
+        self.assertEqual(classify("Algorithmic bias, patient safety and health equity: governance and regulation of clinical AI")[0], "safety-governance")
+        self.assertEqual(classify("A digital twin heart model for disease progression and prognostic risk prediction")[0], "disease-therapeutics")
+        self.assertEqual(classify("Individualized radiotherapy response prediction for treatment selection")[0], "disease-therapeutics")
+        self.assertEqual(classify("Implementation science and cost-effectiveness for scaling AI across resource-limited health systems")[0], "health-systems")
 
-    def test_four_layers_of_three_tracks(self):
+    def test_three_sections_of_four_tracks(self):
         from ai4s.taxonomy import LAYERS, TRACKS
-        self.assertEqual(len(LAYERS), 4)
+        self.assertEqual(len(LAYERS), 3)
         for layer in LAYERS:
-            self.assertEqual(len([t for t in TRACKS if t["layer"] == layer["id"]]), 3)
+            self.assertEqual(len([t for t in TRACKS if t["layer"] == layer["id"]]), 4)
 
     def test_relevance_gate_does_not_treat_every_ai_paper_as_medicine(self):
         self.assertTrue(is_relevant("Deep learning predicts protein structure from sequence."))
@@ -81,7 +83,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(data["meta"]["stats"]["total"], 4)
         self.assertGreaterEqual(data["meta"]["stats"]["featured"], 1)
         trial = next(i for i in data["items"] if i["item_type"] == "trial")
-        self.assertEqual(trial["topic_id"], "medical-imaging")
+        self.assertEqual(trial["topic_id"], "visual-diagnosis")
         self.assertIn("不等于疗效证据", trial["summary_cn"])
         self.assertTrue(all(i["heat"] >= 0 and i["editorial_score"] <= 100 for i in data["items"]))
         self.assertEqual(len(data["meta"]["tracks"]), 12)
@@ -127,9 +129,10 @@ class PipelineTests(unittest.TestCase):
             root = ET.fromstring((out / "feed.xml").read_text(encoding="utf-8"))
             self.assertEqual(root.tag, "rss")
             self.assertGreaterEqual(len(root.findall("./channel/item")), 4)
-            self.assertTrue((out / "feeds/digital-pathology.xml").exists())
-            self.assertTrue((out / "feeds/biomedical-agents.xml").exists())
-            self.assertTrue((out / "feeds/ai-governance.xml").exists())
+            self.assertTrue((out / "feeds/molecular-diagnostics.xml").exists())
+            self.assertTrue((out / "feeds/autonomous-lab.xml").exists())
+            self.assertTrue((out / "feeds/safety-governance.xml").exists())
+            self.assertTrue((out / "feeds/health-systems.xml").exists())
 
     def test_previous_seen_preserves_first_seen_and_trend_memory(self):
         first = build_snapshot(self.now, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
@@ -137,6 +140,20 @@ class PipelineTests(unittest.TestCase):
         later = self.now + timedelta(hours=6)
         second = build_snapshot(later, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": seen}, digests={}, verbose=False)
         self.assertEqual({i["id"]: i["first_seen_at"] for i in first["items"]}, {i["id"]: i["first_seen_at"] for i in second["items"]})
+
+    def test_noop_refresh_keeps_version_seen_and_digest_stable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp); state = root / "state"; archive = root / "archive"; dist = root / "dist"
+            first = build_snapshot(self.now, raw_items=self.raw, run_info=self.run_info, previous_seen={"items": {}}, digests={}, verbose=False)
+            save_state_and_archive(first, state_dir=state, archive_dir=archive, dist_dir=dist, previous_seen={"items": {}})
+            seen1 = json.loads((state / "seen.json").read_text(encoding="utf-8"))
+            archive1 = load_digest_archive(archive)
+            second = build_snapshot(self.now + timedelta(minutes=2), raw_items=self.raw, run_info=self.run_info, previous_seen=seen1, digests=archive1, verbose=False)
+            self.assertEqual(first["meta"]["site"]["data_version"], second["meta"]["site"]["data_version"])
+            self.assertEqual(first["digest"]["generated_at"], second["digest"]["generated_at"])
+            save_state_and_archive(second, state_dir=state, archive_dir=archive, dist_dir=dist, previous_seen=seen1)
+            seen2 = json.loads((state / "seen.json").read_text(encoding="utf-8"))
+            self.assertEqual(seen1, seen2)
 
 
 if __name__ == "__main__":

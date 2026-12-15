@@ -11,8 +11,9 @@ on:
       - "requirements.txt"
       - ".github/workflows/refresh.yml"
   schedule:
-    # Every 3 hours at :23 UTC. GitHub may delay or skip runs at peak times.
-    - cron: "23 */3 * * *"
+    # GitHub's shortest scheduled interval is ~5 minutes; runs may be delayed
+    # at peak times. The browser checks for a new snapshot every minute.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,6 +29,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      deploy: ${{ steps.decide.outputs.deploy }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -69,13 +72,18 @@ jobs:
           assert m['stats']['total'] > 0, 'published snapshot must not be empty'
           PY
 
-      - name: Persist digest archive and small heartbeat
+      - name: Persist only material data changes
+        id: persist
         run: |
           set -e
-          # The generated state is authoritative for this run. Keep it aside,
-          # fast-forward to whatever is on main now, and restore only state/
-          # and archive/. This makes manual reruns and overlapping commits
-          # conflict-free (the build is deterministic for the same snapshot).
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f state/seen.json archive
+          if git diff --cached --quiet; then material=false; else material=true; fi
+          echo "material=$material" >> "$GITHUB_OUTPUT"
+          # Keep this run's data aside, fast-forward to the newest main and
+          # restore it. Routine refreshes where nothing material changed are
+          # not committed, so a 5-minute cadence does not spam history.
           rm -rf /tmp/ai4s-state
           mkdir -p /tmp/ai4s-state
           cp -a state /tmp/ai4s-state/state
@@ -85,26 +93,39 @@ jobs:
           rm -rf state archive
           cp -a /tmp/ai4s-state/state state
           cp -a /tmp/ai4s-state/archive archive
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f state archive
-          if git diff --cached --quiet; then
-            echo "state unchanged"
-          else
-            git commit -m "chore(data): refresh AI4S radar snapshot"
+          git add -f state/seen.json archive
+          if [ "$material" = "true" ]; then
+            git add -f state/source_health.json state/heartbeat.json
+            git commit -m "chore(data): update radar snapshot"
             git push origin HEAD:main
+          else
+            echo "No material data change; finishing without a commit"
           fi
 
+      - name: Decide whether to deploy
+        id: decide
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            deploy="${{ steps.persist.outputs.material }}"
+          else
+            deploy="true"
+          fi
+          echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
+          echo "Deploy Pages: $deploy"
+
       - name: Configure Pages
+        if: steps.decide.outputs.deploy == 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
+        if: steps.decide.outputs.deploy == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
     needs: build
+    if: needs.build.outputs.deploy == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

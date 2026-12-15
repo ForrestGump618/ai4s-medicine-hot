@@ -21,6 +21,8 @@ from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
 
 SOURCE_PRIORITY = {
     "pubmed": 100, "nature_medicine": 96, "nature_biotech": 95, "npj_digital_medicine": 94,
+    "nature_biomedical_engineering": 95, "nature_machine_intelligence": 95,
+    "europepmc": 92, "openalex": 86, "fda_press": 91, "who_news": 88, "statnews": 80, "medicalxpress": 76,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
 
@@ -170,6 +172,20 @@ def load_digest_archive(archive_dir: Path) -> dict[str, dict[str, Any]]:
     return out
 
 
+def digest_signature(d: dict[str, Any]) -> str:
+    """Stable identity of a daily brief, ignoring presentation timestamps and decay."""
+    return json.dumps(
+        {
+            "date": d.get("date"), "headline": d.get("headline"), "overview": d.get("overview"),
+            "analysis": d.get("analysis"), "new_count": d.get("new_count"), "covered_topics": d.get("covered_topics"),
+            "fallback_used": d.get("fallback_used"), "selected_count": d.get("selected_count"),
+            "top_topics": d.get("top_topics"), "lead_ids": [x.get("id") for x in d.get("lead") or []],
+            "item_ids": [x.get("id") for x in d.get("items") or []], "caveats": d.get("caveats"),
+        },
+        ensure_ascii=False, sort_keys=True,
+    )
+
+
 def build_snapshot(
     now: datetime | None = None,
     *,
@@ -222,6 +238,9 @@ def build_snapshot(
     # calling layer's output instead of blanking the site. build_snapshot
     # itself is pure; refresh.py enforces the publication safety check.
     digest = build_digest(enriched, now, health)
+    previous_today = archive.get(day_str(now))
+    if previous_today and digest_signature(previous_today) == digest_signature(digest):
+        digest = previous_today
     archive[day_str(now)] = digest
     archive = {k: archive[k] for k in sorted(archive)[-400:]}
 
@@ -255,8 +274,20 @@ def build_snapshot(
         "preprints": sum(1 for x in enriched if x.get("item_type") == "preprint"),
         "papers": sum(1 for x in enriched if x.get("item_type") == "paper"),
     }
-    version_material = json.dumps([[x["id"], x.get("published_at"), x.get("last_seen_at"), x.get("heat")] for x in enriched], ensure_ascii=False)
-    data_version = compact_time(now) + "-" + hashlib.sha1(version_material.encode("utf-8")).hexdigest()[:8]
+    version_material = json.dumps({
+        "items": [
+            [
+                x["id"], x.get("title"), x.get("published_at"), x.get("first_seen_at"), bool(x.get("featured")),
+                x.get("editorial_score"), x.get("topic_id"), x.get("source_count"),
+                hashlib.sha1((x.get("abstract") or "").encode("utf-8")).hexdigest()[:8],
+            ]
+            for x in enriched
+        ],
+        "digest_ids": [x.get("id") for x in digest.get("items") or []],
+        "digest_headline": digest.get("headline"),
+        "digest_overview": digest.get("overview"),
+    }, ensure_ascii=False, sort_keys=True)
+    data_version = now.strftime("%Y%m%d") + "-" + hashlib.sha1(version_material.encode("utf-8")).hexdigest()[:10]
     duration_ms = int((time.monotonic() - started_mono) * 1000)
     run = {
         "status": status, "errors": errors, "duration_ms": duration_ms, "started_at": iso(now),
@@ -275,7 +306,7 @@ def build_snapshot(
         "methodology": {
             "collection": "公开学术元数据源定时采集；每个来源独立失败，不互相阻塞。",
             "ranking": "规则筛选与排序，非大模型打分、非引用次数、非社交媒体热度。",
-            "update_frequency": "GitHub Actions 每 3 小时尝试刷新一次，实际时间可能因队列延迟。",
+            "update_frequency": "后台约每 5 分钟尝试拉取一次；浏览器每分钟检查数据版本，仅在内容变化时静默更新且不打断阅读。",
             "disclaimer": "科研资讯工具，不构成医疗建议；预印本与在研试验不等同于已验证疗效。",
         },
     }
@@ -287,23 +318,32 @@ def save_state_and_archive(data: dict[str, Any], *, state_dir: Path, archive_dir
     now: datetime = data["now"]
     now_s = iso(now)
     active_ids = {x["id"] for x in data["items"]}
-    old_items: dict[str, Any] = (previous_seen or {}).get("items", {}) if isinstance(previous_seen, dict) else {}
+    old_seen_doc: dict[str, Any] = previous_seen if isinstance(previous_seen, dict) else {}
+    old_items: dict[str, Any] = old_seen_doc.get("items", {}) or {}
     new_seen: dict[str, Any] = dict(old_items)
+    material_changed = False
     for item in data["items"]:
-        new_seen[item["id"]] = {
-            "first_seen": item["first_seen_at"], "last_seen": item.get("last_seen_at") or now_s,
-            "last_heat": item.get("heat"), "title": (item.get("title") or "")[:180],
-        }
-    # Keep recently disappeared records so they aren't labelled "new" if they
-    # reappear in tomorrow's feed; cap memory at 60 days / 2,500 records.
+        if item["id"] not in new_seen:
+            new_seen[item["id"]] = {
+                "first_seen": item["first_seen_at"], "last_seen": item.get("last_seen_at") or now_s,
+                "last_heat": item.get("heat"), "title": (item.get("title") or "")[:180],
+            }
+            material_changed = True
+        # Existing entries stay byte-for-byte stable across no-op refreshes.
+        # That keeps seen.json unchanged so CI does not commit every minute.
+    # Keep recently disappeared records so they are not labelled "new" if they
+    # reappear; drop entries absent for more than 60 days and cap at 2,500.
     kept: list[tuple[str, str, dict[str, Any]]] = []
     for iid, entry in new_seen.items():
         last_dt = parse_iso(entry.get("last_seen"))
         if iid in active_ids or (last_dt and (now - last_dt) <= timedelta(days=60)):
             kept.append((entry.get("last_seen") or "", iid, entry))
+        else:
+            material_changed = True
     kept.sort(key=lambda x: x[0], reverse=True)
     new_seen = {iid: entry for _, iid, entry in kept[:2500]}
-    write_json(state_dir / "seen.json", {"version": 1, "updated_at": now_s, "items": new_seen})
+    if material_changed or old_seen_doc.get("items") != new_seen or not (state_dir / "seen.json").exists():
+        write_json(state_dir / "seen.json", {"version": 1, "updated_at": now_s, "items": new_seen})
     write_json(state_dir / "source_health.json", {"updated_at": now_s, "sources": data["health"]})
     heartbeat = {
         "last_run_at": now_s, "last_run_local": local_dt(now).strftime("%Y-%m-%d %H:%M"),
