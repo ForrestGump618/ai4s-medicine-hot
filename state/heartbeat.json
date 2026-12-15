@@ -1,11 +1,16 @@
 {
-  "last_run_at": "2026-12-15T18:50:12Z",
-  "last_run_local": "2026-12-16 02:50",
+  "last_run_at": "2026-12-15T18:55:14Z",
+  "last_run_local": "2026-12-16 02:55",
   "status": "partial",
-  "duration_ms": 7222,
+  "duration_ms": 8676,
   "total": 399,
   "featured": 13,
   "errors": [
+    {
+      "source": "europepmc",
+      "name": "Europe PMC 文献索引",
+      "error": "RetryError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Max retries exceeded with url: /europepmc/webservices/rest/search?query=%28+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22deep+learning%22+OR+%22large+language+model%22+OR+%22foundation+model%22+OR+AlphaFold+OR+radiomics+OR+%22digital+twin%22+%29+AND+%28+medicine+OR+clinical+OR+"
+    },
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
@@ -18,5 +23,5 @@
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261215-8945c0ee71"
+  "data_version": "20261215-7fc2382f8d"
 }
