@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Fetch public sources, build the static data snapshot, and publish dist/.
+
+Usage:
+    python scripts/refresh.py --dist dist --state state --archive archive
+    python scripts/refresh.py --dist dist --smoke   # no network, tiny fixture
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from ai4s.config import now_utc, read_json
+from ai4s.pipeline import build_snapshot, load_digest_archive, save_state_and_archive
+from ai4s.publish import load_previous_site, publish
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dist", default=str(ROOT / "dist"), help="output directory for the Pages artifact")
+    parser.add_argument("--state", default=str(ROOT / "state"), help="small persistent state directory")
+    parser.add_argument("--archive", default=str(ROOT / "archive"), help="daily digest archive directory")
+    parser.add_argument("--offline-fixture", action="store_true", help="use bundled sample records and do not fetch network")
+    args = parser.parse_args()
+
+    dist_dir = Path(args.dist).resolve()
+    state_dir = Path(args.state).resolve()
+    archive_dir = Path(args.archive).resolve()
+    now = now_utc()
+    t0 = time.monotonic()
+    print(f"[ai4s] refresh started at {now.isoformat()}", flush=True)
+    previous_seen = read_json(state_dir / "seen.json", {"items": {}})
+    previous_health = read_json(state_dir / "source_health.json", {"sources": []})
+    existing_digests = load_digest_archive(archive_dir)
+
+    if args.offline_fixture:
+        from tests.fixtures import sample_raw_items
+        raw_items = sample_raw_items(now)
+        run_info = {
+            "pubmed": {"status": "ok", "fetched": 2, "error": "", "duration_ms": 1},
+            "clinicaltrials": {"status": "ok", "fetched": 1, "error": "", "duration_ms": 1},
+            "medrxiv": {"status": "ok", "fetched": 1, "error": "", "duration_ms": 1},
+        }
+        data = build_snapshot(now, raw_items=raw_items, run_info=run_info, previous_seen=previous_seen, previous_health=previous_health, digests=existing_digests, verbose=False)
+    else:
+        data = build_snapshot(now, previous_seen=previous_seen, previous_health=previous_health, digests=existing_digests, verbose=True)
+        # If every upstream source failed on a later run, keep the last
+        # published snapshot rather than replacing a good site with an empty
+        # one. The degraded status is still recorded in heartbeat/health.
+        if data["run"]["status"] == "failed":
+            stale_items, stale_archive = load_previous_site(dist_dir)
+            if stale_items:
+                print(f"[ai4s] all sources failed; preserving {len(stale_items)} previously published records", flush=True)
+                old_archive = {**existing_digests, **stale_archive}
+                data = build_snapshot(now, raw_items=stale_items, run_info=data["run"]["adapters"], previous_seen=previous_seen, previous_health=previous_health, digests=old_archive, verbose=False)
+                data["run"]["status"] = "failed"
+                data["meta"]["latest_run"]["status"] = "failed"
+                data["meta"]["stale_fallback"] = True
+
+    publish(data, dist_dir)
+    save_state_and_archive(data, state_dir=state_dir, archive_dir=archive_dir, dist_dir=dist_dir, previous_seen=previous_seen)
+    print(
+        f"[ai4s] done in {time.monotonic() - t0:.1f}s: status={data['run']['status']} "
+        f"items={len(data['items'])} featured={data['meta']['stats']['featured']} "
+        f"digest={data['digest']['date']} new_today={data['digest']['new_count']}",
+        flush=True,
+    )
+    if data["run"]["errors"]:
+        for err in data["run"]["errors"]:
+            print(f"[ai4s] source issue {err['source']}: {err['error']}", flush=True)
+    # Exit non-zero only when nothing at all could be published. A partial
+    # collection is useful and must not block the Pages deployment.
+    return 0 if data["run"]["status"] in ("ok", "partial") else (0 if data["items"] else 1)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

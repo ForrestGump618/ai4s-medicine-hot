@@ -1,0 +1,21 @@
+{
+  "name": "AI4S Medicine · 医研脉搏",
+  "short_name": "AI4S Med",
+  "description": "追踪人工智能驱动的医学与临床研究新证据：12 个方向、每日简报、热点与文献速读。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f2f4f8",
+  "theme_color": "#f2f4f8",
+  "categories": ["science", "medical", "news"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

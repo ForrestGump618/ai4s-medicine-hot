@@ -1,0 +1,173 @@
+from __future__ import annotations
+
+import shutil
+from datetime import datetime
+from email.utils import format_datetime
+from pathlib import Path
+from typing import Any
+from xml.sax.saxutils import escape
+
+from .config import SITE_NAME, SITE_URL, TAGLINE, WEB_DIR, iso, parse_iso, read_json, write_json
+from .taxonomy import TRACK_BY_ID, TRACKS
+
+
+def cdata(value: Any) -> str:
+    return "<![CDATA[" + str(value or "").replace("]]>", "]]]]><![CDATA[>") + "]]>"
+
+
+def _rfc2822(value: str | None) -> str:
+    dt = parse_iso(value)
+    return format_datetime(dt) if dt else ""
+
+
+def rss_feed(items: list[dict[str, Any]], now: datetime, *, title: str, link: str, description: str, limit: int = 50) -> str:
+    ordered = sorted(items, key=lambda x: (x.get("published_at") or "", x.get("editorial_score") or 0), reverse=True)[:limit]
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+        f"<title>{escape(title)}</title>",
+        f"<link>{escape(link)}</link>",
+        f"<description>{escape(description)}</description>",
+        "<language>zh-CN</language>",
+        f"<lastBuildDate>{format_datetime(now)}</lastBuildDate>",
+        "<generator>AI4S Medicine static radar</generator>",
+        f'<atom:link href="{escape(link.rstrip("/") + "/feed.xml")}" rel="self" type="application/rss+xml"/>',
+        f"<ttl>180</ttl>",
+    ]
+    for item in ordered:
+        track = TRACK_BY_ID.get(item.get("topic_id", ""), {})
+        pub = _rfc2822(item.get("published_at"))
+        desc_parts = [
+            f"{track.get('num', '')} {track.get('name', '')} · {item.get('study_type', '')}",
+            str(item.get("summary_cn") or ""),
+        ]
+        if item.get("key_finding"):
+            desc_parts.append("原文结论句摘录：" + item["key_finding"])
+        desc_parts.append(f"来源：{item.get('venue') or item.get('source_name') or ''} · 发表/更新：{(item.get('published_at') or '')[:10]}")
+        desc_parts.append("请以原文为准；本条为公开元数据聚合，不构成医疗建议。")
+        lines += [
+            "<item>",
+            f"<title>{escape(str(item.get('title') or ''))}</title>",
+            f"<link>{escape(str(item.get('url') or ''))}</link>",
+            f'<guid isPermaLink="false">ai4s-med:{escape(str(item.get("id") or ""))}</guid>',
+        ]
+        if pub:
+            lines.append(f"<pubDate>{pub}</pubDate>")
+        lines += [
+            f"<category>{escape(str(track.get('name', '')))}</category>",
+            f"<source url=\"{escape(str(item.get('url') or ''))}\">{escape(str(item.get('source_name') or ''))}</source>",
+            f"<description>{cdata(chr(10).join(desc_parts))}</description>",
+            "</item>",
+        ]
+    lines.append("</channel></rss>")
+    return "\n".join(lines) + "\n"
+
+
+def llms_txt(data: dict[str, Any]) -> str:
+    meta = data["meta"]
+    stats = meta["stats"]
+    digest = data["digest"]
+    lines = [
+        f"# {SITE_NAME}",
+        "",
+        f"> {TAGLINE}",
+        "",
+        "AI4S Medicine 是一个面向 AI for Science · 医学与临床研究的中文资讯雷达：从 PubMed、ClinicalTrials.gov、medRxiv、bioRxiv、arXiv 与 Nature 系列期刊公开 RSS 采集元数据，按 12 个研究方向归类，用透明规则筛选、评分并生成每日简报。",
+        "",
+        "本站不冒用任何其他网站的名称、内容或接口；所有条目均链接到原始论文、预印本或临床试验注册页。不存在付费墙绕过或全文转载。",
+        "",
+        "## 机器可读入口",
+        "",
+        f"- 全部条目（JSON）：{SITE_URL}data/items.json",
+        f"- 站点元数据、12 个方向、统计与信源健康状态：{SITE_URL}data/meta.json",
+        f"- 最新日报：{SITE_URL}data/digest.json",
+        f"- 日报索引：{SITE_URL}data/digests.json",
+        f"- RSS：{SITE_URL}feed.xml",
+        f"- 分方向 RSS：{SITE_URL}feeds/<topic-id>.xml",
+        f"- 最近一期：{digest['date_label']} · {digest['headline']}",
+        f"- 数据生成时间（北京时间）：{meta['site']['generated_at_local']}",
+        f"- 当前快照：{stats['total']} 条记录，其中 {stats['featured']} 条精选，{stats['topics_covered']}/12 个方向有记录。",
+        "",
+        "## 如何正确引用",
+        "",
+        "- 标题、作者、期刊与摘要的版权属于原作者与出版方；请点击条目原始链接核对原文。",
+        "- “热度指数”是新鲜度、证据线索、跨源印证与来源类型的启发式排序，不是引用量、影响因子或临床试验有效性结论。",
+        "- 自动中文“阅读提示”和结论句抽取可能有误差；不要把它当作用户未提供的新事实或医疗建议。",
+        "- 预印本未经同行评议；在研试验登记没有提供疗效结论；期刊新闻/观点不等同于原始研究。",
+        "- 日报由计数与规则模板生成，未调用大模型；若用于学术综述，请自行完成系统检索、质量评价与证据分级。",
+        "",
+        "## 12 个方向",
+        "",
+    ]
+    for t in meta["tracks"]:
+        lines.append(f"- [{t['num']} {t['name']}]({SITE_URL}#/topic/{t['id']})：{t['description']}（当前 {t['count']} 条）")
+    lines += ["", "## 最新日报速览", "", digest["overview"], ""]
+    for i, item in enumerate(digest.get("items", [])[:10], 1):
+        track = TRACK_BY_ID.get(item.get("topic_id", ""), {})
+        lines.append(f"{i}. **{track.get('short', '')}** · [{item.get('title')}]({item.get('url')}) — {item.get('venue', '')}")
+    lines += ["", "## 更新与局限", "", "- 由 GitHub Actions 每 3 小时尝试刷新并发布到 GitHub Pages。", "- 采集的是公开索引/订阅源的最新有界窗口，不是系统综述或全量检索；各源可用性见 data/meta.json 的 source_health。", "- 本项目不是 AIHOT 官方部署，也未使用其线上私有信源、提示词或运营数据。", ""]
+    return "\n".join(lines)
+
+
+def sitemap_xml(now: datetime) -> str:
+    entries = [
+        (SITE_URL, "daily", "1.0"),
+        (SITE_URL + "llms.txt", "weekly", "0.8"),
+        (SITE_URL + "feed.xml", "daily", "0.8"),
+    ]
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for loc, freq, prio in entries:
+        lines += ["<url>", f"<loc>{escape(loc)}</loc>", f"<lastmod>{iso(now)}</lastmod>", f"<changefreq>{freq}</changefreq>", f"<priority>{prio}</priority>", "</url>"]
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
+def publish(data: dict[str, Any], dist_dir: Path) -> None:
+    now: datetime = data["now"]
+    meta = data["meta"]
+    items = data["items"]
+    digest = data["digest"]
+    dist_dir.mkdir(parents=True, exist_ok=True)
+    # Copy static app shell; generated files live alongside it in dist/data,
+    # dist/feeds and at the dist root.
+    if WEB_DIR.exists():
+        shutil.copytree(WEB_DIR, dist_dir, dirs_exist_ok=True)
+    data_dir = dist_dir / "data"
+    write_json(data_dir / "meta.json", meta)
+    write_json(data_dir / "items.json", items)
+    write_json(data_dir / "digests.json", data["digests_index"])
+    write_json(data_dir / "digest.json", digest)
+    archive = data.get("archive") or {digest["date"]: digest}
+    for day in sorted(archive)[-120:]:
+        write_json(data_dir / "digests" / f"{day}.json", archive[day])
+    (dist_dir / "feed.xml").write_text(
+        rss_feed(items, now, title=f"{SITE_NAME} · 前沿精选", link=SITE_URL, description=TAGLINE), encoding="utf-8"
+    )
+    for track in TRACKS:
+        track_items = [x for x in items if x.get("topic_id") == track["id"]]
+        (dist_dir / "feeds").mkdir(parents=True, exist_ok=True)
+        (dist_dir / "feeds" / f"{track['id']}.xml").write_text(
+            rss_feed(
+                track_items, now, title=f"{SITE_NAME} · {track['num']} {track['name']}", link=SITE_URL,
+                description=f"{track['name']}：{track['description']}", limit=40,
+            ),
+            encoding="utf-8",
+        )
+    (dist_dir / "llms.txt").write_text(llms_txt(data), encoding="utf-8")
+    (dist_dir / "sitemap.xml").write_text(sitemap_xml(now), encoding="utf-8")
+    (dist_dir / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8"
+    )
+    (dist_dir / ".nojekyll").write_text("", encoding="utf-8")
+
+
+def load_previous_site(dist_dir: Path) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    items = read_json(dist_dir / "data" / "items.json", [])
+    archive: dict[str, dict[str, Any]] = {}
+    dig_dir = dist_dir / "data" / "digests"
+    if dig_dir.is_dir():
+        for p in sorted(dig_dir.glob("*.json")):
+            d = read_json(p)
+            if isinstance(d, dict) and d.get("date"):
+                archive[d["date"]] = d
+    return (items if isinstance(items, list) else []), archive

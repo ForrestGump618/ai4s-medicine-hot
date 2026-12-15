@@ -1,0 +1,115 @@
+from __future__ import annotations
+
+import re
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from typing import Any
+
+from ..config import iso
+from ..scoring import has_ai, is_medical
+from .base import BaseAdapter, clean_multiline, clean_text
+
+
+class NatureAdapter(BaseAdapter):
+    source_kind = "journal_feed"
+    item_type = "paper"
+
+    def __init__(self, source_id: str, display_name: str, feed_url: str):
+        self.source_id = source_id
+        self.source_name = display_name
+        self.feed_url = feed_url
+        self.homepage = feed_url.removesuffix(".rss")
+
+    def collect(self, session, now: datetime) -> list[dict[str, Any]]:
+        xml = self.get_text(session, self.feed_url, timeout=(8, 25))
+        root = ET.fromstring(xml)
+        results: list[dict[str, Any]] = []
+        for el in root.iter():
+            if local(el.tag) not in ("item", "entry"):
+                continue
+            fields: dict[str, list[str]] = {}
+            for child in list(el):
+                name = local(child.tag)
+                value = "".join(child.itertext()).strip()
+                if value:
+                    fields.setdefault(name, []).append(value)
+            title = clean_text((fields.get("title") or [""])[0])
+            link = clean_text((fields.get("link") or [""])[0])
+            if not link:
+                for child in list(el):
+                    if local(child.tag) == "link" and child.attrib.get("href"):
+                        link = child.attrib["href"]
+                        break
+            if not title or not link:
+                continue
+            raw_content = next((v for k, vals in fields.items() if k == "encoded" for v in vals), "")
+            summary = clean_text(" ".join(fields.get("description", []) + fields.get("summary", [])))
+            content_text = clean_text(raw_content)
+            if "Published online:" in content_text[:220]:
+                # Drop the leading journal/date/DOI boilerplate paragraph.
+                content_text = re.sub(r"^.*?doi:\s*10\.\d{4,9}/[^\s]+\s*", "", content_text, count=1)
+            abstract = clean_multiline(summary or content_text)
+            if summary and content_text and summary != content_text:
+                # Usually identical; use the richer text once.
+                abstract = clean_multiline(content_text if len(content_text) > len(summary) else summary)
+            if not abstract:
+                abstract = clean_multiline(title)
+            text = f"{title}\n{abstract}"
+            if not (has_ai(text) and is_medical(text)):
+                continue
+            date_raw = first(fields, ["date", "published", "updated"])
+            published = parse_feed_date(date_raw)
+            if not published:
+                continue
+            doi = first(fields, ["doi"]) or ""
+            if not doi:
+                m = re.search(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+", raw_content)
+                doi = m.group(0).rstrip(".,)") if m else ""
+            authors = [clean_text(a) for a in fields.get("creator", []) + fields.get("author", []) if clean_text(a)]
+            if not authors:
+                for child in el:
+                    if local(child.tag) in ("author", "creator"):
+                        name = clean_text("".join(child.itertext()))
+                        if name:
+                            authors.append(name)
+            item = {
+                "source": self.source_id, "source_name": self.source_name, "source_kind": self.source_kind,
+                "external_id": doi or link, "item_type": "paper", "title": title, "abstract": abstract,
+                "authors": authors[:24], "venue": self.source_name, "published_at": iso(published), "url": link,
+                "doi": doi.lower() or None, "meta": {"journal": self.source_name, "publication_types": []},
+            }
+            results.append(item)
+        return results
+
+
+def local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def first(fields: dict[str, list[str]], names: list[str]) -> str:
+    for name in names:
+        vals = fields.get(name)
+        if vals:
+            return clean_text(vals[0])
+    return ""
+
+
+def parse_feed_date(raw: str) -> datetime | None:
+    if not raw:
+        return None
+    value = raw.strip()
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except ValueError:
+        pass
+    try:
+        dt = parsedate_to_datetime(value)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except (TypeError, ValueError):
+        return None

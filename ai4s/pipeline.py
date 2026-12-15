@@ -1,0 +1,325 @@
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import time
+import traceback
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timedelta
+from pathlib import Path
+from typing import Any
+
+from .config import (
+    BEIJING, SITE_NAME, SITE_SHORT, SITE_URL, TAGLINE, VERSION, compact_time, day_str, hours_since, iso,
+    local_dt, now_utc, parse_iso, read_json, write_json,
+)
+from .digest import build_digest, digest_index
+from .scoring import enrich_item, is_non_research_title
+from .sources import ADAPTERS, SOURCE_CATALOG
+from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
+
+SOURCE_PRIORITY = {
+    "pubmed": 100, "nature_medicine": 96, "nature_biotech": 95, "npj_digital_medicine": 94,
+    "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
+}
+
+
+def normalise_title(title: str) -> str:
+    return re.sub(r"[^0-9a-z\u4e00-\u9fff]+", " ", (title or "").lower()).strip()
+
+
+def title_digest(title: str) -> str:
+    return hashlib.sha1(normalise_title(title).encode("utf-8")).hexdigest()
+
+
+def make_id(key: str, prefix: str = "m") -> str:
+    return prefix + hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
+
+
+def source_ref(item: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "source": item.get("source"), "source_name": item.get("source_name"),
+        "external_id": item.get("external_id"), "url": item.get("url"), "type": item.get("item_type"),
+    }
+
+
+def merge_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    entries: dict[str, dict[str, Any]] = {}
+    aliases: dict[str, str] = {}
+    for raw in raw_items:
+        if not raw.get("title") or not raw.get("url"):
+            continue
+        if is_non_research_title(raw.get("title") or ""):
+            continue
+        item = dict(raw)
+        item["abstract"] = item.get("abstract") or ""
+        item["authors"] = item.get("authors") or []
+        item["meta"] = item.get("meta") or {}
+        item["source_count"] = 1
+        item["sources"] = [source_ref(item)]
+        priority = SOURCE_PRIORITY.get(item.get("source", ""), 50)
+        item["_priority"] = priority
+        if item.get("item_type") == "trial":
+            key = "trial:" + str(item.get("external_id") or item.get("nct_id") or "")
+            iid = aliases.get(key) or make_id(key, "t")
+            aliases[key] = iid
+            item["title_hash"] = ""
+        else:
+            th = title_digest(item["title"])
+            doi = (item.get("doi") or "").lower()
+            keys = [f"t:{th}"] + ([f"d:{doi}"] if doi else [])
+            if item.get("pmid"):
+                keys.append(f"p:{item['pmid']}")
+            if item.get("arxiv_id"):
+                keys.append(f"a:{item['arxiv_id']}")
+            iid = next((aliases[k] for k in keys if k in aliases), None)
+            if not iid:
+                iid = make_id("t:" + th, "m")
+            for k in keys:
+                aliases[k] = iid
+            item["title_hash"] = th
+        item["id"] = iid
+        if iid not in entries:
+            entries[iid] = item
+            continue
+        existing = entries[iid]
+        combined = list(existing.get("sources") or [])
+        seen_sources = {(s.get("source"), s.get("external_id")) for s in combined}
+        for src in item["sources"]:
+            key = (src.get("source"), src.get("external_id"))
+            if key not in seen_sources:
+                combined.append(src)
+                seen_sources.add(key)
+        promote = priority > int(existing.get("_priority") or 0)
+        if priority == int(existing.get("_priority") or 0) and len(item.get("abstract") or "") > len(existing.get("abstract") or ""):
+            promote = True
+        if promote:
+            preserved_id = iid
+            new_primary = dict(item)
+            for k in ("doi", "pmid", "arxiv_id", "nct_id"):
+                if not new_primary.get(k) and existing.get(k):
+                    new_primary[k] = existing[k]
+            new_primary["sources"] = combined
+            new_primary["source_count"] = len(combined)
+            new_primary["id"] = preserved_id
+            entries[iid] = new_primary
+        else:
+            existing["sources"] = combined
+            existing["source_count"] = len(combined)
+            for k in ("doi", "pmid", "arxiv_id", "nct_id"):
+                if not existing.get(k) and item.get(k):
+                    existing[k] = item[k]
+            if not existing.get("abstract") and item.get("abstract"):
+                existing["abstract"] = item["abstract"]
+    return list(entries.values())
+
+
+def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    raw: list[dict[str, Any]] = []
+    run_info: dict[str, dict[str, Any]] = {}
+    started = time.monotonic()
+    with ThreadPoolExecutor(max_workers=max_workers, thread_name_prefix="ai4s-fetch") as pool:
+        futures = {pool.submit(a.fetch, now): a for a in ADAPTERS}
+        for fut in as_completed(futures):
+            adapter = futures[fut]
+            t0 = time.monotonic()
+            try:
+                fetched = fut.result()
+                run_info[adapter.source_id] = {
+                    "status": "ok", "fetched": len(fetched), "error": "", "duration_ms": int((time.monotonic() - t0) * 1000),
+                }
+                raw.extend(fetched)
+                if verbose:
+                    print(f"  [ok] {adapter.source_id}: {len(fetched)} relevant records", flush=True)
+            except Exception as exc:  # isolate failures: one bad feed never blocks the others
+                detail = f"{type(exc).__name__}: {exc}"
+                run_info[adapter.source_id] = {
+                    "status": "error", "fetched": 0, "error": detail[:360], "duration_ms": int((time.monotonic() - t0) * 1000),
+                }
+                if verbose:
+                    print(f"  [!!] {adapter.source_id}: {detail[:240]}", flush=True)
+    return raw, run_info
+
+
+def _source_health(run_info: dict[str, dict[str, Any]], previous: dict[str, Any], now: datetime) -> list[dict[str, Any]]:
+    now_s = iso(now)
+    previous_by_id = {x.get("id"): x for x in previous.get("sources", []) if isinstance(x, dict)} if isinstance(previous, dict) else {}
+    health: list[dict[str, Any]] = []
+    for meta in SOURCE_CATALOG.values():
+        prev = previous_by_id.get(meta["id"], {})
+        info = run_info.get(meta["id"], {"status": "error", "fetched": 0, "error": "no result", "duration_ms": 0})
+        ok = info["status"] == "ok"
+        health.append({
+            **meta, "status": info["status"], "fetched": info["fetched"], "count": info["fetched"],
+            "duration_ms": info["duration_ms"], "error": "" if ok else info["error"],
+            "last_attempt_at": now_s,
+            "last_success_at": now_s if ok else prev.get("last_success_at"),
+        })
+    return health
+
+
+def load_digest_archive(archive_dir: Path) -> dict[str, dict[str, Any]]:
+    out: dict[str, dict[str, Any]] = {}
+    digest_dir = archive_dir / "digests"
+    if digest_dir.is_dir():
+        for path in sorted(digest_dir.glob("*.json")):
+            data = read_json(path)
+            if isinstance(data, dict) and data.get("date"):
+                out[data["date"]] = data
+    return out
+
+
+def build_snapshot(
+    now: datetime | None = None,
+    *,
+    raw_items: list[dict[str, Any]] | None = None,
+    run_info: dict[str, dict[str, Any]] | None = None,
+    previous_seen: dict[str, Any] | None = None,
+    previous_health: dict[str, Any] | None = None,
+    digests: dict[str, dict[str, Any]] | None = None,
+    verbose: bool = True,
+) -> dict[str, Any]:
+    now = now or now_utc()
+    started_mono = time.monotonic()
+    previous_seen = previous_seen or {}
+    previous_health = previous_health or {}
+    archive = dict(digests or {})
+    if raw_items is None:
+        raw_items, run_info = fetch_all(now, verbose=verbose)
+    run_info = run_info or {}
+    merge_t0 = time.monotonic()
+    merged = merge_items(raw_items)
+    seen_old: dict[str, Any] = previous_seen.get("items", {}) if isinstance(previous_seen, dict) else {}
+    enriched: list[dict[str, Any]] = []
+    for item in merged:
+        iid = item["id"]
+        old = seen_old.get(iid) or {}
+        first_seen = parse_iso(old.get("first_seen")) or now
+        if first_seen > now:
+            first_seen = now
+        item["first_seen_at"] = iso(first_seen)
+        item["last_seen_at"] = iso(now)
+        item["source_count"] = len(item.get("sources") or [])
+        prev_heat = old.get("last_heat")
+        try:
+            prev_heat = float(prev_heat) if prev_heat is not None else None
+        except (TypeError, ValueError):
+            prev_heat = None
+        enriched.append(enrich_item(item, now=now, first_seen=first_seen, previous_heat=prev_heat))
+    # Put freshest publications first; the client also offers sort=heat and
+    # filter=featured.
+    enriched.sort(key=lambda x: (x.get("published_at") or "", x.get("editorial_score") or 0), reverse=True)
+    health = _source_health(run_info, previous_health, now)
+    errors = [
+        {"source": meta["id"], "name": meta["name"], "error": run_info.get(meta["id"], {}).get("error", "")}
+        for meta in SOURCE_CATALOG.values()
+        if run_info.get(meta["id"], {}).get("status") != "ok"
+    ]
+    errors = [e for e in errors if e["error"]]
+    status = "ok" if not errors else ("partial" if enriched else "failed")
+    # If every source failed, preserve any already-published records in the
+    # calling layer's output instead of blanking the site. build_snapshot
+    # itself is pure; refresh.py enforces the publication safety check.
+    digest = build_digest(enriched, now, health)
+    archive[day_str(now)] = digest
+    archive = {k: archive[k] for k in sorted(archive)[-400:]}
+
+    tracks_meta: list[dict[str, Any]] = []
+    for tr in TRACKS:
+        its = [x for x in enriched if x["topic_id"] == tr["id"]]
+        its_sorted = sorted(its, key=lambda x: (x.get("editorial_score") or 0, x.get("heat") or 0), reverse=True)
+        local_start = local_dt(now).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(BEIJING)
+        todays = [x for x in its if (dt := parse_iso(x.get("first_seen_at"))) and dt >= local_start]
+        latest = max(its, key=lambda x: (x.get("published_at") or "", x.get("editorial_score") or 0), default=None)
+        tracks_meta.append({
+            "id": tr["id"], "num": tr["num"], "layer": tr["layer"], "name": tr["name"], "short": tr["short"],
+            "subtitle": tr["subtitle"], "description": tr["description"], "icon": tr["icon"],
+            "accent": tr["accent"], "accent2": tr["accent2"],
+            "count": len(its), "featured_count": sum(1 for x in its if x.get("featured")),
+            "today_count": len(todays), "latest_title": latest.get("title") if latest else None,
+            "latest_at": latest.get("published_at") if latest else None,
+            "top_ai_method": next((m for x in its_sorted for m in x.get("ai_methods") or [] if m != "人工智能"), None),
+        })
+    today_items = [x for x in enriched if (parse_iso(x.get("first_seen_at")) or now).astimezone(BEIJING).date() == local_dt(now).date()]
+    new_24h = [x for x in enriched if hours_since(parse_iso(x.get("first_seen_at")), now) <= 24]
+    digest_index_rows = [digest_index(archive[k]) for k in sorted(archive, reverse=True)]
+    stats = {
+        "total": len(enriched), "featured": sum(1 for x in enriched if x.get("featured")),
+        "today": len(today_items), "new_24h": len(new_24h),
+        "topics": 12, "topics_covered": sum(1 for t in tracks_meta if t["count"] > 0),
+        "topics_today": sum(1 for t in tracks_meta if t["today_count"] > 0),
+        "sources": len(ADAPTERS), "sources_ok": sum(1 for s in health if s["status"] == "ok"),
+        "sources_with_data": sum(1 for s in health if s.get("count", 0) > 0),
+        "digests": len(archive), "trials": sum(1 for x in enriched if x.get("item_type") == "trial"),
+        "preprints": sum(1 for x in enriched if x.get("item_type") == "preprint"),
+        "papers": sum(1 for x in enriched if x.get("item_type") == "paper"),
+    }
+    version_material = json.dumps([[x["id"], x.get("published_at"), x.get("last_seen_at"), x.get("heat")] for x in enriched], ensure_ascii=False)
+    data_version = compact_time(now) + "-" + hashlib.sha1(version_material.encode("utf-8")).hexdigest()[:8]
+    duration_ms = int((time.monotonic() - started_mono) * 1000)
+    run = {
+        "status": status, "errors": errors, "duration_ms": duration_ms, "started_at": iso(now),
+        "merge_ms": int((time.monotonic() - merge_t0) * 1000),
+        "adapters": run_info,
+    }
+    meta = {
+        "site": {
+            "name": SITE_NAME, "short_name": SITE_SHORT, "tagline": TAGLINE, "github_repo": "ForrestGump618/ai4s-medicine-hot",
+            "site_url": SITE_URL, "version": VERSION, "data_version": data_version,
+            "generated_at": iso(now), "generated_at_local": local_dt(now).strftime("%Y-%m-%d %H:%M"), "day": day_str(now),
+        },
+        "schema": 1,
+        "stats": stats, "layers": LAYERS, "tracks": tracks_meta, "source_health": health,
+        "latest_digest": digest_index(digest), "latest_run": {k: v for k, v in run.items() if k != "adapters"},
+        "methodology": {
+            "collection": "公开学术元数据源定时采集；每个来源独立失败，不互相阻塞。",
+            "ranking": "规则筛选与排序，非大模型打分、非引用次数、非社交媒体热度。",
+            "update_frequency": "GitHub Actions 每 3 小时尝试刷新一次，实际时间可能因队列延迟。",
+            "disclaimer": "科研资讯工具，不构成医疗建议；预印本与在研试验不等同于已验证疗效。",
+        },
+    }
+    data = {"meta": meta, "items": enriched, "digest": digest, "digests_index": digest_index_rows, "archive": archive, "health": health, "run": run, "seen": seen_old, "now": now}
+    return data
+
+
+def save_state_and_archive(data: dict[str, Any], *, state_dir: Path, archive_dir: Path, dist_dir: Path, previous_seen: dict[str, Any] | None = None) -> None:
+    now: datetime = data["now"]
+    now_s = iso(now)
+    active_ids = {x["id"] for x in data["items"]}
+    old_items: dict[str, Any] = (previous_seen or {}).get("items", {}) if isinstance(previous_seen, dict) else {}
+    new_seen: dict[str, Any] = dict(old_items)
+    for item in data["items"]:
+        new_seen[item["id"]] = {
+            "first_seen": item["first_seen_at"], "last_seen": item.get("last_seen_at") or now_s,
+            "last_heat": item.get("heat"), "title": (item.get("title") or "")[:180],
+        }
+    # Keep recently disappeared records so they aren't labelled "new" if they
+    # reappear in tomorrow's feed; cap memory at 60 days / 2,500 records.
+    kept: list[tuple[str, str, dict[str, Any]]] = []
+    for iid, entry in new_seen.items():
+        last_dt = parse_iso(entry.get("last_seen"))
+        if iid in active_ids or (last_dt and (now - last_dt) <= timedelta(days=60)):
+            kept.append((entry.get("last_seen") or "", iid, entry))
+    kept.sort(key=lambda x: x[0], reverse=True)
+    new_seen = {iid: entry for _, iid, entry in kept[:2500]}
+    write_json(state_dir / "seen.json", {"version": 1, "updated_at": now_s, "items": new_seen})
+    write_json(state_dir / "source_health.json", {"updated_at": now_s, "sources": data["health"]})
+    heartbeat = {
+        "last_run_at": now_s, "last_run_local": local_dt(now).strftime("%Y-%m-%d %H:%M"),
+        "status": data["run"]["status"], "duration_ms": data["run"]["duration_ms"],
+        "total": len(data["items"]), "featured": data["meta"]["stats"]["featured"],
+        "errors": data["run"]["errors"], "digest_date": data["digest"]["date"],
+        "data_version": data["meta"]["site"]["data_version"],
+    }
+    write_json(state_dir / "heartbeat.json", heartbeat, indent=2)
+    archive = data.get("archive") or {data["digest"]["date"]: data["digest"]}
+    recent = sorted(archive)[-120:]
+    for day in recent:
+        write_json(archive_dir / "digests" / f"{day}.json", archive[day])
+        write_json(dist_dir / "data" / "digests" / f"{day}.json", archive[day])
+
+
+def previous_items_from_dist(dist_dir: Path) -> list[dict[str, Any]]:
+    data = read_json(dist_dir / "data" / "items.json", [])
+    return data if isinstance(data, list) else []
