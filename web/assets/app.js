@@ -117,6 +117,9 @@
       'Google Research · 研究博客': 'Google Research', '量子位 · QbitAI': '量子位',
       'Berkeley AI Research · 博客': 'BAIR', 'Ars Technica · AI': 'Ars Technica',
       'The Verge · AI': 'The Verge', 'TechCrunch · AI': 'TechCrunch', 'The Decoder · AI': 'The Decoder', 'Science · News': 'Science News'
+      , 'NVIDIA Blog': 'NVIDIA', 'AWS Machine Learning Blog': 'AWS ML', 'GitHub Blog · AI & ML': 'GitHub Blog',
+      'Mistral AI · News': 'Mistral AI', 'MIT Technology Review · AI': 'MIT Tech Review',
+      'Simon Willison · 博客': 'Simon Willison', 'Import AI · 通讯': 'Import AI', 'Latent Space': 'Latent Space'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
   }
@@ -125,7 +128,7 @@
       literature_index: '同行评议文献索引', preprint_server: '预印本服务器', trial_registry: '在研临床试验登记',
       journal_feed: '期刊官方 RSS', journal: '期刊', news_feed: '机构 / 媒体新闻源',
       code_repository: 'GitHub 开源代码', institution_blog: '机构研究博客', conference_index: '会议论文索引'
-      , tech_media: 'AI / 科技媒体', health_media: '医疗健康资讯', science_news: '科学资讯'
+      , tech_media: 'AI / 科技媒体', health_media: '医疗健康资讯', science_news: '科学资讯', independent_blog: '优秀独立博客'
     }[kind] || '公开信源';
   }
   function typeLabel(item) {
@@ -1191,7 +1194,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=10'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=11'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

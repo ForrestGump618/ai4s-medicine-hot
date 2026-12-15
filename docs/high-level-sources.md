@@ -74,3 +74,7 @@ OpenAlex 会议论文只在来源类型为 conference 且会议名通过上述�
 ## 学术数据库与预印本源
 
 PubMed（含高水平期刊定向检索）、OpenAlex（定向检索 + 高水平会议）、Europe PMC、arXiv、medRxiv、bioRxiv、ClinicalTrials.gov，以及 Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence。
+
+## AIHOT 公开示范 RSS
+
+AIHOT 开源仓库给出的 18 个公开 RSS 已全部直接纳入上游采集（不经过 AIHOT 聚合接口），逐项对照、采集方式与可用性见 [aihot-adoption.md](aihot-adoption.md)。

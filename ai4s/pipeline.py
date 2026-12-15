@@ -31,12 +31,15 @@ SOURCE_PRIORITY = {
     "openalex_conferences": 90, "deepmind_blog": 85, "google_research_blog": 83,
     "qbitai": 82, "bair_blog": 84, "ars_ai": 78, "verge_ai": 77,
     "techcrunch_ai": 76, "the_decoder": 75, "science_news": 86,
+    "nvidia_blog": 78, "aws_ml": 78, "github_ai": 78, "mistral_news": 82,
+    "mit_tech_review_ai": 80, "simon_willison": 78, "import_ai": 80, "latent_space": 79,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
 TRUSTED_NEWS_SOURCES = {
     "who_news", "fda_press", "statnews", "medicalxpress", "microsoft_research_blog", "huggingface_blog", "openai_news",
     "deepmind_blog", "google_research_blog",
     "qbitai", "bair_blog", "ars_ai", "verge_ai", "techcrunch_ai", "the_decoder", "science_news",
+    "nvidia_blog", "aws_ml", "github_ai", "mistral_news", "mit_tech_review_ai", "simon_willison", "import_ai", "latent_space",
 }
 NEWS_NOISE_TITLE = re.compile(
     r"\b(?:acquires?|acquisition|subscriptions?|pricing|funding|raises?|valuation|marketing|sales|retail|e-?commerce|advertis\w*)\b",

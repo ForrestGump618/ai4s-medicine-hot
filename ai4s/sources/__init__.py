@@ -41,6 +41,15 @@ ADAPTERS = [
     NatureAdapter("techcrunch_ai", "TechCrunch · AI", "https://techcrunch.com/category/artificial-intelligence/feed/", item_type="news", kind="tech_media", homepage="https://techcrunch.com/category/artificial-intelligence/"),
     NatureAdapter("the_decoder", "The Decoder · AI", "https://the-decoder.com/feed/", item_type="news", kind="tech_media", homepage="https://the-decoder.com/"),
     NatureAdapter("science_news", "Science · News", "https://www.science.org/rss/news_current.xml", item_type="news", kind="science_news", homepage="https://www.science.org/news"),
+    # AIHOT public demonstration RSS sources (remaining upstream feeds; see reference/AIHOT/industry/sources.json)
+    NatureAdapter("nvidia_blog", "NVIDIA Blog", "https://blogs.nvidia.com/feed/", item_type="news", kind="institution_blog", homepage="https://blogs.nvidia.com/"),
+    NatureAdapter("aws_ml", "AWS Machine Learning Blog", "https://aws.amazon.com/blogs/machine-learning/feed/", item_type="news", kind="institution_blog", homepage="https://aws.amazon.com/blogs/machine-learning/"),
+    NatureAdapter("github_ai", "GitHub Blog · AI & ML", "https://github.blog/ai-and-ml/feed/", item_type="news", kind="institution_blog", homepage="https://github.blog/ai-and-ml/"),
+    NatureAdapter("mistral_news", "Mistral AI · News", "https://mistral.ai/news/rss", item_type="news", kind="institution_blog", homepage="https://mistral.ai/news"),
+    NatureAdapter("mit_tech_review_ai", "MIT Technology Review · AI", "https://www.technologyreview.com/topic/artificial-intelligence/feed", item_type="news", kind="tech_media", homepage="https://www.technologyreview.com/topic/artificial-intelligence/"),
+    NatureAdapter("simon_willison", "Simon Willison · 博客", "https://simonwillison.net/atom/everything/", item_type="news", kind="independent_blog", homepage="https://simonwillison.net/"),
+    NatureAdapter("import_ai", "Import AI · 通讯", "https://importai.substack.com/feed", item_type="news", kind="independent_blog", homepage="https://importai.substack.com/"),
+    NatureAdapter("latent_space", "Latent Space", "https://www.latent.space/feed", item_type="news", kind="independent_blog", homepage="https://www.latent.space/"),
 ]
 
 SOURCE_LEVELS = {
@@ -53,6 +62,9 @@ SOURCE_LEVELS = {
     "openai_news": "优秀研究博客", "deepmind_blog": "优秀研究博客", "google_research_blog": "优秀研究博客", "bair_blog": "优秀研究博客",
     "qbitai": "国内 AI 媒体", "ars_ai": "科技媒体", "verge_ai": "科技媒体",
     "techcrunch_ai": "科技媒体", "the_decoder": "科技媒体", "science_news": "科学资讯",
+    "nvidia_blog": "官方 AI 技术博客", "aws_ml": "官方 AI 技术博客", "github_ai": "官方技术博客",
+    "mistral_news": "优秀研究博客", "mit_tech_review_ai": "科技媒体", "simon_willison": "优秀个人博客",
+    "import_ai": "优秀研究通讯", "latent_space": "优秀独立博客",
 }
 SOURCE_CATALOG = {}
 for _adapter in ADAPTERS:
