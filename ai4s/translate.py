@@ -46,7 +46,7 @@ def _call_deepseek(api_key: str, base_url: str, model: str, batch: list[dict[str
         endpoint,
         headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
         json={
-            "model": model, "temperature": 0.1, "max_tokens": 1400,
+            "model": model, "temperature": 0.1, "max_tokens": 2400,
             "response_format": {"type": "json_object"},
             "messages": [
                 {"role": "system", "content": system},
@@ -76,7 +76,7 @@ def translate_and_attach(data: dict[str, Any], archive_dir: Path) -> int:
     failure: collection and publication must continue with English originals.
     """
     key = (os.getenv("DEEPSEEK_API_KEY") or "").strip()
-    model = (os.getenv("DEEPSEEK_MODEL") or "deepseek-chat").strip()
+    model = (os.getenv("DEEPSEEK_MODEL") or "deepseek-flash").strip()
     base_url = (os.getenv("DEEPSEEK_BASE_URL") or "https://api.deepseek.com").strip()
     try:
         limit = max(0, int(os.getenv("DEEPSEEK_TRANSLATE_LIMIT") or "12"))
