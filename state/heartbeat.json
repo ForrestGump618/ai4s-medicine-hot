@@ -1,17 +1,11 @@
 {
-  "last_run_at": "2026-12-15T13:28:51Z",
-  "last_run_local": "2026-12-15 21:28",
-  "status": "partial",
-  "duration_ms": 3712,
-  "total": 121,
+  "last_run_at": "2026-12-15T14:25:24Z",
+  "last_run_local": "2026-12-15 22:25",
+  "status": "ok",
+  "duration_ms": 4482,
+  "total": 128,
   "featured": 9,
-  "errors": [
-    {
-      "source": "import_ai",
-      "name": "Import AI · 通讯",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
-    }
-  ],
+  "errors": [],
   "digest_date": "2026-12-15",
-  "data_version": "20261215-b3c4e06096"
+  "data_version": "20261215-c869efb116"
 }
