@@ -565,7 +565,11 @@
     </section>`;
     const topicsSection = `<section class="section">
       ${sectionHead('', '研究方向', '3 个板块 · 12 个方向', `<a class="section-link" href="#/topics">完整方向列表${icon('arrowRight', 15)}</a>`)}
-      <div class="topic-rail">${allTracks.map(topicMiniCard).join('')}</div>
+      <div class="rail-shell topic-rail-shell">
+        <button class="rail-control rail-prev" data-action="rail-scroll" data-value="-1" type="button" aria-controls="home-topic-rail" aria-label="向左查看更多研究方向" title="向左查看更多" disabled>${icon('chevronRight', 16)}</button>
+        <div class="topic-rail" id="home-topic-rail" data-edge-scroll aria-label="研究方向横向列表">${allTracks.map(topicMiniCard).join('')}</div>
+        <button class="rail-control rail-next" data-action="rail-scroll" data-value="1" type="button" aria-controls="home-topic-rail" aria-label="向右查看更多研究方向" title="向右查看更多" disabled>${icon('chevronRight', 16)}</button>
+      </div>
     </section>`;
     const feedTitle = mode === 'featured' ? '最新精选' : '最新动态';
     const feedSub = mode === 'featured' ? '把高分记录放进同一个阅读序列' : '按发表或登记更新时间倒序';
@@ -792,7 +796,11 @@
   function renderAbout() {
     const meta = state.meta, stats = meta.stats, tracks = meta.tracks || [];
     const health = meta.source_health || [];
-    const sourcesHtml = health.map((s) => `<div class="source-card"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)} · ${s.status === 'ok' ? '本次采集正常' : '本次抓取异常：' + esc(s.error || '未知错误')}${s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : ''}</p></div><div class="source-card-count"><b>${s.status === 'ok' ? num(s.count) : '—'}</b>${s.status === 'ok' ? '条相关记录' : '待恢复'}</div></div>`).join('');
+    const sourcesHtml = health.map((s) => {
+      const ok = s.status === 'ok';
+      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)}${ok ? (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : ' · ' + esc(s.error || '未知错误')}`;
+      return `<div class="source-card${ok ? '' : ' has-error'}" title="${esc(metaLine)}"><span class="source-dot${ok ? '' : ' err'}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${metaLine}</p></div><div class="source-card-count"><b>${ok ? num(s.count) : '—'}</b>${ok ? '条相关记录' : '待恢复'}</div></div>`;
+    }).join('');
     const layersHtml = (meta.layers || []).map((l) => `<div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>${esc(l.num)} ${esc(l.name)}</div><p>${tracks.filter((t) => t.layer === l.id).sort((a, b) => a.num.localeCompare(b.num)).map((t) => esc(t.name)).join(' · ')}</p></div>`).join('');
     const apiCards = [
       ['全部条目 JSON', './data/items.json', 'data/items.json'], ['站点元数据', './data/meta.json', 'data/meta.json'],
@@ -809,7 +817,7 @@
           <section class="prose-card" style="margin-top:16px"><h2>${icon('refresh', 18)}更新机制</h2><ul><li>GitHub Actions 约每 5 分钟拉取公开来源；部分来源异常时合并线上已有记录。</li><li>浏览器每分钟检查数据版本。仅内容变化时静默更新；详情阅读、输入或已滚动时不重绘当前页面。</li><li>每日简报只收录达到门槛的记录，数量不足时不补齐；无新收录时回看近 72 小时并明确标注。</li></ul></section>
         </div>
         <div>
-          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)}/${num(stats.sources)} 正常</small></h2><p>每个来源独立重试与失败隔离，单一接口异常不阻塞其他记录。抓取的是近期有界窗口，并非全量系统综述检索。</p><div style="margin-top:10px">${sourcesHtml}</div></section>
+          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)}/${num(stats.sources)} 正常</small></h2><p>每个来源独立重试与失败隔离，单一接口异常不阻塞其他记录。抓取的是近期有界窗口，并非全量系统综述检索。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可在列表内滚动">${sourcesHtml}</div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('code', 18)}开放数据</h2><p>只读静态 JSON、XML 与 Markdown，无需 API Key。</p><div class="api-grid">${apiCards}</div><div class="endpoint-list"><div class="endpoint"><code>feed.xml</code><span>综合 RSS。</span></div><div class="endpoint"><code>feeds/&lt;方向&gt;.xml</code><span>12 个方向 RSS。</span></div><div class="endpoint"><code>data/digests/YYYY-MM-DD.json</code><span>按日归档的简报。</span></div><div class="endpoint"><code>data/research-history.json</code><span>长期研究目录（紧凑元数据）。</span></div></div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('shield', 18)}使用边界</h2><ul><li>科研信息工具，不构成医疗建议。</li><li>预印本未经同行评议；在研登记不代表疗效；新闻动态以原始发布为准。</li><li>方向标签由规则生成，可能有误判；结论摘录直接取自摘要。</li><li>标题、摘要与元数据版权属于原作者与出版方；本站不转载全文。</li></ul></section>
         </div>
@@ -907,7 +915,99 @@
     }
     view.setAttribute('aria-busy', 'false');
     updateChrome();
+    initRails(view);
   }
+
+  /* ============================================================
+     Direction rail: edge hover auto-pan + accessible controls
+     ============================================================ */
+  const railUpdaters = [];
+  let railResizeTimer = 0;
+  function initRails(root) {
+    railUpdaters.length = 0;
+    const reduced = Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    root.querySelectorAll('[data-edge-scroll]').forEach((rail) => {
+      const shell = rail.closest('.rail-shell');
+      if (!shell) return;
+      const controls = Array.from(shell.querySelectorAll('[data-action="rail-scroll"]'));
+      let dir = 0, strength = 0, raf = 0, lastTs = 0, dwellUntil = 0, hover = false;
+      const maxScroll = () => Math.max(0, rail.scrollWidth - rail.clientWidth);
+      const update = () => {
+        const max = maxScroll();
+        const overflow = max > 4;
+        const canPrev = overflow && rail.scrollLeft > 2;
+        const canNext = overflow && rail.scrollLeft < max - 2;
+        shell.classList.toggle('has-overflow', overflow);
+        shell.classList.toggle('can-prev', canPrev);
+        shell.classList.toggle('can-next', canNext);
+        shell.classList.toggle('is-pan-prev', hover && dir < 0);
+        shell.classList.toggle('is-pan-next', hover && dir > 0);
+        controls.forEach((btn) => {
+          const on = Number(btn.dataset.value) < 0 ? canPrev : canNext;
+          btn.disabled = !on;
+          btn.tabIndex = on ? 0 : -1;
+          btn.setAttribute('aria-hidden', on ? 'false' : 'true');
+        });
+      };
+      const stop = () => {
+        dir = 0; strength = 0; lastTs = 0;
+        if (raf) { cancelAnimationFrame(raf); raf = 0; }
+        shell.classList.remove('is-pan-prev', 'is-pan-next');
+      };
+      const step = (ts) => {
+        raf = 0;
+        if (!dir || !hover || document.hidden) return;
+        if (ts < dwellUntil) { raf = requestAnimationFrame(step); return; }
+        if (!lastTs) lastTs = ts;
+        const dt = Math.min(40, ts - lastTs); lastTs = ts;
+        const max = maxScroll();
+        if ((dir < 0 && rail.scrollLeft <= 0.5) || (dir > 0 && rail.scrollLeft >= max - 0.5)) {
+          stop(); update(); return;
+        }
+        const speed = 70 + 620 * Math.pow(strength, 1.35);
+        rail.scrollLeft = Math.max(0, Math.min(max, rail.scrollLeft + dir * speed * dt / 1000));
+        update();
+        if (dir) raf = requestAnimationFrame(step);
+      };
+      const onMove = (event) => {
+        if (reduced || event.pointerType === 'touch') return;
+        const rect = rail.getBoundingClientRect();
+        if (!rect.width) return;
+        hover = true;
+        const x = event.clientX - rect.left;
+        const zone = Math.min(76, Math.max(46, rect.width * 0.11));
+        let nextDir = 0, nextStrength = 0;
+        if (x <= zone) { nextDir = -1; nextStrength = (zone - Math.max(0, x)) / zone; }
+        else if (x >= rect.width - zone) { nextDir = 1; nextStrength = (Math.min(rect.width, x) - (rect.width - zone)) / zone; }
+        if (nextDir && nextDir !== dir) { dwellUntil = performance.now() + 120; lastTs = 0; }
+        dir = nextDir;
+        strength = Math.max(0, Math.min(1, nextStrength));
+        if (dir) { if (!raf) raf = requestAnimationFrame(step); }
+        else if (raf) { cancelAnimationFrame(raf); raf = 0; }
+        update();
+      };
+      const onLeave = () => { hover = false; stop(); update(); };
+      shell.addEventListener('pointermove', onMove);
+      shell.addEventListener('pointerenter', (event) => { if (event.pointerType !== 'touch') hover = true; });
+      shell.addEventListener('pointerleave', onLeave);
+      rail.addEventListener('pointerdown', stop);
+      rail.addEventListener('wheel', stop, { passive: true });
+      controls.forEach((btn) => btn.addEventListener('click', () => {
+        const card = rail.querySelector('.topic-mini-card');
+        const stepBy = Math.max(160, rail.clientWidth * 0.55, card ? card.getBoundingClientRect().width + 9 : 140);
+        const target = Number(btn.dataset.value) > 0 ? Math.min(maxScroll(), rail.scrollLeft + stepBy) : Math.max(0, rail.scrollLeft - stepBy);
+        if (reduced) { rail.scrollLeft = target; update(); }
+        else rail.scrollTo({ left: target, behavior: 'smooth' });
+      }));
+      rail.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+      railUpdaters.push(update);
+      requestAnimationFrame(update);
+    });
+  }
+  window.addEventListener('resize', () => {
+    clearTimeout(railResizeTimer);
+    railResizeTimer = setTimeout(() => railUpdaters.forEach((update) => update()), 120);
+  });
 
   /* ============================================================
      Search
@@ -1085,6 +1185,7 @@
   }
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
+    if (action === 'rail-scroll') return;
     if (action === 'open-search') return openSearch();
     if (action === 'close-search') return closeSearch();
     if (action === 'clear-search') return clearSearch();
@@ -1194,7 +1295,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=11'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=12'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and
