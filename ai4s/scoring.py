@@ -25,6 +25,7 @@ AI_STRONG: list[re.Pattern[str]] = [
         r"\b(?:algorithm|algorithms)\b.{0,45}\b(?:predict|classif|detect|rank|optimiz|stratify)\w*", r"\bmachine[- ]intelligence\b",
     ]
 ]
+AI_STRONG.append(re.compile(r"人工智能|大模型|大语言模型|机器学习|深度学习|神经网络|生成式|多模态|智能体|语言模型|基础模型|数字孪生|计算机视觉|自然语言处理|强化学习|联邦学习|智能诊断|智能诊疗"))
 
 MEDICAL_CONTEXT = re.compile(
     r"\b(?:medicine|medical|biomedical|biomedicine|biomarkers?|clinical|clinician|patient|patients|disease|diseases|diagnosis|diagnostic|therapy|therapeutic|treatment|treatments|"
@@ -53,6 +54,9 @@ SCIENCE_CONTEXT = re.compile(
     r"medic\w*|health\w*|clinic\w*|disease\w*|cancer|cell\w*|science|scientific|research|laborator\w*|lab|"
     r"neuroscience|immunolog\w*|microbi\w*|therapeut\w*|diagnos\w*|vaccine\w*|epidemiolog\w*|biomarker\w*)\b",
     re.IGNORECASE,
+)
+CHINESE_MEDICAL_CONTEXT = re.compile(
+    r"医学|医疗|医药|医院|临床|患者|疾病|诊断|治疗|药物|药理|生物|生命|基因|基因组|蛋白|蛋白质|细胞|免疫|肿瘤|癌症|神经|脑|健康|科研|研究|科学|论文|实验|化学|分子|疫苗|微生物|组学|测序|影像|病理|公共卫生|流行病|生物医学|生命科学|医疗器械|体外诊断|临床研究"
 )
 
 COMMENTARY_TYPES = {"editorial", "comment", "letter", "news", "published erratum", "expression of concern", "retraction of publication"}
@@ -235,12 +239,12 @@ def is_non_research_title(title: str) -> bool:
 
 
 def is_medical(text: str) -> bool:
-    return bool(MEDICAL_CONTEXT.search(text or ""))
+    return bool(MEDICAL_CONTEXT.search(text or "") or CHINESE_MEDICAL_CONTEXT.search(text or ""))
 
 
 def is_research_context(text: str) -> bool:
     """Broader health/science context for official blogs and vetted news."""
-    return bool(SCIENCE_CONTEXT.search(text or ""))
+    return bool(SCIENCE_CONTEXT.search(text or "") or CHINESE_MEDICAL_CONTEXT.search(text or ""))
 
 
 def has_frontier_ai(text: str) -> bool:

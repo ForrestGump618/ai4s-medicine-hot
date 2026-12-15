@@ -72,3 +72,5 @@ aiphas 的“翻译”按钮只是把中文速读切换为英文原文；真正�
 - 方向名称已拓宽为“分子与药物设计、基因组与单细胞多组学、药物发现与药理、医学影像与计算病理、精准诊断与生物标志物、生理监测与数字健康、临床推理与决策支持、卫生系统与健康政策”等更宽的栏目；
 - DeepSeek 翻译写入可选流水线：Actions 只从 `DEEPSEEK_API_KEY` Secret 读取，默认模型 `deepseek-flash`，按内容哈希缓存到 `archive/translations.json`，每次最多新翻 12 条；没有 Secret 时自动跳过并保留英文原文；
 - 周报不发送邮件；静态页面由 Actions 定时生成新数据版本，GitHub Pages 更新后浏览器轮询切换，订阅和退订表单不采集邮箱。
+
+- 已通过 Wechat2RSS 公开镜像接入 7 个 AI/研究类微信公众号（机器之心、量子位、新智元、PaperWeekly、集智俱乐部、我爱计算机视觉、夕小瑶科技说），详见 [wechat-sources.md](wechat-sources.md)。

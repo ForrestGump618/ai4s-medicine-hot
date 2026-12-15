@@ -9,6 +9,7 @@ from .openalex import OpenAlexAdapter
 from .openalex_conferences import OpenAlexConferencesAdapter
 from .preprints import PreprintAdapter
 from .pubmed import PubMedAdapter
+from .wechat_rss import WeChatRSSAdapter
 
 ADAPTERS = [
     PubMedAdapter(),
@@ -89,6 +90,19 @@ _AIPHAS_EXTRA_FEEDS = [
 for _id, _name, _url, _type, _kind, _level, _home in _AIPHAS_EXTRA_FEEDS:
     ADAPTERS.append(NatureAdapter(_id, _name, _url, item_type=_type, kind=_kind, homepage=_home))
 
+# Public Wechat2RSS mirror feeds for selected AI / AI-for-research accounts.
+_WECHAT_FEEDS = [
+    ("wechat_jiqizhixin", "微信公众号 · 机器之心", "https://wechat2rss.xlab.app/feed/51e92aad2728acdd1fda7314be32b16639353001.xml", "机器之心"),
+    ("wechat_qbitai", "微信公众号 · 量子位", "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml", "量子位"),
+    ("wechat_aiera", "微信公众号 · 新智元", "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml", "新智元"),
+    ("wechat_paperweekly", "微信公众号 · PaperWeekly", "https://wechat2rss.xlab.app/feed/3be891c2f4e526629ab055a297cc2cd6c1f0a563.xml", "PaperWeekly"),
+    ("wechat_swarma", "微信公众号 · 集智俱乐部", "https://wechat2rss.xlab.app/feed/8540570d27c0bfe0a219173cf1ace83ae79445cb.xml", "集智俱乐部"),
+    ("wechat_cv", "微信公众号 · 我爱计算机视觉", "https://wechat2rss.xlab.app/feed/b81ffcfff1107b5265cd7e39de610dc7ca72caf4.xml", "我爱计算机视觉"),
+    ("wechat_xiaoyao", "微信公众号 · 夕小瑶科技说", "https://wechat2rss.xlab.app/feed/a1cd365aa14ed7d64cabfc8aa086da40ecaba34d.xml", "夕小瑶科技说"),
+]
+for _id, _name, _url, _account in _WECHAT_FEEDS:
+    ADAPTERS.append(WeChatRSSAdapter(_id, _name, _url, account=_account))
+
 SOURCE_LEVELS = {
     "pubmed": "同行评议文献库", "medrxiv": "预印本", "biorxiv": "预印本", "arxiv": "预印本", "clinicaltrials": "试验注册",
     "nature_medicine": "顶级期刊", "nature_biotech": "顶级期刊", "npj_digital_medicine": "高影响力专科期刊",
@@ -105,6 +119,8 @@ SOURCE_LEVELS = {
 }
 for _row in _AIPHAS_EXTRA_FEEDS:
     SOURCE_LEVELS[_row[0]] = _row[5]
+for _row in _WECHAT_FEEDS:
+    SOURCE_LEVELS[_row[0]] = "微信公众号"
 SOURCE_CATALOG = {}
 for _adapter in ADAPTERS:
     _meta = _adapter.describe()

@@ -131,6 +131,9 @@
       'medRxiv · Health Informatics': 'medRxiv Health', 'ScienceDaily · Biochemistry': 'ScienceDaily',
       'Endpoints News': 'Endpoints', 'GEN · Genetic Engineering & Biotechnology News': 'GEN', 'BioPharma Dive': 'BioPharma Dive',
       'The Scientist': 'The Scientist', 'MIT Technology Review · Biotechnology': 'MIT Tech Biotech'
+      , '微信公众号 · 机器之心': '机器之心（公众号）', '微信公众号 · 量子位': '量子位（公众号）', '微信公众号 · 新智元': '新智元（公众号）',
+      '微信公众号 · PaperWeekly': 'PaperWeekly（公众号）', '微信公众号 · 集智俱乐部': '集智俱乐部（公众号）',
+      '微信公众号 · 我爱计算机视觉': '我爱计算机视觉（公众号）', '微信公众号 · 夕小瑶科技说': '夕小瑶科技说（公众号）'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
   }
@@ -140,6 +143,7 @@
       journal_feed: '期刊官方 RSS', journal: '期刊', news_feed: '机构 / 媒体新闻源',
       code_repository: 'GitHub 开源代码', institution_blog: '机构研究博客', conference_index: '会议论文索引'
       , tech_media: 'AI / 科技媒体', health_media: '医疗健康资讯', science_news: '科学资讯', independent_blog: '优秀独立博客'
+      , wechat_mp: '微信公众号（公开 RSS 镜像）'
     }[kind] || '公开信源';
   }
   function typeLabel(item) {
@@ -1315,7 +1319,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=14'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=15'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

@@ -42,6 +42,8 @@ SOURCE_PRIORITY = {
     "biorxiv_immunology": 78, "biorxiv_cancer_biology": 79, "medrxiv_health_informatics": 80,
     "sciencedaily_biochemistry": 82, "endpoints_news": 82, "gen_news": 80, "biopharma_dive": 80,
     "the_scientist": 82, "mit_tech_review_biotech": 82,
+    "wechat_jiqizhixin": 84, "wechat_qbitai": 83, "wechat_aiera": 82, "wechat_paperweekly": 83,
+    "wechat_swarma": 82, "wechat_cv": 82, "wechat_xiaoyao": 80,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
 TRUSTED_NEWS_SOURCES = {
@@ -50,6 +52,7 @@ TRUSTED_NEWS_SOURCES = {
     "qbitai", "bair_blog", "ars_ai", "verge_ai", "techcrunch_ai", "the_decoder", "science_news",
     "nvidia_blog", "aws_ml", "github_ai", "mistral_news", "mit_tech_review_ai", "simon_willison", "import_ai", "latent_space",
     "sciencedaily_biochemistry", "endpoints_news", "gen_news", "biopharma_dive", "the_scientist", "mit_tech_review_biotech",
+    "wechat_jiqizhixin", "wechat_qbitai", "wechat_aiera", "wechat_paperweekly", "wechat_swarma", "wechat_cv", "wechat_xiaoyao",
 }
 NEWS_NOISE_TITLE = re.compile(
     r"\b(?:acquires?|acquisition|subscriptions?|pricing|funding|raises?|valuation|marketing|sales|retail|e-?commerce|advertis\w*)\b",
