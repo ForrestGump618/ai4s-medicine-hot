@@ -120,6 +120,17 @@
       , 'NVIDIA Blog': 'NVIDIA', 'AWS Machine Learning Blog': 'AWS ML', 'GitHub Blog · AI & ML': 'GitHub Blog',
       'Mistral AI · News': 'Mistral AI', 'MIT Technology Review · AI': 'MIT Tech Review',
       'Simon Willison · 博客': 'Simon Willison', 'Import AI · 通讯': 'Import AI', 'Latent Space': 'Latent Space'
+      , 'Nature Methods': 'Nature Methods', 'Nature Genetics': 'Nature Genetics', 'Nature Neuroscience': 'Nature Neuroscience',
+      'Nature Chemical Biology': 'Nat Chem Biol', 'New England Journal of Medicine': 'NEJM', 'Lancet Digital Health': 'Lancet Digital',
+      'Nature Communications': 'Nat Commun', 'Nature Computational Science': 'Nat Comput Sci', 'Communications Biology': 'Commun Biol',
+      'PLOS Computational Biology': 'PLOS Comp Bio', 'PLOS Biology': 'PLOS Biology',
+      'bioRxiv · Bioinformatics': 'bioRxiv Bioinformatics', 'bioRxiv · Synthetic Biology': 'bioRxiv SynBio',
+      'bioRxiv · Neuroscience': 'bioRxiv Neuro', 'bioRxiv · Genomics': 'bioRxiv Genomics',
+      'bioRxiv · Systems Biology': 'bioRxiv Systems', 'bioRxiv · Cell Biology': 'bioRxiv Cell',
+      'bioRxiv · Immunology': 'bioRxiv Immunology', 'bioRxiv · Cancer Biology': 'bioRxiv Cancer',
+      'medRxiv · Health Informatics': 'medRxiv Health', 'ScienceDaily · Biochemistry': 'ScienceDaily',
+      'Endpoints News': 'Endpoints', 'GEN · Genetic Engineering & Biotechnology News': 'GEN', 'BioPharma Dive': 'BioPharma Dive',
+      'The Scientist': 'The Scientist', 'MIT Technology Review · Biotechnology': 'MIT Tech Biotech'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
   }
@@ -1295,7 +1306,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=12'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=13'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

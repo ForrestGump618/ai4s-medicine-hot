@@ -33,6 +33,15 @@ SOURCE_PRIORITY = {
     "techcrunch_ai": 76, "the_decoder": 75, "science_news": 86,
     "nvidia_blog": 78, "aws_ml": 78, "github_ai": 78, "mistral_news": 82,
     "mit_tech_review_ai": 80, "simon_willison": 78, "import_ai": 80, "latent_space": 79,
+    "nature_main": 90, "nature_methods": 89, "nature_genetics": 89, "nature_neuroscience": 88,
+    "nature_chemical_biology": 86, "science_main": 90, "nejm": 91, "lancet_digital_health": 88,
+    "nature_communications": 84, "nature_computational_science": 86, "communications_biology": 83,
+    "elife": 85, "plos_computational_biology": 82, "plos_biology": 82,
+    "biorxiv_bioinformatics": 80, "biorxiv_synthetic_biology": 79, "biorxiv_neuroscience": 78,
+    "biorxiv_genomics": 80, "biorxiv_systems_biology": 79, "biorxiv_cell_biology": 79,
+    "biorxiv_immunology": 78, "biorxiv_cancer_biology": 79, "medrxiv_health_informatics": 80,
+    "sciencedaily_biochemistry": 82, "endpoints_news": 82, "gen_news": 80, "biopharma_dive": 80,
+    "the_scientist": 82, "mit_tech_review_biotech": 82,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
 TRUSTED_NEWS_SOURCES = {
@@ -40,6 +49,7 @@ TRUSTED_NEWS_SOURCES = {
     "deepmind_blog", "google_research_blog",
     "qbitai", "bair_blog", "ars_ai", "verge_ai", "techcrunch_ai", "the_decoder", "science_news",
     "nvidia_blog", "aws_ml", "github_ai", "mistral_news", "mit_tech_review_ai", "simon_willison", "import_ai", "latent_space",
+    "sciencedaily_biochemistry", "endpoints_news", "gen_news", "biopharma_dive", "the_scientist", "mit_tech_review_biotech",
 }
 NEWS_NOISE_TITLE = re.compile(
     r"\b(?:acquires?|acquisition|subscriptions?|pricing|funding|raises?|valuation|marketing|sales|retail|e-?commerce|advertis\w*)\b",

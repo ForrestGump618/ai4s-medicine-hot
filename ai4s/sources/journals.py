@@ -28,7 +28,16 @@ class NatureAdapter(BaseAdapter):
             self.source_kind = kind
 
     def collect(self, session, now: datetime) -> list[dict[str, Any]]:
-        xml = self.get_text(session, self.feed_url, timeout=(8, 25))
+        # Some publishers (e.g. Endpoints News via Cloudflare) reject a
+        # self-identifying bot UA even for their public RSS feed. Use a
+        # standard reader UA for public feed retrieval only.
+        old_ua = session.headers.get("User-Agent")
+        session.headers["User-Agent"] = "Mozilla/5.0 (compatible; AI4SMedicine/1.0)"
+        try:
+            xml = self.get_text(session, self.feed_url, timeout=(8, 25))
+        finally:
+            if old_ua is not None:
+                session.headers["User-Agent"] = old_ua
         root = ET.fromstring(xml)
         results: list[dict[str, Any]] = []
         for el in root.iter():

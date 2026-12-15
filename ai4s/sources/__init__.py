@@ -52,6 +52,43 @@ ADAPTERS = [
     NatureAdapter("latent_space", "Latent Space", "https://www.latent.space/feed", item_type="news", kind="independent_blog", homepage="https://www.latent.space/"),
 ]
 
+# aiphas.ai public RSS register, direct upstream (Cell and FierceBiotech return
+# 403 to this collector and remain covered indirectly through PubMed/OpenAlex).
+# Duplicate records merge through DOI/title; each direct feed keeps provenance.
+_AIPHAS_EXTRA_FEEDS = [
+    ("nature_main", "Nature", "https://www.nature.com/nature.rss", "paper", "journal_feed", "顶级期刊", "https://www.nature.com/"),
+    ("nature_methods", "Nature Methods", "https://www.nature.com/nmeth.rss", "paper", "journal_feed", "顶级期刊", "https://www.nature.com/nmeth/"),
+    ("nature_genetics", "Nature Genetics", "https://www.nature.com/ng.rss", "paper", "journal_feed", "顶级期刊", "https://www.nature.com/ng/"),
+    ("nature_neuroscience", "Nature Neuroscience", "https://www.nature.com/neuro.rss", "paper", "journal_feed", "顶级期刊", "https://www.nature.com/neuro/"),
+    ("nature_chemical_biology", "Nature Chemical Biology", "https://www.nature.com/nchembio.rss", "paper", "journal_feed", "高影响力专科期刊", "https://www.nature.com/nchembio/"),
+    ("science_main", "Science", "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science", "paper", "journal_feed", "顶级期刊", "https://www.science.org/"),
+    ("nejm", "New England Journal of Medicine", "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss", "paper", "journal_feed", "顶级期刊", "https://www.nejm.org/"),
+    ("lancet_digital_health", "Lancet Digital Health", "https://www.thelancet.com/rssfeed/landig_current.xml", "paper", "journal_feed", "高影响力专科期刊", "https://www.thelancet.com/journals/landig/"),
+    ("nature_communications", "Nature Communications", "https://www.nature.com/ncomms.rss", "paper", "journal_feed", "高影响力期刊", "https://www.nature.com/ncomms/"),
+    ("nature_computational_science", "Nature Computational Science", "https://www.nature.com/natcomputsci.rss", "paper", "journal_feed", "高影响力专科期刊", "https://www.nature.com/natcomputsci/"),
+    ("communications_biology", "Communications Biology", "https://www.nature.com/commsbio.rss", "paper", "journal_feed", "高影响力期刊", "https://www.nature.com/commsbio/"),
+    ("elife", "eLife", "https://elifesciences.org/rss/recent.xml", "paper", "journal_feed", "开放获取高水平期刊", "https://elifesciences.org/"),
+    ("plos_computational_biology", "PLOS Computational Biology", "https://journals.plos.org/ploscompbiol/feed/atom", "paper", "journal_feed", "开放获取高水平期刊", "https://journals.plos.org/ploscompbiol/"),
+    ("plos_biology", "PLOS Biology", "https://journals.plos.org/plosbiology/feed/atom", "paper", "journal_feed", "开放获取高水平期刊", "https://journals.plos.org/plosbiology/"),
+    ("biorxiv_bioinformatics", "bioRxiv · Bioinformatics", "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioinformatics", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("biorxiv_synthetic_biology", "bioRxiv · Synthetic Biology", "https://connect.biorxiv.org/biorxiv_xml.php?subject=synthetic_biology", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("biorxiv_neuroscience", "bioRxiv · Neuroscience", "https://connect.biorxiv.org/biorxiv_xml.php?subject=neuroscience", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("biorxiv_genomics", "bioRxiv · Genomics", "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("biorxiv_systems_biology", "bioRxiv · Systems Biology", "https://connect.biorxiv.org/biorxiv_xml.php?subject=systems_biology", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("biorxiv_cell_biology", "bioRxiv · Cell Biology", "https://connect.biorxiv.org/biorxiv_xml.php?subject=cell_biology", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("biorxiv_immunology", "bioRxiv · Immunology", "https://connect.biorxiv.org/biorxiv_xml.php?subject=immunology", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("biorxiv_cancer_biology", "bioRxiv · Cancer Biology", "https://connect.biorxiv.org/biorxiv_xml.php?subject=cancer_biology", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),
+    ("medrxiv_health_informatics", "medRxiv · Health Informatics", "https://connect.medrxiv.org/medrxiv_xml.php?subject=health_informatics", "preprint", "preprint_feed", "预印本", "https://www.medrxiv.org/"),
+    ("sciencedaily_biochemistry", "ScienceDaily · Biochemistry", "https://www.sciencedaily.com/rss/matter_energy/biochemistry.xml", "news", "science_news", "科学资讯", "https://www.sciencedaily.com/news/matter_energy/biochemistry/"),
+    ("endpoints_news", "Endpoints News", "https://endpts.com/feed/", "news", "health_media", "生物医药资讯", "https://endpts.com/"),
+    ("gen_news", "GEN · Genetic Engineering & Biotechnology News", "https://www.genengnews.com/feed/", "news", "health_media", "生物技术媒体", "https://www.genengnews.com/"),
+    ("biopharma_dive", "BioPharma Dive", "https://www.biopharmadive.com/feeds/news/", "news", "health_media", "生物医药资讯", "https://www.biopharmadive.com/"),
+    ("the_scientist", "The Scientist", "https://www.the-scientist.com/atom/latest", "news", "science_news", "科学资讯", "https://www.the-scientist.com/"),
+    ("mit_tech_review_biotech", "MIT Technology Review · Biotechnology", "https://www.technologyreview.com/topic/biotechnology/feed", "news", "tech_media", "科技媒体", "https://www.technologyreview.com/topic/biotechnology/"),
+]
+for _id, _name, _url, _type, _kind, _level, _home in _AIPHAS_EXTRA_FEEDS:
+    ADAPTERS.append(NatureAdapter(_id, _name, _url, item_type=_type, kind=_kind, homepage=_home))
+
 SOURCE_LEVELS = {
     "pubmed": "同行评议文献库", "medrxiv": "预印本", "biorxiv": "预印本", "arxiv": "预印本", "clinicaltrials": "试验注册",
     "nature_medicine": "顶级期刊", "nature_biotech": "顶级期刊", "npj_digital_medicine": "高影响力专科期刊",
@@ -66,6 +103,8 @@ SOURCE_LEVELS = {
     "mistral_news": "优秀研究博客", "mit_tech_review_ai": "科技媒体", "simon_willison": "优秀个人博客",
     "import_ai": "优秀研究通讯", "latent_space": "优秀独立博客",
 }
+for _row in _AIPHAS_EXTRA_FEEDS:
+    SOURCE_LEVELS[_row[0]] = _row[5]
 SOURCE_CATALOG = {}
 for _adapter in ADAPTERS:
     _meta = _adapter.describe()

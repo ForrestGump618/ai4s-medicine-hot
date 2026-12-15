@@ -9,7 +9,7 @@
 
 ## 功能概览
 
-- **38 个公开来源**：PubMed、medRxiv、bioRxiv、arXiv、ClinicalTrials.gov、OpenAlex、Europe PMC、Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、世界卫生组织新闻、美国 FDA 新闻稿、Medical Xpress、STAT News、GitHub 精选生物医学 AI 开源项目（21 个经人工筛选的仓库）、Microsoft Research 博客、Hugging Face 博客、OpenAI 新闻、Google DeepMind 博客、Google Research 博客、Berkeley AI Research 博客、量子位 QbitAI、Ars Technica AI、The Verge AI、TechCrunch AI、The Decoder、Science News、AIHOT 公开示范的全部 18 个 RSS（含 NVIDIA、AWS ML、GitHub AI、Mistral、MIT Technology Review、Simon Willison、Import AI、Latent Space）、OpenAlex 高水平会议论文。GitHub 仓库与机构新闻作为独立内容类型展示，不进入研究精选与简报，也不伪装成论文证据。
+- **67 个公开来源**：PubMed、medRxiv、bioRxiv、arXiv、ClinicalTrials.gov、OpenAlex、Europe PMC、Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、世界卫生组织新闻、美国 FDA 新闻稿、Medical Xpress、STAT News、GitHub 精选生物医学 AI 开源项目（21 个经人工筛选的仓库）、Microsoft Research 博客、Hugging Face 博客、OpenAI 新闻、Google DeepMind 博客、Google Research 博客、Berkeley AI Research 博客、量子位 QbitAI、Ars Technica AI、The Verge AI、TechCrunch AI、The Decoder、Science News、AIHOT 公开示范的全部 18 个 RSS（含 NVIDIA、AWS ML、GitHub AI、Mistral、MIT Technology Review、Simon Willison、Import AI、Latent Space）、OpenAlex 高水平会议论文。GitHub 仓库与机构新闻作为独立内容类型展示，不进入研究精选与简报，也不伪装成论文证据。
 - **3 个板块、12 个研究方向**：发现与实验、临床诊疗与监测、证据与健康系统；每个板块 4 个方向。
 - **内容分层**：研究层只保留有原始方法/结果的同行评议论文、达到门槛的预印本与干预性在研试验；新闻观点、教育/护理调查、小规模 pilot、低价值综述、更正/撤稿声明与数据存储平台记录不进入发布快照。普通期刊中的常规回顾性 ML 应用需具备前沿 AI 方法或更强研究设计，系统综述仅在顶级/高影响力专科期刊保留。资讯层、开源项目与中水平来源按较宽的相关性门槛独立展示，并继续排除融资/订阅等商业噪声；它们不会进入研究精选、每日简报或热度榜。
 - **规则精选与证据合并**：主题相关性、证据线索与时效性；DOI、PMID、arXiv、NCT 与规范化标题合并同一记录；数据库/索引重复只保留来源，不计为独立证据或热度。
@@ -44,12 +44,12 @@
 11. **医疗 AI 安全与治理** `safety-governance`：监管、患者安全、上市后监测、偏见与公平、隐私、可解释性与报告规范。
 12. **卫生系统实施与公众健康** `health-systems`：实施科学、临床工作流与医护负担、卫生经济学、基层/远程医疗、资源有限地区与公众健康。
 
-设计说明见 [docs/taxonomy.md](docs/taxonomy.md)，信源与会议/期刊清单见 [docs/high-level-sources.md](docs/high-level-sources.md)，AIHOT 信源对照与采集方式见 [docs/aihot-adoption.md](docs/aihot-adoption.md)。每条记录只有一个主方向；LLM、图神经网络、多模态模型等另存为跨方向的方法标签。
+设计说明见 [docs/taxonomy.md](docs/taxonomy.md)，信源与会议/期刊清单见 [docs/high-level-sources.md](docs/high-level-sources.md)，AIHOT 信源对照与采集方式见 [docs/aihot-adoption.md](docs/aihot-adoption.md)，aiphas.ai 信源/设计研究与公众号、翻译、周报可行性见 [docs/aiphas-study.md](docs/aiphas-study.md)。每条记录只有一个主方向；LLM、图神经网络、多模态模型等另存为跨方向的方法标签。
 
 ## 架构
 
 ```text
-38 个公开来源（并行、各自重试与失败隔离；覆盖顶刊/专科期刊、高水平会议、预印本、试验、精选 GitHub、研究博客、国内外 AI/医疗/科技资讯）
+67 个公开来源（并行、各自重试与失败隔离；覆盖顶刊/专科期刊、高水平会议、预印本、试验、精选 GitHub、研究博客、国内外 AI/医疗/科技资讯）
         │
         ▼
 scripts/refresh.py（Python 3.12 + requests）
