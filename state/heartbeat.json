@@ -1,11 +1,16 @@
 {
-  "last_run_at": "2026-12-15T19:20:14Z",
-  "last_run_local": "2026-12-16 03:20",
+  "last_run_at": "2026-12-15T19:25:15Z",
+  "last_run_local": "2026-12-16 03:25",
   "status": "partial",
-  "duration_ms": 7663,
-  "total": 401,
+  "duration_ms": 9620,
+  "total": 402,
   "featured": 13,
   "errors": [
+    {
+      "source": "arxiv",
+      "name": "arXiv 预印本",
+      "error": "ConnectionError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.RO+OR+cat%3Aq-bio.BM+OR+cat%3Aq-bio.QM%29+AND+%28all%3A%22AI+agent%22+OR+all%3A%22LLM+agent%22+OR+all%3A%22multi-agent%22+OR+all%3A%22AI+scientist%22+OR+all%3A%22self-driving+"
+    },
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
@@ -15,8 +20,13 @@
       "source": "import_ai",
       "name": "Import AI · 通讯",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+    },
+    {
+      "source": "elife",
+      "name": "eLife",
+      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://elifesciences.org/rss/recent.xml"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261215-f00aa261ff"
+  "data_version": "20261215-05cf879f27"
 }
