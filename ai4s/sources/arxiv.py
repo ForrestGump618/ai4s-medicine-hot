@@ -33,9 +33,10 @@ class ArxivAdapter(BaseAdapter):
     item_type = "preprint"
 
     def collect(self, session, now: datetime) -> list[dict[str, Any]]:
-        found: list[tuple[int, str, dict[str, Any]]] = []
+        main_found: list[tuple[int, str, dict[str, Any]]] = []
+        agent_found: list[tuple[int, str, dict[str, Any]]] = []
         seen: set[str] = set()
-        for q_index, (query, limit) in enumerate([(QUERY, 45), (AGENT_QUERY, 22)]):
+        for q_index, (query, limit) in enumerate([(QUERY, 45), (AGENT_QUERY, 60)]):
             if q_index:
                 time.sleep(3.1)  # polite gap between arXiv API calls
             params = {"search_query": query, "start": 0, "max_results": limit, "sortBy": "submittedDate", "sortOrder": "descending"}
@@ -72,8 +73,10 @@ class ArxivAdapter(BaseAdapter):
                     "meta": {"categories": cats, "primary_category": cats[0] if cats else "", "journal_ref": journal_ref},
                 }
                 score = ai_hits(text) * 5 + (4 if any(c.startswith("q-bio") for c in cats) else 0) + (2 if q_index == 1 else 0)
-                found.append((score, iso(published) or "", item))
-        # Keep a useful but bounded number of preprints; a broad arXiv dump
-        # would drown the peer-reviewed literature.
-        found.sort(key=lambda x: (x[1], x[0]), reverse=True)
-        return [x[2] for x in found[:24]]
+                (agent_found if q_index == 1 else main_found).append((score, iso(published) or "", item))
+        # Keep a bounded general slice, but reserve separate slots for the new
+        # agents/automation direction so older high-signal papers are not
+        # pushed out by today's larger general arXiv stream.
+        main_found.sort(key=lambda x: (x[1], x[0]), reverse=True)
+        agent_found.sort(key=lambda x: (x[1], x[0]), reverse=True)
+        return [x[2] for x in main_found[:20]] + [x[2] for x in agent_found[:8]]
