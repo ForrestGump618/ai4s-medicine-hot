@@ -11,6 +11,7 @@
     hot: '<path d="M5.5 19v-5.5M12 19V5.5M18.5 19V9.8"/>',
     daily: '<path d="M6 3.8h9a2.4 2.4 0 0 1 2.4 2.4v14H8.4A2.4 2.4 0 0 1 6 17.8V3.8Z"/><path d="M6 17.8a2.4 2.4 0 0 1 2.4-2.4h9"/><path d="M9 7.5h5.4M9 11h4"/>',
     bookmark: '<path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-4-6 4V5.5a1 1 0 0 1 1-1Z"/>',
+    comment: '<path d="M4.5 6.2A2.2 2.2 0 0 1 6.7 4h10.6a2.2 2.2 0 0 1 2.2 2.2v7.6a2.2 2.2 0 0 1-2.2 2.2H10l-4.3 3.4V16H6.7a2.2 2.2 0 0 1-2.2-2.2V6.2Z"/><path d="M8 8.6h8M8 11.8h5.4"/>',
     about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/>',
     search: '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/>',
     refresh: '<path d="M20 11a8 8 0 0 0-14.7-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.7 4.5L20 16M20 20v-4h-4"/>',
@@ -203,6 +204,7 @@
     document.documentElement.dataset.theme = theme;
     const meta = $('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', theme === 'dark' ? '#070b14' : '#f2f4f8');
+    syncCommentTheme();
   }
   function toggleTheme() {
     const next = currentTheme() === 'dark' ? 'light' : 'dark';
@@ -494,6 +496,17 @@
   function sectionHead(kicker, title, subtitle, linkHtml = '') {
     return `<div class="section-head"><div><span class="kicker">${esc(kicker)}</span><h2 class="section-title">${esc(title)}</h2>${subtitle ? `<p class="section-subtitle">${esc(subtitle)}</p>` : ''}</div>${linkHtml}</div>`;
   }
+  function localizedInfo(item) {
+    const live = item && item.id && state.itemMap ? state.itemMap.get(item.id) : null;
+    const source = live || item || {};
+    const titleZh = (item && item.title_zh) || source.title_zh || '';
+    const summaryZh = (item && item.summary_zh) || source.summary_zh || '';
+    return {
+      title: titleZh || (item && item.title) || source.title || '',
+      summary: summaryZh,
+      translated: Boolean(titleZh),
+    };
+  }
   function feedCard(item) {
     const track = trackOf(item.topic_id);
     const href = hashForItem(item.id);
@@ -670,7 +683,7 @@
         <h3 class="track-name">${esc(t.name)}</h3>
         <p class="track-subtitle">${esc(t.subtitle)}</p>
         <div class="track-bottom"><div class="track-stats"><span><b>${num(t.count)}</b> 条记录</span><span><b>${num(t.featured_count)}</b> 篇精选</span>${t.today_count ? `<span>本次 +${num(t.today_count)}</span>` : ''}</div><span class="track-arrow">${icon('arrowRight', 14)}</span></div>
-        <div class="track-latest"><span${t.latest_title ? ' lang="en"' : ''}>${t.latest_title ? `最新 · ${esc(t.latest_title)}` : '等待第一批研究记录'}</span></div>
+        <div class="track-latest"><span>${(() => { const live = state.items.find((i) => i.topic_id === t.id && i.title === t.latest_title); const lt = live && live.title_zh || t.latest_title; return lt ? `最新 · ${esc(lt)}` : '等待第一批研究记录'; })()}</span></div>
       </a>`).join('');
       return `<section class="layer-block"><div class="layer-heading"><span class="layer-index">${esc(layer.num)}</span><div><h2 class="layer-title">${esc(layer.name)}</h2><p class="layer-desc">${esc(layer.subtitle)}</p></div></div><div class="track-grid">${cards}</div></section>`;
     }).join('');
@@ -715,18 +728,23 @@
     const maxHeat = Math.max(...ranked.map((i) => Number(i.heat) || 0), 1);
     const topTrack = trackOf(top.topic_id);
     const topHref = hashForItem(top.id);
+    const topTi = localizedInfo(top);
+    const topCue = topTi.translated && topTi.summary
+      ? `<p class="hot-hero-cue"><span class="cue-label">中文速读</span><span lang="zh-CN">${esc(topTi.summary)}</span></p>`
+      : (top.key_finding ? `<p class="hot-hero-cue"><span class="cue-label">结论摘录</span><span lang="en">${esc(top.key_finding)}</span></p>` : '');
     const hero = `<article class="hot-hero-card" data-href="${topHref}" style="${trackVars(topTrack)}">
       <div class="hot-hero-top"><span class="hot-hero-badge">${icon('flame', 12)}排序第一</span>${topicTag(topTrack)}</div>
-      <h2 class="hot-hero-title"><a href="${topHref}" data-item-link="1" lang="en">${esc(top.title)}</a></h2>
-      ${top.key_finding ? `<p class="hot-hero-cue"><span class="cue-label">结论摘录</span><span lang="en">${esc(top.key_finding)}</span></p>` : ''}
+      <h2 class="hot-hero-title"><a href="${topHref}" data-item-link="1"${topTi.translated ? ` title="${esc(top.title)}"` : ''} lang="${topTi.translated ? 'zh-CN' : 'en'}">${esc(topTi.title)}</a></h2>
+      ${topCue}
       <div class="hot-hero-bottom"><div class="hot-hero-meta"><strong>${esc(top.venue || top.source_name || '')}</strong>${esc(top.study_type || typeLabel(top))} · ${timeAgo(top.published_at)}${top.source_count > 1 ? ` · ${top.source_count} 个平台收录` : ''}</div><div class="hot-hero-heat"><span class="hot-heat-number">${Math.round(Number(top.heat) || 0)}</span><small>热度 / 100</small></div></div>
     </article>`;
     const rows = ranked.slice(1).map((item, idx) => {
       const tr = trackOf(item.topic_id);
+      const ti = localizedInfo(item);
       const width = Math.max(4, Math.round((Number(item.heat) || 0) / maxHeat * 100));
       return `<div class="hot-row" data-href="${hashForItem(item.id)}" style="${trackVars(tr)}">
         <span class="hot-row-rank">${pad2(idx + 2)}</span>
-        <div class="hot-row-main"><h3 class="hot-row-title"><a href="${hashForItem(item.id)}" data-item-link="1" lang="en">${esc(item.title)}</a></h3><div class="hot-row-meta"><span class="dot"></span><span>${esc(tr.short)}</span><span>·</span><span>${esc(item.venue || item.source_name || '')}</span><span>·</span><span>${timeAgo(item.published_at)}</span></div></div>
+        <div class="hot-row-main"><h3 class="hot-row-title"><a href="${hashForItem(item.id)}" data-item-link="1"${ti.translated ? ` title="${esc(item.title)}"` : ''} lang="${ti.translated ? 'zh-CN' : 'en'}">${esc(ti.title)}</a></h3><div class="hot-row-meta"><span class="dot"></span><span>${esc(tr.short)}</span><span>·</span><span>${esc(item.venue || item.source_name || '')}</span><span>·</span><span>${timeAgo(item.published_at)}</span></div></div>
         <div class="hot-row-side"><div class="bar-track"><span class="bar-fill" style="width:${width}%"></span></div><span class="hot-row-heat"><strong>${Math.round(Number(item.heat) || 0)}</strong><small>热度</small></span>${bookmarkBtn(item)}</div>
       </div>`;
     }).join('');
@@ -767,21 +785,26 @@
       const topics = (d.top_topics || []).slice(0, 3).map((t) => `<span class="digest-topic-pill"><b>${esc(t.num)} ${esc(t.short || t.name)}</b> · ${t.count} 条</span>`).join('');
       const lead = (d.lead || []).map((item, idx) => {
         const tr = trackOf(item.topic_id);
+        const ti = localizedInfo(item);
+        const cue = ti.translated && ti.summary
+          ? `<p class="digest-item-cue"><span class="cue-label">中文速读</span><span lang="zh-CN">${esc(ti.summary)}</span></p>`
+          : (item.key_finding ? `<p class="digest-item-cue"><span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span></p>` : '');
         return `<article class="digest-lead-item" ${digestTargetAttrs(item)} style="${trackVars(tr)}">
           <span class="digest-index">${pad2(idx + 1)}</span>
           <div class="digest-lead-main">
             <div class="digest-item-meta">${topicTag(tr)}<span>${typeLabel(item)} · ${esc(item.study_type || '')}</span></div>
-            <h3><a class="digest-item-title" ${digestLinkAttrs(item)} lang="en">${esc(item.title)}</a></h3>
-            ${item.key_finding ? `<p class="digest-item-cue"><span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span></p>` : ''}
+            <h3><a class="digest-item-title" ${digestLinkAttrs(item)}${ti.translated ? ` title="${esc(item.title)}"` : ''} lang="${ti.translated ? 'zh-CN' : 'en'}">${esc(ti.title)}</a></h3>
+            ${cue}
           </div>
         </article>`;
       }).join('');
       const sections = (d.sections || []).map((section) => {
         const rows = (section.items || []).map((item) => {
           const tr = trackOf(item.topic_id);
+          const ti = localizedInfo(item);
           return `<div class="digest-row" ${digestTargetAttrs(item)} style="${trackVars(tr)}">
             <span class="row-icon">${icon(tr.icon, 15)}</span>
-            <div><a class="digest-row-title" ${digestLinkAttrs(item)} lang="en">${esc(item.title)}</a><div class="digest-row-meta">${esc(tr.name)} · ${esc(item.venue || '')} · ${esc(item.study_type || '')} · ${timeAgo(item.published_at)}</div></div>
+            <div><a class="digest-row-title" ${digestLinkAttrs(item)}${ti.translated ? ` title="${esc(item.title)}"` : ''} lang="${ti.translated ? 'zh-CN' : 'en'}">${esc(ti.title)}</a><div class="digest-row-meta">${esc(tr.name)} · ${esc(item.venue || '')} · ${esc(item.study_type || '')} · ${timeAgo(item.published_at)}</div></div>
           </div>`;
         }).join('');
         return `<section class="digest-section"><h3 class="digest-section-title"><span class="mark">${esc(section.layer_num || '·')}</span>方向延展 · ${esc(section.layer_name)}<small>${(section.items || []).length} 条</small></h3><div class="digest-row-list">${rows}</div></section>`;
@@ -897,6 +920,14 @@
         <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分</summary><p>${esc(item.heat_reason || '')}</p><p>热度只由证据、主题相关性与时效性计算；数据库或索引重复收录不计入热度或独立证据。</p></details>
         <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a><span class="spacer"></span><span style="font-size:11px;color:var(--text-3)">以原文与正式发表版本为准</span></div>
       </article>
+      <section class="comments-card" id="comments" aria-labelledby="comments-title">
+        <div class="comments-head">
+          <div><span class="comments-eyebrow">READER COMMENTS</span><h2 id="comments-title">读者评论</h2><p>评论由 GitHub Issues 托管，登录 GitHub 后即可参与讨论；本站不保存邮箱或手机号。</p></div>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/ForrestGump618/ai4s-medicine-hot/issues" target="_blank" rel="noopener noreferrer">在 GitHub 查看讨论${icon('arrowUpRight', 14)}</a>
+        </div>
+        <div class="comments-slot" id="comments-slot" data-issue-term="${esc(hashForItem(item.id))}"><div class="comments-skeleton">${icon('comment', 16)}评论区将在滚动到附近时加载…</div></div>
+        <noscript><p class="comments-note">启用 JavaScript 后可直接评论，或前往 GitHub Issues 参与讨论。</p></noscript>
+      </section>
       ${related.length ? `<section class="related-block"><h2 class="related-title">同方向的更多记录</h2><div class="feed-list">${related.map(feedCard).join('')}</div></section>` : ''}
     </div>
     <div class="detail-dock glass" aria-label="文章快捷操作"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文</a>${detailBookmarkBtn(item)}</div>`;
@@ -939,6 +970,50 @@
     view.setAttribute('aria-busy', 'false');
     updateChrome();
     initRails(view);
+    setupComments(view);
+  }
+
+  /* ============================================================
+     Reader comments — GitHub Issues via Utterances, loaded lazily
+     ============================================================ */
+  let commentsObserver = null;
+  function commentTheme() { return currentTheme() === 'dark' ? 'github-dark' : 'github-light'; }
+  function syncCommentTheme() {
+    document.querySelectorAll('iframe.utterances-frame').forEach((frame) => {
+      try { frame.contentWindow.postMessage({ type: 'set-theme', theme: commentTheme() }, 'https://utteranc.es'); } catch (_) {}
+    });
+  }
+  function setupComments(root) {
+    const slot = root.querySelector('#comments-slot');
+    if (!slot) return;
+    if (commentsObserver) { commentsObserver.disconnect(); commentsObserver = null; }
+    const load = () => {
+      if (slot.dataset.loaded === '1') return;
+      slot.dataset.loaded = '1';
+      const script = document.createElement('script');
+      script.src = 'https://utteranc.es/client.js';
+      script.async = true;
+      script.crossOrigin = 'anonymous';
+      script.setAttribute('repo', 'ForrestGump618/ai4s-medicine-hot');
+      // Utterances strips the hash from URL mapping, so use the per-article
+      // document title (which is built from the immutable original title).
+      script.setAttribute('issue-term', 'title');
+      script.setAttribute('theme', commentTheme());
+      script.onerror = () => {
+        slot.innerHTML = `<p class="comments-note">评论组件暂时没有加载成功，可以直接前往 <a href="https://github.com/ForrestGump618/ai4s-medicine-hot/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 参与讨论。</p>`;
+      };
+      slot.replaceChildren(script);
+    };
+    if ('IntersectionObserver' in window) {
+      commentsObserver = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) { commentsObserver.disconnect(); commentsObserver = null; load(); break; }
+        }
+      }, { rootMargin: '240px 0px' });
+      commentsObserver.observe(slot);
+    } else {
+      load();
+    }
   }
 
   /* ============================================================
@@ -1090,7 +1165,8 @@
     }
     results.innerHTML = matches.slice(0, 18).map(([, item]) => {
       const tr = trackOf(item.topic_id);
-      return `<a class="search-row" href="${hashForItem(item.id)}" data-item-link="1" style="${trackVars(tr)}"><span class="search-row-icon">${icon(tr.icon, 17)}</span><span class="search-row-main"><span class="search-row-title" lang="en">${esc(item.title)}</span><span class="search-row-meta"><span class="topic-name">${esc(tr.short)}</span><span>${esc(item.venue || '')}</span><span>${typeLabel(item)}</span><span>${timeAgo(item.published_at)}</span></span></span></a>`;
+      const ti = localizedInfo(item);
+      return `<a class="search-row" href="${hashForItem(item.id)}" data-item-link="1" style="${trackVars(tr)}"><span class="search-row-icon">${icon(tr.icon, 17)}</span><span class="search-row-main"><span class="search-row-title"${ti.translated ? ` title="${esc(item.title)}"` : ''} lang="${ti.translated ? 'zh-CN' : 'en'}">${esc(ti.title)}</span><span class="search-row-meta"><span class="topic-name">${esc(tr.short)}</span><span>${esc(item.venue || '')}</span><span>${typeLabel(item)}</span><span>${timeAgo(item.published_at)}</span></span></span></a>`;
     }).join('');
   }
   function openSearch() {
@@ -1319,7 +1395,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=15'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=16'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

@@ -127,3 +127,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 - 自动阅读提示、方向标签与摘要结论句来自规则或原文摘录，可能有误差；请以原始来源为准。
 - 标题、摘要、作者与期刊元数据的版权属于原作者与出版方；本站不转载全文。
 - 本项目为独立实现，不代表任何其他站点或机构。
+
+## 读者评论
+
+详情页评论通过 Utterances 托管在 GitHub Issues，配置与一次性安装说明见 [docs/comments.md](docs/comments.md)。
