@@ -1,22 +1,22 @@
 {
-  "last_run_at": "2026-12-15T17:30:18Z",
-  "last_run_local": "2026-12-16 01:30",
+  "last_run_at": "2026-12-15T17:35:21Z",
+  "last_run_local": "2026-12-16 01:35",
   "status": "partial",
-  "duration_ms": 8648,
+  "duration_ms": 7826,
   "total": 397,
   "featured": 13,
   "errors": [
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+      "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
-      "source": "import_ai",
-      "name": "Import AI · 通讯",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+      "source": "the_decoder",
+      "name": "The Decoder · AI",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7f8046ef3440>, 'Connection to the-decoder.com timed out. (connect timeout=8)'))"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261215-a38f8c09e6"
+  "data_version": "20261215-b3d03bfe36"
 }
