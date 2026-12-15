@@ -1441,3 +1441,16 @@ body { font-family: var(--font-sans); font-size: 14.5px; line-height: 1.68; font
   .hero-card.hero-compact .hero-footer .footer-frequency,
   .hero-card.hero-compact .hero-footer .footer-trials { display: none; }
 }
+
+/* Source registry now has 20+ entries; keep the About page compact with an
+   internal scroll region instead of an excessively long page. */
+.source-list {
+  max-height: 430px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 5px;
+  scrollbar-width: thin;
+}
+@media (max-width: 860px) {
+  .source-list { max-height: 380px; }
+}
