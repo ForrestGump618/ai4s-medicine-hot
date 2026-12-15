@@ -51,7 +51,7 @@ _AGENT_CONTEXT = r"(?:scientific|biomedical|drug|protein|genom\w*|chemical|chemi
 TRACKS: list[dict[str, Any]] = [
     _track(
         "01", "molecular-design", "discovery",
-        "分子结构与生成设计", "分子结构与设计",
+        "分子与药物设计", "分子与药物设计",
         "预测并生成蛋白质、RNA、抗体及小分子等生物相关分子",
         "关注结构预测、蛋白/抗体/酶设计、生物分子相互作用与生成式分子建模；候选药物筛选、药理与重定位归入 03。",
         "protein", "#B8602D", "#E99760",
@@ -71,7 +71,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "02", "multiomics-modeling", "discovery",
-        "基因组与多组学建模", "基因组与多组学",
+        "基因组、单细胞与多组学", "基因组与多组学",
         "从遗传变异到单细胞与空间组学，建立跨尺度的疾病机制模型",
         "关注变异效应与遗传病诊断、非编码调控、多基因风险，以及单细胞/空间组学、细胞状态与扰动响应预测。",
         "dna", "#4A5FC1", "#7F90EE",
@@ -97,7 +97,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "03", "drug-pharmacology", "discovery",
-        "药物发现与药理建模", "药物与药理",
+        "药物发现与药理", "药物与药理",
         "从靶点发现、分子筛选到重定位与成药性、毒性等药理性质预测",
         "关注虚拟筛选、先导化合物优化、药物重定位、药代/药效（ADMET/PK/PD）、药物毒性与联合用药建模，以及候选分子的实验与临床转化。",
         "pill", "#A15C8A", "#DC90BE",
@@ -117,7 +117,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "04", "autonomous-lab", "discovery",
-        "自主实验与科研智能体", "自主实验与智能体",
+        "智能实验与科研智能体", "智能实验与智能体",
         "让智能体提出假设、规划实验、调用工具并驱动闭环实验",
         "关注 AI 科学家/共科学家、科研智能体与多智能体协作、实验规划、具身/机器人液体处理、自驱动实验室和高通量闭环实验。",
         "flask", "#11786E", "#42C9B7",
@@ -142,7 +142,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "05", "visual-diagnosis", "clinical",
-        "医学视觉与计算病理", "医学视觉与病理",
+        "医学影像与计算病理", "医学影像与病理",
         "从放射影像、内镜与全切片图像中识别病灶、分型并预测分子特征",
         "整合医学影像、内镜/筛查影像与数字病理：包括 CT/MRI/X 线/超声、内镜、全切片图像、计算病理基础模型与形态学标志物预测。",
         "scan", "#2F65C8", "#6EA9F2",
@@ -162,7 +162,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "06", "molecular-diagnostics", "clinical",
-        "分子诊断与早期发现", "分子诊断与早筛",
+        "精准诊断与生物标志物", "精准诊断与标志物",
         "从血液、体液与分子特征中识别肿瘤、感染或器官损伤的早期信号",
         "关注液体活检、ctDNA/cfDNA、甲基化与片段组学、多癌种早筛、循环标志物与外泌体等分子诊断与早期发现问题。",
         "drop", "#A63B70", "#E583AA",
@@ -180,7 +180,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "07", "physiological-devices", "clinical",
-        "生理感知与医疗设备", "生理感知与设备",
+        "生理监测与数字健康", "生理监测与数字健康",
         "从连续生理信号、可穿戴设备与床旁器械中识别变化并预警",
         "关注心电、光电容积、脑电、可穿戴与连续监测、围术期与重症预警，以及 AI 医疗器械的临床验证与警报工作流。",
         "pulse", "#BC443C", "#F1826F",
@@ -200,7 +200,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "08", "disease-therapeutics", "clinical",
-        "疾病轨迹与个体化治疗", "病程与治疗决策",
+        "疾病管理与治疗决策", "疾病管理与治疗",
         "预测疾病进展与治疗获益，把机制模型、预后与治疗选择放在同一决策链上",
         "整合数字孪生、器官/患者特异性建模、疾病进展与风险预测，以及治疗反应、个体化获益、剂量优化和精准治疗选择。",
         "target", "#1B8060", "#54C69B",
@@ -266,7 +266,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "11", "safety-governance", "evidence",
-        "医疗 AI 安全与治理", "安全与治理",
+        "AI 安全、伦理与治理", "AI 安全与治理",
         "在真实医疗场景中评估风险、偏见、隐私、责任与监管",
         "关注监管与问责、患者安全与上市后监测、算法偏见与公平、隐私与知情同意、可解释性与透明度、临床报告规范及模型审计。",
         "shield", "#5D5B7D", "#9C99C5",
@@ -294,7 +294,7 @@ TRACKS: list[dict[str, Any]] = [
     ),
     _track(
         "12", "health-systems", "evidence",
-        "卫生系统实施与公众健康", "卫生系统与实施",
+        "卫生系统与健康政策", "卫生系统与政策",
         "研究 AI 如何进入真实工作流、被采用并影响可及性、成本与人群健康",
         "关注实施科学、临床工作流与医护负担、卫生经济学与预算影响、基层与远程医疗、资源有限地区、数字鸿沟、规模化采用与公众健康。",
         "globe", "#49677F", "#83ABC6",
@@ -340,7 +340,7 @@ def classify(text: str, title: str = "", *, item_type: str = "paper") -> tuple[s
     eligible = [(score, tid) for score, tid in scored if score >= minimums.get(tid, 3.5)]
     if not eligible:
         fallback = "trials-realworld" if item_type == "trial" else "clinical-reasoning"
-        return fallback, 0.22, 0.0
+        return fallback, 0.28, 0.0
     best, best_id = eligible[0]
     second = eligible[1][0] if len(eligible) > 1 else 0.0
     base = best / (best + 8.0)

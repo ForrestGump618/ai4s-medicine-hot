@@ -24,6 +24,7 @@ if str(ROOT) not in sys.path:
 from ai4s.config import SITE_URL, now_utc, read_json
 from ai4s.pipeline import build_snapshot, fetch_all, load_digest_archive, save_state_and_archive
 from ai4s.publish import load_previous_site, publish
+from ai4s.translate import translate_and_attach
 
 
 def main() -> int:
@@ -99,6 +100,10 @@ def main() -> int:
                 data["meta"]["latest_run"]["status"] = "failed"
                 data["meta"]["stale_fallback"] = True
 
+    try:
+        translate_and_attach(data, archive_dir)
+    except Exception as exc:
+        print(f"[ai4s] translation skipped: {type(exc).__name__}", flush=True)
     publish(data, dist_dir)
     save_state_and_archive(data, state_dir=state_dir, archive_dir=archive_dir, dist_dir=dist_dir, previous_seen=previous_seen)
     history_file = archive_dir / "research_history.json"

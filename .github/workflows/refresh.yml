@@ -55,6 +55,8 @@ jobs:
           PYTHONIOENCODING: utf-8
           AI4S_SITE_URL: https://forrestgump618.github.io/ai4s-medicine-hot/
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_TRANSLATE_LIMIT: "12"
 
       - name: Check generated site
         run: |

@@ -64,3 +64,11 @@ aiphas 的“翻译”按钮只是把中文速读切换为英文原文；真正�
 - 仅 GitHub Actions + Pages 可以每周自动生成周报 JSON/Markdown、归档页面和 RSS；这部分可以纯 GitHub 完成。
 - 真正“发邮件到订阅者邮箱”仍需要一个邮件出口（Gmail SMTP、Resend、Mailgun、Buttondown 等）。GitHub Actions 可以作为定时器和发信执行器，但邮箱凭据必须放在 GitHub Secrets。
 - 订阅收集、退订、双确认涉及接收外部请求与状态保存；纯静态 GitHub Pages 不具备后端，通常用 GitHub Issues 表单或第三方表单服务收集，再由 Actions 发信。若没有邮件服务商，只能提供周报页面/RSS/公众号推送，无法直投邮箱。
+
+## 本站后续落地状态（2026-12-15）
+
+- 已采用扁平、低阴影、实色表面的轻量改版，并把原本几块深色大卡片改为浅色或跟随主题的表面；
+- 鼠标指针与个人博客一致，使用同一套 28px 自定义 SVG 指针和点击微环；
+- 方向名称已拓宽为“分子与药物设计、基因组与单细胞多组学、药物发现与药理、医学影像与计算病理、精准诊断与生物标志物、生理监测与数字健康、临床推理与决策支持、卫生系统与健康政策”等更宽的栏目；
+- DeepSeek 翻译写入可选流水线：Actions 只从 `DEEPSEEK_API_KEY` Secret 读取，按内容哈希缓存到 `archive/translations.json`，每次最多新翻 12 条；没有 Secret 时自动跳过并保留英文原文；
+- 周报不发送邮件；静态页面由 Actions 定时生成新数据版本，GitHub Pages 更新后浏览器轮询切换，订阅和退订表单不采集邮箱。

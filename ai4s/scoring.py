@@ -19,6 +19,10 @@ AI_STRONG: list[re.Pattern[str]] = [
         r"prediction[- ](?:model|models|algorithm)s?", r"\bgraph[- ]neural\b", r"reinforcement[- ]learning", r"federated[- ]learning",
         r"generative[- ]models?", r"\bchatbots?\b", r"\bcomputational[- ](?:pathology|model|biology|approach)\b", r"\bdata[- ]driven\b",
         r"automatic(?:ally)?[- ](?:detect|diagnos|segment|classif|predict)\w*", r"automated[- ](?:detection|diagnosis|segmentation|classification|prediction)",
+        r"\bcomputational[- ](?:biology|medicine|genomics|drug|design|screening|approach|framework|method|analysis|model)\b",
+        r"\b(?:bio|chemi|health|medical|clinical)?informatics\b", r"\bin[- ]silico\b", r"\bdata[- ]scien(?:ce|tist)\b",
+        r"\b(?:predictive|prognostic|diagnostic|risk)[- ](?:model|models|algorithm|algorithms|tool|tools|score|scores|analytics)\b",
+        r"\b(?:algorithm|algorithms)\b.{0,45}\b(?:predict|classif|detect|rank|optimiz|stratify)\w*", r"\bmachine[- ]intelligence\b",
     ]
 ]
 
@@ -28,7 +32,10 @@ MEDICAL_CONTEXT = re.compile(
     r"radiology|pathology|histopatholog\w*|protein|proteins|gene|genes|genetic|genomic|genomics|variant|variants|single-cell|"
     r"cellular|cell line|cell lines|cell state|cell states|cell type|cell types|cell atlas|virtual cell|cell-free|cell therapy|"
     r"drug|drugs|pharmac\w*|vaccine|vaccines|cohort|trial|trials|clinic|prognosis|survival|mortality|infection|diabetes|copd|sepsis|"
-    r"alzheimer\w*|parkinson\w*|colorectal|liver|kidney|lung|breast|prostate|ophthalm\w*|retina|ehr|radiotherapy|immunotherapy)\b",
+    r"alzheimer\w*|parkinson\w*|colorectal|liver|kidney|lung|breast|prostate|ophthalm\w*|retina|ehr|radiotherapy|immunotherapy|"
+    r"biolog\w*|biotech\w*|biochem\w*|biophys\w*|life sciences?|transcriptom\w*|proteom\w*|metabolom\w*|microbi\w*|microbiom\w*|"
+    r"immun\w*|neuroscien\w*|neuron\w*|synap\w*|organoid\w*|stem cells?|sequenc\w*|dna|rna|molecul\w*|enzym\w*|peptid\w*|antibod\w*|"
+    r"synthetic biolog\w*|systems biolog\w*|bioimag\w*|microscop\w*|tissue\w*|physiolog\w*|metabolic|metabolism|developmental biolog\w*)\b",
     re.IGNORECASE,
 )
 

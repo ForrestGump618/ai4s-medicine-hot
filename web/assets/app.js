@@ -495,11 +495,14 @@
     const href = hashForItem(item.id);
     const authors = item.item_type === 'trial' ? '' : shortAuthors(item.authors);
     const finding = ['paper', 'preprint'].includes(item.item_type) ? item.key_finding : '';
+    const translated = Boolean(item.title_zh && (item.summary_zh || item.key_finding));
+    const title = item.title_zh || item.title;
+    const cue = translated ? item.summary_zh : finding;
     return `<article class="feed-card" data-href="${href}" style="${trackVars(track)}">
       <div class="feed-main">
         <div class="feed-top">${topicTag(track)}<span class="type-badge">${icon(typeIcon(item), 12)}${typeLabel(item)}</span>${trendBadge(item)}${item.featured ? '<span class="type-badge" style="color:var(--accent-ink)">精选</span>' : ''}</div>
-        <a class="feed-title" href="${href}" data-item-link="1" lang="en">${esc(item.title)}</a>
-        ${finding ? `<div class="feed-finding"><span class="finding-label">结论摘录</span><span lang="en">${esc(finding)}</span></div>` : ''}
+        <a class="feed-title" href="${href}" data-item-link="1"${translated ? ` title="${esc(item.title)}"` : ''} lang="${translated ? 'zh-CN' : 'en'}">${esc(title)}</a>
+        ${cue ? `<div class="feed-finding"><span class="finding-label">${translated ? '中文速读' : '结论摘录'}</span><span lang="${translated ? 'zh-CN' : 'en'}">${esc(cue)}</span></div>` : ''}
         <div class="feed-foot">
           <span class="meta-item venue" title="${esc(item.venue || '')}">${icon('building', 12)}${esc(item.venue || item.source_name || '')}</span>
           <span class="meta-item">${icon('clock', 12)}${timeAgo(item.published_at)}</span>
@@ -515,10 +518,11 @@
     const track = trackOf(item.topic_id);
     const href = hashForItem(item.id);
     const variant = index === 0 ? ' lead' : ' compact';
-    const cue = ['paper', 'preprint'].includes(item.item_type) && item.key_finding ? `<span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span>` : '';
+    const translated = Boolean(item.title_zh && item.summary_zh);
+    const cue = translated ? `<span class="cue-label">中文速读</span><span lang="zh-CN">${esc(item.summary_zh)}</span>` : (['paper', 'preprint'].includes(item.item_type) && item.key_finding ? `<span class="cue-label">结论摘录</span><span lang="en">${esc(item.key_finding)}</span>` : '');
     return `<article class="spotlight-card${variant}" data-href="${href}" style="${trackVars(track)}">
       <div class="spotlight-top"><div class="left">${topicTag(track)}${trendBadge(item)}</div>${bookmarkBtn(item)}</div>
-      <h3 class="spotlight-title"><a href="${href}" data-item-link="1" lang="en">${esc(item.title)}</a></h3>
+      <h3 class="spotlight-title"><a href="${href}" data-item-link="1"${translated ? ` title="${esc(item.title)}"` : ''} lang="${translated ? 'zh-CN' : 'en'}">${esc(item.title_zh || item.title)}</a></h3>
       ${cue ? `<p class="spotlight-cue">${cue}</p>` : ''}
       <div class="spotlight-foot">
         <div class="meta-line"><span class="venue" title="${esc(item.venue || '')}">${esc(item.venue || item.source_name || '')}</span><span class="date">${icon('clock', 11)}${timeAgo(item.published_at)} · ${esc(item.study_type || typeLabel(item))}</span></div>
@@ -597,7 +601,7 @@
     </section>`;
     const hotRows = hot.map((item, i) => {
       const tr = trackOf(item.topic_id);
-      return `<a class="hot-mini-row" href="${hashForItem(item.id)}" style="${trackVars(tr)}"><span class="rank">${pad2(i + 1)}</span><span class="hot-mini-body"><span class="hot-mini-title" lang="en">${esc(item.title)}</span><span class="hot-mini-meta"><span>${esc(tr.short)}</span><span class="dot"></span><span>${esc(item.venue || '')}</span><span class="dot"></span><span class="heat-pill">热度 ${Math.round(Number(item.heat) || 0)}</span></span></span></a>`;
+      return `<a class="hot-mini-row" href="${hashForItem(item.id)}" style="${trackVars(tr)}"><span class="rank">${pad2(i + 1)}</span><span class="hot-mini-body"><span class="hot-mini-title" lang="${item.title_zh ? 'zh-CN' : 'en'}">${esc(item.title_zh || item.title)}</span><span class="hot-mini-meta"><span>${esc(tr.short)}</span><span class="dot"></span><span>${esc(item.venue || '')}</span><span class="dot"></span><span class="heat-pill">热度 ${Math.round(Number(item.heat) || 0)}</span></span></span></a>`;
     }).join('');
     const sourceRows = sources.slice(0, 6).map((s) => `<div class="source-pulse-row"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><span class="source-pulse-name">${esc(shortSourceName(s.name))}</span><span class="source-pulse-count">${s.status === 'ok' ? `${num(s.count)} 条` : '待恢复'}</span></div>`).join('');
     const rightRail = `<aside class="right-rail" aria-label="今日速览">
@@ -868,18 +872,22 @@
     const tags = (item.tags || []).filter((t) => t && t !== track.name).slice(0, 10).map((t) => `<span class="tag">${esc(t)}</span>`).join('');
     const related = state.items.filter((i) => i.topic_id === item.topic_id && i.id !== item.id).sort(byLatest).slice(0, 3);
     const abstractText = localLikeName(item.abstract || '');
+    const hasZh = Boolean(item.title_zh || item.summary_zh);
+    const showZh = hasZh && state.detailLang !== 'en';
+    const showTitle = showZh ? (item.title_zh || item.title) : item.title;
     const original = safeUrl(item.url);
     return `<div class="detail-page view-enter" style="${trackVars(track)}">
       <div class="detail-toolbar"><button class="back-btn" type="button" data-action="go-back">${icon('arrowLeft', 16)}返回</button><div class="toolbar-actions">${detailBookmarkBtn(item)}<button class="btn btn-secondary btn-sm btn-copy" type="button" data-action="copy-link" data-id="${esc(item.id)}" aria-label="复制本条链接">${icon('link', 14)}复制链接</button></div></div>
       <article class="detail-card">
         <header class="detail-header">
           <div class="detail-badges">${topicTag(track)}<span class="detail-type">${icon(typeIcon(item), 12)}${typeLabel(item)}</span>${item.featured ? '<span class="detail-type" style="color:var(--accent-ink);background:var(--accent-soft)">本期精选</span>' : ''}${trendBadge(item)}</div>
-          <h1 class="detail-title" lang="en">${esc(item.title)}</h1>
+          ${hasZh ? `<div class="segmented translation-switch" role="group" aria-label="摘要语言"><button class="seg-btn${showZh ? ' active' : ''}" type="button" data-action="set-detail-lang" data-value="zh" aria-pressed="${showZh}">中文速读</button><button class="seg-btn${!showZh ? ' active' : ''}" type="button" data-action="set-detail-lang" data-value="en" aria-pressed="${!showZh}">English original</button></div>` : ''}
+          <h1 class="detail-title" lang="${showZh ? 'zh-CN' : 'en'}">${esc(showTitle)}</h1>
           <div class="detail-meta"><span class="venue">${icon('building', 13)}${esc(item.venue || item.source_name || '')}</span><span>${icon('calendar', 13)}${esc(formatDate(item.published_at, true))}</span><span>${icon('clock', 13)}${timeAgo(item.published_at)}</span><span>${icon('layers', 13)}${esc(item.study_type || typeLabel(item))}</span></div>
           ${authors.length ? `<p class="detail-authors">${esc(authors.join(', '))}</p>` : ''}
         </header>
-        ${item.key_finding && ['paper', 'preprint'].includes(item.item_type) ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
-        <section class="detail-section"><h2 class="detail-section-title">摘要<small>${item.abstract ? `${abstractText.length} 字符 · 公开元数据` : '源记录未提供摘要'}</small></h2><div class="abstract-text${abstractText ? '' : ' empty'}"${abstractText ? ' lang="en"' : ''}>${abstractText ? esc(abstractText) : '源记录未提供摘要。'}</div>${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
+        ${!showZh && item.key_finding && ['paper', 'preprint'].includes(item.item_type) ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
+        <section class="detail-section"><h2 class="detail-section-title">${showZh ? '中文速读' : '摘要'}<small>${showZh ? 'AI 辅助翻译 · 以英文原文为准' : (item.abstract ? `${abstractText.length} 字符 · 公开元数据` : '源记录未提供摘要')}</small></h2><div class="abstract-text${(showZh ? (item.summary_zh || '') : abstractText) ? '' : ' empty'}"${(showZh ? (item.summary_zh || '') : abstractText) ? ` lang="${showZh ? 'zh-CN' : 'en'}"` : ''}>${esc(showZh ? (item.summary_zh || '') : (abstractText || '源记录未提供摘要。'))}</div>${showZh && item.summary_zh ? `<p class="translation-note">机器翻译仅供参考；完整英文摘要请切换到 English original 或查看原文。</p>` : ''}${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
         <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells}</div></section>
         <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div></section>
         <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分</summary><p>${esc(item.heat_reason || '')}</p><p>热度只由证据、主题相关性与时效性计算；数据库或索引重复收录不计入热度或独立证据。</p></details>
@@ -1030,7 +1038,7 @@
     if (cached) return cached;
     const tr = trackOf(item.topic_id);
     const idx = {
-      title: String(item.title || '').toLowerCase(),
+      title: `${String(item.title || '')} ${String(item.title_zh || '')} ${String(item.summary_zh || '')}`.toLowerCase(),
       venue: String(item.venue || '').toLowerCase(),
       authors: (item.authors || []).join(' ').toLowerCase(),
       track: `${tr.name} ${tr.short || ''} ${tr.description || ''}`.toLowerCase(),
@@ -1197,6 +1205,7 @@
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
     if (action === 'rail-scroll') return;
+    if (action === 'set-detail-lang' && ['zh', 'en'].includes(value)) { state.detailLang = value; render({ silent: true }); return; }
     if (action === 'open-search') return openSearch();
     if (action === 'close-search') return closeSearch();
     if (action === 'clear-search') return clearSearch();
@@ -1306,13 +1315,29 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=13'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=14'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and
     // no repaint while a reader is scrolled into an article or typing.
     state.pollTimer = setInterval(() => { checkForUpdate(); }, 60000);
   }
+
+  // Pointer craft: a brief ring on primary click, matching the personal blog.
+  document.addEventListener('pointerdown', (event) => {
+    if (event.button !== 0 || event.pointerType === 'touch') return;
+    if (!window.matchMedia || !window.matchMedia('(pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ring = document.createElement('span');
+    ring.className = 'pointer-click-ring';
+    ring.setAttribute('aria-hidden', 'true');
+    ring.style.setProperty('--cx', `${event.clientX}px`);
+    ring.style.setProperty('--cy', `${event.clientY}px`);
+    document.body.append(ring);
+    const cleanup = () => ring.remove();
+    ring.addEventListener('animationend', cleanup, { once: true });
+    setTimeout(cleanup, 420);
+  }, { passive: true });
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

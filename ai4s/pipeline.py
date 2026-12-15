@@ -315,7 +315,7 @@ def build_snapshot(
             # High-value biomedical AI news/industry blogs only; no generic
             # headlines, opinion pieces or clickbait.
             return (
-                x.get("source") in TRUSTED_NEWS_SOURCES and (has_ai(title) or has_ai(abstract)) and tc >= 0.42 and rel >= 60
+                x.get("source") in TRUSTED_NEWS_SOURCES and (has_ai(title) or has_ai(abstract)) and tc >= 0.28 and rel >= 48
                 and not is_low_value_title(title) and not NEWS_NOISE_TITLE.search(title)
             )
         if itype == "repository":
@@ -328,7 +328,7 @@ def build_snapshot(
         review_like = bool(x.get("review_type"))
         if itype == "trial":
             return (
-                tc >= 0.5 and rel >= 68 and has_ai(title)
+                tc >= 0.35 and rel >= 58 and has_ai(title)
                 and str(meta.get("study_type") or "").upper() == "INTERVENTIONAL"
                 and not is_low_value_title(title)
             )
@@ -337,25 +337,25 @@ def build_snapshot(
                 # Narrative reviews stay out; systematic reviews/meta-analyses
                 # qualify only with strong venue + signal + editorial score.
                 if x.get("review_type") == "narrative":
-                    return tier == "landmark" and rel >= 70 and float(x.get("editorial_score") or 0) >= 74
-                return tier in ("landmark", "specialty") and rel >= 70 and float(x.get("editorial_score") or 0) >= 74
+                    return tier == "landmark" and rel >= 62 and float(x.get("editorial_score") or 0) >= 68
+                return tier in ("landmark", "specialty") and rel >= 62 and float(x.get("editorial_score") or 0) >= 68
             if not has_primary_research_signal(title, abstract, str(x.get("study_type") or "")):
                 return False
             if tier == "standard":
-                if tc < 0.45 or rel < 62 or ev < 64:
+                if tc < 0.25 or rel < 48 or ev < 58:
                     return False
                 # In ordinary journals, frontier AI methods or a strong study
                 # design are required; routine retrospective ML is dropped.
-                if not has_frontier_ai(f"{title}\n{abstract}") and ev < 68:
+                if not has_frontier_ai(f"{title}\n{abstract}") and ev < 62:
                     return False
             elif tier == "specialty":
-                if tc < 0.42 or rel < 58:
+                if tc < 0.26 or rel < 46:
                     return False
-            elif tc < 0.35:
+            elif tc < 0.22:
                 return False
             return True
         if itype == "preprint":
-            if review_like or is_low_value_title(title) or tc < 0.5:
+            if review_like or is_low_value_title(title) or tc < 0.3:
                 return False
             if x.get("source") == "arxiv":
                 categories = meta.get("categories") or []
@@ -363,11 +363,11 @@ def build_snapshot(
                 core = x.get("topic_id") in ("molecular-design", "multiomics-modeling", "autonomous-lab")
                 if not core and not has_clinical_anchor(f"{title}\n{abstract}"):
                     return False
-                return qbio or (core and rel >= 68 and tc >= 0.55)
-            if rel < 56:
+                return qbio or (core and rel >= 55 and tc >= 0.4)
+            if rel < 44:
                 return False
             core = x.get("topic_id") in ("molecular-design", "multiomics-modeling", "autonomous-lab")
-            return (core and tc >= 0.65) or rel >= 62
+            return (core and tc >= 0.45) or rel >= 48
         return False
     enriched = [x for x in enriched if _admitted(x)]
     excluded_low_signal = before_signal_filter - len(enriched)
