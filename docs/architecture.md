@@ -5,7 +5,7 @@
 `scripts/refresh.py` 是唯一刷新入口：
 
 1. 读取 `state/seen.json`、`state/source_health.json` 与 `archive/digests/*.json`。
-2. `ai4s.pipeline.fetch_all` 并发调用 16 个来源适配器（4 线程），每个来源独立重试与隔离失败：
+2. `ai4s.pipeline.fetch_all` 并发调用 16 个来源适配器（4 线程），每个来源独立重试与隔离失败；采集后把当前线上 `data/items.json` 作为 carry-forward 合并进本轮原始记录，经去重与保留期裁剪后再发布，避免个别来源短暂超时导致内容减少：
    - 期刊/预印本：PubMed、Europe PMC、OpenAlex、medRxiv、bioRxiv、arXiv；
    - 试验：ClinicalTrials.gov v2；
    - 官方 RSS：Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、WHO 新闻、美国 FDA 新闻稿、Medical Xpress、STAT News。
