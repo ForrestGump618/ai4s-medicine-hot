@@ -53,7 +53,7 @@ OpenAlex 会议论文只在来源类型为 conference 且会议名通过上述�
 
 - 优秀研究博客：Microsoft Research、Hugging Face、OpenAI、Google DeepMind、Google Research、Berkeley AI Research (BAIR)
 - 国内 AI 媒体：量子位 QbitAI
-- 医疗健康资讯：STAT News、Medical Xpress、Fierce Healthcare
+- 医疗健康资讯：STAT News、Medical Xpress
 - 科学/科技资讯：Science News、Ars Technica AI、The Verge AI、TechCrunch AI、The Decoder
 - 世界卫生组织新闻
 - 美国 FDA 新闻稿

@@ -115,7 +115,7 @@
       'Hugging Face · 博客': 'Hugging Face', 'OpenAI · 新闻': 'OpenAI',
       '高水平会议论文（OpenAlex）': '高水平会议', 'Google DeepMind · 研究博客': 'DeepMind',
       'Google Research · 研究博客': 'Google Research', '量子位 · QbitAI': '量子位',
-      'Berkeley AI Research · 博客': 'BAIR', 'Fierce Healthcare': 'Fierce Healthcare', 'Ars Technica · AI': 'Ars Technica',
+      'Berkeley AI Research · 博客': 'BAIR', 'Ars Technica · AI': 'Ars Technica',
       'The Verge · AI': 'The Verge', 'TechCrunch · AI': 'TechCrunch', 'The Decoder · AI': 'The Decoder', 'Science · News': 'Science News'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
@@ -1165,7 +1165,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=7'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=8'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

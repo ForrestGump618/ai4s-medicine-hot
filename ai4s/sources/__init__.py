@@ -36,7 +36,6 @@ ADAPTERS = [
     NatureAdapter("google_research_blog", "Google Research · 研究博客", "https://research.google/blog/rss/", item_type="news", kind="institution_blog", homepage="https://research.google/blog/"),
     NatureAdapter("qbitai", "量子位 · QbitAI", "https://www.qbitai.com/feed/", item_type="news", kind="tech_media", homepage="https://www.qbitai.com/"),
     NatureAdapter("bair_blog", "Berkeley AI Research · 博客", "https://bair.berkeley.edu/blog/feed.xml", item_type="news", kind="institution_blog", homepage="https://bair.berkeley.edu/blog/"),
-    NatureAdapter("fierce_healthcare", "Fierce Healthcare", "https://www.fiercehealthcare.com/rss/xml", item_type="news", kind="health_media", homepage="https://www.fiercehealthcare.com/"),
     NatureAdapter("ars_ai", "Ars Technica · AI", "https://arstechnica.com/ai/feed/", item_type="news", kind="tech_media", homepage="https://arstechnica.com/ai/"),
     NatureAdapter("verge_ai", "The Verge · AI", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", item_type="news", kind="tech_media", homepage="https://www.theverge.com/ai-artificial-intelligence"),
     NatureAdapter("techcrunch_ai", "TechCrunch · AI", "https://techcrunch.com/category/artificial-intelligence/feed/", item_type="news", kind="tech_media", homepage="https://techcrunch.com/category/artificial-intelligence/"),
@@ -52,7 +51,7 @@ SOURCE_LEVELS = {
     "who_news": "官方机构", "fda_press": "官方机构", "statnews": "专业医疗资讯", "medicalxpress": "医疗科技媒体",
     "github_repos": "精选开源项目", "microsoft_research_blog": "优秀研究博客", "huggingface_blog": "优秀研究博客",
     "openai_news": "优秀研究博客", "deepmind_blog": "优秀研究博客", "google_research_blog": "优秀研究博客", "bair_blog": "优秀研究博客",
-    "qbitai": "国内 AI 媒体", "fierce_healthcare": "医疗健康资讯", "ars_ai": "科技媒体", "verge_ai": "科技媒体",
+    "qbitai": "国内 AI 媒体", "ars_ai": "科技媒体", "verge_ai": "科技媒体",
     "techcrunch_ai": "科技媒体", "the_decoder": "科技媒体", "science_news": "科学资讯",
 }
 SOURCE_CATALOG = {}
