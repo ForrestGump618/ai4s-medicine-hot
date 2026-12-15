@@ -692,7 +692,7 @@
       return `<div class="hot-row" data-href="${hashForItem(item.id)}" style="${trackVars(tr)}">
         <span class="hot-row-rank">${pad2(idx + 2)}</span>
         <div class="hot-row-main"><h3 class="hot-row-title"><a href="${hashForItem(item.id)}" data-item-link="1" lang="en">${esc(item.title)}</a></h3><div class="hot-row-meta"><span class="dot"></span><span>${esc(tr.short)}</span><span>·</span><span>${esc(item.venue || item.source_name || '')}</span><span>·</span><span>${timeAgo(item.published_at)}</span></div></div>
-        <div class="hot-row-side"><span class="bar-track"><span class="bar-fill" style="width:${width}%"></span></span><span class="hot-row-heat"><strong>${Math.round(Number(item.heat) || 0)}</strong><small>热度</small></span>${bookmarkBtn(item)}</div>
+        <div class="hot-row-side"><div class="bar-track"><span class="bar-fill" style="width:${width}%"></span></div><span class="hot-row-heat"><strong>${Math.round(Number(item.heat) || 0)}</strong><small>热度</small></span>${bookmarkBtn(item)}</div>
       </div>`;
     }).join('');
       const side = `<aside class="hot-side-card"><h3>${icon('sparkles', 16)}热度计算</h3><p>仅统计站内证据、相关性与时效信号，不代表引用量、影响因子或临床效果。</p>
@@ -832,7 +832,7 @@
     }
     const tri = (label, value) => {
       const v = Math.max(0, Math.min(100, Number(value) || 0));
-      return `<div class="score-box"><small>${label}</small><strong>${Math.round(v)}</strong><span class="bar-track"><span class="bar-fill" style="width:${v}%"></span></span></div>`;
+      return `<div class="score-box"><small>${label}</small><strong>${Math.round(v)}</strong><div class="bar-track"><span class="bar-fill" style="width:${v}%"></span></div></div>`;
     };
     const tags = (item.tags || []).filter((t) => t && t !== track.name).slice(0, 10).map((t) => `<span class="tag">${esc(t)}</span>`).join('');
     const related = state.items.filter((i) => i.topic_id === item.topic_id && i.id !== item.id).sort(byLatest).slice(0, 3);
@@ -1157,7 +1157,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=4'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

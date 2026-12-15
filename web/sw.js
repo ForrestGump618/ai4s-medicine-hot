@@ -1,6 +1,6 @@
 /* Network-first tiny service worker: fresh Pages snapshots when online,
    a readable cached copy when offline. All routes are hash routes. */
-const CACHE = 'ai4s-medicine-v3';
+const CACHE = 'ai4s-medicine-v4';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -23,7 +23,9 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.includes('/data/')) return;
   event.respondWith((async () => {
     try {
-      const fresh = await fetch(req);
+      // Bypass the browser HTTP cache so a fresh deployment is visible on the
+      // next navigation instead of waiting for GitHub Pages' max-age window.
+      const fresh = await fetch(req, { cache: 'no-store' });
       if (fresh && fresh.ok) {
         const copy = fresh.clone();
         const cache = await caches.open(CACHE);
