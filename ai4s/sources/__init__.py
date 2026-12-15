@@ -92,16 +92,24 @@ for _id, _name, _url, _type, _kind, _level, _home in _AIPHAS_EXTRA_FEEDS:
 
 # Public Wechat2RSS mirror feeds for selected AI / AI-for-research accounts.
 _WECHAT_FEEDS = [
-    ("wechat_jiqizhixin", "微信公众号 · 机器之心", "https://wechat2rss.xlab.app/feed/51e92aad2728acdd1fda7314be32b16639353001.xml", "机器之心"),
-    ("wechat_qbitai", "微信公众号 · 量子位", "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml", "量子位"),
-    ("wechat_aiera", "微信公众号 · 新智元", "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml", "新智元"),
-    ("wechat_paperweekly", "微信公众号 · PaperWeekly", "https://wechat2rss.xlab.app/feed/3be891c2f4e526629ab055a297cc2cd6c1f0a563.xml", "PaperWeekly"),
-    ("wechat_swarma", "微信公众号 · 集智俱乐部", "https://wechat2rss.xlab.app/feed/8540570d27c0bfe0a219173cf1ace83ae79445cb.xml", "集智俱乐部"),
-    ("wechat_cv", "微信公众号 · 我爱计算机视觉", "https://wechat2rss.xlab.app/feed/b81ffcfff1107b5265cd7e39de610dc7ca72caf4.xml", "我爱计算机视觉"),
-    ("wechat_xiaoyao", "微信公众号 · 夕小瑶科技说", "https://wechat2rss.xlab.app/feed/a1cd365aa14ed7d64cabfc8aa086da40ecaba34d.xml", "夕小瑶科技说"),
+    ("wechat_jiqizhixin", "微信公众号 · 机器之心", "https://wechat2rss.xlab.app/feed/51e92aad2728acdd1fda7314be32b16639353001.xml", "机器之心", True),
+    ("wechat_qbitai", "微信公众号 · 量子位", "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml", "量子位", True),
+    ("wechat_aiera", "微信公众号 · 新智元", "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml", "新智元", True),
+    ("wechat_paperweekly", "微信公众号 · PaperWeekly", "https://wechat2rss.xlab.app/feed/3be891c2f4e526629ab055a297cc2cd6c1f0a563.xml", "PaperWeekly", True),
+    ("wechat_swarma", "微信公众号 · 集智俱乐部", "https://wechat2rss.xlab.app/feed/8540570d27c0bfe0a219173cf1ace83ae79445cb.xml", "集智俱乐部", True),
+    ("wechat_cv", "微信公众号 · 我爱计算机视觉", "https://wechat2rss.xlab.app/feed/b81ffcfff1107b5265cd7e39de610dc7ca72caf4.xml", "我爱计算机视觉", True),
+    ("wechat_xiaoyao", "微信公众号 · 夕小瑶科技说", "https://wechat2rss.xlab.app/feed/a1cd365aa14ed7d64cabfc8aa086da40ecaba34d.xml", "夕小瑶科技说", True),
+    ("wechat_tencent_tech", "微信公众号 · 腾讯技术工程", "https://wechat2rss.xlab.app/feed/9685937b45fe9c7a526dbc32e4f24ba879a65b9a.xml", "腾讯技术工程", True),
+    ("wechat_bytedance_tech", "微信公众号 · 字节跳动技术团队", "https://wechat2rss.xlab.app/feed/4025ea55575daf8bfd8227e68b28d9638b073267.xml", "字节跳动技术团队", True),
+    ("wechat_alibaba_tech", "微信公众号 · 阿里技术", "https://wechat2rss.xlab.app/feed/6e1f9b775f7a5841ac1a94310f0478b45a02ec01.xml", "阿里技术", True),
+    ("wechat_xiaomi_tech", "微信公众号 · 小米技术", "https://wechat2rss.xlab.app/feed/20bc9c3251b3c4f73d3b53aa1f1ab853d05d4cbc.xml", "小米技术", True),
+    ("wechat_datawhale", "微信公众号 · Datawhale", "https://wechat2rss.xlab.app/feed/4d620d988cb21cfeefd2263207221f0dc70df9ff.xml", "Datawhale", True),
+    ("wechat_shanghai_device", "微信公众号 · 上海器审", "https://wechat2rss.xlab.app/feed/7a292852e873eabf64cc2b76e0d883bae4306517.xml", "上海器审", False),
+    ("wechat_aspirin", "微信公众号 · 阿司匹林42195米", "https://wechat2rss.xlab.app/feed/644f104d713e906e00ad1c5a0f91db5374cb5fb1.xml", "阿司匹林42195米", False),
+    ("wechat_cardio", "微信公众号 · 胡大一大夫", "https://wechat2rss.xlab.app/feed/711dd0c42a7a940c7438223ed2ee42131f6d555a.xml", "胡大一谈医说病", False),
 ]
-for _id, _name, _url, _account in _WECHAT_FEEDS:
-    ADAPTERS.append(WeChatRSSAdapter(_id, _name, _url, account=_account))
+for _id, _name, _url, _account, _require_ai in _WECHAT_FEEDS:
+    ADAPTERS.append(WeChatRSSAdapter(_id, _name, _url, account=_account, require_ai=_require_ai))
 
 SOURCE_LEVELS = {
     "pubmed": "同行评议文献库", "medrxiv": "预印本", "biorxiv": "预印本", "arxiv": "预印本", "clinicaltrials": "试验注册",
@@ -120,7 +128,7 @@ SOURCE_LEVELS = {
 for _row in _AIPHAS_EXTRA_FEEDS:
     SOURCE_LEVELS[_row[0]] = _row[5]
 for _row in _WECHAT_FEEDS:
-    SOURCE_LEVELS[_row[0]] = "微信公众号"
+    SOURCE_LEVELS[_row[0]] = "科技公司公众号" if _row[4] else "医学健康 / 监管公众号"
 SOURCE_CATALOG = {}
 for _adapter in ADAPTERS:
     _meta = _adapter.describe()

@@ -18,7 +18,7 @@ from .config import (
 from .digest import build_digest, digest_index
 from .scoring import (
     DATA_REPOSITORY_HOSTS, PREPRINT_HOSTS, enrich_item, has_ai, has_clinical_anchor, has_frontier_ai, is_broad_low_value_review,
-    has_primary_research_signal, is_low_value_title, is_non_research_item, is_non_research_title, venue_tier,
+    has_primary_research_signal, is_low_value_title, is_medical, is_non_research_item, is_non_research_title, venue_tier,
 )
 from .sources import ADAPTERS, SOURCE_CATALOG
 from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
@@ -44,6 +44,9 @@ SOURCE_PRIORITY = {
     "the_scientist": 82, "mit_tech_review_biotech": 82,
     "wechat_jiqizhixin": 84, "wechat_qbitai": 83, "wechat_aiera": 82, "wechat_paperweekly": 83,
     "wechat_swarma": 82, "wechat_cv": 82, "wechat_xiaoyao": 80,
+    "wechat_tencent_tech": 82, "wechat_bytedance_tech": 82, "wechat_alibaba_tech": 81,
+    "wechat_xiaomi_tech": 81, "wechat_datawhale": 80, "wechat_shanghai_device": 84,
+    "wechat_aspirin": 80, "wechat_cardio": 80,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
 TRUSTED_NEWS_SOURCES = {
@@ -53,7 +56,10 @@ TRUSTED_NEWS_SOURCES = {
     "nvidia_blog", "aws_ml", "github_ai", "mistral_news", "mit_tech_review_ai", "simon_willison", "import_ai", "latent_space",
     "sciencedaily_biochemistry", "endpoints_news", "gen_news", "biopharma_dive", "the_scientist", "mit_tech_review_biotech",
     "wechat_jiqizhixin", "wechat_qbitai", "wechat_aiera", "wechat_paperweekly", "wechat_swarma", "wechat_cv", "wechat_xiaoyao",
+    "wechat_tencent_tech", "wechat_bytedance_tech", "wechat_alibaba_tech", "wechat_xiaomi_tech", "wechat_datawhale",
+    "wechat_shanghai_device", "wechat_aspirin", "wechat_cardio",
 }
+WECHAT_MEDICAL_SOURCES = {"wechat_shanghai_device", "wechat_aspirin", "wechat_cardio"}
 NEWS_NOISE_TITLE = re.compile(
     r"\b(?:acquires?|acquisition|subscriptions?|pricing|funding|raises?|valuation|marketing|sales|retail|e-?commerce|advertis\w*)\b",
     re.IGNORECASE,
@@ -317,6 +323,11 @@ def build_snapshot(
         if itype == "news":
             # High-value biomedical AI news/industry blogs only; no generic
             # headlines, opinion pieces or clickbait.
+            if x.get("source") in WECHAT_MEDICAL_SOURCES:
+                return (
+                    x.get("source") in TRUSTED_NEWS_SOURCES and is_medical(f"{title}\n{abstract}")
+                    and not is_low_value_title(title) and not NEWS_NOISE_TITLE.search(title)
+                )
             return (
                 x.get("source") in TRUSTED_NEWS_SOURCES and (has_ai(title) or has_ai(abstract)) and tc >= 0.28 and rel >= 48
                 and not is_low_value_title(title) and not NEWS_NOISE_TITLE.search(title)

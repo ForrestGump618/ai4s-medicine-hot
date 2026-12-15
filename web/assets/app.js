@@ -134,7 +134,10 @@
       'The Scientist': 'The Scientist', 'MIT Technology Review · Biotechnology': 'MIT Tech Biotech'
       , '微信公众号 · 机器之心': '机器之心（公众号）', '微信公众号 · 量子位': '量子位（公众号）', '微信公众号 · 新智元': '新智元（公众号）',
       '微信公众号 · PaperWeekly': 'PaperWeekly（公众号）', '微信公众号 · 集智俱乐部': '集智俱乐部（公众号）',
-      '微信公众号 · 我爱计算机视觉': '我爱计算机视觉（公众号）', '微信公众号 · 夕小瑶科技说': '夕小瑶科技说（公众号）'
+      '微信公众号 · 我爱计算机视觉': '我爱计算机视觉（公众号）', '微信公众号 · 夕小瑶科技说': '夕小瑶科技说（公众号）',
+      '微信公众号 · 腾讯技术工程': '腾讯技术工程', '微信公众号 · 字节跳动技术团队': '字节跳动技术',
+      '微信公众号 · 阿里技术': '阿里技术', '微信公众号 · 小米技术': '小米技术', '微信公众号 · Datawhale': 'Datawhale',
+      '微信公众号 · 上海器审': '上海器审', '微信公众号 · 阿司匹林42195米': '阿司匹林42195米', '微信公众号 · 胡大一大夫': '胡大一大夫'
     };
     return map[name] || String(name || '').replace(/ 预印本$| 期刊论文$| 在研试验$/, '');
   }
@@ -238,7 +241,7 @@
     const h = Math.max(0, Math.min(100, Number(item.heat) || 0));
     const c = 2 * Math.PI * 18.5;
     const dash = (c * (1 - h / 100)).toFixed(2);
-    return `<div class="heat-orb ${cls}" style="${trackVars(track)}" title="站内热度 ${Math.round(h)} / 100：证据、主题相关性与时效性" aria-label="热度指数 ${Math.round(h)}"><svg viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-bg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none"/><circle class="ring-fg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-dasharray="${c.toFixed(2)}" stroke-dashoffset="${dash}"/></svg><strong>${Math.round(h)}</strong><small>热度</small></div>`;
+    return `<div class="heat-orb ${cls}" style="${trackVars(track)}" title="站内热度 ${Math.round(h)} / 100：证据、主题相关性与时效性" aria-label="热度指数 ${Math.round(h)}"><span class="heat-orb-visual"><svg viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-bg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none"/><circle class="ring-fg" cx="23" cy="23" r="18.5" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-dasharray="${c.toFixed(2)}" stroke-dashoffset="${dash}"/></svg><strong>${Math.round(h)}</strong></span><small>热度</small></div>`;
   }
   function topicTag(track) {
     return `<span class="topic-tag" style="${trackVars(track)}"><span class="dot"></span>${esc(track.num)} · ${esc(track.short || track.name)}</span>`;
@@ -1395,7 +1398,7 @@
     render();
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=16'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=17'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

@@ -20,12 +20,13 @@ class WeChatRSSAdapter(BaseAdapter):
     source_kind = "wechat_mp"
     item_type = "news"
 
-    def __init__(self, source_id: str, display_name: str, feed_url: str, *, account: str, max_items: int = 6):
+    def __init__(self, source_id: str, display_name: str, feed_url: str, *, account: str, max_items: int = 6, require_ai: bool = True):
         self.source_id = source_id
         self.source_name = display_name
         self.feed_url = feed_url
         self.account = account
         self.max_items = max_items
+        self.require_ai = require_ai
         self.homepage = "https://wechat2rss.xlab.app/list/all/"
 
     def collect(self, session, now: datetime) -> list[dict[str, Any]]:
@@ -70,9 +71,10 @@ class WeChatRSSAdapter(BaseAdapter):
                 cut = abstract[:5000]
                 abstract = cut[: cut.rfind(" ")].rstrip(",;: ") + "…"
             text = f"{title}\n{abstract}"
-            if not has_ai(text):
-                continue
-            if not (is_medical(text) or is_research_context(text)):
+            if self.require_ai:
+                if not has_ai(text) or not (is_medical(text) or is_research_context(text)):
+                    continue
+            elif not is_medical(text):
                 continue
             date_raw = next((clean_text((fields.get(k) or [""])[0]) for k in ("pubdate", "date", "published", "updated") if fields.get(k)), "")
             published = parse_feed_date(date_raw)
