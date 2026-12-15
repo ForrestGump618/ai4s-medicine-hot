@@ -43,9 +43,9 @@
 
 ## 前端
 
-- `web/index.html`：顶部品牌与一级文字导航、搜索、主题、刷新；无侧栏、无底栏、无装饰插画。
-- `web/assets/app.css`：原生系统字体、纯色顶栏、分组边线卡片、分段控件、响应式断点 1024/860/560px、深色主题、`reduced-motion`、打印样式。
-- `web/assets/app.js`：无框架 hash 路由 SPA；所有动态文本转义；只允许 http(s) 外链；收藏保存在 localStorage；搜索面板设置背景 `inert`、焦点陷阱、键盘快捷键；详情页移动端固定底部操作条。
+- `web/index.html`：蓝色 iOS 玻璃风格壳层：浮动玻璃侧栏、玻璃顶栏、移动底部导航、搜索、主题、刷新；Hero 使用“医学 AI 研究索引”标题，不使用口号。
+- `web/assets/app.css`：原生系统字体与 iOS 感圆角、半透明玻璃层、环境渐变光、浮动侧栏、右侧速览栏、响应式断点、深色主题、`reduced-motion`、打印样式；隐藏英文装饰 kicker。
+- `web/assets/app.js`：无框架 hash 路由 SPA；所有动态文本转义；只允许 http(s) 外链；收藏保存在 localStorage；搜索面板设置背景 `inert`、焦点陷阱、键盘快捷键；移动底部导航与详情页底部操作条。
 - `manifest.webmanifest` + `assets/icon-*.png/svg`：PWA 元数据与图标；`sw.js` 网络优先缓存静态壳，不缓存数据。
 
 ## QA

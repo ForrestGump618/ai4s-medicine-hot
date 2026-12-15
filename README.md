@@ -16,7 +16,7 @@
 - **可追溯阅读**：每条记录保留原始链接、DOI/PMID/NCT/arXiv 标识；详情页提供阅读提示、原文结论句摘录、摘要原文、证据上下文与指标解释。
 - **每日简报**：按北京时间汇总当日新增、选出领读与延展记录，新增不足时回看近 72 小时并明确不计入当日新增；历史简报按期归档。
 - **搜索与收藏**：`⌘/Ctrl + K` 或 `/` 打开搜索面板，可按题名、摘要、方向、期刊、方法检索；收藏仅保存在当前浏览器。
-- **克制的原生风格界面**：系统字体、分组卡片、分段控件、原生式顶部导航、底部阅读操作条、深色模式、PWA 安装与离线壳；不使用装饰插画或第三方 UI 框架。
+- **蓝色半透明 iOS 玻璃界面**：系统字体、浮动玻璃侧栏、玻璃顶栏与底部导航、通透分组卡片、渐变光感 Hero、右侧速览栏、深色模式、PWA 安装与离线壳；不使用第三方 UI 框架。
 - **无干扰刷新**：后台约每 5 分钟拉取公开来源；浏览器每分钟检查一次数据版本，仅内容变化时才静默替换，不重载页面、不出现白屏/消失动画；阅读详情、滚动超过 160px 或正在输入时只更新内存快照，下一次导航生效。
 
 ## 研究方向（3 × 4）
@@ -78,7 +78,7 @@ GitHub Actions（约每 5 分钟）→ 有新材料变化才部署 GitHub Pages
 | [ai4s/digest.py](ai4s/digest.py) | 每日简报生成 |
 | [ai4s/publish.py](ai4s/publish.py) | JSON、RSS、`llms.txt`、sitemap 与静态发布 |
 | [scripts/refresh.py](scripts/refresh.py) | 刷新入口（`--offline-fixture` 可离线演示） |
-| [web/](web/) | 原生 HTML/CSS/JS 前端与 PWA 资源 |
+| [web/](web/) | 原生 HTML/CSS/JS 前端（蓝色 iOS 玻璃风格）与 PWA 资源 |
 | [tests/test_core.py](tests/test_core.py) | 15 项单元测试 |
 | [.github/workflows/refresh.yml](.github/workflows/refresh.yml) | 定时采集、条件提交与条件部署 |
 | [docs/taxonomy.md](docs/taxonomy.md) | 方向体系设计原则与边界 |

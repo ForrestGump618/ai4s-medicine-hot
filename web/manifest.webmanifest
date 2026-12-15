@@ -1,6 +1,6 @@
 {
   "name": "AI4S Medicine · 医学 AI 研究索引",
-  "short_name": "AI4S Medicine",
+  "short_name": "AI4S Med",
   "description": "聚合医学与临床研究领域的 AI 论文、预印本、临床试验和机构动态，按研究方向整理最新进展。",
   "lang": "zh-CN",
   "dir": "ltr",
@@ -9,8 +9,8 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "any",
-  "background_color": "#f3f5f4",
-  "theme_color": "#f4f6f5",
+  "background_color": "#f2f4f8",
+  "theme_color": "#f2f4f8",
   "categories": ["science", "medical", "news"],
   "icons": [
     { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },

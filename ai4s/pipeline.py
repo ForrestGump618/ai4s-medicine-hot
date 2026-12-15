@@ -226,6 +226,14 @@ def build_snapshot(
     # Put freshest publications first; the client also offers sort=heat and
     # filter=featured.
     enriched.sort(key=lambda x: (x.get("published_at") or "", x.get("editorial_score") or 0), reverse=True)
+    # Bounded retention keeps carried-forward records from accumulating forever.
+    def _within_retention(x: dict[str, Any]) -> bool:
+        dt = parse_iso(x.get("published_at"))
+        if not dt:
+            return False
+        days = 180 if x.get("item_type") == "trial" else 75
+        return (now - dt) <= timedelta(days=days) and dt <= now + timedelta(days=2)
+    enriched = [x for x in enriched if _within_retention(x)][:900]
     health = _source_health(run_info, previous_health, now)
     errors = [
         {"source": meta["id"], "name": meta["name"], "error": run_info.get(meta["id"], {}).get("error", "")}

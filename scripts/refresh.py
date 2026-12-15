@@ -8,16 +8,20 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import gzip
+import json
 import sys
 import time
 from pathlib import Path
+
+import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from ai4s.config import now_utc, read_json
-from ai4s.pipeline import build_snapshot, load_digest_archive, save_state_and_archive
+from ai4s.config import SITE_URL, now_utc, read_json
+from ai4s.pipeline import build_snapshot, fetch_all, load_digest_archive, save_state_and_archive
 from ai4s.publish import load_previous_site, publish
 
 
@@ -49,7 +53,38 @@ def main() -> int:
         }
         data = build_snapshot(now, raw_items=raw_items, run_info=run_info, previous_seen=previous_seen, previous_health=previous_health, digests=existing_digests, verbose=False)
     else:
-        data = build_snapshot(now, previous_seen=previous_seen, previous_health=previous_health, digests=existing_digests, verbose=True)
+        raw_items, run_info = fetch_all(now, verbose=True)
+        carry_items: list = []
+        # Transient upstream failures must never make published records vanish.
+        # Carry forward (a) the currently published snapshot and (b) an optional
+        # local recovery seed, then let the normal merge/dedupe/retention logic
+        # decide which records stay in the new snapshot.
+        live_base = SITE_URL
+        if live_base.startswith("http"):
+            try:
+                mr = requests.get(live_base + "data/meta.json", params={"t": int(time.time())}, timeout=15)
+                if mr.ok:
+                    lv = ((mr.json().get("site") or {}).get("data_version") or "")
+                    ir = requests.get(live_base + "data/items.json", params={"v": lv, "t": int(time.time())}, timeout=20)
+                    if ir.ok and isinstance(ir.json(), list):
+                        old = ir.json()
+                        carry_items.extend(old)
+                        print(f"[ai4s] carry-forward: {len(old)} records from published snapshot", flush=True)
+            except Exception as exc:
+                print(f"[ai4s] carry-forward live unavailable: {type(exc).__name__}", flush=True)
+        seed = state_dir / "recovery-seed-items.json.gz"
+        if seed.exists():
+            try:
+                with gzip.open(seed, "rt", encoding="utf-8") as fh:
+                    old = json.load(fh)
+                if isinstance(old, list) and old:
+                    carry_items.extend(old)
+                    print(f"[ai4s] carry-forward: {len(old)} records from recovery seed", flush=True)
+            except Exception as exc:
+                print(f"[ai4s] recovery seed unreadable: {type(exc).__name__}", flush=True)
+        if carry_items:
+            raw_items = raw_items + carry_items
+        data = build_snapshot(now, raw_items=raw_items, run_info=run_info, previous_seen=previous_seen, previous_health=previous_health, digests=existing_digests, verbose=False)
         # If every upstream source failed on a later run, keep the last
         # published snapshot rather than replacing a good site with an empty
         # one. The degraded status is still recorded in heartbeat/health.
