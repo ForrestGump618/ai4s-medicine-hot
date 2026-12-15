@@ -568,7 +568,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hot-row-heat { width: 46px; text-align: right; }
 .hot-row-heat strong { display: block; font-size: 13px; line-height: 1.25; font-weight: 700; letter-spacing: -.03em; color: var(--text); font-variant-numeric: tabular-nums; }
 .hot-row-heat small { display: block; font-size: 9px; color: var(--text-3); }
-.bar-track { width: 68px; height: 4px; border-radius: 99px; background: var(--surface-muted); overflow: hidden; }
+.bar-track { display: block; width: 68px; height: 4px; border-radius: 99px; background: var(--surface-muted); overflow: hidden; }
 .bar-fill { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--tc, var(--accent)), var(--tc2, var(--accent2, #5fc8ff))); transition: width .6s var(--ease-spring); }
 .hot-side-card { border-radius: 25px; padding: 21px 19px; background: var(--surface); border: 1px solid var(--glass-border); box-shadow: var(--shadow-card), var(--glass-specular); }
 .hot-side-card h3 { display: flex; align-items: center; gap: 7px; font-size: 14.5px; font-weight: 680; letter-spacing: -.02em; }
@@ -1380,7 +1380,7 @@ body { font-family: var(--font-sans); font-size: 14.5px; line-height: 1.68; font
 .spotlight-title { line-height: 1.48; }
 .detail-title { font-weight: 700; line-height: 1.42; letter-spacing: -.02em; word-break: normal; overflow-wrap: anywhere; text-wrap: pretty; }
 .digest-headline { font-weight: 690; line-height: 1.4; letter-spacing: -.018em; word-break: keep-all; overflow-wrap: anywhere; }
-.finding-quote blockquote { font-family: var(--font-serif); font-size: 17px; line-height: 1.78; letter-spacing: 0; overflow-wrap: anywhere; hyphens: auto; }
+.finding-quote blockquote { font-family: var(--font-serif); font-size: 17px; line-height: 1.78; letter-spacing: 0; overflow-wrap: break-word; hyphens: none; }
 .abstract-text { letter-spacing: .002em; line-height: 1.95; overflow-wrap: anywhere; }
 .metric-value, .score-box strong, .hot-heat-number, .hot-row-heat strong, .about-stat b, .num, .heat-orb strong { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1; }
 .chip, .seg-btn, .tab-link, .side-link, .btn, .search-trigger, .search-close, .search-clear { letter-spacing: 0; }
