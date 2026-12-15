@@ -1,11 +1,17 @@
 {
-  "last_run_at": "2026-12-15T11:03:50Z",
-  "last_run_local": "2026-12-15 19:03",
-  "status": "ok",
-  "duration_ms": 2506,
+  "last_run_at": "2026-12-15T11:05:34Z",
+  "last_run_local": "2026-12-15 19:05",
+  "status": "partial",
+  "duration_ms": 1827,
   "total": 36,
   "featured": 9,
-  "errors": [],
+  "errors": [
+    {
+      "source": "biorxiv",
+      "name": "biorxiv 预印本",
+      "error": "ConnectionError: HTTPSConnectionPool(host='api.biorxiv.org', port=443): Max retries exceeded with url: /details/biorxiv/2026-12-12/2026-12-15/0 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='api.biorxiv.org', port=443): Read timed out. (read timeout=45)\"))"
+    }
+  ],
   "digest_date": "2026-12-15",
   "data_version": "20261215-4653aa3751"
 }
