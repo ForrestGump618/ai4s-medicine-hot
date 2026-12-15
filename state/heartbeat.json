@@ -1,17 +1,27 @@
 {
-  "last_run_at": "2026-12-15T16:05:28Z",
-  "last_run_local": "2026-12-16 00:05",
+  "last_run_at": "2026-12-15T16:12:13Z",
+  "last_run_local": "2026-12-16 00:12",
   "status": "partial",
-  "duration_ms": 5681,
-  "total": 281,
-  "featured": 10,
+  "duration_ms": 7466,
+  "total": 348,
+  "featured": 13,
   "errors": [
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+    },
+    {
+      "source": "qbitai",
+      "name": "量子位 · QbitAI",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.qbitai.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.qbitai.com', port=443) at 0x7e3bdb60b380>, 'Connection to www.qbitai.com timed out. (connect timeout=8)'))"
+    },
+    {
+      "source": "import_ai",
+      "name": "Import AI · 通讯",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261215-51625e8241"
+  "data_version": "20261215-1ad3575ee8"
 }
