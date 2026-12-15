@@ -1,22 +1,17 @@
 {
-  "last_run_at": "2026-12-15T16:00:17Z",
-  "last_run_local": "2026-12-16 00:00",
+  "last_run_at": "2026-12-15T16:05:28Z",
+  "last_run_local": "2026-12-16 00:05",
   "status": "partial",
-  "duration_ms": 7545,
-  "total": 280,
+  "duration_ms": 5681,
+  "total": 281,
   "featured": 10,
   "errors": [
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
-    },
-    {
-      "source": "import_ai",
-      "name": "Import AI · 通讯",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261215-6280388d75"
+  "data_version": "20261215-51625e8241"
 }
