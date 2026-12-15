@@ -1,17 +1,22 @@
 {
-  "last_run_at": "2026-12-15T20:45:22Z",
-  "last_run_local": "2026-12-16 04:45",
+  "last_run_at": "2026-12-15T20:50:13Z",
+  "last_run_local": "2026-12-16 04:50",
   "status": "partial",
-  "duration_ms": 7969,
-  "total": 407,
+  "duration_ms": 11310,
+  "total": 409,
   "featured": 13,
   "errors": [
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
-      "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+    },
+    {
+      "source": "import_ai",
+      "name": "Import AI · 通讯",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261215-402f98a4cb"
+  "data_version": "20261215-0eadf0d1c6"
 }
