@@ -1,15 +1,15 @@
 {
-  "last_run_at": "2026-12-15T18:05:31Z",
-  "last_run_local": "2026-12-16 02:05",
+  "last_run_at": "2026-12-15T18:10:16Z",
+  "last_run_local": "2026-12-16 02:10",
   "status": "partial",
-  "duration_ms": 11637,
+  "duration_ms": 8860,
   "total": 398,
   "featured": 13,
   "errors": [
     {
       "source": "arxiv",
       "name": "arXiv 预印本",
-      "error": "RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.RO+OR+cat%3Aq-bio.BM+OR+cat%3Aq-bio.QM%29+AND+%28all%3A%22AI+agent%22+OR+all%3A%22LLM+agent%22+OR+all%3A%22multi-agent%22+OR+all%3A%22AI+scientist%22+OR+all%3A%22self-driving+lab%2"
+      "error": "ConnectionError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.RO+OR+cat%3Aq-bio.BM+OR+cat%3Aq-bio.QM%29+AND+%28all%3A%22AI+agent%22+OR+all%3A%22LLM+agent%22+OR+all%3A%22multi-agent%22+OR+all%3A%22AI+scientist%22+OR+all%3A%22self-driving+"
     },
     {
       "source": "fda_press",
@@ -23,5 +23,5 @@
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261215-cf5a63e4f7"
+  "data_version": "20261215-8739a23ed0"
 }
