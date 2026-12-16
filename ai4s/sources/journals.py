@@ -17,7 +17,9 @@ class NatureAdapter(BaseAdapter):
     source_kind = "journal_feed"
     item_type = "paper"
 
-    def __init__(self, source_id: str, display_name: str, feed_url: str, *, item_type: str | None = None, kind: str | None = None, homepage: str | None = None):
+    def __init__(self, source_id: str, display_name: str, feed_url: str, *, item_type: str | None = None, kind: str | None = None, homepage: str | None = None,
+                 require_ai: bool = True, require_medical: bool = False, keyword_pattern: str | None = None,
+                 exclude_pattern: str | None = None, max_age_days: int = 60, max_items: int | None = None):
         self.source_id = source_id
         self.source_name = display_name
         self.feed_url = feed_url
@@ -26,6 +28,12 @@ class NatureAdapter(BaseAdapter):
             self.item_type = item_type
         if kind:
             self.source_kind = kind
+        self.require_ai = require_ai
+        self.require_medical = require_medical
+        self.keyword_pattern = re.compile(keyword_pattern, re.I) if keyword_pattern else None
+        self.exclude_pattern = re.compile(exclude_pattern, re.I) if exclude_pattern else None
+        self.max_age_days = max_age_days
+        self.max_items = max_items
 
     def collect(self, session, now: datetime) -> list[dict[str, Any]]:
         # Some publishers (e.g. Endpoints News via Cloudflare) reject a
@@ -74,14 +82,21 @@ class NatureAdapter(BaseAdapter):
                 cut = abstract[:5000]
                 abstract = cut[: cut.rfind(" ")].rstrip(",;: ") + "…"
             text = f"{title}\n{abstract}"
-            relevant_context = is_medical(text) or (self.item_type == "news" and is_research_context(text))
-            if not (has_ai(text) and relevant_context):
+            if self.require_ai:
+                relevant_context = is_medical(text) or (self.item_type == "news" and is_research_context(text))
+                if not (has_ai(text) and relevant_context):
+                    continue
+            elif self.require_medical and not is_medical(text):
+                continue
+            if self.keyword_pattern and not self.keyword_pattern.search(text):
+                continue
+            if self.exclude_pattern and self.exclude_pattern.search(title):
                 continue
             date_raw = first(fields, ["pubdate", "date", "published", "updated"])
             published = parse_feed_date(date_raw)
             if not published:
                 continue
-            if self.item_type == "news" and (now - published).days > 60:
+            if self.item_type == "news" and (now - published).days > self.max_age_days:
                 continue
             doi = first(fields, ["doi"]) or ""
             if not doi:
@@ -101,6 +116,8 @@ class NatureAdapter(BaseAdapter):
                 "doi": doi.lower() or None, "meta": {"journal": self.source_name, "publication_types": [], "feed_url": self.feed_url},
             }
             results.append(item)
+            if self.max_items and len(results) >= self.max_items:
+                break
         return results
 
 

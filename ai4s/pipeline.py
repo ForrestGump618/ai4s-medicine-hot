@@ -47,6 +47,9 @@ SOURCE_PRIORITY = {
     "wechat_tencent_tech": 82, "wechat_bytedance_tech": 82, "wechat_alibaba_tech": 81,
     "wechat_xiaomi_tech": 81, "wechat_datawhale": 80, "wechat_shanghai_device": 84,
     "wechat_aspirin": 80, "wechat_cardio": 80,
+    "astrazeneca_news": 84, "prn_health_news": 80, "mhra_news": 86,
+    "pharmatimes_news": 79, "pbr_pharma_news": 78, "labiotech_news": 79,
+    "trialsite_news": 77, "stat_first_opinion": 78,
     "clinicaltrials": 84, "medrxiv": 74, "biorxiv": 70, "arxiv": 60,
 }
 TRUSTED_NEWS_SOURCES = {
@@ -58,6 +61,12 @@ TRUSTED_NEWS_SOURCES = {
     "wechat_jiqizhixin", "wechat_qbitai", "wechat_aiera", "wechat_paperweekly", "wechat_swarma", "wechat_cv", "wechat_xiaoyao",
     "wechat_tencent_tech", "wechat_bytedance_tech", "wechat_alibaba_tech", "wechat_xiaomi_tech", "wechat_datawhale",
     "wechat_shanghai_device", "wechat_aspirin", "wechat_cardio",
+    "astrazeneca_news", "prn_health_news", "mhra_news", "pharmatimes_news",
+    "pbr_pharma_news", "labiotech_news", "trialsite_news", "stat_first_opinion",
+}
+INDUSTRY_NEWS_SOURCES = {
+    "astrazeneca_news", "prn_health_news", "mhra_news", "pharmatimes_news",
+    "pbr_pharma_news", "labiotech_news", "trialsite_news", "stat_first_opinion",
 }
 WECHAT_MEDICAL_SOURCES = {"wechat_shanghai_device", "wechat_aspirin", "wechat_cardio"}
 NEWS_NOISE_TITLE = re.compile(
@@ -326,6 +335,14 @@ def build_snapshot(
             if x.get("source") in WECHAT_MEDICAL_SOURCES:
                 return (
                     x.get("source") in TRUSTED_NEWS_SOURCES and is_medical(f"{title}\n{abstract}")
+                    and not is_low_value_title(title) and not NEWS_NOISE_TITLE.search(title)
+                )
+            if x.get("source") in INDUSTRY_NEWS_SOURCES:
+                # Industry/regulatory news is admitted by medical/drug keywords
+                # rather than requiring an explicit AI term; it stays `news` and
+                # never enters the selected research-paper slots.
+                return (
+                    is_medical(f"{title}\n{abstract}")
                     and not is_low_value_title(title) and not NEWS_NOISE_TITLE.search(title)
                 )
             return (

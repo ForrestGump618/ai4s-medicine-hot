@@ -111,6 +111,46 @@ _WECHAT_FEEDS = [
 for _id, _name, _url, _account, _require_ai in _WECHAT_FEEDS:
     ADAPTERS.append(WeChatRSSAdapter(_id, _name, _url, account=_account, require_ai=_require_ai))
 
+# Industry, regulatory, and clinical-commentary feeds. These are broader than
+# the AI-for-medicine research feed, so they use the adapter's relaxed path:
+# medical/drug keywords instead of requiring an explicit AI term. They remain
+# `news` items and never compete for the selected research papers.
+_INDUSTRY_KEYWORDS = (
+    r"\b(?:clinical|trial|phase|efficacy|safety|endpoint|approv\w*|authori[sz]\w*|drug|medicine|"
+    r"therapy|treatment|vaccine|antibody|inhibitor|biologic|cancer|tumou?r|oncol\w*|diabetes|"
+    r"obesity|cardio\w*|immune|disease|patient|FDA|EMA|MHRA|CHMP|NMPA|marketing authori[sz]ation)\b"
+)
+_INDUSTRY_EXCLUDE = (
+    r"dividend|shareholders?|annual general meeting|appoint\w*|board of directors|sustainab\w*|"
+    r"\besg\b|share repurchase|buyback|quarterly results|full[- ]year results|conference call|"
+    r"webcast|award\w*|sponsor\w*ship"
+)
+_REGULATOR_KEYWORDS = (
+    r"approv\w*|authori[sz]\w*|marketing authori[sz]ation|clinical trial|medicine|drug|vaccine|"
+    r"therap\w*|treatment|cancer|safety|recall|withdraw|licen[sc]e|new active substance|new indication"
+)
+_REGULATOR_EXCLUDE = (
+    r"business plan|corporate plan|annual report|strategy|consultation|seeks views|governance|"
+    r"parliament|regulations|framework|appointments?|\bpay\b|workforce|freedom of information|"
+    r"equality|data strategy|digital strategy"
+)
+_INDUSTRY_FEEDS = [
+    ("astrazeneca_news", "AstraZeneca · 新闻中心", "https://www.astrazeneca.com/rss.xml", "https://www.astrazeneca.com/media-centre.html", "药企官方", 84, 10, 120, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "industry_news"),
+    ("prn_health_news", "PR Newswire · Health", "https://www.prnewswire.com/rss/health-latest-news/health-latest-news-list.rss", "https://www.prnewswire.com/news-releases/health-latest-news/", "产业资讯", 80, 6, 60, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "industry_news"),
+    ("mhra_news", "MHRA · 药品监管动态", "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=medicines-and-healthcare-products-regulatory-agency", "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency", "监管机构", 86, 6, 120, _REGULATOR_KEYWORDS, _REGULATOR_EXCLUDE, "regulatory_news"),
+    ("pharmatimes_news", "PharmaTimes", "https://www.pharmatimes.com/rss", "https://www.pharmatimes.com/", "产业资讯", 79, 5, 90, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "industry_news"),
+    ("pbr_pharma_news", "Pharmaceutical Business Review", "https://www.pharmaceutical-business-review.com/feed/", "https://www.pharmaceutical-business-review.com/", "产业资讯", 78, 5, 90, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "industry_news"),
+    ("labiotech_news", "Labiotech · 生物科技", "https://www.labiotech.eu/feed/", "https://www.labiotech.eu/", "生物科技媒体", 79, 5, 90, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "tech_media"),
+    ("trialsite_news", "TrialSite News · 临床试验", "https://www.trialsitenews.com/feed/", "https://www.trialsitenews.com/", "临床试验媒体", 77, 5, 90, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "clinical_media"),
+    ("stat_first_opinion", "STAT · First Opinion", "https://www.statnews.com/category/first-opinion/feed/", "https://www.statnews.com/category/first-opinion/", "临床评论", 78, 5, 60, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "clinical_commentary"),
+]
+for _id, _name, _url, _home, _level, _priority, _max_items, _max_age, _kw, _excl, _kind in _INDUSTRY_FEEDS:
+    ADAPTERS.append(NatureAdapter(
+        _id, _name, _url, item_type="news", kind=_kind, homepage=_home,
+        require_ai=False, keyword_pattern=_kw, exclude_pattern=_excl,
+        max_age_days=_max_age, max_items=_max_items,
+    ))
+
 SOURCE_LEVELS = {
     "pubmed": "同行评议文献库", "medrxiv": "预印本", "biorxiv": "预印本", "arxiv": "预印本", "clinicaltrials": "试验注册",
     "nature_medicine": "顶级期刊", "nature_biotech": "顶级期刊", "npj_digital_medicine": "高影响力专科期刊",
@@ -129,6 +169,8 @@ for _row in _AIPHAS_EXTRA_FEEDS:
     SOURCE_LEVELS[_row[0]] = _row[5]
 for _row in _WECHAT_FEEDS:
     SOURCE_LEVELS[_row[0]] = "科技公司公众号" if _row[4] else "医学健康 / 监管公众号"
+for _row in _INDUSTRY_FEEDS:
+    SOURCE_LEVELS[_row[0]] = _row[4]
 SOURCE_CATALOG = {}
 for _adapter in ADAPTERS:
     _meta = _adapter.describe()
