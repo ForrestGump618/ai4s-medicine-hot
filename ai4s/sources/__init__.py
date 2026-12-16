@@ -149,6 +149,7 @@ for _id, _name, _url, _home, _level, _priority, _max_items, _max_age, _kw, _excl
         _id, _name, _url, item_type="news", kind=_kind, homepage=_home,
         require_ai=False, keyword_pattern=_kw, exclude_pattern=_excl,
         max_age_days=_max_age, max_items=_max_items,
+        user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
     ))
 
 SOURCE_LEVELS = {

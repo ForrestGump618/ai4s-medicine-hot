@@ -19,7 +19,8 @@ class NatureAdapter(BaseAdapter):
 
     def __init__(self, source_id: str, display_name: str, feed_url: str, *, item_type: str | None = None, kind: str | None = None, homepage: str | None = None,
                  require_ai: bool = True, require_medical: bool = False, keyword_pattern: str | None = None,
-                 exclude_pattern: str | None = None, max_age_days: int = 60, max_items: int | None = None):
+                 exclude_pattern: str | None = None, max_age_days: int = 60, max_items: int | None = None,
+                 user_agent: str | None = None):
         self.source_id = source_id
         self.source_name = display_name
         self.feed_url = feed_url
@@ -34,13 +35,14 @@ class NatureAdapter(BaseAdapter):
         self.exclude_pattern = re.compile(exclude_pattern, re.I) if exclude_pattern else None
         self.max_age_days = max_age_days
         self.max_items = max_items
+        self.user_agent = user_agent
 
     def collect(self, session, now: datetime) -> list[dict[str, Any]]:
         # Some publishers (e.g. Endpoints News via Cloudflare) reject a
         # self-identifying bot UA even for their public RSS feed. Use a
         # standard reader UA for public feed retrieval only.
         old_ua = session.headers.get("User-Agent")
-        session.headers["User-Agent"] = "Mozilla/5.0 (compatible; AI4SMedicine/1.0)"
+        session.headers["User-Agent"] = self.user_agent or "Mozilla/5.0 (compatible; AI4SMedicine/1.0)"
         try:
             xml = self.get_text(session, self.feed_url, timeout=(8, 25))
         finally:
