@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-16T00:15:13Z",
-  "last_run_local": "2026-12-16 08:15",
+  "last_run_at": "2026-12-16T00:20:13Z",
+  "last_run_local": "2026-12-16 08:20",
   "status": "partial",
-  "duration_ms": 7216,
-  "total": 461,
+  "duration_ms": 9081,
+  "total": 463,
   "featured": 13,
   "errors": [
     {
@@ -20,13 +20,8 @@
       "source": "elife",
       "name": "eLife",
       "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://elifesciences.org/rss/recent.xml"
-    },
-    {
-      "source": "biorxiv_genomics",
-      "name": "bioRxiv · Genomics",
-      "error": "ConnectionError: HTTPSConnectionPool(host='connect.biorxiv.org', port=443): Max retries exceeded with url: /biorxiv_xml.php?subject=genomics (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='connect.biorxiv.org', port=443): Read timed out. (read timeout=25)\"))"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261216-c532e01040"
+  "data_version": "20261216-78be49dcfb"
 }
