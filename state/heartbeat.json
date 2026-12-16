@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-16T16:20:15Z",
-  "last_run_local": "2026-12-17 00:20",
+  "last_run_at": "2026-12-16T16:35:19Z",
+  "last_run_local": "2026-12-17 00:35",
   "status": "partial",
-  "duration_ms": 12409,
-  "total": 637,
+  "duration_ms": 15213,
+  "total": 643,
   "featured": 17,
   "errors": [
     {
@@ -12,9 +12,34 @@
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
     },
     {
+      "source": "science_news",
+      "name": "Science · News",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.science.org/rss/news_current.xml"
+    },
+    {
       "source": "import_ai",
       "name": "Import AI · 通讯",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+    },
+    {
+      "source": "science_main",
+      "name": "Science",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    },
+    {
+      "source": "nejm",
+      "name": "New England Journal of Medicine",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss"
+    },
+    {
+      "source": "lancet_digital_health",
+      "name": "Lancet Digital Health",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.thelancet.com/rssfeed/landig_current.xml"
+    },
+    {
+      "source": "elife",
+      "name": "eLife",
+      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://elifesciences.org/rss/recent.xml"
     },
     {
       "source": "astrazeneca_news",
@@ -23,5 +48,5 @@
     }
   ],
   "digest_date": "2026-12-17",
-  "data_version": "20261216-21b14a2b96"
+  "data_version": "20261216-3db1b4ba9b"
 }
