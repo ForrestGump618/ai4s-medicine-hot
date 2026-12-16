@@ -1,6 +1,6 @@
 /* Network-first tiny service worker: fresh Pages snapshots when online,
    a readable cached copy when offline. All routes are hash routes. */
-const CACHE = 'ai4s-medicine-v17';
+const CACHE = 'ai4s-medicine-v18';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -22,21 +22,26 @@ self.addEventListener('fetch', (event) => {
   // serve an older snapshot behind the page's back.
   if (url.pathname.includes('/data/')) return;
   event.respondWith((async () => {
-    try {
-      // Bypass the browser HTTP cache so a fresh deployment is visible on the
-      // next navigation instead of waiting for GitHub Pages' max-age window.
+    const cache = await caches.open(CACHE);
+    const cached = await cache.match(req);
+    // Stale-while-revalidate for the app shell/assets: returning from another
+    // site paints instantly from cache, while a background refresh keeps the
+    // next visit current. Data is handled separately by the app's versioned
+    // IndexedDB layer and is intentionally excluded above.
+    const refresh = (async () => {
       const fresh = await fetch(req, { cache: 'no-store' });
-      if (fresh && fresh.ok) {
-        const copy = fresh.clone();
-        const cache = await caches.open(CACHE);
-        cache.put(req, copy).catch(() => {});
-      }
+      if (fresh && fresh.ok) cache.put(req, fresh.clone()).catch(() => {});
       return fresh;
+    })();
+    if (cached) {
+      refresh.catch(() => {});
+      return cached;
+    }
+    try {
+      return await refresh;
     } catch (err) {
-      const cached = await caches.match(req);
-      if (cached) return cached;
       if (req.mode === 'navigate') {
-        const shell = await caches.match(new URL('./index.html', self.location.href).href);
+        const shell = await cache.match(new URL('./index.html', self.location.href).href);
         if (shell) return shell;
       }
       throw err;

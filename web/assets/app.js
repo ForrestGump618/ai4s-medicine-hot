@@ -183,8 +183,43 @@
       homeMode: 'featured', allType: 'all', allSort: 'latest', allTopic: 'all', allLimit: 12,
       topicType: 'all', topicSort: 'latest', topicLimit: 10, layer: 'all'
     },
-    searchOpen: false, searchQuery: '', lastFocus: null
+    searchOpen: false, searchQuery: '', lastFocus: null,
+    details: new Map(), detailBuckets: new Map(), abstracts: new Map(), abstractBuckets: new Map(),
+    searchExtras: null, searchExtrasLoading: false, searchExtrasError: ''
   };
+  const memCache = new Map();
+  let idbPromise = null;
+  const IDB_NAME = 'ai4s-radar-v2', IDB_STORE = 'kv';
+  function openCacheDB() {
+    if (!('indexedDB' in window)) return Promise.resolve(null);
+    if (!idbPromise) idbPromise = new Promise((resolve) => {
+      try {
+        const request = indexedDB.open(IDB_NAME, 1);
+        request.onupgradeneeded = () => { const db = request.result; if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE); };
+        request.onsuccess = () => resolve(request.result); request.onerror = () => resolve(null);
+      } catch (_) { resolve(null); }
+    });
+    return idbPromise;
+  }
+  async function idbGet(key) {
+    try {
+      const db = await openCacheDB(); if (!db) return null;
+      return await new Promise((resolve) => { const req = db.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).get(key); req.onsuccess = () => resolve(req.result ?? null); req.onerror = () => resolve(null); });
+    } catch (_) { return null; }
+  }
+  async function idbSet(key, value) {
+    try {
+      const db = await openCacheDB(); if (!db) return;
+      await new Promise((resolve) => { const tx = db.transaction(IDB_STORE, 'readwrite'); tx.objectStore(IDB_STORE).put(value, key); tx.oncomplete = () => resolve(); tx.onerror = () => resolve(); tx.onabort = () => resolve(); });
+    } catch (_) {}
+  }
+  async function cleanupOldCache(version) {
+    try {
+      const db = await openCacheDB(); if (!db) return;
+      const req = db.transaction(IDB_STORE, 'readwrite').objectStore(IDB_STORE).openCursor();
+      req.onsuccess = () => { const cursor = req.result; if (!cursor) return; const key = String(cursor.key); if (key.startsWith('ai4s:v2:') && key.includes('?v=') && !key.includes('?v=' + encodeURIComponent(version))) cursor.delete(); cursor.continue(); };
+    } catch (_) {}
+  }
 
   function loadBookmarks() {
     try {
@@ -273,20 +308,72 @@
   /* ============================================================
      Data loading
      ============================================================ */
-  async function fetchJSON(path) {
-    const response = await fetch(path, { cache: 'no-store' });
+  async function fetchJSON(path, { cacheMode = 'no-store' } = {}) {
+    const response = await fetch(path, { cache: cacheMode });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
   }
+  async function fetchVersioned(path, version) {
+    const url = path + (path.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(version || '');
+    const key = 'ai4s:v2:' + url;
+    if (memCache.has(key)) return memCache.get(key);
+    const cached = await idbGet(key);
+    if (cached !== null && cached !== undefined) { memCache.set(key, cached); return cached; }
+    const response = await fetch(url, { cache: 'default' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json(); memCache.set(key, data); idbSet(key, data);
+    return data;
+  }
+  async function ensureDetail(id) {
+    if (state.details.has(id)) return state.details.get(id);
+    const bucket = (String(id).slice(-2) || '00').toLowerCase();
+    const base = state.meta?.storage?.details_base || './data/details';
+    const version = state.meta?.site?.data_version || '';
+    if (!state.detailBuckets.has(bucket)) {
+      const data = await fetchVersioned(`${base}/${bucket}.json`, version); state.detailBuckets.set(bucket, data);
+      for (const [key, value] of Object.entries(data || {})) state.details.set(key, value);
+    }
+    return state.details.get(id) || null;
+  }
+  async function ensureAbstract(id) {
+    if (state.abstracts.has(id)) return state.abstracts.get(id);
+    const bucket = (String(id).slice(-2) || '00').toLowerCase();
+    const base = state.meta?.storage?.abstracts_base || './data/abstracts';
+    const version = state.meta?.site?.data_version || '';
+    if (!state.abstractBuckets.has(bucket)) {
+      const data = await fetchVersioned(`${base}/${bucket}.json`, version); state.abstractBuckets.set(bucket, data);
+      for (const [key, value] of Object.entries(data || {})) state.abstracts.set(key, value);
+    }
+    return state.abstracts.get(id) || '';
+  }
+  function decodeEntities(text) {
+    const value = String(text || '');
+    if (!/&(?:#x?[0-9a-f]+|[a-z]+);/i.test(value)) return value;
+    const box = document.createElement('textarea'); box.innerHTML = value; return box.value;
+  }
+  async function hydrateCurrentDetail() {
+    if (state.route.name !== 'detail') return;
+    const current = state.itemMap.get(state.route.id);
+    if (!current || current.__full) return;
+    try { const full = await ensureDetail(state.route.id); if (full) Object.assign(current, full, { __full: true }); } catch (_) {}
+  }
   async function fetchSnapshot(meta) {
-    const v = encodeURIComponent((meta.site && meta.site.data_version) || Date.now());
-    const [items, digests, digest] = await Promise.all([
-      fetchJSON(`./data/items.json?v=${v}`), fetchJSON(`./data/digests.json?v=${v}`), fetchJSON(`./data/digest.json?v=${v}`)
+    const version = String((meta.site && meta.site.data_version) || '');
+    const indexUrl = (meta.storage && meta.storage.index) || './data/index.json';
+    const [indexData, digests, digest] = await Promise.all([
+      fetchVersioned(indexUrl, version), fetchVersioned('./data/digests.json', version), fetchVersioned('./data/digest.json', version)
     ]);
+    const items = Array.isArray(indexData) ? indexData : (indexData && Array.isArray(indexData.items) ? indexData.items : null);
     if (!Array.isArray(items)) throw new Error('数据格式异常');
     return { items, digests: Array.isArray(digests) ? digests : [], digest };
   }
   function applySnapshot(meta, payload) {
+    const previousVersion = state.meta && state.meta.site && state.meta.site.data_version;
+    const nextVersion = meta && meta.site && meta.site.data_version;
+    if (previousVersion && previousVersion !== nextVersion) {
+      state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
+      state.searchExtras = null; state.searchExtrasLoading = false; state.searchExtrasError = '';
+    }
     state.meta = meta;
     state.items = payload.items;
     state.itemMap = new Map(payload.items.map((item) => [item.id, item]));
@@ -301,12 +388,19 @@
     state.digestData = null;
     state.digestError = null;
   }
+  async function loadCachedSnapshot() {
+    const meta = await idbGet('ai4s:meta');
+    if (!meta || !meta.site || !meta.site.data_version) return false;
+    try { const payload = await fetchSnapshot(meta); applySnapshot(meta, payload); return true; } catch (_) { return false; }
+  }
   async function loadData(bust = false) {
     if (!state.meta) state.loading = true;
     try {
       const meta = await fetchJSON(bust ? `./data/meta.json?t=${Date.now()}` : './data/meta.json');
       const payload = await fetchSnapshot(meta);
       applySnapshot(meta, payload);
+      idbSet('ai4s:meta', meta);
+      cleanupOldCache(meta.site?.data_version || '');
     } catch (err) {
       state.loading = false;
       if (!state.meta) state.error = err && err.message ? err.message : String(err);
@@ -437,6 +531,13 @@
     if (state.searchOpen) closeSearch(false);
     state.digestReq++;
     if (next.name === 'daily') prepareDigestForRoute(); else { state.digestData = null; state.digestLoading = false; }
+    if (next.name === 'detail') {
+      const current = state.itemMap.get(next.id);
+      if (current && !current.__full) {
+        try { const full = await ensureDetail(next.id); if (full) Object.assign(current, full, { __full: true }); } catch (_) {}
+        if ((location.hash || '#/') !== nextHash) return;
+      }
+    }
     if (restore) {
       render({ silent: true });
       scrollInstant(restore.scrollY);
@@ -542,6 +643,7 @@
         <div class="feed-top">${topicTag(track)}<span class="type-badge">${icon(typeIcon(item), 12)}${typeLabel(item)}</span>${trendBadge(item)}${item.featured ? '<span class="type-badge" style="color:var(--accent-ink)">精选</span>' : ''}</div>
         <a class="feed-title" href="${href}" data-item-link="1"${translated ? ` title="${esc(item.title)}"` : ''} lang="${translated ? 'zh-CN' : 'en'}">${esc(title)}</a>
         ${cue ? `<div class="feed-finding"><span class="finding-label">${translated ? '中文速读' : '结论摘录'}</span><span lang="${translated ? 'zh-CN' : 'en'}">${esc(cue)}</span></div>` : ''}
+        <div class="feed-abstract-wrap"><button class="feed-abstract-toggle" type="button" data-action="card-abstract" data-id="${esc(item.id)}" aria-expanded="false">${icon('book', 12)}原文摘要</button><div class="feed-abstract" hidden></div></div>
         <div class="feed-foot">
           <span class="meta-item venue" title="${esc(item.venue || '')}">${icon('building', 12)}${esc(item.venue || item.source_name || '')}</span>
           <span class="meta-item">${icon('clock', 12)}${timeAgo(item.published_at)}</span>
@@ -909,7 +1011,7 @@
       ...(item.data_scale ? [`<div class="meta-cell"><small>数据规模（摘要提及）</small><p>${esc(item.data_scale)}</p></div>`] : []),
       ...(item.openness && item.openness.length ? [`<div class="meta-cell"><small>开放资源（摘要 / 元数据）</small><p>${item.openness.map((x) => esc(x)).join('；')}</p></div>`] : []),
       ...(item.diseases && item.diseases.length ? [`<div class="meta-cell"><small>疾病 / 条件</small><p>${item.diseases.map((x) => esc(x)).join('、')}</p></div>`] : []),
-    ].concat(ids.map(([label, value, href]) => `<div class="meta-cell"><small>${esc(label)}</small><a href="${esc(safeUrl(href))}" target="_blank" rel="noopener noreferrer">${esc(value)}</a></div>`)).join('');
+    ].concat(ids.map(([label, value, href]) => `<div class="meta-cell"><small>${esc(label)}</small><a href="${esc(safeUrl(href))}" target="_blank" rel="noopener noreferrer">${esc(value)}</a></div>`));
     if (item.source_count > 1) {
       const sources = (item.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.source_name || s.source)}</a>`).join(' · ');
       metaCells.push(`<div class="meta-cell"><small>收录平台（${item.source_count} 个，仅用于溯源）</small><p>${sources}</p></div>`);
@@ -937,7 +1039,7 @@
         </header>
         ${!showZh && item.key_finding && ['paper', 'preprint'].includes(item.item_type) ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
         <section class="detail-section"><h2 class="detail-section-title">${showZh ? '中文速读' : '摘要'}<small>${showZh ? 'AI 辅助翻译 · 以英文原文为准' : (item.abstract ? `${abstractText.length} 字符 · 公开元数据` : '源记录未提供摘要')}</small></h2><div class="abstract-text${(showZh ? (item.summary_zh || '') : abstractText) ? '' : ' empty'}"${(showZh ? (item.summary_zh || '') : abstractText) ? ` lang="${showZh ? 'zh-CN' : 'en'}"` : ''}>${esc(showZh ? (item.summary_zh || '') : (abstractText || '源记录未提供摘要。'))}</div>${showZh && item.summary_zh ? `<p class="translation-note">机器翻译仅供参考；完整英文摘要请切换到 English original 或查看原文。</p>` : ''}${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
-        <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells}</div></section>
+        <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells.join('')}</div></section>
         <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div></section>
         <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分</summary><p>${esc(item.heat_reason || '')}</p><p>热度只由证据、主题相关性与时效性计算；数据库或索引重复收录不计入热度或独立证据。</p></details>
         <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a><span class="spacer"></span><span style="font-size:11px;color:var(--text-3)">以原文与正式发表版本为准</span></div>
@@ -1133,18 +1235,29 @@
      Search
      ============================================================ */
   const SEARCH_SUGGESTIONS = ['大语言模型', '液体活检', '单细胞', '计算病理', '医学影像', '临床研究', '科研智能体', '算法公平'];
-  const searchCache = new WeakMap();
+  let searchCache = new WeakMap();
+  async function loadSearchExtras() {
+    if (state.searchExtras || state.searchExtrasLoading) return;
+    state.searchExtrasLoading = true; state.searchExtrasError = '';
+    try {
+      const url = state.meta?.storage?.search || './data/search.json';
+      const data = await fetchVersioned(url, state.meta?.site?.data_version || '');
+      state.searchExtras = data.extras || {}; searchCache = new WeakMap();
+    } catch (err) { state.searchExtrasError = err.message || '搜索索引加载失败'; }
+    finally { state.searchExtrasLoading = false; if (state.searchOpen) renderSearchResults(); }
+  }
   function searchIndexFor(item) {
     const cached = searchCache.get(item);
     if (cached) return cached;
     const tr = trackOf(item.topic_id);
+    const extras = (state.searchExtras && state.searchExtras[item.id]) || {};
     const idx = {
       title: `${String(item.title || '')} ${String(item.title_zh || '')} ${String(item.summary_zh || '')}`.toLowerCase(),
       venue: String(item.venue || '').toLowerCase(),
       authors: (item.authors || []).join(' ').toLowerCase(),
       track: `${tr.name} ${tr.short || ''} ${tr.description || ''}`.toLowerCase(),
-      tags: `${(item.tags || []).join(' ')} ${(item.ai_methods || []).join(' ')} ${item.study_type || ''} ${(item.diseases || []).join(' ')}`.toLowerCase(),
-      abstract: `${item.abstract || ''} ${item.summary_cn || ''} ${item.key_finding || ''} ${item.doi || ''} ${item.pmid || ''} ${item.nct_id || ''}`.toLowerCase()
+      tags: `${(item.tags || []).join(' ')} ${(extras.ai_methods || item.ai_methods || []).join(' ')} ${item.study_type || ''} ${(item.diseases || []).join(' ')}`.toLowerCase(),
+      abstract: `${extras.abstract || item.abstract || ''} ${extras.summary_cn || item.summary_cn || ''} ${item.key_finding || ''} ${item.doi || ''} ${item.pmid || ''} ${item.nct_id || ''}`.toLowerCase()
     };
     searchCache.set(item, idx);
     return idx;
@@ -1157,6 +1270,17 @@
     if (!input || !results || !meta) return;
     const query = state.searchQuery.trim();
     if (clear) clear.hidden = !query;
+    if (!state.searchExtras) {
+      if (state.searchExtrasError) {
+        meta.textContent = '搜索索引暂时没有加载成功';
+        results.innerHTML = `<div class="search-empty"><div class="empty-icon">${icon('search', 22)}</div><strong>搜索索引加载失败</strong><p>${esc(state.searchExtrasError)}</p><button class="btn btn-secondary btn-sm" type="button" data-action="retry-search-extras">重试</button></div>`;
+      } else {
+        meta.textContent = '正在加载搜索索引（含原始摘要全文）…';
+        results.innerHTML = `<div class="search-empty"><div class="empty-icon">${icon('search', 22)}</div><strong>准备全文搜索</strong><p>搜索索引按需加载，不影响列表首屏。</p></div>`;
+        if (!state.searchExtrasLoading) loadSearchExtras();
+      }
+      return;
+    }
     if (!query) {
       meta.textContent = `在 ${num(state.items.length)} 条记录中搜索`;
       results.innerHTML = `<div class="search-empty"><div class="empty-icon">${icon('search', 22)}</div><strong>搜索</strong><p>题名、摘要、期刊、作者或方向。</p><div class="search-suggestions">${SEARCH_SUGGESTIONS.map((s) => `<button type="button" class="search-suggestion" data-search-suggestion="${esc(s)}">${esc(s)}</button>`).join('')}</div></div>`;
@@ -1204,6 +1328,7 @@
     if (frame) frame.inert = true;
     input.value = state.searchQuery || '';
     renderSearchResults();
+    if (!state.searchExtras && !state.searchExtrasLoading && !state.searchExtrasError) loadSearchExtras();
     setTimeout(() => { input.focus(); input.select(); }, 40);
   }
   function closeSearch(restoreFocus = true) {
@@ -1307,6 +1432,24 @@
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
     if (action === 'rail-scroll') return;
+    if (action === 'card-abstract') {
+      const id = el.dataset.id; const wrap = el.closest('.feed-abstract-wrap'); const box = wrap ? wrap.querySelector('.feed-abstract') : null;
+      if (box) {
+        if (!box.hidden) { box.hidden = true; el.setAttribute('aria-expanded', 'false'); el.innerHTML = icon('book', 12) + '原文摘要'; }
+        else {
+          el.disabled = true;
+          (async () => {
+            try {
+              const text = decodeEntities(await ensureAbstract(id)); box.textContent = text || '原始记录未提供摘要。'; box.hidden = false;
+              el.setAttribute('aria-expanded', 'true'); el.innerHTML = icon('book', 12) + '收起摘要';
+            } catch (err) { toast('原文摘要加载失败，请稍后重试', 'info'); }
+            finally { el.disabled = false; }
+          })();
+        }
+      }
+      return;
+    }
+    if (action === 'retry-search-extras') { state.searchExtrasError = ''; loadSearchExtras(); return; }
     if (action === 'set-detail-lang' && ['zh', 'en'].includes(value)) { state.detailLang = value; render({ silent: true }); return; }
     if (action === 'open-search') return openSearch();
     if (action === 'close-search') return closeSearch();
@@ -1409,15 +1552,32 @@
     loadBookmarks();
     applyTheme(currentTheme());
     bindEvents();
-    try { await loadData(); }
-    catch (_) { state.route = { name: 'error' }; render(); return; }
-    state.currentHash = location.hash || '#/';
-    state.route = parseHash();
-    prepareDigestForRoute();
-    render();
+    let shownCached = false;
+    try { shownCached = await loadCachedSnapshot(); } catch (_) {}
+    if (shownCached) {
+      state.currentHash = location.hash || '#/';
+      state.route = parseHash();
+      prepareDigestForRoute();
+      await hydrateCurrentDetail();
+      render();
+    }
+    try {
+      const previousVersion = state.meta && state.meta.site && state.meta.site.data_version;
+      await loadData();
+      const changed = !shownCached || previousVersion !== (state.meta.site && state.meta.site.data_version);
+      if (changed) {
+        state.currentHash = location.hash || '#/';
+        state.route = parseHash();
+        prepareDigestForRoute();
+        await hydrateCurrentDetail();
+        render({ silent: shownCached });
+      }
+    } catch (_) {
+      if (!shownCached) { state.route = { name: 'error' }; render(); return; }
+    }
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=17'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=18'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

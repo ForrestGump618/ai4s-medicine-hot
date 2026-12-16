@@ -134,6 +134,36 @@ def publish(data: dict[str, Any], dist_dir: Path) -> None:
     if WEB_DIR.exists():
         shutil.copytree(WEB_DIR, dist_dir, dirs_exist_ok=True)
     data_dir = dist_dir / "data"
+    # v2 lazy storage: compact list index, sharded full details, sharded original
+    # abstracts (also available outside detail), and a lazy search extras file.
+    detail_only = {"abstract", "sources", "meta", "dimensions", "heat_reason", "translation", "title_hash", "ai_methods", "summary_cn"}
+    compact_items = [{k: v for k, v in item.items() if k not in detail_only} for item in items]
+    version = str((meta.get("site") or {}).get("data_version") or "")
+    for sub in ("details", "abstracts"):
+        old_dir = data_dir / sub
+        if old_dir.exists():
+            shutil.rmtree(old_dir)
+    detail_buckets: dict[str, dict[str, Any]] = {}
+    abstract_buckets: dict[str, dict[str, str]] = {}
+    search_extras: dict[str, dict[str, Any]] = {}
+    for item in items:
+        iid = str(item.get("id") or "")
+        if not iid:
+            continue
+        bucket = (iid[-2:] or "00").lower()
+        detail_buckets.setdefault(bucket, {})[iid] = item
+        abstract_buckets.setdefault(bucket, {})[iid] = str(item.get("abstract") or "")
+        search_extras[iid] = {"abstract": str(item.get("abstract") or ""), "ai_methods": item.get("ai_methods") or [], "summary_cn": item.get("summary_cn") or ""}
+    for bucket, mapping in detail_buckets.items():
+        write_json(data_dir / "details" / f"{bucket}.json", mapping)
+    for bucket, mapping in abstract_buckets.items():
+        write_json(data_dir / "abstracts" / f"{bucket}.json", mapping)
+    write_json(data_dir / "index.json", {"version": version, "items": compact_items})
+    write_json(data_dir / "search.json", {"version": version, "extras": search_extras})
+    meta.setdefault("storage", {}).update({
+        "format": "v2", "index": "./data/index.json", "details_base": "./data/details",
+        "abstracts_base": "./data/abstracts", "search": "./data/search.json",
+    })
     write_json(data_dir / "meta.json", meta)
     write_json(data_dir / "items.json", items)
     write_json(data_dir / "digests.json", data["digests_index"])
