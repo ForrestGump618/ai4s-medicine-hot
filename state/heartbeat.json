@@ -1,15 +1,15 @@
 {
-  "last_run_at": "2026-12-16T11:20:33Z",
-  "last_run_local": "2026-12-16 19:20",
+  "last_run_at": "2026-12-16T11:30:16Z",
+  "last_run_local": "2026-12-16 19:30",
   "status": "partial",
-  "duration_ms": 7961,
+  "duration_ms": 10508,
   "total": 595,
   "featured": 17,
   "errors": [
     {
       "source": "arxiv",
       "name": "arXiv 预印本",
-      "error": "RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.RO+OR+cat%3Aq-bio.BM+OR+cat%3Aq-bio.QM%29+AND+%28all%3A%22AI+agent%22+OR+all%3A%22LLM+agent%22+OR+all%3A%22multi-agent%22+OR+all%3A%22AI+scientist%22+OR+all%3A%22self-driving+lab%2"
+      "error": "RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=%28cat%3Acs.CL+OR+cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Aq-bio.BM+OR+cat%3Aq-bio.GN+OR+cat%3Aq-bio.QM%29+AND+%28all%3Amedical+OR+all%3Amedicine+OR+all%3Aclinical+OR+all%3Apatient+OR+all%3Ahealth+OR+all%3Aprotein+OR+all%3Age"
     },
     {
       "source": "fda_press",
@@ -28,5 +28,5 @@
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261216-fd0a5c141a"
+  "data_version": "20261216-eb0def8cf1"
 }
