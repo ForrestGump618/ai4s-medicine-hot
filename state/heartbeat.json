@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-16T17:45:14Z",
-  "last_run_local": "2026-12-17 01:45",
+  "last_run_at": "2026-12-16T17:50:15Z",
+  "last_run_local": "2026-12-17 01:50",
   "status": "partial",
-  "duration_ms": 11711,
-  "total": 674,
+  "duration_ms": 11659,
+  "total": 675,
   "featured": 17,
   "errors": [
     {
@@ -17,11 +17,16 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
     },
     {
+      "source": "elife",
+      "name": "eLife",
+      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://elifesciences.org/rss/recent.xml"
+    },
+    {
       "source": "astrazeneca_news",
       "name": "AstraZeneca · 新闻中心",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.astrazeneca.com/rss.xml"
     }
   ],
   "digest_date": "2026-12-17",
-  "data_version": "20261216-1659c207e0"
+  "data_version": "20261216-f9e34bc43e"
 }
