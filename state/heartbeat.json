@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-16T21:05:33Z",
-  "last_run_local": "2026-12-17 05:05",
+  "last_run_at": "2026-12-16T21:20:17Z",
+  "last_run_local": "2026-12-17 05:20",
   "status": "partial",
-  "duration_ms": 15744,
-  "total": 687,
+  "duration_ms": 11802,
+  "total": 691,
   "featured": 17,
   "errors": [
     {
@@ -28,5 +28,5 @@
     }
   ],
   "digest_date": "2026-12-17",
-  "data_version": "20261216-e20ca32d67"
+  "data_version": "20261216-65e122724d"
 }
