@@ -1,27 +1,17 @@
 {
-  "last_run_at": "2026-12-16T13:35:12Z",
-  "last_run_local": "2026-12-16 21:35",
+  "last_run_at": "2026-12-16T13:40:26Z",
+  "last_run_local": "2026-12-16 21:40",
   "status": "partial",
-  "duration_ms": 10886,
-  "total": 611,
+  "duration_ms": 9747,
+  "total": 612,
   "featured": 17,
   "errors": [
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
-    },
-    {
-      "source": "import_ai",
-      "name": "Import AI · 通讯",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
-    },
-    {
-      "source": "astrazeneca_news",
-      "name": "AstraZeneca · 新闻中心",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.astrazeneca.com/rss.xml"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261216-29ed1266af"
+  "data_version": "20261216-3885b8ca9d"
 }
