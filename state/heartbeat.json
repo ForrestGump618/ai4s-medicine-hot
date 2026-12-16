@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-16T11:50:13Z",
-  "last_run_local": "2026-12-16 19:50",
+  "last_run_at": "2026-12-16T12:00:17Z",
+  "last_run_local": "2026-12-16 20:00",
   "status": "partial",
-  "duration_ms": 10456,
-  "total": 596,
+  "duration_ms": 14362,
+  "total": 597,
   "featured": 17,
   "errors": [
     {
@@ -17,19 +17,9 @@
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
     },
     {
-      "source": "qbitai",
-      "name": "量子位 · QbitAI",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.qbitai.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.qbitai.com', port=443) at 0x769004bac1a0>, 'Connection to www.qbitai.com timed out. (connect timeout=8)'))"
-    },
-    {
       "source": "import_ai",
       "name": "Import AI · 通讯",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
-    },
-    {
-      "source": "elife",
-      "name": "eLife",
-      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://elifesciences.org/rss/recent.xml"
     },
     {
       "source": "astrazeneca_news",
@@ -38,5 +28,5 @@
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261216-a3a2bbabc8"
+  "data_version": "20261216-4e1e834939"
 }
