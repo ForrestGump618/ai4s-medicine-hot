@@ -175,7 +175,7 @@
   const state = {
     meta: null, items: [], itemMap: new Map(), digests: [], digest: null,
     trackMap: {}, archiveCache: new Map(),
-    route: { name: 'loading' }, currentHash: '#/', previousHash: null,
+    route: { name: 'loading' }, currentHash: '#/', previousHash: null, returnState: null,
     loading: true, error: null, reloading: false, polling: false, pollTimer: null,
     digestData: null, digestTarget: null, digestLoading: false, digestError: null, digestReq: 0,
     bookmarks: new Set(), bookmarkOrder: [],
@@ -410,6 +410,10 @@
     if (first === 'item' && parts[1]) return { name: 'detail', id: parts[1] };
     return { name: 'notfound' };
   }
+  function scrollInstant(y) {
+    const top = Math.max(0, Number(y) || 0);
+    try { window.scrollTo({ top, left: 0, behavior: 'instant' }); } catch (_) { window.scrollTo(0, top); }
+  }
   async function handleHashChange() {
     if (!state.meta) return;
     const previousName = state.route.name;
@@ -418,14 +422,29 @@
     const next = parseHash();
     if (next.name === 'detail' && next.id !== (state.route.id || null)) {
       if (previousName !== 'detail' || !state.previousHash) state.previousHash = oldHash;
+      if (previousName !== 'detail') {
+        state.returnState = { hash: oldHash, scrollY: Math.round(window.scrollY), filters: JSON.parse(JSON.stringify(state.filters)) };
+      }
+    }
+    let restore = null;
+    if (previousName === 'detail' && next.name !== 'detail' && state.returnState && state.returnState.hash === nextHash) {
+      restore = state.returnState;
+      state.returnState = null;
+      Object.assign(state.filters, restore.filters || {});
     }
     state.route = next;
     state.currentHash = nextHash;
     if (state.searchOpen) closeSearch(false);
     state.digestReq++;
     if (next.name === 'daily') prepareDigestForRoute(); else { state.digestData = null; state.digestLoading = false; }
-    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
-    render();
+    if (restore) {
+      render({ silent: true });
+      scrollInstant(restore.scrollY);
+      requestAnimationFrame(() => { scrollInstant(restore.scrollY); requestAnimationFrame(() => scrollInstant(restore.scrollY)); });
+    } else {
+      window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+      render();
+    }
     if (next.name === 'daily' && state.digestLoading) loadDigestForRoute();
   }
   function titleForRoute(route) {
