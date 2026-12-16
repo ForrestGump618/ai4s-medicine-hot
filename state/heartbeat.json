@@ -1,22 +1,27 @@
 {
-  "last_run_at": "2026-12-16T10:00:26Z",
-  "last_run_local": "2026-12-16 18:00",
+  "last_run_at": "2026-12-16T10:15:18Z",
+  "last_run_local": "2026-12-16 18:15",
   "status": "partial",
-  "duration_ms": 9234,
-  "total": 551,
+  "duration_ms": 7993,
+  "total": 552,
   "featured": 16,
   "errors": [
-    {
-      "source": "europepmc",
-      "name": "Europe PMC 文献索引",
-      "error": "RetryError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Max retries exceeded with url: /europepmc/webservices/rest/search?query=%28+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22deep+learning%22+OR+%22large+language+model%22+OR+%22foundation+model%22+OR+AlphaFold+OR+radiomics+OR+%22digital+twin%22+%29+AND+%28+medicine+OR+clinical+OR+"
-    },
     {
       "source": "fda_press",
       "name": "美国 FDA · 新闻稿",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
+    },
+    {
+      "source": "import_ai",
+      "name": "Import AI · 通讯",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+    },
+    {
+      "source": "astrazeneca_news",
+      "name": "AstraZeneca · 新闻中心",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.astrazeneca.com/rss.xml"
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261216-39fc72bf0d"
+  "data_version": "20261216-cb6929c12c"
 }
