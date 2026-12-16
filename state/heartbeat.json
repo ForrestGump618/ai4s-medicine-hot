@@ -1,9 +1,9 @@
 {
-  "last_run_at": "2026-12-16T19:40:27Z",
-  "last_run_local": "2026-12-17 03:40",
+  "last_run_at": "2026-12-16T20:40:16Z",
+  "last_run_local": "2026-12-17 04:40",
   "status": "partial",
-  "duration_ms": 10471,
-  "total": 681,
+  "duration_ms": 15722,
+  "total": 682,
   "featured": 17,
   "errors": [
     {
@@ -12,16 +12,16 @@
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
     },
     {
-      "source": "the_decoder",
-      "name": "The Decoder · AI",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7fa32c84bd70>, 'Connection to the-decoder.com timed out. (connect timeout=8)'))"
+      "source": "import_ai",
+      "name": "Import AI · 通讯",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
     },
     {
-      "source": "elife",
-      "name": "eLife",
-      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://elifesciences.org/rss/recent.xml"
+      "source": "astrazeneca_news",
+      "name": "AstraZeneca · 新闻中心",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.astrazeneca.com/rss.xml"
     }
   ],
   "digest_date": "2026-12-17",
-  "data_version": "20261216-ad79d9a274"
+  "data_version": "20261216-7a4a0c656c"
 }
