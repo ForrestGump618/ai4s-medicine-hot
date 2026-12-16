@@ -1,15 +1,15 @@
 {
-  "last_run_at": "2026-12-16T11:30:16Z",
-  "last_run_local": "2026-12-16 19:30",
+  "last_run_at": "2026-12-16T11:50:13Z",
+  "last_run_local": "2026-12-16 19:50",
   "status": "partial",
-  "duration_ms": 10508,
-  "total": 595,
+  "duration_ms": 10456,
+  "total": 596,
   "featured": 17,
   "errors": [
     {
       "source": "arxiv",
       "name": "arXiv 预印本",
-      "error": "RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=%28cat%3Acs.CL+OR+cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Astat.ML+OR+cat%3Aq-bio.BM+OR+cat%3Aq-bio.GN+OR+cat%3Aq-bio.QM%29+AND+%28all%3Amedical+OR+all%3Amedicine+OR+all%3Aclinical+OR+all%3Apatient+OR+all%3Ahealth+OR+all%3Aprotein+OR+all%3Age"
+      "error": "RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.RO+OR+cat%3Aq-bio.BM+OR+cat%3Aq-bio.QM%29+AND+%28all%3A%22AI+agent%22+OR+all%3A%22LLM+agent%22+OR+all%3A%22multi-agent%22+OR+all%3A%22AI+scientist%22+OR+all%3A%22self-driving+lab%2"
     },
     {
       "source": "fda_press",
@@ -17,9 +17,19 @@
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
     },
     {
+      "source": "qbitai",
+      "name": "量子位 · QbitAI",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.qbitai.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.qbitai.com', port=443) at 0x769004bac1a0>, 'Connection to www.qbitai.com timed out. (connect timeout=8)'))"
+    },
+    {
       "source": "import_ai",
       "name": "Import AI · 通讯",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+    },
+    {
+      "source": "elife",
+      "name": "eLife",
+      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://elifesciences.org/rss/recent.xml"
     },
     {
       "source": "astrazeneca_news",
@@ -28,5 +38,5 @@
     }
   ],
   "digest_date": "2026-12-16",
-  "data_version": "20261216-eb0def8cf1"
+  "data_version": "20261216-a3a2bbabc8"
 }
