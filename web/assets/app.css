@@ -2193,3 +2193,13 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
   .story-heat { flex-basis: 62px; height: 62px; border-radius: 14px; }
   .story-heat strong { font-size: 23px; }
 }
+
+.story-channel-mix { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 14px; }
+.story-mix-label { font-size: 11px; color: var(--text-3); margin-right: 2px; }
+.story-pulse { margin-top: 18px; }
+.story-pulse-list { margin-top: 10px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); overflow: hidden; }
+.story-pulse-row { display: flex; gap: 10px; align-items: flex-start; padding: 10px 13px; border-bottom: 1px solid var(--line); }
+.story-pulse-row:last-child { border-bottom: 0; }
+.story-pulse-score { flex: 0 0 42px; text-align: right; color: var(--accent-ink); font-weight: 800; font-size: 15px; line-height: 1.5; }
+.story-pulse-main { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.story-pulse-main a { font-size: 13px; font-weight: 600; line-height: 1.55; color: var(--text); }
