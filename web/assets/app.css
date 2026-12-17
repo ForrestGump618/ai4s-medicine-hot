@@ -2321,3 +2321,17 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
 
 .calendar-stage { padding: 4px 0 !important; }
 @media (max-width: 640px) { .calendar-stage { padding: 4px 0 !important; min-height: 300px; } }
+
+
+/* ================= Calendar as a dropdown popover (top layer, no layout shift) ================= */
+.calendar-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 30px; padding: 0 11px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-strong, var(--surface)); color: var(--text-2); font-size: 11.5px; font-weight: 620; line-height: 1; cursor: pointer; transition: transform .12s ease, background .12s ease, color .12s ease; }
+.calendar-trigger:hover { color: var(--text); background: var(--surface-muted); }
+.calendar-trigger:active { transform: scale(.94); }
+.calendar-trigger svg { width: 13px; height: 13px; }
+.calendar-pop { position: fixed; inset: auto; margin: 0; padding: 0; border: 0; width: 356px; max-width: calc(100vw - 24px); max-height: calc(100vh - 24px); overflow: visible; background: transparent; color: var(--text); }
+.calendar-pop:not(:popover-open) { display: none; }
+.calendar-pop:popover-open { display: block; animation: cal-pop-in .16s cubic-bezier(.2,.8,.2,1); }
+.calendar-pop::backdrop { background: transparent; }
+.calendar-pop .archive-calendar { width: 100%; max-width: 356px; margin: 0; background: var(--surface-solid, var(--surface)); border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(8,25,48,.16), 0 1px 0 rgba(255,255,255,.55) inset; }
+@keyframes cal-pop-in { from { opacity: 0; transform: translateY(-4px) scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .calendar-pop:popover-open { animation: none; } }

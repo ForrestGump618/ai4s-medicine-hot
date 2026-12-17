@@ -925,12 +925,26 @@
     const count = all.filter((d) => String(d.date).startsWith(month + '-')).length;
     return `<div class="archive-calendar"><div class="cal-head"><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(older)}" ${older ? '' : 'disabled'} aria-label="上一个月">${icon('arrowLeft', 14)}</button><div class="cal-title"><b>${year}年${mon}月</b><small>${count} 期简报</small></div><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(newer)}" ${newer ? '' : 'disabled'} aria-label="下一个月">${icon('arrowRight', 14)}</button></div><div class="cal-weekdays" aria-hidden="true">${['一','二','三','四','五','六','日'].map((x) => `<span>${x}</span>`).join('')}</div><div class="cal-grid">${cells.join('')}</div></div>`;
   }
+  function positionCalendarPopover(pop) {
+    if (!pop) return; const trigger = document.querySelector('[popovertarget="daily-calendar-pop"]'); const area = document.querySelector('.daily-archive');
+    if (!trigger || !area) return;
+    const width = Math.min(356, window.innerWidth - 24); pop.style.width = width + 'px';
+    const a = area.getBoundingClientRect(), t = trigger.getBoundingClientRect();
+    let left = a.left + a.width / 2 - width / 2; left = Math.max(12, Math.min(window.innerWidth - width - 12, left));
+    let top = t.bottom + 8; const popHeight = pop.offsetHeight || 260;
+    if (top + popHeight > window.innerHeight - 12) top = Math.max(12, t.top - popHeight - 8);
+    pop.style.left = Math.round(left) + 'px'; pop.style.top = Math.round(top) + 'px';
+  }
+  document.addEventListener('toggle', (e) => {
+    if (e.target && e.target.id === 'daily-calendar-pop' && e.target.matches && e.target.matches(':popover-open')) positionCalendarPopover(e.target);
+  }, true);
+  window.addEventListener('resize', () => { const p = document.querySelector('#daily-calendar-pop:popover-open'); if (p) positionCalendarPopover(p); }, { passive: true });
+  window.addEventListener('scroll', () => { const p = document.querySelector('#daily-calendar-pop:popover-open'); if (p) positionCalendarPopover(p); }, { passive: true });
   function renderDaily() {
     const target = state.digestTarget || (state.digest && state.digest.date) || '';
     const dates = state.digests.slice(0, 12);
     const dateChips = dates.map((d) => `<a class="date-chip${d.date === target ? ' active' : ''}" href="#/daily/${esc(d.date)}"${d.date === target ? ' aria-current="date"' : ''}>${esc(d.date_label || d.date)}</a>`).join('');
-    const view = state.dailyView === 'calendar' ? 'calendar' : 'timeline';
-    const archive = state.digests.length ? `<section class="daily-archive" aria-label="简报存档"><div class="archive-head"><span class="archive-label">${icon('calendar', 14)}往期简报 <small>${state.digests.length} 期</small></span><div class="segmented archive-switch" role="group" aria-label="存档视图"><button class="seg-btn${view === 'timeline' ? ' active' : ''}" type="button" data-action="daily-view" data-value="timeline" aria-pressed="${view === 'timeline'}">${icon('daily', 13)}时间线</button><button class="seg-btn${view === 'calendar' ? ' active' : ''}" type="button" data-action="daily-view" data-value="calendar" aria-pressed="${view === 'calendar'}">${icon('calendar', 13)}日历</button></div></div>${view === 'calendar' ? `<div class="calendar-stage">${calendarHtml(target)}</div>` : `<div class="date-scroller date-scroller-center" aria-label="选择简报日期">${dateChips}</div>`}</section>` : '';
+    const archive = state.digests.length ? `<section class="daily-archive" aria-label="简报存档"><div class="archive-head"><span class="archive-label">${icon('calendar', 14)}往期简报 <small>${state.digests.length} 期</small></span><button class="calendar-trigger" type="button" popovertarget="daily-calendar-pop" aria-haspopup="dialog" aria-label="打开简报日历">${icon('calendar', 14)}<span>日历</span></button></div><div class="date-scroller date-scroller-center" aria-label="选择简报日期">${dateChips}</div><div id="daily-calendar-pop" class="calendar-pop" popover="auto" aria-label="简报日历">${calendarHtml(target)}</div></section>` : '';
     let body = '';
     if (state.digestLoading) {
       body = '<div class="digest-paper"><div class="skeleton skeleton-line w-30"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:22px;width:86%"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:9px;width:58%"></div><div class="skeleton skeleton-line" style="margin-top:22px;width:75%"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:26px"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:11px"></div></div>';
@@ -1467,8 +1481,12 @@
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
     if (action === 'rail-scroll') return;
-    if (action === 'daily-view' && ['timeline', 'calendar'].includes(value)) { state.dailyView = value; render({ silent: true }); return; }
-    if (action === 'calendar-month' && /^\d{4}-\d{2}$/.test(el.dataset.month || '')) { state.calendarMonth = el.dataset.month; render({ silent: true }); return; }
+    if (action === 'calendar-month' && /^\d{4}-\d{2}$/.test(el.dataset.month || '')) {
+      state.calendarMonth = el.dataset.month;
+      const pop = document.querySelector('#daily-calendar-pop');
+      if (pop) { const target = state.digestTarget || (state.digest && state.digest.date) || ''; pop.innerHTML = calendarHtml(target); positionCalendarPopover(pop); }
+      return;
+    }
     if (action === 'retry-hot') { state.hot = null; state.hotError = ''; loadHotData(); return; }
     if (action === 'card-abstract') {
       const id = el.dataset.id; const wrap = el.closest('.feed-abstract-wrap'); const box = wrap ? wrap.querySelector('.feed-abstract') : null;
