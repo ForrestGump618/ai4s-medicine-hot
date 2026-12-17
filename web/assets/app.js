@@ -929,8 +929,8 @@
     if (!pop) return; const trigger = document.querySelector('[popovertarget="daily-calendar-pop"]'); const area = document.querySelector('.daily-archive');
     if (!trigger || !area) return;
     const width = Math.min(356, window.innerWidth - 24); pop.style.width = width + 'px';
-    const a = area.getBoundingClientRect(), t = trigger.getBoundingClientRect();
-    let left = a.left + a.width / 2 - width / 2; left = Math.max(12, Math.min(window.innerWidth - width - 12, left));
+    const t = trigger.getBoundingClientRect();
+    let left = t.right - width; left = Math.max(12, Math.min(window.innerWidth - width - 12, left));
     let top = t.bottom + 8; const popHeight = pop.offsetHeight || 260;
     if (top + popHeight > window.innerHeight - 12) top = Math.max(12, t.top - popHeight - 8);
     pop.style.left = Math.round(left) + 'px'; pop.style.top = Math.round(top) + 'px';
@@ -942,9 +942,9 @@
   window.addEventListener('scroll', () => { const p = document.querySelector('#daily-calendar-pop:popover-open'); if (p) positionCalendarPopover(p); }, { passive: true });
   function renderDaily() {
     const target = state.digestTarget || (state.digest && state.digest.date) || '';
-    const dates = state.digests.slice(0, 12);
+    const RECENT_DAYS = 5; const dates = state.digests.slice(0, RECENT_DAYS);
     const dateChips = dates.map((d) => `<a class="date-chip${d.date === target ? ' active' : ''}" href="#/daily/${esc(d.date)}"${d.date === target ? ' aria-current="date"' : ''}>${esc(d.date_label || d.date)}</a>`).join('');
-    const archive = state.digests.length ? `<section class="daily-archive" aria-label="简报存档"><div class="archive-head"><span class="archive-label">${icon('calendar', 14)}往期简报 <small>${state.digests.length} 期</small></span><button class="calendar-trigger" type="button" popovertarget="daily-calendar-pop" aria-haspopup="dialog" aria-label="打开简报日历">${icon('calendar', 14)}<span>日历</span></button></div><div class="date-scroller date-scroller-center" aria-label="选择简报日期">${dateChips}</div><div id="daily-calendar-pop" class="calendar-pop" popover="auto" aria-label="简报日历">${calendarHtml(target)}</div></section>` : '';
+    const archive = state.digests.length ? `<section class="daily-archive" aria-label="简报存档"><div class="archive-row"><div class="date-scroller date-scroller-recent" aria-label="最近简报日期">${dateChips}</div><button class="calendar-trigger" type="button" popovertarget="daily-calendar-pop" aria-haspopup="dialog" aria-label="查看往日简报日历">${icon('calendar', 14)}<span>往日</span></button><div id="daily-calendar-pop" class="calendar-pop" popover="auto" aria-label="往日简报日历">${calendarHtml(target)}</div></div></section>` : '';
     let body = '';
     if (state.digestLoading) {
       body = '<div class="digest-paper"><div class="skeleton skeleton-line w-30"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:22px;width:86%"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:9px;width:58%"></div><div class="skeleton skeleton-line" style="margin-top:22px;width:75%"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:26px"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:11px"></div></div>';

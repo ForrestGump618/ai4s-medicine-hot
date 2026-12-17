@@ -2335,3 +2335,24 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
 .calendar-pop .archive-calendar { width: 100%; max-width: 356px; margin: 0; background: var(--surface-solid, var(--surface)); border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(8,25,48,.16), 0 1px 0 rgba(255,255,255,.55) inset; }
 @keyframes cal-pop-in { from { opacity: 0; transform: translateY(-4px) scale(.985); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .calendar-pop:popover-open { animation: none; } }
+
+
+/* ================= Daily archive: one horizontal row, recent dates left, 往日 right ================= */
+.daily-page .daily-archive { max-width: none; width: 100%; margin: 2px 0 18px; }
+.archive-row { display: flex; align-items: center; justify-content: flex-start; gap: 10px; width: 100%; min-width: 0; }
+.archive-row .date-scroller-recent { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; justify-content: flex-start; flex-wrap: nowrap; gap: 8px; overflow-x: auto; padding: 2px 0 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.archive-row .date-scroller-recent::-webkit-scrollbar { display: none; }
+.archive-row .date-chip { display: inline-flex !important; align-items: center; justify-content: center; flex: 0 0 auto; height: 34px; padding-inline: 13px; border-radius: 12px; font-size: 12px; line-height: 1; }
+.archive-row .calendar-trigger { flex: none; margin-left: auto; display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface-solid, var(--surface)); color: var(--text-2); font-size: 12px; font-weight: 600; line-height: 1; white-space: nowrap; box-shadow: none; }
+.archive-row .calendar-trigger:hover { background: var(--surface-muted); color: var(--text); }
+.archive-row .calendar-trigger:active { transform: scale(.94); }
+.calendar-pop .archive-calendar { box-shadow: 0 12px 30px rgba(8,25,48,.16), 0 1px 0 rgba(255,255,255,.55) inset; }
+@media (max-width: 640px) {
+  .daily-page .daily-archive { margin-bottom: 13px; }
+  .archive-row { gap: 8px; }
+  .archive-row .date-scroller-recent { gap: 6px; }
+  .archive-row .date-chip { height: 33px; padding-inline: 11px; font-size: 11.5px; }
+  .archive-row .calendar-trigger { height: 33px; padding: 0 10px; font-size: 11.5px; }
+}
+
+.archive-row .date-scroller-recent { padding: 0; min-height: 34px; }

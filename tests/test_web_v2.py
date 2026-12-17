@@ -17,7 +17,7 @@ class WebV2Tests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         js = (root / "web" / "assets" / "app.js").read_text(encoding="utf-8")
         css = (root / "web" / "assets" / "app.css").read_text(encoding="utf-8")
-        for token in ("calendarHtml", "calendar-month", "date-scroller-center", "archive-calendar", "cal-cell has-brief", "calendar-pop", "popovertarget=\"daily-calendar-pop\"", "positionCalendarPopover"):
+        for token in ("calendarHtml", "calendar-month", "date-scroller-recent", "archive-row", "archive-calendar", "cal-cell has-brief", "calendar-pop", "popovertarget=\"daily-calendar-pop\"", "positionCalendarPopover", "<span>往日</span>"):
             self.assertIn(token, js)
         self.assertIn("justify-content: center", css)
         self.assertIn(".archive-calendar", css)
