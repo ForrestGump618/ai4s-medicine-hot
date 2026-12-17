@@ -148,3 +148,5 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 - Identity-first event/hot v2 (`ai4s/hotscore.py`): identifier priority, exact-title/high-precision title grouping, independent source dedupe, separate importance vs propagation heat, version history/update count; RSS journal parser records feed-declared images only.
 - Tests: `python -m unittest discover -s tests -p "test_*.py"` → 31 passing locally (22 original + 7 hotscore v2 + 2 protocol v2).
 - Local refresh validated into `qa/v2branch-dist` (769 items, 4 V2 hot events after final threshold recompute); not merged/pushed/deployed. Details in workspace `deliverables/v2/`.
+
+- Targeted upstream web V2 UI: `quality_dimensions` bars (rule scores vs 未评估), event scientific importance, update count/version labels and `topics` tags in detail; tests `tests/test_web_v2.py`.

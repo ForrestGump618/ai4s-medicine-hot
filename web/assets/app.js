@@ -855,6 +855,18 @@
     </div>`;
   }
 
+  function qualityDimensionsHtml(item) {
+    const dims = item && item.quality_dimensions; if (!dims || typeof dims !== 'object') return '';
+    const labels = { biomedical_relevance: '生物医学相关性', evidence_signal: '证据强度信号', novelty_recency_signal: '新近度信号', reproducibility_signal: '开放与可复现信号', technical_innovation: '技术创新性', performance_gain: '性能增益', deployment_cost: '部署成本' };
+    const rows = Object.entries(labels).map(([k, label]) => {
+      const v = dims[k]; if (!v || typeof v !== 'object') return '';
+      const score = v.score == null ? null : Number(v.score); if (score !== null && !Number.isFinite(score)) return '';
+      const basis = String(v.basis || v.reason || '').trim(); if (score === null && !basis) return '';
+      return `<div class="quality-dim-row"><div class="quality-dim-head"><span>${esc(label)}</span><b>${score === null ? '未评估' : Math.round(score)}</b></div><div class="quality-dim-track"><i style="width:${score === null ? 0 : Math.max(3, Math.min(100, score))}%"></i></div>${basis ? `<p>${esc(basis)}</p>` : ''}</div>`;
+    }).filter(Boolean);
+    return rows.length ? `<div class="quality-dimensions"><div class="quality-dim-title">分项质量评估<span>规则信号 · 未评估项保留为空</span></div><div class="quality-dim-grid">${rows.join('')}</div></div>` : '';
+  }
+
   function renderHot() {
     const h = state.hot;
     if (!h) {
@@ -867,11 +879,14 @@
     const badgeNames = { new: '新事件', surge: '快速升温', rising: '升温中' };
     const cards = clusters.map((c) => {
       const badges = (c.badges || []).map((b) => `<span class="story-badge story-badge-${esc(b)}">${esc(badgeNames[b] || b)}</span>`).join('');
+      const imp = c.importance != null && Number.isFinite(Number(c.importance)) ? `<span class="story-importance" title="技术/科学重要性来自上游规则信号，与传播热度分开"><b>${Math.round(Number(c.importance))}</b><small> /100 科学重要性</small></span>` : '';
+      const upd = Number(c.update_count) > 0 ? `<span class="story-badge story-badge-update">更新 ${num(c.update_count)} 次 · ${num(c.version_count)} 个版本</span>` : '';
+      const versions = Array.isArray(c.version_history) && c.version_history.length > 1 ? `<div class="story-versions"><span class="story-versions-label">版本</span>${c.version_history.slice(-4).map((v) => `<span class="story-version" title="${esc(v.title || '')}">${esc(v.title_zh || v.title || '')}${v.published_at ? ' · ' + timeAgo(v.published_at) : ''}</span>`).join('')}</div>` : '';
       const channels = Object.entries(c.channels || {}).map(([k, v]) => `<span class="story-channel">${esc(k)} · ${num(v)}</span>`).join('');
       const items = (c.items || []).slice(0, 5).map((it) => `<div class="story-item"><a href="${hashForItem(it.id)}" data-item-link="1"${it.title_zh ? ` title="${esc(it.title)}" lang="zh-CN"` : ` lang="en"`}>${esc(it.title_zh || it.title)}</a><span class="story-item-meta">${esc(it.source_name || '')} · ${esc(it.channel || '')} · ${timeAgo(it.published_at)}</span></div>`).join('');
       const pct = c.trend_pct == null ? '' : `<span class="story-trend ${c.trend_pct >= 0 ? 'up' : 'down'}">${c.trend_pct >= 0 ? '+' : ''}${esc(c.trend_pct)}% / 6h</span>`;
       return `<article class="story-hot-card">
-        <div class="story-hot-head"><div class="story-heat" title="AIHOT 同款热度刻度：48 小时窗口，每个独立来源只计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>热度</small></div><div class="story-hot-body"><div class="story-top">${badges}<span class="story-stat">${num(c.participant_count)} 个独立来源</span><span class="story-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="story-title">${esc(c.title)}</h2>${c.summary ? `<p class="story-summary">${esc(c.summary)}</p>` : ''}<div class="story-channels">${channels}</div><div class="story-items">${items}</div><div class="story-actions"><a class="btn btn-secondary btn-sm" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开代表来源</a></div></div></div>
+        <div class="story-hot-head"><div class="story-heat" title="传播热度：48 小时窗口，每个独立来源只计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>传播热度</small></div><div class="story-hot-body"><div class="story-top">${badges}${imp}${upd}<span class="story-stat">${num(c.participant_count)} 个独立来源</span><span class="story-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="story-title">${esc(c.title)}</h2>${c.summary ? `<p class="story-summary">${esc(c.summary)}</p>` : ''}${versions}<div class="story-channels">${channels}</div><div class="story-items">${items}</div><div class="story-actions"><a class="btn btn-secondary btn-sm" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开代表来源</a></div></div></div>
       </article>`;
     }).join('');
     return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE · MULTI-CHANNEL AGGREGATION</span><h1 class="page-title">热点聚合</h1><p class="page-subtitle">同一个研究或产业事件，可能同时出现在期刊、预印本、机构博客、医疗媒体与微信公众号。这里跨来源合并为事件，按独立参与来源与时间衰减计算热度，而不是按单篇流量或抓取次数累加。</p></header>
@@ -879,7 +894,7 @@
       ${mix ? `<div class="story-channel-mix"><span class="story-mix-label">本窗口渠道构成</span>${mix}</div>` : ''}
       ${clusters.length ? `<div class="story-hot-list">${cards}</div>` : emptyState('hot', '当前窗口没有多来源重复事件', '多数研究是单一来源首发；下面保留近 48 小时单条热度速递。至少两个独立来源参与同一事件时才进入上面的聚合榜。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}
       ${pulse ? `<section class="story-pulse"><div class="section-head"><div><h2 class="section-title">近 48 小时单条热度速递</h2><p class="section-sub">单条记录同样使用 24 小时半衰期衰减；每个来源只对应其自身条目，不等同于多来源事件聚合。</p></div></div><div class="story-pulse-list">${pulse}</div></section>` : ''}
-      <aside class="prose-card story-method"><h3>${icon('sparkles', 16)}热度如何计算</h3><p>参考 AIHOT 开源引擎的热度原则：只统计最近 48 小时内的来源时间；每个独立来源/账号在窗口内只计一次，重复采集不加热度；每个来源的贡献为 <code>0.5 ^ (距今天数 / 24)</code>，即 24 小时半衰期；页面热度按 10 倍刻度显示。至少两个独立来源参与才进入榜单。</p><p>“新事件”= 最早证据出现在 6 小时内；“快速升温”= 最近 6 小时至少 3 个新参与来源且占全部参与来源的一半；“升温中”= 与 6 小时前相比，可比来源的热度增长超过 15%。原来的单条站内证据排序仍保留在每日精选与全部动态的排序中。</p></aside></div>`;
+      <aside class="prose-card story-method"><h3>${icon('sparkles', 16)}热度如何计算</h3><p>参考 AIHOT 开源引擎的热度原则：只统计最近 48 小时内的来源时间；每个独立来源/账号在窗口内只计一次，重复采集不加热度；每个来源的贡献为 <code>0.5 ^ (距今天数 / 24)</code>，即 24 小时半衰期；页面热度按 10 倍刻度显示。至少两个独立来源参与才进入榜单。</p><p>“新事件”= 最早证据出现在 6 小时内；“快速升温”= 最近 6 小时至少 3 个新参与来源且占全部参与来源的一半；“升温中”= 与 6 小时前相比，可比来源的热度增长超过 15%。科学重要性独立于传播热度；版本更新不会重复计热。原来的单条站内证据排序仍保留在每日精选与全部动态的排序中。</p></aside></div>`;
   }
 
   function digestTargetAttrs(item) {
@@ -1018,7 +1033,7 @@
       const v = Math.max(0, Math.min(100, Number(value) || 0));
       return `<div class="score-box"><small>${label}</small><strong>${Math.round(v)}</strong><div class="bar-track"><span class="bar-fill" style="width:${v}%"></span></div></div>`;
     };
-    const tags = (item.tags || []).filter((t) => t && t !== track.name).slice(0, 10).map((t) => `<span class="tag">${esc(t)}</span>`).join('');
+      const tags = Array.from(new Set([...(item.topics || []), ...(item.tags || [])].filter((t) => t && t !== track.name))).slice(0, 12).map((t) => `<span class="tag">${esc(t)}</span>`).join('');
     const related = state.items.filter((i) => i.topic_id === item.topic_id && i.id !== item.id).sort(byLatest).slice(0, 3);
     const abstractText = localLikeName(item.abstract || '');
     const hasZh = Boolean(item.title_zh || item.summary_zh);
@@ -1038,7 +1053,7 @@
         ${!showZh && item.key_finding && ['paper', 'preprint'].includes(item.item_type) ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
         <section class="detail-section"><h2 class="detail-section-title">${showZh ? '中文速读' : '摘要'}<small>${showZh ? 'AI 辅助翻译 · 以英文原文为准' : (item.abstract ? `${abstractText.length} 字符 · 公开元数据` : '源记录未提供摘要')}</small></h2><div class="abstract-text${(showZh ? (item.summary_zh || '') : abstractText) ? '' : ' empty'}"${(showZh ? (item.summary_zh || '') : abstractText) ? ` lang="${showZh ? 'zh-CN' : 'en'}"` : ''}>${esc(showZh ? (item.summary_zh || '') : (abstractText || '源记录未提供摘要。'))}</div>${showZh && item.summary_zh ? `<p class="translation-note">机器翻译仅供参考；完整英文摘要请切换到 English original 或查看原文。</p>` : ''}${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
         <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells.join('')}</div></section>
-        <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div></section>
+        <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div>${qualityDimensionsHtml(item)}</section>
         <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分</summary><p>${esc(item.heat_reason || '')}</p><p>热度只由证据、主题相关性与时效性计算；数据库或索引重复收录不计入热度或独立证据。</p></details>
         <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a><span class="spacer"></span><span style="font-size:11px;color:var(--text-3)">以原文与正式发表版本为准</span></div>
       </article>
