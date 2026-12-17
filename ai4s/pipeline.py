@@ -320,6 +320,24 @@ def digest_signature(d: dict[str, Any]) -> str:
     )
 
 
+def is_blocked_item(item: dict[str, Any]) -> bool:
+    """Hard publisher blocklist applied to feeds, carry-forward and archives."""
+    source = str(item.get("source") or "").strip().lower()
+    if source.startswith(("mdpi_", "frontiers_")):
+        return True
+    meta = item.get("meta") or {}
+    parts = [item.get("source_name"), item.get("venue"), item.get("organization"), item.get("url"),
+             meta.get("feed_url"), meta.get("homepage"), meta.get("platform")]
+    for src in item.get("sources") or []:
+        if isinstance(src, dict):
+            parts.extend([src.get("source"), src.get("source_name"), src.get("url")])
+    blob = " ".join(str(x or "") for x in parts).lower()
+    if "mdpi.com" in blob or "frontiersin.org" in blob:
+        return True
+    source_name = str(item.get("source_name") or "").strip().lower()
+    return source_name.startswith("frontiers") or source_name.endswith("· mdpi") or str(meta.get("platform") or "").lower() in ("mdpi", "frontiers")
+
+
 def build_snapshot(
     now: datetime | None = None,
     *,
@@ -337,6 +355,7 @@ def build_snapshot(
     archive = dict(digests or {})
     if raw_items is None:
         raw_items, run_info = fetch_all(now, verbose=verbose, previous_health=previous_health)
+    raw_items = [x for x in raw_items if not is_blocked_item(x)]
     run_info = run_info or {}
     merge_t0 = time.monotonic()
     merged = merge_items(raw_items)

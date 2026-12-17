@@ -132,9 +132,10 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 
 详情页评论通过 Utterances 托管在 GitHub Issues，配置与一次性安装说明见 [docs/comments.md](docs/comments.md)。
 
-## 数百来源与跨渠道热点聚合（2026-12-17）
+## 高质量来源与跨渠道热点聚合（2026-12-17 修订）
 
-- 来源注册表扩展到 **300+ 独立来源**：新增 MDPI、Frontiers、Nature Portfolio、PLOS、The Lancet、NEJM、BMJ、eLife、arXiv 分类、Medical Xpress、STAT News、ScienceDaily 等开放 RSS/Atom 源，与原有 PubMed / ClinicalTrials.gov / OpenAlex / Europe PMC / 预印本 / AI 机构博客 / 医疗产业媒体 / 微信公众号一起采集。
-- 新目录源带 `interval_minutes=120`，按来源哈希槽位交错预热、之后每 2 小时检查一次；失败源沿用降级冷却机制，未到轮询时间的来源保留上次状态与历史记录。
-- 新增 `data/hot.json` 与新版「热点聚合」页：引用 AIHOT 开源热度算法原则（MIT）：48 小时证据窗口、24 小时半衰期、独立来源每人只计一次、`heat = Σ 0.5^(age_hours/24)`、至少两个独立来源参与；提供新事件/快速升温/升温中徽章、6 小时趋势与跨渠道分布。归组用本地确定性题名/标识符相似度，无额外模型或向量库成本。
+- 来源注册表收敛为 **190 个独立高质量来源**：保留 PubMed、ClinicalTrials.gov、OpenAlex、Europe PMC、medRxiv/bioRxiv、精选 arXiv 分类、PubMed 索引、Nature Portfolio、The Lancet、NEJM、Cell Press、Science/AAAS、BMJ 系列专刊、PLOS 高选择性专刊（不含 PLOS ONE）、eLife、AHA/ASCO 顶刊、官方卫生机构与哈佛/MIT 等机构博客，以及原有 AI 实验室官方博客、技术媒体和精选公众号。
+- **MDPI 与 Frontiers 被明确禁止**：来源目录、采集器、RSS 抓取、旧快照 carry-forward、digest、翻译缓存与研究历史归档都要过滤并清除这两个出版商；旧记录不会因缓存或历史归档重新出现。
+- 其余高质量 RSS/Atom 来源按 `interval_minutes=120` 交错轮询，失败源沿用降级冷却机制。
+- 新增 `data/hot.json` 与新版「热点聚合」页：借鉴 AIHOT 开源热度算法（MIT）——48 小时证据窗口、24 小时半衰期、独立来源每人只计一次、`heat = Σ 0.5^(age_hours/24)`、至少两个独立来源参与；提供新事件/快速升温/升温中徽章、6 小时趋势、渠道构成与单条热度速递。
 - 原有单条证据/相关性/时效排序保留在精选与全部动态；热点聚合专用于同一事件的多渠道报道。

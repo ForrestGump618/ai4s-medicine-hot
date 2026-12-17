@@ -194,6 +194,8 @@ if _CATALOG_PATH.exists():
     for _row in _catalog:
         _id = str(_row.get("id") or "")
         _url = str(_row.get("url") or "")
+        if str(_row.get("platform") or "").lower() in ("mdpi", "frontiers") or _id.lower().startswith(("mdpi_", "frontiers_")) or "mdpi.com" in _url.lower() or "frontiersin.org" in _url.lower():
+            continue
         if not _id or not _url or _id in _existing_ids or _url.split("?")[0].lower() in _existing_urls:
             continue
         _kind = str(_row.get("kind") or "journal_feed")

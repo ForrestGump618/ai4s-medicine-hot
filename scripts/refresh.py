@@ -22,8 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from ai4s.config import SITE_URL, now_utc, read_json
-from ai4s.pipeline import build_snapshot, fetch_all, load_digest_archive, save_state_and_archive
+from ai4s.config import SITE_URL, now_utc, read_json, write_json
+from ai4s.pipeline import build_snapshot, fetch_all, is_blocked_item, load_digest_archive, save_state_and_archive
 from ai4s.publish import load_previous_site, publish
 from ai4s.translate import translate_and_attach
 
@@ -46,6 +46,7 @@ def main() -> int:
     previous_health = read_json(state_dir / "source_health.json", {"sources": []})
     existing_digests = load_digest_archive(archive_dir)
     previous_version = None
+    blocked_ids: set[str] = set()
 
     if args.offline_fixture:
         from tests.fixtures import sample_raw_items
@@ -72,7 +73,9 @@ def main() -> int:
                     previous_version = lv or None
                     ir = requests.get(live_base + "data/items.json", params={"v": lv, "t": int(time.time())}, timeout=20)
                     if ir.ok and isinstance(ir.json(), list):
-                        old = ir.json()
+                        raw_live = ir.json()
+                        blocked_ids.update(str(x.get("id")) for x in raw_live if is_blocked_item(x))
+                        old = [x for x in raw_live if not is_blocked_item(x)]
                         carry_items.extend(old)
                         print(f"[ai4s] carry-forward: {len(old)} records from published snapshot", flush=True)
             except Exception as exc:
@@ -83,12 +86,55 @@ def main() -> int:
                 with gzip.open(seed, "rt", encoding="utf-8") as fh:
                     old = json.load(fh)
                 if isinstance(old, list) and old:
-                    carry_items.extend(old)
+                    blocked_ids.update(str(x.get("id")) for x in old if is_blocked_item(x))
+                    carry_items.extend(x for x in old if not is_blocked_item(x))
                     print(f"[ai4s] carry-forward: {len(old)} records from recovery seed", flush=True)
             except Exception as exc:
                 print(f"[ai4s] recovery seed unreadable: {type(exc).__name__}", flush=True)
         if carry_items:
             raw_items = raw_items + carry_items
+        blocked_ids.update(str(x.get("id")) for x in raw_items if is_blocked_item(x))
+        raw_items = [x for x in raw_items if not is_blocked_item(x)]
+        if blocked_ids:
+            # Purge blocked publishers from every public/history layer so an
+            # old snapshot or archive cannot reintroduce them later.
+            seen_items = previous_seen.get("items") if isinstance(previous_seen, dict) else None
+            if isinstance(seen_items, dict):
+                for iid in blocked_ids:
+                    seen_items.pop(iid, None)
+            hist_path = archive_dir / "research_history.json"
+            hist_doc = read_json(hist_path, {"version": 1, "items": {}})
+            hist_items = hist_doc.get("items") if isinstance(hist_doc, dict) else {}
+            if isinstance(hist_items, dict):
+                more = {k for k, v in hist_items.items() if k in blocked_ids or is_blocked_item(v)}
+                blocked_ids.update(str(x) for x in more)
+                for iid in blocked_ids:
+                    hist_items.pop(iid, None)
+                hist_doc["items"] = hist_items
+                write_json(hist_path, hist_doc)
+            trans_path = archive_dir / "translations.json"
+            trans_doc = read_json(trans_path, {"version": 1, "items": {}})
+            trans_items = trans_doc.get("items") if isinstance(trans_doc, dict) else {}
+            if isinstance(trans_items, dict) and any(iid in trans_items for iid in blocked_ids):
+                for iid in blocked_ids:
+                    trans_items.pop(iid, None)
+                trans_doc["items"] = trans_items
+                write_json(trans_path, trans_doc)
+            def strip_blocked(obj):
+                if isinstance(obj, dict):
+                    if str(obj.get("id") or "") in blocked_ids or is_blocked_item(obj):
+                        return None
+                    return {k: strip_blocked(v) for k, v in obj.items()}
+                if isinstance(obj, list):
+                    return [clean for x in obj for clean in [strip_blocked(x)] if clean is not None]
+                return obj
+            existing_digests = {day: strip_blocked(doc) for day, doc in existing_digests.items()}
+            for day, doc in existing_digests.items():
+                if isinstance(doc, dict) and "items" in doc and isinstance(doc["items"], list):
+                    doc["selected_count"] = len(doc["items"])
+                    doc["covered_topics"] = len({x.get("topic_id") for x in doc["items"] if isinstance(x, dict) and x.get("topic_id")})
+                write_json(archive_dir / "digests" / f"{day}.json", doc)
+            print(f"[ai4s] publisher blocklist: purged {len(blocked_ids)} MDPI/Frontiers records from current and archived data", flush=True)
         data = build_snapshot(now, raw_items=raw_items, run_info=run_info, previous_seen=previous_seen, previous_health=previous_health, digests=existing_digests, verbose=False)
         # If every upstream source failed on a later run, keep the last
         # published snapshot rather than replacing a good site with an empty
