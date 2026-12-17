@@ -186,7 +186,8 @@
     searchOpen: false, searchQuery: '', lastFocus: null,
     details: new Map(), detailBuckets: new Map(), abstracts: new Map(), abstractBuckets: new Map(),
     searchExtras: null, searchExtrasLoading: false, searchExtrasError: '',
-    hot: null, hotLoading: false, hotError: ''
+    hot: null, hotLoading: false, hotError: '',
+    dailyView: 'timeline', calendarMonth: ''
   };
   const memCache = new Map();
   let idbPromise = null;
@@ -905,10 +906,31 @@
     if (state.itemMap.has(item.id)) return `class="${cls}" href="${hashForItem(item.id)}" data-item-link="1"`;
     return `class="${cls}" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer"`;
   }
+  function calendarHtml(target) {
+    const all = state.digests.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const byDate = new Map(all.map((d) => [String(d.date), d]));
+    const months = Array.from(new Set(all.map((d) => String(d.date).slice(0, 7)).filter((m) => /^\d{4}-\d{2}$/.test(m))));
+    if (!months.length) return '';
+    if (!months.includes(state.calendarMonth)) state.calendarMonth = months.includes(String(target).slice(0, 7)) ? String(target).slice(0, 7) : months[0];
+    const month = state.calendarMonth; const [year, mon] = month.split('-').map(Number);
+    const idx = months.indexOf(month); const older = months[idx + 1] || ''; const newer = months[idx - 1] || '';
+    const firstDow = (new Date(Date.UTC(year, mon - 1, 1)).getUTCDay() + 6) % 7; // Monday-first
+    const days = new Date(Date.UTC(year, mon, 0)).getUTCDate(); const cells = [];
+    for (let i = 0; i < firstDow; i++) cells.push('<span class="cal-cell is-empty" aria-hidden="true"></span>');
+    for (let day = 1; day <= days; day++) {
+      const date = `${year}-${String(mon).padStart(2, '0')}-${String(day).padStart(2, '0')}`; const rec = byDate.get(date);
+      if (rec) cells.push(`<a class="cal-cell has-brief${date === target ? ' active' : ''}" href="#/daily/${esc(date)}" aria-label="${esc(rec.date_label || date)}，查看简报"><b>${day}</b><i></i></a>`);
+      else cells.push(`<span class="cal-cell" aria-disabled="true"><b>${day}</b></span>`);
+    }
+    const count = all.filter((d) => String(d.date).startsWith(month + '-')).length;
+    return `<div class="archive-calendar"><div class="cal-head"><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(older)}" ${older ? '' : 'disabled'} aria-label="上一个月">${icon('arrowLeft', 14)}</button><div class="cal-title"><b>${year}年${mon}月</b><small>${count} 期简报 · 共 ${all.length} 期存档</small></div><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(newer)}" ${newer ? '' : 'disabled'} aria-label="下一个月">${icon('arrowRight', 14)}</button></div><div class="cal-weekdays" aria-hidden="true">${['一','二','三','四','五','六','日'].map((x) => `<span>${x}</span>`).join('')}</div><div class="cal-grid">${cells.join('')}</div><p class="cal-legend"><i></i> 有简报的日期可点击查看</p></div>`;
+  }
   function renderDaily() {
-    const dates = state.digests.slice(0, 30);
     const target = state.digestTarget || (state.digest && state.digest.date) || '';
+    const dates = state.digests.slice(0, 12);
     const dateChips = dates.map((d) => `<a class="date-chip${d.date === target ? ' active' : ''}" href="#/daily/${esc(d.date)}"${d.date === target ? ' aria-current="date"' : ''}>${esc(d.date_label || d.date)}</a>`).join('');
+    const view = state.dailyView === 'calendar' ? 'calendar' : 'timeline';
+    const archive = state.digests.length ? `<section class="daily-archive" aria-label="简报存档"><div class="archive-head"><span class="archive-label">${icon('calendar', 14)}往期简报 <small>${state.digests.length} 期</small></span><div class="segmented archive-switch" role="group" aria-label="存档视图"><button class="seg-btn${view === 'timeline' ? ' active' : ''}" type="button" data-action="daily-view" data-value="timeline" aria-pressed="${view === 'timeline'}">${icon('daily', 13)}时间线</button><button class="seg-btn${view === 'calendar' ? ' active' : ''}" type="button" data-action="daily-view" data-value="calendar" aria-pressed="${view === 'calendar'}">${icon('calendar', 13)}日历</button></div></div>${view === 'calendar' ? calendarHtml(target) : `<div class="date-scroller date-scroller-center" aria-label="选择简报日期">${dateChips}</div>${state.digests.length > dates.length ? `<p class="archive-hint">显示最近 ${dates.length} 期 · 更多日期可切换到日历查看</p>` : ''}`}</section>` : '';
     let body = '';
     if (state.digestLoading) {
       body = '<div class="digest-paper"><div class="skeleton skeleton-line w-30"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:22px;width:86%"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:9px;width:58%"></div><div class="skeleton skeleton-line" style="margin-top:22px;width:75%"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:26px"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:11px"></div></div>';
@@ -961,7 +983,7 @@
         <div class="digest-footmark"><span>${icon('refresh', 12)}生成于 ${esc(d.generated_at_local || '')}（北京时间）</span><span>${icon('shield', 12)}规则聚合 · 不调用生成式模型</span></div>
       </article>`;
     }
-    return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">当日通过编辑门槛的研究记录。规则筛选，不调用生成式模型。</p></header>${dates.length ? `<div class="date-scroller" aria-label="选择简报日期">${dateChips}</div>` : ''}${body}</div>`;
+    return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">当日通过编辑门槛的研究记录。规则筛选，不调用生成式模型。</p></header>${archive}${body}</div>`;
   }
 
   function renderBookmarks() {
@@ -1445,6 +1467,8 @@
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
     if (action === 'rail-scroll') return;
+    if (action === 'daily-view' && ['timeline', 'calendar'].includes(value)) { state.dailyView = value; render({ silent: true }); return; }
+    if (action === 'calendar-month' && /^\d{4}-\d{2}$/.test(el.dataset.month || '')) { state.calendarMonth = el.dataset.month; render({ silent: true }); return; }
     if (action === 'retry-hot') { state.hot = null; state.hotError = ''; loadHotData(); return; }
     if (action === 'card-abstract') {
       const id = el.dataset.id; const wrap = el.closest('.feed-abstract-wrap'); const box = wrap ? wrap.querySelector('.feed-abstract') : null;

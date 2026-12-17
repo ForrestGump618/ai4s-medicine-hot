@@ -150,3 +150,5 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 - Local refresh validated into `qa/v2branch-dist` (769 items, 4 V2 hot events after final threshold recompute); not merged/pushed/deployed. Details in workspace `deliverables/v2/`.
 
 - Targeted upstream web V2 UI: `quality_dimensions` bars (rule scores vs 未评估), event scientific importance, update count/version labels and `topics` tags in detail; tests `tests/test_web_v2.py`.
+
+- Archive/site polish: daily timeline date chips centered; added 时间线/日历 archive switcher with month navigation and clickable brief days; topics page cards use 4 columns on wide desktop (2 at ≤1180px, 1 on phones) with compact card typography. Verified locally in headless Chromium (centered delta 0, 4 cards one row at 1440, 2 columns at 1000, calendar month switch, 0 JS errors).
