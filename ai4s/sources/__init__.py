@@ -26,7 +26,6 @@ ADAPTERS = [
     OpenAlexConferencesAdapter(),
     EuropePMCAdapter(),
     NatureAdapter("who_news", "世界卫生组织 · 新闻", "https://www.who.int/rss-feeds/news-english.xml", item_type="news", kind="news_feed", homepage="https://www.who.int/news-room"),
-    NatureAdapter("fda_press", "美国 FDA · 新闻稿", "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml", item_type="news", kind="news_feed", homepage="https://www.fda.gov/news-events/fda-newsroom/press-announcements"),
     NatureAdapter("medicalxpress", "Medical Xpress", "https://medicalxpress.com/rss-feed/", item_type="news", kind="news_feed", homepage="https://medicalxpress.com/"),
     NatureAdapter("statnews", "STAT News", "https://www.statnews.com/feed/", item_type="news", kind="news_feed", homepage="https://www.statnews.com/"),
     GitHubReposAdapter(),
@@ -49,7 +48,6 @@ ADAPTERS = [
     NatureAdapter("mistral_news", "Mistral AI · News", "https://mistral.ai/news/rss", item_type="news", kind="institution_blog", homepage="https://mistral.ai/news"),
     NatureAdapter("mit_tech_review_ai", "MIT Technology Review · AI", "https://www.technologyreview.com/topic/artificial-intelligence/feed", item_type="news", kind="tech_media", homepage="https://www.technologyreview.com/topic/artificial-intelligence/"),
     NatureAdapter("simon_willison", "Simon Willison · 博客", "https://simonwillison.net/atom/everything/", item_type="news", kind="independent_blog", homepage="https://simonwillison.net/"),
-    NatureAdapter("import_ai", "Import AI · 通讯", "https://importai.substack.com/feed", item_type="news", kind="independent_blog", homepage="https://importai.substack.com/"),
     NatureAdapter("latent_space", "Latent Space", "https://www.latent.space/feed", item_type="news", kind="independent_blog", homepage="https://www.latent.space/"),
 ]
 
@@ -135,7 +133,6 @@ _REGULATOR_EXCLUDE = (
     r"equality|data strategy|digital strategy"
 )
 _INDUSTRY_FEEDS = [
-    ("astrazeneca_news", "AstraZeneca · 新闻中心", "https://www.astrazeneca.com/rss.xml", "https://www.astrazeneca.com/media-centre.html", "药企官方", 84, 10, 120, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "industry_news"),
     ("prn_health_news", "PR Newswire · Health", "https://www.prnewswire.com/rss/health-latest-news/health-latest-news-list.rss", "https://www.prnewswire.com/news-releases/health-latest-news/", "产业资讯", 80, 6, 60, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "industry_news"),
     ("mhra_news", "MHRA · 药品监管动态", "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=medicines-and-healthcare-products-regulatory-agency", "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency", "监管机构", 86, 6, 120, _REGULATOR_KEYWORDS, _REGULATOR_EXCLUDE, "regulatory_news"),
     ("pharmatimes_news", "PharmaTimes", "https://www.pharmatimes.com/rss", "https://www.pharmatimes.com/", "产业资讯", 79, 5, 90, _INDUSTRY_KEYWORDS, _INDUSTRY_EXCLUDE, "industry_news"),

@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
+import os
 import shutil
 import sys
 import time
@@ -44,6 +45,7 @@ def main() -> int:
     previous_seen = read_json(state_dir / "seen.json", {"items": {}})
     previous_health = read_json(state_dir / "source_health.json", {"sources": []})
     existing_digests = load_digest_archive(archive_dir)
+    previous_version = None
 
     if args.offline_fixture:
         from tests.fixtures import sample_raw_items
@@ -55,7 +57,7 @@ def main() -> int:
         }
         data = build_snapshot(now, raw_items=raw_items, run_info=run_info, previous_seen=previous_seen, previous_health=previous_health, digests=existing_digests, verbose=False)
     else:
-        raw_items, run_info = fetch_all(now, verbose=True)
+        raw_items, run_info = fetch_all(now, verbose=True, previous_health=previous_health)
         carry_items: list = []
         # Transient upstream failures must never make published records vanish.
         # Carry forward (a) the currently published snapshot and (b) an optional
@@ -67,6 +69,7 @@ def main() -> int:
                 mr = requests.get(live_base + "data/meta.json", params={"t": int(time.time())}, timeout=15)
                 if mr.ok:
                     lv = ((mr.json().get("site") or {}).get("data_version") or "")
+                    previous_version = lv or None
                     ir = requests.get(live_base + "data/items.json", params={"v": lv, "t": int(time.time())}, timeout=20)
                     if ir.ok and isinstance(ir.json(), list):
                         old = ir.json()
@@ -109,6 +112,26 @@ def main() -> int:
     history_file = archive_dir / "research_history.json"
     if history_file.exists():
         shutil.copyfile(history_file, dist_dir / "data" / "research-history.json")
+    new_version = str(data["meta"]["site"].get("data_version") or "")
+    data_changed = bool(new_version and new_version != previous_version)
+    def health_signature(sources):
+        return {
+            str(s.get("id")): [s.get("status"), int(s.get("consecutive_failures") or 0), s.get("quarantine_until") or ""]
+            for s in (sources or []) if isinstance(s, dict)
+        }
+    previous_sources = previous_health.get("sources", []) if isinstance(previous_health, dict) else []
+    health_changed = health_signature(data.get("health")) != health_signature(previous_sources)
+    print(f"[ai4s] data_changed={'true' if data_changed else 'false'} health_changed={'true' if health_changed else 'false'} previous_version={previous_version or ''} version={new_version}", flush=True)
+    github_output = os.environ.get("GITHUB_OUTPUT")
+    if github_output:
+        try:
+            with open(github_output, "a", encoding="utf-8") as fh:
+                fh.write(f"data_changed={'true' if data_changed else 'false'}\n")
+                fh.write(f"health_changed={'true' if health_changed else 'false'}\n")
+                fh.write(f"version={new_version}\n")
+                fh.write(f"previous_version={previous_version or ''}\n")
+        except OSError:
+            pass
     print(
         f"[ai4s] done in {time.monotonic() - t0:.1f}s: status={data['run']['status']} "
         f"items={len(data['items'])} featured={data['meta']['stats']['featured']} "

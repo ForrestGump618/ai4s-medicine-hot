@@ -16,7 +16,7 @@ from typing import Any
 
 import requests
 
-from .config import read_json, write_json
+from .config import content_version, read_json, write_json
 
 
 def _hash(item: dict[str, Any]) -> str:
@@ -138,13 +138,8 @@ def translate_and_attach(data: dict[str, Any], archive_dir: Path) -> int:
             print(f"[ai4s] translations: {translated_new} new, {attached} attached", flush=True)
     if attached:
         data["meta"].setdefault("stats", {})["translated"] = attached
-        # Translation availability changes the public JSON, so make clients
-        # notice the new snapshot without changing other scoring semantics.
-        pair_hash = hashlib.sha1(json.dumps([
-            [x.get("id"), x.get("title_zh") or ""] for x in items if x.get("title_zh")
-        ], ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:10]
-        old_version = str(data["meta"]["site"].get("data_version") or "")
-        day_prefix = old_version.split("-")[0] if "-" in old_version else datetime.now().strftime("%Y%m%d")
-        data["meta"]["site"]["data_version"] = f"{day_prefix}-{pair_hash}"
+        # Translation availability changes the public JSON, so recompute the
+        # same content-addressed version from the final translated records.
+        data["meta"]["site"]["data_version"] = content_version(items, data.get("digest") or {})
         data["meta"]["site"]["translated"] = attached
     return attached

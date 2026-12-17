@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from .config import (
-    BEIJING, SITE_NAME, SITE_SHORT, SITE_URL, TAGLINE, VERSION, compact_time, day_str, hours_since, iso,
+    BEIJING, SITE_NAME, SITE_SHORT, SITE_URL, TAGLINE, VERSION, compact_time, content_version, day_str, hours_since, iso,
     local_dt, now_utc, parse_iso, read_json, write_json,
 )
 from .digest import build_digest, digest_index
@@ -194,13 +194,28 @@ def merge_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return list(entries.values())
 
 
-def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True, previous_health: dict[str, Any] | None = None) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     raw: list[dict[str, Any]] = []
     run_info: dict[str, dict[str, Any]] = {}
+    previous_by_id = {x.get("id"): x for x in (previous_health or {}).get("sources", []) if isinstance(x, dict)}
+    pending_adapters = []
+    for adapter in ADAPTERS:
+        prev = previous_by_id.get(adapter.source_id, {})
+        until = parse_iso(prev.get("quarantine_until"))
+        if until and until > now:
+            run_info[adapter.source_id] = {
+                "status": "degraded", "fetched": 0, "error": prev.get("error") or "temporarily degraded; auto-retry scheduled",
+                "duration_ms": 0, "consecutive_failures": int(prev.get("consecutive_failures") or 1),
+                "quarantine_until": iso(until),
+            }
+            if verbose:
+                print(f"  [degraded] {adapter.source_id}: cooling down until {iso(until)} (using carried-forward records)", flush=True)
+        else:
+            pending_adapters.append(adapter)
     started = time.monotonic()
     with ThreadPoolExecutor(max_workers=max_workers, thread_name_prefix="ai4s-fetch") as pool:
-        adapter_started = {a.source_id: time.monotonic() for a in ADAPTERS}
-        futures = {pool.submit(a.fetch, now): a for a in ADAPTERS}
+        adapter_started = {a.source_id: time.monotonic() for a in pending_adapters}
+        futures = {pool.submit(a.fetch, now): a for a in pending_adapters}
         for fut in as_completed(futures):
             adapter = futures[fut]
             # Measure from submission, not from as_completed(): otherwise every
@@ -210,17 +225,30 @@ def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True) -> t
                 fetched = fut.result()
                 run_info[adapter.source_id] = {
                     "status": "ok", "fetched": len(fetched), "error": "", "duration_ms": duration_ms,
+                    "consecutive_failures": 0, "quarantine_until": "",
                 }
                 raw.extend(fetched)
                 if verbose:
                     print(f"  [ok] {adapter.source_id}: {len(fetched)} relevant records", flush=True)
             except Exception as exc:  # isolate failures: one bad feed never blocks the others
                 detail = f"{type(exc).__name__}: {exc}"
+                prev = previous_by_id.get(adapter.source_id, {})
+                failures = int(prev.get("consecutive_failures") or 0) + 1
+                hard_failure = bool(re.search(r"\b(?:401|403|404|410)\b", detail)) or "Forbidden" in detail
+                threshold = 1 if hard_failure else 2
+                degraded = failures >= threshold or prev.get("status") == "degraded"
+                quarantine_until = ""
+                status = "error"
+                if degraded:
+                    status = "degraded"
+                    quarantine_until = iso(now + timedelta(hours=24 if hard_failure else 1))
                 run_info[adapter.source_id] = {
-                    "status": "error", "fetched": 0, "error": detail[:360], "duration_ms": duration_ms,
+                    "status": status, "fetched": 0, "error": detail[:360], "duration_ms": duration_ms,
+                    "consecutive_failures": failures, "quarantine_until": quarantine_until,
                 }
                 if verbose:
-                    print(f"  [!!] {adapter.source_id}: {detail[:240]}", flush=True)
+                    tag = "[degraded]" if degraded else "[!!]"
+                    print(f"  {tag} {adapter.source_id}: {detail[:240]}" + (f" (retry after {quarantine_until})" if degraded else ""), flush=True)
     return raw, run_info
 
 
@@ -235,6 +263,8 @@ def _source_health(run_info: dict[str, dict[str, Any]], previous: dict[str, Any]
         health.append({
             **meta, "status": info["status"], "fetched": info["fetched"], "count": info["fetched"],
             "duration_ms": info["duration_ms"], "error": "" if ok else info["error"],
+            "consecutive_failures": 0 if ok else int(info.get("consecutive_failures", prev.get("consecutive_failures") or 0)),
+            "quarantine_until": "" if ok else (info.get("quarantine_until") or prev.get("quarantine_until") or ""),
             "last_attempt_at": now_s,
             "last_success_at": now_s if ok else prev.get("last_success_at"),
         })
@@ -282,7 +312,7 @@ def build_snapshot(
     previous_health = previous_health or {}
     archive = dict(digests or {})
     if raw_items is None:
-        raw_items, run_info = fetch_all(now, verbose=verbose)
+        raw_items, run_info = fetch_all(now, verbose=verbose, previous_health=previous_health)
     run_info = run_info or {}
     merge_t0 = time.monotonic()
     merged = merge_items(raw_items)
@@ -411,9 +441,15 @@ def build_snapshot(
     errors = [
         {"source": meta["id"], "name": meta["name"], "error": run_info.get(meta["id"], {}).get("error", "")}
         for meta in SOURCE_CATALOG.values()
-        if run_info.get(meta["id"], {}).get("status") != "ok"
+        if run_info.get(meta["id"], {}).get("status") == "error"
     ]
     errors = [e for e in errors if e["error"]]
+    degraded = [
+        {"source": meta["id"], "name": meta["name"], "error": run_info.get(meta["id"], {}).get("error", ""),
+         "retry_after": run_info.get(meta["id"], {}).get("quarantine_until", "")}
+        for meta in SOURCE_CATALOG.values()
+        if run_info.get(meta["id"], {}).get("status") == "degraded"
+    ]
     status = "ok" if not errors else ("partial" if enriched else "failed")
     # If every source failed, preserve any already-published records in the
     # calling layer's output instead of blanking the site. build_snapshot
@@ -456,23 +492,11 @@ def build_snapshot(
         "preprints": sum(1 for x in enriched if x.get("item_type") == "preprint"),
         "papers": sum(1 for x in enriched if x.get("item_type") == "paper"),
     }
-    version_material = json.dumps({
-        "items": [
-            [
-                x["id"], x.get("title"), x.get("published_at"), x.get("first_seen_at"), bool(x.get("featured")),
-                x.get("editorial_score"), x.get("topic_id"), x.get("source_count"),
-                hashlib.sha1((x.get("abstract") or "").encode("utf-8")).hexdigest()[:8],
-            ]
-            for x in enriched
-        ],
-        "digest_ids": [x.get("id") for x in digest.get("items") or []],
-        "digest_headline": digest.get("headline"),
-        "digest_overview": digest.get("overview"),
-    }, ensure_ascii=False, sort_keys=True)
-    data_version = now.strftime("%Y%m%d") + "-" + hashlib.sha1(version_material.encode("utf-8")).hexdigest()[:10]
+    data_version = content_version(enriched, digest)
     duration_ms = int((time.monotonic() - started_mono) * 1000)
     run = {
         "status": status, "errors": errors, "duration_ms": duration_ms, "started_at": iso(now),
+        "degraded": degraded, "degraded_count": len(degraded),
         "merge_ms": int((time.monotonic() - merge_t0) * 1000),
         "adapters": run_info,
     }

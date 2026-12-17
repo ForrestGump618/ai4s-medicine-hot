@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
+import time
 from typing import Any
 
 from ..config import iso
@@ -27,7 +28,18 @@ class EuropePMCAdapter(BaseAdapter):
         start = today - timedelta(days=28)
         query = f"{QUERY} AND FIRST_PDATE:[{start.isoformat()} TO {today.isoformat()}]"
         params = {"query": query, "format": "json", "pageSize": 35, "sort": "P_PDATE_D desc", "resultType": "core"}
-        data = self.get_json(session, API, params=params, timeout=(10, 40))
+        data = None
+        last_error: Exception | None = None
+        for attempt in range(3):
+            try:
+                data = self.get_json(session, API, params=params, timeout=(8, 25))
+                break
+            except Exception as exc:
+                last_error = exc
+                if attempt < 2:
+                    time.sleep(2 * (attempt + 1))
+        if data is None:
+            raise last_error or RuntimeError("Europe PMC unavailable")
         out: list[dict[str, Any]] = []
         for raw in (data.get("resultList") or {}).get("result") or []:
             title = clean_text(raw.get("title")).rstrip(".")

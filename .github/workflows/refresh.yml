@@ -50,6 +50,7 @@ jobs:
           PYTHONIOENCODING: utf-8
 
       - name: Refresh public sources
+        id: refresh
         run: python scripts/refresh.py --dist dist --state state --archive archive
         env:
           PYTHONIOENCODING: utf-8
@@ -80,10 +81,16 @@ jobs:
         id: persist
         run: |
           set -e
+          data_changed="${{ steps.refresh.outputs.data_changed }}"
+          health_changed="${{ steps.refresh.outputs.health_changed }}"
+          if [ "$data_changed" != "true" ] && [ "$health_changed" != "true" ]; then
+            echo "material=false" >> "$GITHUB_OUTPUT"
+            echo "No material data or source-health change; skipping state commit"
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f state/seen.json archive
-          if git diff --cached --quiet; then material=false; else material=true; fi
+          material="$data_changed"
           echo "material=$material" >> "$GITHUB_OUTPUT"
           # Keep this run's data aside, fast-forward to the newest main and
           # restore it. Routine refreshes where nothing material changed are
@@ -97,25 +104,27 @@ jobs:
           rm -rf state archive
           cp -a /tmp/ai4s-state/state state
           cp -a /tmp/ai4s-state/archive archive
-          git add -f state/seen.json archive
-          if [ "$material" = "true" ]; then
+          if [ "$data_changed" = "true" ]; then
+            git add -f state/seen.json archive
             git add -f state/source_health.json state/heartbeat.json
-            git commit -m "chore(data): update radar snapshot"
-            git push origin HEAD:main
-          else
-            echo "No material data change; finishing without a commit"
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(data): update radar snapshot"
+              git push origin HEAD:main
+            fi
+          elif [ "$health_changed" = "true" ]; then
+            git add -f state/source_health.json
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(state): record source health"
+              git push origin HEAD:main
+            fi
           fi
 
       - name: Decide whether to deploy
         id: decide
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            deploy="${{ steps.persist.outputs.material }}"
-          else
-            deploy="true"
-          fi
+          if [ "${{ github.event_name }}" = "push" ]; then deploy="true"; else deploy="${{ steps.refresh.outputs.data_changed }}"; fi
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
-          echo "Deploy Pages: $deploy"
+          echo "Deploy Pages: $deploy (data_changed=${{ steps.refresh.outputs.data_changed }})"
 
       - name: Configure Pages
         if: steps.decide.outputs.deploy == 'true'

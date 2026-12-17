@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import hashlib
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -53,6 +54,31 @@ def parse_iso(value: str | None) -> datetime | None:
 
 def local_dt(dt: datetime) -> datetime:
     return dt.astimezone(BEIJING)
+
+
+def content_version(items: list[dict[str, Any]], digest: dict[str, Any] | None = None) -> str:
+    """Stable content-addressed data version (no date prefix).
+
+    The version changes only when public records, scores, translations or the
+    daily digest actually change, so quiet refreshes never trigger a redeploy.
+    """
+    digest = digest or {}
+    material = json.dumps({
+        "items": [
+            [
+                x.get("id"), x.get("title"), x.get("title_zh") or "",
+                hashlib.sha1((x.get("summary_zh") or "").encode("utf-8")).hexdigest()[:8],
+                x.get("published_at"), x.get("first_seen_at"), bool(x.get("featured")),
+                x.get("editorial_score"), x.get("topic_id"), x.get("source_count"),
+                hashlib.sha1((x.get("abstract") or "").encode("utf-8")).hexdigest()[:8],
+            ]
+            for x in items
+        ],
+        "digest_ids": [x.get("id") for x in digest.get("items") or []],
+        "digest_headline": digest.get("headline"),
+        "digest_overview": digest.get("overview"),
+    }, ensure_ascii=False, sort_keys=True)
+    return "v2-" + hashlib.sha1(material.encode("utf-8")).hexdigest()[:12]
 
 
 def day_str(dt: datetime) -> str:
