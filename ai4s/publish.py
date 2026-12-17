@@ -9,6 +9,7 @@ from xml.sax.saxutils import escape
 
 from .config import SITE_NAME, SITE_URL, TAGLINE, WEB_DIR, iso, parse_iso, read_json, write_json
 from .hotscore import build_hot_ranking
+from .protocol_v2 import enrich_items
 from .sources import SOURCE_CATALOG
 from .taxonomy import TRACK_BY_ID, TRACKS
 
@@ -138,9 +139,11 @@ def publish(data: dict[str, Any], dist_dir: Path) -> None:
     data_dir = dist_dir / "data"
     # v2 lazy storage: compact list index, sharded full details, sharded original
     # abstracts (also available outside detail), and a lazy search extras file.
+    version = str((meta.get("site") or {}).get("data_version") or "")
+    hot = build_hot_ranking(items, now, SOURCE_CATALOG, site="ai4s")
+    items = enrich_items(items, "ai4s", hot, SOURCE_CATALOG)
     detail_only = {"abstract", "sources", "meta", "dimensions", "heat_reason", "translation", "title_hash", "ai_methods", "summary_cn"}
     compact_items = [{k: v for k, v in item.items() if k not in detail_only} for item in items]
-    version = str((meta.get("site") or {}).get("data_version") or "")
     for sub in ("details", "abstracts"):
         old_dir = data_dir / sub
         if old_dir.exists():
@@ -162,12 +165,14 @@ def publish(data: dict[str, Any], dist_dir: Path) -> None:
         write_json(data_dir / "abstracts" / f"{bucket}.json", mapping)
     write_json(data_dir / "index.json", {"version": version, "items": compact_items})
     write_json(data_dir / "search.json", {"version": version, "extras": search_extras})
-    hot = build_hot_ranking(items, now, SOURCE_CATALOG)
     write_json(data_dir / "hot.json", {"version": version, **hot})
     meta.setdefault("storage", {}).update({
         "format": "v2", "index": "./data/index.json", "details_base": "./data/details",
         "abstracts_base": "./data/abstracts", "search": "./data/search.json", "hot": "./data/hot.json",
+        "events": "./data/hot.json", "event_model": "research-event/v1", "protocol_version": "mednote-v2",
     })
+    meta["schema_version"] = 2
+    meta["protocol_version"] = "mednote-v2"
     write_json(data_dir / "meta.json", meta)
     write_json(data_dir / "items.json", items)
     write_json(data_dir / "digests.json", data["digests_index"])

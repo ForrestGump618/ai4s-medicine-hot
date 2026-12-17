@@ -111,12 +111,26 @@ class NatureAdapter(BaseAdapter):
                         name = clean_text("".join(child.itertext()))
                         if name:
                             authors.append(name)
+            image_url = ""
+            for node in el.iter():
+                if local(node.tag) not in ("content", "thumbnail", "enclosure"):
+                    continue
+                cand = str(node.attrib.get("url") or node.attrib.get("href") or "").strip()
+                mime = str(node.attrib.get("type") or "").lower()
+                medium = str(node.attrib.get("medium") or "").lower()
+                if cand.startswith("https://") and ("image" in mime or medium == "image" or cand.lower().split("?")[0].endswith((".jpg", ".jpeg", ".png", ".webp", ".gif"))):
+                    image_url = cand
+                    break
             item = {
                 "source": self.source_id, "source_name": self.source_name, "source_kind": self.source_kind,
                 "external_id": doi or link, "item_type": self.item_type, "title": title, "abstract": abstract,
                 "authors": authors[:24], "venue": self.source_name, "published_at": iso(published), "url": link,
                 "doi": doi.lower() or None, "meta": {"journal": self.source_name, "publication_types": [], "feed_url": self.feed_url},
             }
+            if image_url:
+                item["image_url"] = image_url
+                item["image_credit"] = self.source_name
+                item["image_source"] = "rss-feed-media"
             results.append(item)
             if self.max_items and len(results) >= self.max_items:
                 break

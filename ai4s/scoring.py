@@ -579,6 +579,18 @@ def enrich_item(
                 "evidence_quality": evidence,
                 "reproducibility": openness,
             },
+            # V2 explainable dimensions: explicit unavailable values are kept as
+            # null rather than inferred from popularity or journal prestige.
+            "quality_dimensions": {
+                "biomedical_relevance": {"score": round(relevance, 1), "basis": "上游规则：主题与医学语境匹配强度"},
+                "evidence_signal": {"score": round(evidence, 1), "basis": "上游规则：来源类型/期刊类别与研究设计线索"},
+                "novelty_recency_signal": {"score": round(novelty, 1), "basis": "上游规则：距发表日期的新近程度；不等同于技术创新性"},
+                "reproducibility_signal": {"score": (60.0 if openness else None), "basis": ("摘要/元数据出现开放资源线索：" + "、".join(openness[:3])) if openness else "摘要/元数据未识别到明确代码/数据/权重开放信息"},
+                "technical_innovation": {"score": None, "basis": "当前上游未做独立技术创新性评估"},
+                "performance_gain": {"score": None, "basis": "未结构化提取基线对比与性能提升幅度"},
+                "deployment_cost": {"score": None, "basis": "未结构化提取硬件与部署成本"},
+            },
+            "score_components": {"topic_relevance": round(relevance, 1), "evidence_signal": round(evidence, 1), "novelty_recency_signal": round(novelty, 1), "editorial_score": round(editorial, 1)},
         }
     )
     tags = [track["name"], study_type]
