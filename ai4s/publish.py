@@ -8,6 +8,8 @@ from typing import Any
 from xml.sax.saxutils import escape
 
 from .config import SITE_NAME, SITE_URL, TAGLINE, WEB_DIR, iso, parse_iso, read_json, write_json
+from .hotscore import build_hot_ranking
+from .sources import SOURCE_CATALOG
 from .taxonomy import TRACK_BY_ID, TRACKS
 
 
@@ -160,9 +162,11 @@ def publish(data: dict[str, Any], dist_dir: Path) -> None:
         write_json(data_dir / "abstracts" / f"{bucket}.json", mapping)
     write_json(data_dir / "index.json", {"version": version, "items": compact_items})
     write_json(data_dir / "search.json", {"version": version, "extras": search_extras})
+    hot = build_hot_ranking(items, now, SOURCE_CATALOG)
+    write_json(data_dir / "hot.json", {"version": version, **hot})
     meta.setdefault("storage", {}).update({
         "format": "v2", "index": "./data/index.json", "details_base": "./data/details",
-        "abstracts_base": "./data/abstracts", "search": "./data/search.json",
+        "abstracts_base": "./data/abstracts", "search": "./data/search.json", "hot": "./data/hot.json",
     })
     write_json(data_dir / "meta.json", meta)
     write_json(data_dir / "items.json", items)

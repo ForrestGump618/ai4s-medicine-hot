@@ -185,7 +185,8 @@
     },
     searchOpen: false, searchQuery: '', lastFocus: null,
     details: new Map(), detailBuckets: new Map(), abstracts: new Map(), abstractBuckets: new Map(),
-    searchExtras: null, searchExtrasLoading: false, searchExtrasError: ''
+    searchExtras: null, searchExtrasLoading: false, searchExtrasError: '',
+    hot: null, hotLoading: false, hotError: ''
   };
   const memCache = new Map();
   let idbPromise = null;
@@ -351,6 +352,14 @@
     if (!/&(?:#x?[0-9a-f]+|[a-z]+);/i.test(value)) return value;
     const box = document.createElement('textarea'); box.innerHTML = value; return box.value;
   }
+  async function loadHotData() {
+    if (state.hot || state.hotLoading) return;
+    state.hotLoading = true; state.hotError = '';
+    try { state.hot = await fetchVersioned(state.meta?.storage?.hot || './data/hot.json', state.meta?.site?.data_version || ''); }
+    catch (err) { state.hotError = err.message || '热点数据加载失败'; }
+    finally { state.hotLoading = false; if (state.route.name === 'hot') render({ silent: true }); }
+  }
+
   async function hydrateCurrentDetail() {
     if (state.route.name !== 'detail') return;
     const current = state.itemMap.get(state.route.id);
@@ -373,6 +382,7 @@
     if (previousVersion && previousVersion !== nextVersion) {
       state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
       state.searchExtras = null; state.searchExtrasLoading = false; state.searchExtrasError = '';
+      state.hot = null; state.hotLoading = false; state.hotError = '';
     }
     state.meta = meta;
     state.items = payload.items;
@@ -846,43 +856,26 @@
   }
 
   function renderHot() {
-    const ranked = hotPool().slice(0, 12);
-    if (!ranked.length) return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE</span><h1 class="page-title">热度参考</h1></header>${emptyState('hot', '暂无热度记录', '有符合条件的新记录后，这里会显示站内排序。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}</div>`;
-    const top = ranked[0];
-    const maxHeat = Math.max(...ranked.map((i) => Number(i.heat) || 0), 1);
-    const topTrack = trackOf(top.topic_id);
-    const topHref = hashForItem(top.id);
-    const topTi = localizedInfo(top);
-    const topCue = topTi.translated && topTi.summary
-      ? `<p class="hot-hero-cue"><span class="cue-label">中文速读</span><span lang="zh-CN">${esc(topTi.summary)}</span></p>`
-      : (top.key_finding ? `<p class="hot-hero-cue"><span class="cue-label">结论摘录</span><span lang="en">${esc(top.key_finding)}</span></p>` : '');
-    const hero = `<article class="hot-hero-card" data-href="${topHref}" style="${trackVars(topTrack)}">
-      <div class="hot-hero-top"><span class="hot-hero-badge">${icon('flame', 12)}排序第一</span>${topicTag(topTrack)}</div>
-      <h2 class="hot-hero-title"><a href="${topHref}" data-item-link="1"${topTi.translated ? ` title="${esc(top.title)}"` : ''} lang="${topTi.translated ? 'zh-CN' : 'en'}">${esc(topTi.title)}</a></h2>
-      ${topCue}
-      <div class="hot-hero-bottom"><div class="hot-hero-meta"><strong>${esc(top.venue || top.source_name || '')}</strong>${esc(top.study_type || typeLabel(top))} · ${timeAgo(top.published_at)}${top.source_count > 1 ? ` · ${top.source_count} 个平台收录` : ''}</div><div class="hot-hero-heat"><span class="hot-heat-number">${Math.round(Number(top.heat) || 0)}</span><small>热度 / 100</small></div></div>
-    </article>`;
-    const rows = ranked.slice(1).map((item, idx) => {
-      const tr = trackOf(item.topic_id);
-      const ti = localizedInfo(item);
-      const width = Math.max(4, Math.round((Number(item.heat) || 0) / maxHeat * 100));
-      return `<div class="hot-row" data-href="${hashForItem(item.id)}" style="${trackVars(tr)}">
-        <span class="hot-row-rank">${pad2(idx + 2)}</span>
-        <div class="hot-row-main"><h3 class="hot-row-title"><a href="${hashForItem(item.id)}" data-item-link="1"${ti.translated ? ` title="${esc(item.title)}"` : ''} lang="${ti.translated ? 'zh-CN' : 'en'}">${esc(ti.title)}</a></h3><div class="hot-row-meta"><span class="dot"></span><span>${esc(tr.short)}</span><span>·</span><span>${esc(item.venue || item.source_name || '')}</span><span>·</span><span>${timeAgo(item.published_at)}</span></div></div>
-        <div class="hot-row-side"><div class="bar-track"><span class="bar-fill" style="width:${width}%"></span></div><span class="hot-row-heat"><strong>${Math.round(Number(item.heat) || 0)}</strong><small>热度</small></span>${bookmarkBtn(item)}</div>
-      </div>`;
+    const h = state.hot;
+    if (!h) {
+      if (!state.hotLoading && !state.hotError) loadHotData();
+      return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE · MULTI-CHANNEL</span><h1 class="page-title">热点聚合</h1></header>${state.hotError ? `<div class="error-state"><h2>热点数据暂时没有抵达</h2><p>${esc(state.hotError)}</p><button class="btn btn-primary btn-sm" type="button" data-action="retry-hot">重试</button></div>` : emptyState('hot', '正在聚合多渠道事件…', '按需加载跨来源故事热度。')}</div>`;
+    }
+    const stats = h.stats || {}; const clusters = h.clusters || [];
+    const badgeNames = { new: '新事件', surge: '快速升温', rising: '升温中' };
+    const cards = clusters.map((c) => {
+      const badges = (c.badges || []).map((b) => `<span class="story-badge story-badge-${esc(b)}">${esc(badgeNames[b] || b)}</span>`).join('');
+      const channels = Object.entries(c.channels || {}).map(([k, v]) => `<span class="story-channel">${esc(k)} · ${num(v)}</span>`).join('');
+      const items = (c.items || []).slice(0, 5).map((it) => `<div class="story-item"><a href="${hashForItem(it.id)}" data-item-link="1"${it.title_zh ? ` title="${esc(it.title)}" lang="zh-CN"` : ` lang="en"`}>${esc(it.title_zh || it.title)}</a><span class="story-item-meta">${esc(it.source_name || '')} · ${esc(it.channel || '')} · ${timeAgo(it.published_at)}</span></div>`).join('');
+      const pct = c.trend_pct == null ? '' : `<span class="story-trend ${c.trend_pct >= 0 ? 'up' : 'down'}">${c.trend_pct >= 0 ? '+' : ''}${esc(c.trend_pct)}% / 6h</span>`;
+      return `<article class="story-hot-card">
+        <div class="story-hot-head"><div class="story-heat" title="AIHOT 同款热度刻度：48 小时窗口，每个独立来源只计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>热度</small></div><div class="story-hot-body"><div class="story-top">${badges}<span class="story-stat">${num(c.participant_count)} 个独立来源</span><span class="story-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="story-title">${esc(c.title)}</h2>${c.summary ? `<p class="story-summary">${esc(c.summary)}</p>` : ''}<div class="story-channels">${channels}</div><div class="story-items">${items}</div><div class="story-actions"><a class="btn btn-secondary btn-sm" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开代表来源</a></div></div></div>
+      </article>`;
     }).join('');
-      const side = `<aside class="hot-side-card"><h3>${icon('sparkles', 16)}热度计算</h3><p>仅统计站内证据、相关性与时效信号，不代表引用量、影响因子或临床效果。</p>
-      <div class="factor-list">
-        <div class="factor"><span class="factor-num">01</span><div><strong>证据线索</strong><span>同行评议期刊、研究设计类型与期刊类别决定基础分。</span></div></div>
-        <div class="factor"><span class="factor-num">02</span><div><strong>主题相关性</strong><span>标题与摘要中 AI 方法术语、方向领域词的匹配强度。</span></div></div>
-        <div class="factor"><span class="factor-num">03</span><div><strong>类型校正</strong><span>新闻不加论文分；预印本与在研试验分别按较低基线计分。</span></div></div>
-        <div class="factor"><span class="factor-num">04</span><div><strong>时效衰减</strong><span>按发表时间、以 24 小时为半衰期衰减。</span></div></div>
-      </div>
-      <div class="formula-box">heatBase = 0.56 × evidence + 0.40 × relevance + typeBonus<br>heat = heatBase × 0.5 ^ (ageHours / 24)</div>
-      <p class="hot-note">数据库或索引重复收录只保留来源，不计入热度，也不计为独立证据。</p>
-    </aside>`;
-    return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE</span><h1 class="page-title">热度参考</h1><p class="page-subtitle">按证据、主题相关性与时效性计算的站内排序，不代表引用量或临床效果。</p></header><div class="hot-layout"><div class="hot-main">${hero}<div class="hot-list-card">${rows}</div></div>${side}</div></div>`;
+    return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE · MULTI-CHANNEL AGGREGATION</span><h1 class="page-title">热点聚合</h1><p class="page-subtitle">同一个研究或产业事件，可能同时出现在期刊、预印本、机构博客、医疗媒体与微信公众号。这里跨来源合并为事件，按独立参与来源与时间衰减计算热度，而不是按单篇流量或抓取次数累加。</p></header>
+      <div class="story-meta-line"><span>48 小时证据窗口 · 24 小时半衰期 · 至少 2 个独立来源</span><span>候选 ${num(stats.candidate_items)} 条 · 聚合事件 ${num(stats.clusters)} 个 · 多渠道事件 ${num(stats.multi_channel_clusters)} 个</span></div>
+      ${clusters.length ? `<div class="story-hot-list">${cards}</div>` : emptyState('hot', '当前窗口暂无跨来源事件', '单个来源的独立报道仍会出现在全部动态中；至少两个独立来源参与时才进入热点聚合。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}
+      <aside class="prose-card story-method"><h3>${icon('sparkles', 16)}热度如何计算</h3><p>参考 AIHOT 开源引擎的热度原则：只统计最近 48 小时内的来源时间；每个独立来源/账号在窗口内只计一次，重复采集不加热度；每个来源的贡献为 <code>0.5 ^ (距今天数 / 24)</code>，即 24 小时半衰期；页面热度按 10 倍刻度显示。至少两个独立来源参与才进入榜单。</p><p>“新事件”= 最早证据出现在 6 小时内；“快速升温”= 最近 6 小时至少 3 个新参与来源且占全部参与来源的一半；“升温中”= 与 6 小时前相比，可比来源的热度增长超过 15%。原来的单条站内证据排序仍保留在每日精选与全部动态的排序中。</p></aside></div>`;
   }
 
   function digestTargetAttrs(item) {
@@ -964,9 +957,9 @@
     const health = meta.source_health || [];
     const sourcesHtml = health.map((s) => {
       const ok = s.status === 'ok';
-      const degraded = s.status === 'degraded';
-      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)}${ok ? (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : degraded ? ' · 临时降级，保留历史记录并自动重试' + (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : ' · ' + esc(s.error || '未知错误')}`;
-      return `<div class="source-card${ok ? '' : degraded ? ' has-warning' : ' has-error'}" title="${esc(metaLine)}"><span class="source-dot${ok ? '' : degraded ? ' warn' : ' err'}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${metaLine}</p></div><div class="source-card-count"><b>${ok ? num(s.count) : '—'}</b>${ok ? '条相关记录' : '待恢复'}</div></div>`;
+      const degraded = s.status === 'degraded'; const pending = s.status === 'pending';
+      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)}${ok ? (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : pending ? ' · 待首次采集（交错排队，自动纳入轮询）' : degraded ? ' · 临时降级，保留历史记录并自动重试' + (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : ' · ' + esc(s.error || '未知错误')}`;
+      return `<div class="source-card${ok || pending ? '' : degraded ? ' has-warning' : ' has-error'}" title="${esc(metaLine)}"><span class="source-dot${ok || pending ? '' : degraded ? ' warn' : ' err'}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${metaLine}</p></div><div class="source-card-count"><b>${ok ? num(s.count) : '—'}</b>${ok ? '条相关记录' : '待恢复'}</div></div>`;
     }).join('');
     const layersHtml = (meta.layers || []).map((l) => `<div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>${esc(l.num)} ${esc(l.name)}</div><p>${tracks.filter((t) => t.layer === l.id).sort((a, b) => a.num.localeCompare(b.num)).map((t) => esc(t.name)).join(' · ')}</p></div>`).join('');
     const apiCards = [
@@ -984,7 +977,7 @@
           <section class="prose-card" style="margin-top:16px"><h2>${icon('refresh', 18)}更新机制</h2><ul><li>GitHub Actions 约每 5 分钟拉取公开来源；部分来源异常时合并线上已有记录。</li><li>浏览器每分钟检查数据版本。仅内容变化时静默更新；详情阅读、输入或已滚动时不重绘当前页面。</li><li>每日简报只收录达到门槛的记录，数量不足时不补齐；无新收录时回看近 72 小时并明确标注。</li></ul></section>
         </div>
         <div>
-          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)}/${num(stats.sources)} 正常</small></h2><p>每个来源独立重试与失败隔离，单一接口异常不阻塞其他记录。抓取的是近期有界窗口，并非全量系统综述检索。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可在列表内滚动">${sourcesHtml}</div></section>
+          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)} 正常 · ${num(stats.sources_pending || 0)} 待采集 · ${num(stats.sources_degraded || 0)} 降级 / ${num(stats.sources)} 信源</small></h2><p>每个来源独立重试与失败隔离，单一接口异常不阻塞其他记录。抓取的是近期有界窗口，并非全量系统综述检索。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可在列表内滚动">${sourcesHtml}</div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('code', 18)}开放数据</h2><p>只读静态 JSON、XML 与 Markdown，无需 API Key。</p><div class="api-grid">${apiCards}</div><div class="endpoint-list"><div class="endpoint"><code>feed.xml</code><span>综合 RSS。</span></div><div class="endpoint"><code>feeds/&lt;方向&gt;.xml</code><span>12 个方向 RSS。</span></div><div class="endpoint"><code>data/digests/YYYY-MM-DD.json</code><span>按日归档的简报。</span></div><div class="endpoint"><code>data/research-history.json</code><span>长期研究目录（紧凑元数据）。</span></div></div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('shield', 18)}使用边界</h2><ul><li>科研信息工具，不构成医疗建议。</li><li>预印本未经同行评议；在研登记不代表疗效；新闻动态以原始发布为准。</li><li>方向标签由规则生成，可能有误判；结论摘录直接取自摘要。</li><li>标题、摘要与元数据版权属于原作者与出版方；本站不转载全文。</li></ul></section>
         </div>
@@ -1433,6 +1426,7 @@
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
     if (action === 'rail-scroll') return;
+    if (action === 'retry-hot') { state.hot = null; state.hotError = ''; loadHotData(); return; }
     if (action === 'card-abstract') {
       const id = el.dataset.id; const wrap = el.closest('.feed-abstract-wrap'); const box = wrap ? wrap.querySelector('.feed-abstract') : null;
       if (box) {
@@ -1578,7 +1572,7 @@
     }
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=18'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=19'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and

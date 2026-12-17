@@ -194,7 +194,7 @@ def merge_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return list(entries.values())
 
 
-def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True, previous_health: dict[str, Any] | None = None) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+def fetch_all(now: datetime, *, max_workers: int = 8, verbose: bool = True, previous_health: dict[str, Any] | None = None) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     raw: list[dict[str, Any]] = []
     run_info: dict[str, dict[str, Any]] = {}
     previous_by_id = {x.get("id"): x for x in (previous_health or {}).get("sources", []) if isinstance(x, dict)}
@@ -211,6 +211,31 @@ def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True, prev
             if verbose:
                 print(f"  [degraded] {adapter.source_id}: cooling down until {iso(until)} (using carried-forward records)", flush=True)
         else:
+            interval = int(getattr(adapter, "interval_minutes", 0) or 0)
+            due = True
+            if interval > 0:
+                last_attempt = parse_iso(prev.get("last_attempt_at"))
+                if prev.get("status") == "degraded":
+                    until_probe = parse_iso(prev.get("quarantine_until"))
+                    due = True if not until_probe or until_probe <= now else False
+                elif last_attempt:
+                    due = (now - last_attempt).total_seconds() >= max(0, interval * 60 - 300)
+                else:
+                    # Warm up newly added catalog feeds in staggered batches;
+                    # after the first pass each feed is due at its own cadence.
+                    slots = max(1, min(8, interval // 5))
+                    phase = int(hashlib.sha1(adapter.source_id.encode("utf-8")).hexdigest()[:8], 16) % slots
+                    due = (int(now.timestamp()) // 300) % slots == phase
+            if not due:
+                prev_status = prev.get("status") or "pending"
+                run_info[adapter.source_id] = {
+                    "status": prev_status, "fetched": 0, "error": prev.get("error") if prev_status not in ("ok", "pending") else "",
+                    "duration_ms": 0, "skipped": True,
+                    "consecutive_failures": int(prev.get("consecutive_failures") or 0),
+                    "quarantine_until": prev.get("quarantine_until") or "",
+                    "last_attempt_at": prev.get("last_attempt_at") or "",
+                }
+                continue
             pending_adapters.append(adapter)
     started = time.monotonic()
     with ThreadPoolExecutor(max_workers=max_workers, thread_name_prefix="ai4s-fetch") as pool:
@@ -264,7 +289,7 @@ def _source_health(run_info: dict[str, dict[str, Any]], previous: dict[str, Any]
             "duration_ms": info["duration_ms"], "error": "" if ok else info["error"],
             "consecutive_failures": 0 if ok else int(info.get("consecutive_failures", prev.get("consecutive_failures") or 0)),
             "quarantine_until": "" if ok else (info.get("quarantine_until") or prev.get("quarantine_until") or ""),
-            "last_attempt_at": now_s,
+            "last_attempt_at": prev.get("last_attempt_at") if info.get("skipped") else now_s,
             "last_success_at": now_s if ok else prev.get("last_success_at"),
         })
     return health
@@ -488,6 +513,8 @@ def build_snapshot(
         "topics": 12, "topics_covered": sum(1 for t in tracks_meta if t["count"] > 0),
         "topics_today": sum(1 for t in tracks_meta if t["today_count"] > 0),
         "sources": len(ADAPTERS), "sources_ok": sum(1 for s in health if s["status"] == "ok"),
+        "sources_pending": sum(1 for s in health if s["status"] == "pending"),
+        "sources_degraded": sum(1 for s in health if s["status"] == "degraded"),
         "sources_with_data": sum(1 for s in health if s.get("retained", 0) > 0),
         "excluded_low_signal": excluded_low_signal,
         "digests": len(archive), "trials": sum(1 for x in enriched if x.get("item_type") == "trial"),

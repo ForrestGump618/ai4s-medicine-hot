@@ -115,10 +115,16 @@ def main() -> int:
     new_version = str(data["meta"]["site"].get("data_version") or "")
     data_changed = bool(new_version and new_version != previous_version)
     def health_signature(sources):
-        return {
-            str(s.get("id")): [s.get("status"), int(s.get("consecutive_failures") or 0), s.get("quarantine_until") or ""]
-            for s in (sources or []) if isinstance(s, dict)
-        }
+        out = {}
+        for s in (sources or []):
+            if not isinstance(s, dict):
+                continue
+            raw_status = s.get("status")
+            # pending -> ok during staggered catalog warm-up is routine health
+            # bookkeeping; only degraded / error transitions need a state commit.
+            state = "degraded" if raw_status in ("degraded", "error") else "healthy"
+            out[str(s.get("id"))] = [state, int(s.get("consecutive_failures") or 0), s.get("quarantine_until") or ""]
+        return out
     previous_sources = previous_health.get("sources", []) if isinstance(previous_health, dict) else []
     health_changed = health_signature(data.get("health")) != health_signature(previous_sources)
     print(f"[ai4s] data_changed={'true' if data_changed else 'false'} health_changed={'true' if health_changed else 'false'} previous_version={previous_version or ''} version={new_version}", flush=True)

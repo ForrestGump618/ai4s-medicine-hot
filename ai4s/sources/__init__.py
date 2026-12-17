@@ -173,4 +173,44 @@ SOURCE_CATALOG = {}
 for _adapter in ADAPTERS:
     _meta = _adapter.describe()
     _meta["level"] = SOURCE_LEVELS.get(_adapter.source_id, "公开来源")
+    if getattr(_adapter, "interval_minutes", 0):
+        _meta["interval_minutes"] = _adapter.interval_minutes
     SOURCE_CATALOG[_adapter.source_id] = _meta
+
+# Large open-access journal / preprint catalog (MDPI, Frontiers, Nature
+# Portfolio, PLOS, Lancet, arXiv category feeds …). These are fetched on a
+# staggered schedule so hundreds of independent feeds stay healthy without
+# turning every run into hundreds of simultaneous requests.
+import json as _json
+from pathlib import Path as _Path
+_CATALOG_PATH = _Path(__file__).with_name("catalog_feeds.json")
+if _CATALOG_PATH.exists():
+    try:
+        _catalog = _json.loads(_CATALOG_PATH.read_text(encoding="utf-8")).get("feeds") or []
+    except Exception:
+        _catalog = []
+    _existing_urls = {str(getattr(a, "feed_url", "") or "").split("?")[0].lower() for a in ADAPTERS}
+    _existing_ids = set(SOURCE_CATALOG)
+    for _row in _catalog:
+        _id = str(_row.get("id") or "")
+        _url = str(_row.get("url") or "")
+        if not _id or not _url or _id in _existing_ids or _url.split("?")[0].lower() in _existing_urls:
+            continue
+        _kind = str(_row.get("kind") or "journal_feed")
+        _type = "preprint" if "preprint" in _kind or "arxiv" in _id else "paper"
+        _adapter = NatureAdapter(
+            _id, str(_row.get("name") or _id), _url, item_type=_type, kind=_kind,
+            homepage=str(_row.get("homepage") or ""), max_age_days=60,
+            max_items=25 if _id.startswith("arxiv_rss_") else 12,
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        )
+        _adapter.interval_minutes = 120
+        ADAPTERS.append(_adapter)
+        _existing_urls.add(_url.split("?")[0].lower())
+        _existing_ids.add(_id)
+        _meta = _adapter.describe()
+        _platform = str(_row.get("platform") or "")
+        _meta["level"] = "预印本" if _type == "preprint" else ("高影响力 / 专业期刊" if _platform in ("Nature Portfolio", "The Lancet", "NEJM", "PLOS", "BMJ") else "开放获取期刊")
+        _meta["interval_minutes"] = 120
+        _meta["platform"] = _platform
+        SOURCE_CATALOG[_id] = _meta

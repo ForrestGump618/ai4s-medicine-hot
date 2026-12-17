@@ -131,3 +131,10 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 ## 读者评论
 
 详情页评论通过 Utterances 托管在 GitHub Issues，配置与一次性安装说明见 [docs/comments.md](docs/comments.md)。
+
+## 数百来源与跨渠道热点聚合（2026-12-17）
+
+- 来源注册表扩展到 **300+ 独立来源**：新增 MDPI、Frontiers、Nature Portfolio、PLOS、The Lancet、NEJM、BMJ、eLife、arXiv 分类、Medical Xpress、STAT News、ScienceDaily 等开放 RSS/Atom 源，与原有 PubMed / ClinicalTrials.gov / OpenAlex / Europe PMC / 预印本 / AI 机构博客 / 医疗产业媒体 / 微信公众号一起采集。
+- 新目录源带 `interval_minutes=120`，按来源哈希槽位交错预热、之后每 2 小时检查一次；失败源沿用降级冷却机制，未到轮询时间的来源保留上次状态与历史记录。
+- 新增 `data/hot.json` 与新版「热点聚合」页：引用 AIHOT 开源热度算法原则（MIT）：48 小时证据窗口、24 小时半衰期、独立来源每人只计一次、`heat = Σ 0.5^(age_hours/24)`、至少两个独立来源参与；提供新事件/快速升温/升温中徽章、6 小时趋势与跨渠道分布。归组用本地确定性题名/标识符相似度，无额外模型或向量库成本。
+- 原有单条证据/相关性/时效排序保留在精选与全部动态；热点聚合专用于同一事件的多渠道报道。
