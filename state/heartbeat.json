@@ -1,11 +1,11 @@
 {
-  "last_run_at": "2026-12-17T22:25:19Z",
-  "last_run_local": "2026-12-18 06:25",
+  "last_run_at": "2026-12-17T22:30:39Z",
+  "last_run_local": "2026-12-18 06:30",
   "status": "ok",
-  "duration_ms": 15585,
-  "total": 790,
+  "duration_ms": 12316,
+  "total": 761,
   "featured": 18,
   "errors": [],
   "digest_date": "2026-12-18",
-  "data_version": "v2-aa451f5f201f"
+  "data_version": "v2-c5fb5ce29279"
 }
