@@ -823,7 +823,7 @@
       return `<section class="layer-block"><div class="layer-heading"><span class="layer-index">${esc(layer.num)}</span><div><h2 class="layer-title">${esc(layer.name)}</h2><p class="layer-desc">${esc(layer.subtitle)}</p></div></div><div class="track-grid">${cards}</div></section>`;
     }).join('');
     return `<div class="topics-page view-enter">
-      <header class="page-header"><span class="kicker">RESEARCH MAP</span><h1 class="page-title">研究方向</h1><p class="page-subtitle">按研究问题整理为 3 个板块、12 个方向，覆盖从分子与实验发现到临床诊疗、证据与卫生系统的完整链条。每个方向持续汇总论文、预印本、临床试验与机构动态。</p></header>
+      <header class="page-header"><span class="kicker">RESEARCH MAP</span><h1 class="page-title">研究方向</h1><p class="page-subtitle">3 个板块 · 12 个研究方向</p></header>
       <div class="chip-scroll layer-chips" role="group" aria-label="按板块筛选">${layerChips}</div>${blocks}
     </div>`;
   }
@@ -890,12 +890,12 @@
         <div class="story-hot-head"><div class="story-heat" title="传播热度：48 小时窗口，每个独立来源只计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>传播热度</small></div><div class="story-hot-body"><div class="story-top">${badges}${imp}${upd}<span class="story-stat">${num(c.participant_count)} 个独立来源</span><span class="story-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="story-title">${esc(c.title)}</h2>${c.summary ? `<p class="story-summary">${esc(c.summary)}</p>` : ''}${versions}<div class="story-channels">${channels}</div><div class="story-items">${items}</div><div class="story-actions"><a class="btn btn-secondary btn-sm" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开代表来源</a></div></div></div>
       </article>`;
     }).join('');
-    return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE · MULTI-CHANNEL AGGREGATION</span><h1 class="page-title">热点聚合</h1><p class="page-subtitle">同一个研究或产业事件，可能同时出现在期刊、预印本、机构博客、医疗媒体与微信公众号。这里跨来源合并为事件，按独立参与来源与时间衰减计算热度，而不是按单篇流量或抓取次数累加。</p></header>
+    return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE · MULTI-CHANNEL AGGREGATION</span><h1 class="page-title">热点聚合</h1></header>
       <div class="story-meta-line"><span>48 小时证据窗口 · 24 小时半衰期 · 至少 2 个独立来源</span><span>候选 ${num(stats.candidate_items)} 条 · 聚合事件 ${num(stats.clusters)} 个 · 多渠道事件 ${num(stats.multi_channel_clusters)} 个</span></div>
       ${mix ? `<div class="story-channel-mix"><span class="story-mix-label">本窗口渠道构成</span>${mix}</div>` : ''}
       ${clusters.length ? `<div class="story-hot-list">${cards}</div>` : emptyState('hot', '当前窗口没有多来源重复事件', '多数研究是单一来源首发；下面保留近 48 小时单条热度速递。至少两个独立来源参与同一事件时才进入上面的聚合榜。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}
-      ${pulse ? `<section class="story-pulse"><div class="section-head"><div><h2 class="section-title">近 48 小时单条热度速递</h2><p class="section-sub">单条记录同样使用 24 小时半衰期衰减；每个来源只对应其自身条目，不等同于多来源事件聚合。</p></div></div><div class="story-pulse-list">${pulse}</div></section>` : ''}
-      <aside class="prose-card story-method"><h3>${icon('sparkles', 16)}热度如何计算</h3><p>参考 AIHOT 开源引擎的热度原则：只统计最近 48 小时内的来源时间；每个独立来源/账号在窗口内只计一次，重复采集不加热度；每个来源的贡献为 <code>0.5 ^ (距今天数 / 24)</code>，即 24 小时半衰期；页面热度按 10 倍刻度显示。至少两个独立来源参与才进入榜单。</p><p>“新事件”= 最早证据出现在 6 小时内；“快速升温”= 最近 6 小时至少 3 个新参与来源且占全部参与来源的一半；“升温中”= 与 6 小时前相比，可比来源的热度增长超过 15%。科学重要性独立于传播热度；版本更新不会重复计热。原来的单条站内证据排序仍保留在每日精选与全部动态的排序中。</p></aside></div>`;
+      ${pulse ? `<section class="story-pulse"><div class="section-head"><div><h2 class="section-title">近 48 小时单条热度速递</h2></div></div><div class="story-pulse-list">${pulse}</div></section>` : ''}
+      <details class="prose-card story-method"><summary>热度说明</summary><p>48 小时窗口 · 24 小时半衰期 · 每个独立来源计一次；科学重要性与传播热度分开。</p></details></div>`;
   }
 
   function digestTargetAttrs(item) {
@@ -923,14 +923,14 @@
       else cells.push(`<span class="cal-cell" aria-disabled="true"><b>${day}</b></span>`);
     }
     const count = all.filter((d) => String(d.date).startsWith(month + '-')).length;
-    return `<div class="archive-calendar"><div class="cal-head"><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(older)}" ${older ? '' : 'disabled'} aria-label="上一个月">${icon('arrowLeft', 14)}</button><div class="cal-title"><b>${year}年${mon}月</b><small>${count} 期简报 · 共 ${all.length} 期存档</small></div><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(newer)}" ${newer ? '' : 'disabled'} aria-label="下一个月">${icon('arrowRight', 14)}</button></div><div class="cal-weekdays" aria-hidden="true">${['一','二','三','四','五','六','日'].map((x) => `<span>${x}</span>`).join('')}</div><div class="cal-grid">${cells.join('')}</div><p class="cal-legend"><i></i> 有简报的日期可点击查看</p></div>`;
+    return `<div class="archive-calendar"><div class="cal-head"><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(older)}" ${older ? '' : 'disabled'} aria-label="上一个月">${icon('arrowLeft', 14)}</button><div class="cal-title"><b>${year}年${mon}月</b><small>${count} 期简报</small></div><button class="cal-nav" type="button" data-action="calendar-month" data-month="${esc(newer)}" ${newer ? '' : 'disabled'} aria-label="下一个月">${icon('arrowRight', 14)}</button></div><div class="cal-weekdays" aria-hidden="true">${['一','二','三','四','五','六','日'].map((x) => `<span>${x}</span>`).join('')}</div><div class="cal-grid">${cells.join('')}</div></div>`;
   }
   function renderDaily() {
     const target = state.digestTarget || (state.digest && state.digest.date) || '';
     const dates = state.digests.slice(0, 12);
     const dateChips = dates.map((d) => `<a class="date-chip${d.date === target ? ' active' : ''}" href="#/daily/${esc(d.date)}"${d.date === target ? ' aria-current="date"' : ''}>${esc(d.date_label || d.date)}</a>`).join('');
     const view = state.dailyView === 'calendar' ? 'calendar' : 'timeline';
-    const archive = state.digests.length ? `<section class="daily-archive" aria-label="简报存档"><div class="archive-head"><span class="archive-label">${icon('calendar', 14)}往期简报 <small>${state.digests.length} 期</small></span><div class="segmented archive-switch" role="group" aria-label="存档视图"><button class="seg-btn${view === 'timeline' ? ' active' : ''}" type="button" data-action="daily-view" data-value="timeline" aria-pressed="${view === 'timeline'}">${icon('daily', 13)}时间线</button><button class="seg-btn${view === 'calendar' ? ' active' : ''}" type="button" data-action="daily-view" data-value="calendar" aria-pressed="${view === 'calendar'}">${icon('calendar', 13)}日历</button></div></div>${view === 'calendar' ? calendarHtml(target) : `<div class="date-scroller date-scroller-center" aria-label="选择简报日期">${dateChips}</div>${state.digests.length > dates.length ? `<p class="archive-hint">显示最近 ${dates.length} 期 · 更多日期可切换到日历查看</p>` : ''}`}</section>` : '';
+    const archive = state.digests.length ? `<section class="daily-archive" aria-label="简报存档"><div class="archive-head"><span class="archive-label">${icon('calendar', 14)}往期简报 <small>${state.digests.length} 期</small></span><div class="segmented archive-switch" role="group" aria-label="存档视图"><button class="seg-btn${view === 'timeline' ? ' active' : ''}" type="button" data-action="daily-view" data-value="timeline" aria-pressed="${view === 'timeline'}">${icon('daily', 13)}时间线</button><button class="seg-btn${view === 'calendar' ? ' active' : ''}" type="button" data-action="daily-view" data-value="calendar" aria-pressed="${view === 'calendar'}">${icon('calendar', 13)}日历</button></div></div>${view === 'calendar' ? `<div class="calendar-stage">${calendarHtml(target)}</div>` : `<div class="date-scroller date-scroller-center" aria-label="选择简报日期">${dateChips}</div>`}</section>` : '';
     let body = '';
     if (state.digestLoading) {
       body = '<div class="digest-paper"><div class="skeleton skeleton-line w-30"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:22px;width:86%"></div><div class="skeleton skeleton-line" style="height:38px;margin-top:9px;width:58%"></div><div class="skeleton skeleton-line" style="margin-top:22px;width:75%"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:26px"></div><div class="skeleton skeleton-card" style="height:130px;margin-top:11px"></div></div>';
@@ -980,15 +980,15 @@
         ${hasItems ? `<section class="digest-section"><h3 class="digest-section-title"><span class="mark">01</span>今日必读<small>${(d.lead || []).length} 条领读</small></h3><div class="digest-lead">${lead || ''}</div></section>${sections}` : emptyState('daily', '这一期暂无记录', '今日没有新收录，也没有可回看的近期记录。下一次采集后会补齐。')}
         <div class="digest-analysis"><strong>本期观察</strong><p>${esc(d.analysis || '')}</p></div>
         ${caveats ? `<div class="digest-caveats"><strong>阅读边界</strong><ul>${caveats}</ul></div>` : ''}
-        <div class="digest-footmark"><span>${icon('refresh', 12)}生成于 ${esc(d.generated_at_local || '')}（北京时间）</span><span>${icon('shield', 12)}规则聚合 · 不调用生成式模型</span></div>
+        <div class="digest-footmark"><span>${icon('refresh', 12)}生成于 ${esc(d.generated_at_local || '')}（北京时间）</span></div>
       </article>`;
     }
-    return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">当日通过编辑门槛的研究记录。规则筛选，不调用生成式模型。</p></header>${archive}${body}</div>`;
+    return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">当日精选研究记录</p></header>${archive}${body}</div>`;
   }
 
   function renderBookmarks() {
     const saved = state.bookmarkOrder.map((id) => state.itemMap.get(id)).filter(Boolean);
-    const header = `<header class="page-header"><span class="kicker">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">保存在当前浏览器，不上传。已收藏 ${saved.length} 条。</p></header>`;
+    const header = `<header class="page-header"><span class="kicker">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">已收藏 ${saved.length} 条 · 仅本机</p></header>`;
     if (!saved.length) return `<div class="all-layout view-enter">${header}${emptyState('bookmark', '还没有收藏', '点击书签会保存在当前浏览器。', '<a class="btn btn-primary btn-sm" href="#/">查看全部动态</a>')}</div>`;
     return `<div class="all-layout view-enter">${header}<div class="feed-summary-line"><span>共 ${saved.length} 条 · 最近收藏在前</span><span>保存在本机</span></div><div class="feed-list">${saved.map(feedCard).join('')}</div></div>`;
   }
@@ -1073,15 +1073,15 @@
           ${authors.length ? `<p class="detail-authors">${esc(authors.join(', '))}</p>` : ''}
         </header>
         ${!showZh && item.key_finding && ['paper', 'preprint'].includes(item.item_type) ? `<div class="finding-quote"><div class="label">结论摘录</div><blockquote lang="en">${esc(item.key_finding)}</blockquote></div>` : ''}
-        <section class="detail-section"><h2 class="detail-section-title">${showZh ? '中文速读' : '摘要'}<small>${showZh ? 'AI 辅助翻译 · 以英文原文为准' : (item.abstract ? `${abstractText.length} 字符 · 公开元数据` : '源记录未提供摘要')}</small></h2><div class="abstract-text${(showZh ? (item.summary_zh || '') : abstractText) ? '' : ' empty'}"${(showZh ? (item.summary_zh || '') : abstractText) ? ` lang="${showZh ? 'zh-CN' : 'en'}"` : ''}>${esc(showZh ? (item.summary_zh || '') : (abstractText || '源记录未提供摘要。'))}</div>${showZh && item.summary_zh ? `<p class="translation-note">机器翻译仅供参考；完整英文摘要请切换到 English original 或查看原文。</p>` : ''}${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
+        <section class="detail-section"><h2 class="detail-section-title">${showZh ? '中文速读' : '摘要'}<small>${showZh ? '中文速读' : (item.abstract ? `${abstractText.length} 字符` : '暂无摘要')}</small></h2><div class="abstract-text${(showZh ? (item.summary_zh || '') : abstractText) ? '' : ' empty'}"${(showZh ? (item.summary_zh || '') : abstractText) ? ` lang="${showZh ? 'zh-CN' : 'en'}"` : ''}>${esc(showZh ? (item.summary_zh || '') : (abstractText || '源记录未提供摘要。'))}</div>${showZh && item.summary_zh ? `` : ''}${tags ? `<div class="tag-row">${tags}</div>` : ''}</section>
         <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells.join('')}</div></section>
         <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div>${qualityDimensionsHtml(item)}</section>
         <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分</summary><p>${esc(item.heat_reason || '')}</p><p>热度只由证据、主题相关性与时效性计算；数据库或索引重复收录不计入热度或独立证据。</p></details>
-        <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a><span class="spacer"></span><span style="font-size:11px;color:var(--text-3)">以原文与正式发表版本为准</span></div>
+        <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a></div>
       </article>
       <section class="comments-card" id="comments" aria-labelledby="comments-title">
         <div class="comments-head">
-          <div><span class="comments-eyebrow">READER COMMENTS</span><h2 id="comments-title">读者评论</h2><p>评论由 GitHub Issues 托管，登录 GitHub 后即可参与讨论；本站不保存邮箱或手机号。</p></div>
+          <div><span class="comments-eyebrow">READER COMMENTS</span><h2 id="comments-title">读者评论</h2><p>GitHub Issues 托管</p></div>
           <a class="btn btn-secondary btn-sm" href="https://github.com/ForrestGump618/ai4s-medicine-hot/issues" target="_blank" rel="noopener noreferrer">在 GitHub 查看讨论${icon('arrowUpRight', 14)}</a>
         </div>
         <div class="comments-slot" id="comments-slot" data-issue-term="${esc(hashForItem(item.id))}"><div class="comments-skeleton">${icon('comment', 16)}评论区将在滚动到附近时加载…</div></div>

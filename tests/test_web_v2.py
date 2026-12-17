@@ -17,10 +17,12 @@ class WebV2Tests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         js = (root / "web" / "assets" / "app.js").read_text(encoding="utf-8")
         css = (root / "web" / "assets" / "app.css").read_text(encoding="utf-8")
-        for token in ("calendarHtml", "daily-view", "calendar-month", "date-scroller-center", "archive-calendar", "cal-cell has-brief"):
+        for token in ("calendarHtml", "daily-view", "calendar-month", "date-scroller-center", "archive-calendar", "cal-cell has-brief", "calendar-stage"):
             self.assertIn(token, js)
         self.assertIn("justify-content: center", css)
         self.assertIn(".archive-calendar", css)
+        self.assertIn(".calendar-stage { display: flex; align-items: center; justify-content: center;", css)
+        self.assertIn("width: min(100%, 356px)", css)
         self.assertIn(".topics-page .track-grid { grid-template-columns: repeat(4, minmax(0, 1fr))", css)
         self.assertIn("@media (max-width: 1180px)", css)
 

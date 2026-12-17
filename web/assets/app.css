@@ -2280,3 +2280,44 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
 .topics-page .track-watermark { width: 88px; height: 88px; right: -10px; top: -8px; }
 @media (max-width: 1180px) { .topics-page .track-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .topics-page .track-grid { grid-template-columns: 1fr; gap: 11px; } .topics-page .track-card { min-height: 0; padding: 17px 16px 14px; border-radius: 22px; } .topics-page .track-name { font-size: 18px; } .topics-page .track-subtitle { font-size: 12.5px; min-height: 0; } .topics-page .track-stats { font-size: 11px; } }
+
+
+/* ================= Compact archive calendar: true horizontal + vertical centering ================= */
+.daily-archive { max-width: 720px; margin: 2px auto 18px; }
+.archive-head { justify-content: center; align-items: center; gap: 14px; margin-bottom: 8px; }
+.archive-label { justify-content: center; }
+.archive-switch { align-self: center; }
+.daily-archive .date-scroller-center { justify-content: center; align-items: center; min-height: 46px; flex-wrap: wrap; row-gap: 6px; padding: 4px 0; }
+.daily-archive .date-chip { display: inline-flex !important; align-items: center; justify-content: center; height: 34px; padding-inline: 13px; line-height: 1; }
+.calendar-stage { display: flex; align-items: center; justify-content: center; min-height: 328px; padding: 2px 0 12px; }
+.archive-calendar { display: flex; flex-direction: column; align-items: center; justify-content: center; width: min(100%, 356px); max-width: 356px; margin: 0 auto; padding: 12px 14px 11px; border-radius: 18px; background: var(--surface-solid, var(--surface)); border: 1px solid var(--line); }
+.cal-head { width: 100%; margin-bottom: 7px; gap: 6px; }
+.cal-title { align-items: center; justify-content: center; gap: 1px; }
+.cal-title b { font-size: 14px; line-height: 1.35; }
+.cal-title small { font-size: 9.5px; line-height: 1.3; }
+.cal-nav { width: 27px; height: 27px; border-radius: 8px; }
+.cal-nav svg { width: 12px; height: 12px; }
+.cal-weekdays, .cal-grid { width: 100%; gap: 3px; }
+.cal-weekdays { margin-bottom: 2px; font-size: 9.5px; line-height: 1.3; text-align: center; }
+.cal-weekdays span { display: flex; align-items: center; justify-content: center; }
+.cal-cell { height: 32px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; border-radius: 8px; font-size: 11px; line-height: 1; }
+.cal-cell.has-brief i { width: 3px; height: 3px; }
+.cal-legend { display: none; }
+.archive-hint { display: none; }
+.story-method { padding: 11px 14px; border-radius: 14px; }
+.story-method summary { cursor: pointer; color: var(--text-2); font-size: 11.5px; font-weight: 650; list-style: none; display: flex; align-items: center; gap: 6px; }
+.story-method summary::-webkit-details-marker { display: none; }
+.story-method summary::after { content: '+'; margin-left: auto; color: var(--text-3); font-weight: 500; }
+.story-method[open] summary::after { content: '−'; }
+.story-method p { margin-top: 7px; color: var(--text-3); font-size: 11px; line-height: 1.65; }
+@media (max-width: 640px) {
+  .daily-archive { margin-bottom: 13px; }
+  .archive-head { gap: 10px; margin-bottom: 7px; }
+  .calendar-stage { min-height: 300px; padding-bottom: 8px; }
+  .archive-calendar { width: min(100%, 332px); max-width: 332px; padding: 11px 11px 10px; border-radius: 16px; }
+  .cal-cell { height: 31px; font-size: 11px; }
+  .cal-title b { font-size: 13.5px; }
+}
+
+.calendar-stage { padding: 4px 0 !important; }
+@media (max-width: 640px) { .calendar-stage { padding: 4px 0 !important; min-height: 300px; } }
