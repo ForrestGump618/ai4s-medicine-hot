@@ -2161,3 +2161,5 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
 .feed-abstract-toggle:disabled { opacity: .55; }
 .feed-abstract { margin-top: 6px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-muted); color: var(--text-2); font-size: 12px; line-height: 1.75; white-space: pre-line; overflow-wrap: anywhere; max-height: 260px; overflow-y: auto; }
 .feed-abstract[hidden] { display: none; }
+.source-dot.warn { background: var(--orange); }
+.source-card.has-warning { opacity: .82; }

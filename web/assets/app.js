@@ -964,8 +964,9 @@
     const health = meta.source_health || [];
     const sourcesHtml = health.map((s) => {
       const ok = s.status === 'ok';
-      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)}${ok ? (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : ' · ' + esc(s.error || '未知错误')}`;
-      return `<div class="source-card${ok ? '' : ' has-error'}" title="${esc(metaLine)}"><span class="source-dot${ok ? '' : ' err'}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${metaLine}</p></div><div class="source-card-count"><b>${ok ? num(s.count) : '—'}</b>${ok ? '条相关记录' : '待恢复'}</div></div>`;
+      const degraded = s.status === 'degraded';
+      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)}${ok ? (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : degraded ? ' · 临时降级，保留历史记录并自动重试' + (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : ' · ' + esc(s.error || '未知错误')}`;
+      return `<div class="source-card${ok ? '' : degraded ? ' has-warning' : ' has-error'}" title="${esc(metaLine)}"><span class="source-dot${ok ? '' : degraded ? ' warn' : ' err'}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${metaLine}</p></div><div class="source-card-count"><b>${ok ? num(s.count) : '—'}</b>${ok ? '条相关记录' : '待恢复'}</div></div>`;
     }).join('');
     const layersHtml = (meta.layers || []).map((l) => `<div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>${esc(l.num)} ${esc(l.name)}</div><p>${tracks.filter((t) => t.layer === l.id).sort((a, b) => a.num.localeCompare(b.num)).map((t) => esc(t.name)).join(' · ')}</p></div>`).join('');
     const apiCards = [

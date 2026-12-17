@@ -235,13 +235,12 @@ def fetch_all(now: datetime, *, max_workers: int = 4, verbose: bool = True, prev
                 prev = previous_by_id.get(adapter.source_id, {})
                 failures = int(prev.get("consecutive_failures") or 0) + 1
                 hard_failure = bool(re.search(r"\b(?:401|403|404|410)\b", detail)) or "Forbidden" in detail
-                threshold = 1 if hard_failure else 2
-                degraded = failures >= threshold or prev.get("status") == "degraded"
-                quarantine_until = ""
-                status = "error"
-                if degraded:
-                    status = "degraded"
-                    quarantine_until = iso(now + timedelta(hours=24 if hard_failure else 1))
+                # A failed upstream is isolated immediately: existing records
+                # are kept via carry-forward, the source is marked degraded and
+                # retried after a cooldown instead of failing the whole run.
+                degraded = True
+                quarantine_until = iso(now + timedelta(hours=24 if hard_failure else 1))
+                status = "degraded"
                 run_info[adapter.source_id] = {
                     "status": status, "fetched": 0, "error": detail[:360], "duration_ms": duration_ms,
                     "consecutive_failures": failures, "quarantine_until": quarantine_until,
@@ -450,7 +449,10 @@ def build_snapshot(
         for meta in SOURCE_CATALOG.values()
         if run_info.get(meta["id"], {}).get("status") == "degraded"
     ]
-    status = "ok" if not errors else ("partial" if enriched else "failed")
+    ok_count = sum(1 for info in run_info.values() if info.get("status") == "ok")
+    # Per-source failures are isolated as "degraded" (retained via carry-forward
+    # and retried after cooldown). The run only fails when no source succeeded.
+    status = "ok" if ok_count > 0 and not errors else ("partial" if ok_count > 0 else "failed")
     # If every source failed, preserve any already-published records in the
     # calling layer's output instead of blanking the site. build_snapshot
     # itself is pure; refresh.py enforces the publication safety check.
