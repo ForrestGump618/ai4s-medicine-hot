@@ -1,22 +1,11 @@
 {
-  "last_run_at": "2026-12-17T00:30:08Z",
-  "last_run_local": "2026-12-17 08:30",
-  "status": "partial",
-  "duration_ms": 9272,
-  "total": 711,
-  "featured": 19,
-  "errors": [
-    {
-      "source": "medrxiv",
-      "name": "medrxiv 预印本",
-      "error": "ConnectionError: HTTPSConnectionPool(host='api.biorxiv.org', port=443): Max retries exceeded with url: /details/medrxiv/2026-12-14/2026-12-17/0 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='api.biorxiv.org', port=443): Read timed out. (read timeout=45)\"))"
-    },
-    {
-      "source": "europepmc",
-      "name": "Europe PMC 文献索引",
-      "error": "RetryError: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Max retries exceeded with url: /europepmc/webservices/rest/search?query=%28+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22deep+learning%22+OR+%22large+language+model%22+OR+%22foundation+model%22+OR+AlphaFold+OR+radiomics+OR+%22digital+twin%22+%29+AND+%28+medicine+OR+clinical+OR+"
-    }
-  ],
+  "last_run_at": "2026-12-17T00:37:01Z",
+  "last_run_local": "2026-12-17 08:37",
+  "status": "ok",
+  "duration_ms": 14501,
+  "total": 735,
+  "featured": 21,
+  "errors": [],
   "digest_date": "2026-12-17",
-  "data_version": "v2-7842595bde5e"
+  "data_version": "v2-9866795c2a4f"
 }
