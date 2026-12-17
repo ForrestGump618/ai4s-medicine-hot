@@ -139,3 +139,12 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 - 其余高质量 RSS/Atom 来源按 `interval_minutes=120` 交错轮询，失败源沿用降级冷却机制。
 - 新增 `data/hot.json` 与新版「热点聚合」页：借鉴 AIHOT 开源热度算法（MIT）——48 小时证据窗口、24 小时半衰期、独立来源每人只计一次、`heat = Σ 0.5^(age_hours/24)`、至少两个独立来源参与；提供新事件/快速升温/升温中徽章、6 小时趋势、渠道构成与单条热度速递。
 - 原有单条证据/相关性/时效排序保留在精选与全部动态；热点聚合专用于同一事件的多渠道报道。
+
+
+## V2 audit branch (`v2-audit-upgrade`)
+
+- Add-only protocol v2 (`ai4s/protocol_v2.py`): `schema_version=2`, `content_id/canonical_id/event_id`, topics/entities, optional `quality_dimensions`, `source_urls`; existing JSON keys kept.
+- Explainable `quality_dimensions` in `scoring.py`: topic relevance, evidence signal, novelty-recency signal, reproducibility signal (with basis); `technical_innovation/performance_gain/deployment_cost` explicitly null (not evaluated), plus `score_components`; existing `editorial_score` unchanged.
+- Identity-first event/hot v2 (`ai4s/hotscore.py`): identifier priority, exact-title/high-precision title grouping, independent source dedupe, separate importance vs propagation heat, version history/update count; RSS journal parser records feed-declared images only.
+- Tests: `python -m unittest discover -s tests -p "test_*.py"` → 31 passing locally (22 original + 7 hotscore v2 + 2 protocol v2).
+- Local refresh validated into `qa/v2branch-dist` (769 items, 4 V2 hot events after final threshold recompute); not merged/pushed/deployed. Details in workspace `deliverables/v2/`.
