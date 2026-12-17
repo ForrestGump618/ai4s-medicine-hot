@@ -328,15 +328,28 @@
   }
   async function ensureDetail(id) {
     if (state.details.has(id)) return state.details.get(id);
+    state.detailPromises = state.detailPromises || new Map();
+    if (state.detailPromises.has(id)) return state.detailPromises.get(id);
     const bucket = (String(id).slice(-2) || '00').toLowerCase();
-    const base = state.meta?.storage?.details_base || './data/details';
-    const version = state.meta?.site?.data_version || '';
-    if (!state.detailBuckets.has(bucket)) {
-      const data = await fetchVersioned(`${base}/${bucket}.json`, version); state.detailBuckets.set(bucket, data);
-      for (const [key, value] of Object.entries(data || {})) state.details.set(key, value);
-    }
-    return state.details.get(id) || null;
+    const promise = (async () => {
+      const base = state.meta?.storage?.details_base || './data/details';
+      const version = state.meta?.site?.data_version || '';
+      if (!state.detailBuckets.has(bucket)) {
+        const data = await fetchVersioned(`${base}/${bucket}.json`, version); state.detailBuckets.set(bucket, data);
+        for (const [key, value] of Object.entries(data || {})) state.details.set(key, value);
+      }
+      return state.details.get(id) || null;
+    })();
+    state.detailPromises.set(id, promise);
+    try { return await promise; } finally { state.detailPromises.delete(id); }
   }
+  function detailIdFromTarget(target) {
+    const el = target && target.closest && target.closest('a[href^="#/item/"], [data-item-link], [data-href^="#/item/"]'); if (!el) return '';
+    const raw = el.getAttribute('href') || el.dataset.href || el.dataset.itemLink || ''; const m = raw.match(/#\/item\/([^/?#]+)/); if (!m) return '';
+    try { return decodeURIComponent(m[1]); } catch (_) { return m[1]; }
+  }
+  let ai4sPrefetchTimer = 0;
+  function prefetchAI4SDetail(id) { const it = id && state.itemMap.get(id); if (!it || it.__full) return; ensureDetail(id).catch(() => {}); }
   async function ensureAbstract(id) {
     if (state.abstracts.has(id)) return state.abstracts.get(id);
     const bucket = (String(id).slice(-2) || '00').toLowerCase();
@@ -545,7 +558,14 @@
     if (next.name === 'detail') {
       const current = state.itemMap.get(next.id);
       if (current && !current.__full) {
-        try { const full = await ensureDetail(next.id); if (full) Object.assign(current, full, { __full: true }); } catch (_) {}
+        // Paint immediately from the compact index item; hydrate full abstract/sources in the background.
+        const hashAt = nextHash;
+        if (!current.__loading) {
+          current.__loading = true;
+          ensureDetail(next.id).then((full) => { current.__loading = false; if (full) Object.assign(current, full, { __full: true }); if (state.route.name === 'detail' && state.route.id === next.id && (location.hash || '#/') === hashAt) render({ silent: true }); }).catch(() => { current.__loading = false; });
+        }
+      } else if (!current) {
+        try { const full = await ensureDetail(next.id); if (full) state.itemMap.set(next.id, Object.assign(current || {}, full, { __full: true })); } catch (_) {}
         if ((location.hash || '#/') !== nextHash) return;
       }
     }
@@ -895,7 +915,7 @@
       ${mix ? `<div class="story-channel-mix"><span class="story-mix-label">本窗口渠道构成</span>${mix}</div>` : ''}
       ${clusters.length ? `<div class="story-hot-list">${cards}</div>` : emptyState('hot', '当前窗口没有多来源重复事件', '多数研究是单一来源首发；下面保留近 48 小时单条热度速递。至少两个独立来源参与同一事件时才进入上面的聚合榜。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}
       ${pulse ? `<section class="story-pulse"><div class="section-head"><div><h2 class="section-title">近 48 小时单条热度速递</h2></div></div><div class="story-pulse-list">${pulse}</div></section>` : ''}
-      <details class="prose-card story-method"><summary>热度说明</summary><p>48 小时窗口 · 24 小时半衰期 · 每个独立来源计一次；科学重要性与传播热度分开。</p></details></div>`;
+      <div class="hot-method-row"><button class="hot-method-trigger" type="button" popovertarget="hot-method-pop" aria-haspopup="dialog">${icon('sparkles', 14)}<span>热度怎么算</span></button></div><div id="hot-method-pop" class="hot-method-pop" popover="auto" aria-label="热度说明"><div class="hot-method-card"><div class="hot-method-head"><b>热度说明</b><button class="hot-method-close" type="button" popovertarget="hot-method-pop" popovertargetaction="hide" aria-label="关闭">×</button></div><p>48 小时窗口 · 24 小时半衰期 · 每个独立来源计一次。</p><p>传播热度与科学重要性分开；版本更新不重复计热。</p></div></div></div>`;
   }
 
   function digestTargetAttrs(item) {
@@ -1564,6 +1584,10 @@
         }
       }
     });
+    document.addEventListener('pointerover', (event) => { const id = detailIdFromTarget(event.target); if (!id || event.pointerType === 'touch') return; clearTimeout(ai4sPrefetchTimer); ai4sPrefetchTimer = setTimeout(() => prefetchAI4SDetail(id), 45); }, { passive: true });
+    document.addEventListener('pointerdown', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchAI4SDetail(id); }, { passive: true });
+    document.addEventListener('touchstart', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchAI4SDetail(id); }, { passive: true });
+    document.addEventListener('focusin', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchAI4SDetail(id); });
     document.addEventListener('keydown', (event) => {
       const target = event.target;
       const typing = target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT' || target.isContentEditable);

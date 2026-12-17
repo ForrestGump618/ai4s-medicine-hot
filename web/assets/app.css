@@ -2356,3 +2356,23 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
 }
 
 .archive-row .date-scroller-recent { padding: 0; min-height: 34px; }
+
+
+/* Hot methodology: tiny trigger + centered compact popover, no long inline prose */
+.hot-method-row { display: flex; justify-content: flex-end; margin: 10px 0 2px; }
+.hot-method-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 29px; padding: 0 11px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-strong, var(--surface)); color: var(--text-2); font-size: 11.5px; font-weight: 600; line-height: 1; cursor: pointer; transition: transform .12s ease, background .12s ease, color .12s ease; }
+.hot-method-trigger:hover { color: var(--text); background: var(--surface-muted); }
+.hot-method-trigger:active { transform: scale(.95); }
+.hot-method-trigger svg { width: 13px; height: 13px; }
+.hot-method-pop { position: fixed; inset: 0; margin: auto; width: min(360px, calc(100vw - 28px)); height: fit-content; max-height: calc(100vh - 40px); padding: 0; border: 0; background: transparent; color: var(--text); overflow: visible; }
+.hot-method-pop:not(:popover-open) { display: none; }
+.hot-method-pop:popover-open { display: block; animation: hot-method-in .16s cubic-bezier(.2,.8,.2,1); }
+.hot-method-pop::backdrop { background: rgba(8,20,38,.24); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.hot-method-card { padding: 15px 16px 14px; border: 1px solid var(--line); border-radius: 17px; background: var(--surface-solid, var(--surface)); box-shadow: 0 18px 44px rgba(8,25,48,.2), 0 1px 0 rgba(255,255,255,.55) inset; }
+.hot-method-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hot-method-head b { font-size: 13.5px; font-weight: 720; color: var(--text); }
+.hot-method-close { width: 25px; height: 25px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--surface-muted); color: var(--text-2); font-size: 15px; line-height: 1; cursor: pointer; }
+.hot-method-close:active { transform: scale(.92); }
+.hot-method-card p { margin: 8px 0 0; font-size: 11.5px; line-height: 1.7; color: var(--text-2); }
+@keyframes hot-method-in { from { opacity: 0; transform: translateY(5px) scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .hot-method-pop:popover-open { animation: none; } }
