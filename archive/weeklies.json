@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T21:10:18Z",
+ "updated_at": "2026-12-18T21:15:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T21:10:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 903 条；从当前候选池保留的 903 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T21:15:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 904 条；从当前候选池保留的 904 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 903,
-    "total_items": 813,
+    "new_items": 904,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-daf521998182",
      "title": "MalusSage 1.0：面向苹果研究的大语言模型",
      "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 11.3,
+     "heat": 11.2,
      "importance": 86,
      "participant_count": 3,
      "update_count": 3,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 16.8,
+     "heat": 16.7,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1386,6 +1386,7 @@
    "meaefeed7392c",
    "meb71a87ad474",
    "mec09a792c3fa",
+   "mec7869943287",
    "mec7c16e9e208",
    "mecd9fad41ac9",
    "mecf2b473a0df",
@@ -20664,6 +20665,26 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "mec7869943287",
+    "title": "质子治疗机构指出，对癌症患者而言节日联结不止是传统",
+    "original_title": "FOR CANCER PATIENTS, HOLIDAY CONNECTION IS MORE THAN TRADITION, NOTES PROTON THERAPY PROVIDER",
+    "summary": "接受癌症治疗的人可能觉得节日只是又一件需要熬过去的事。12月是癌症相关疲劳宣传月，ProCure质子治疗中心鼓励患者积极参与节日活动。",
+    "url": "https://www.prnewswire.com/news-releases/for-cancer-patients-holiday-connection-is-more-than-tradition-notes-proton-therapy-provider-302972046.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mec7869943287",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mec7869943287.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T21:09:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
