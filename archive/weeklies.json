@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T10:10:38Z",
+ "updated_at": "2026-12-18T10:15:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T10:10:38Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 806 条；从当前候选池保留的 806 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T10:15:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 807 条；从当前候选池保留的 807 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 806,
-    "total_items": 806,
+    "new_items": 807,
+    "total_items": 807,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 181
+    "sources_ok": 178
    },
    "sections": [
     {
@@ -1160,6 +1160,7 @@
    "mc64c3eb2c28a",
    "mc7570d20dfe2",
    "mc81fd69255ad",
+   "mc8c27d15c43c",
    "mc95b9a1a28cc",
    "mc99577d4db8f",
    "mca469b89d3fc",
@@ -18504,6 +18505,28 @@
      "模型验证研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mc8c27d15c43c",
+    "title": "PathICL：上下文学习实现数字病理图像标注高效分割",
+    "original_title": "PathICL: in-context learning enables annotation-efficient segmentation of digital pathology images",
+    "summary": "PathICL是面向数字病理的上下文分割框架，结合病理基础模型、HQ-SAM 2与专用掩码解码器。在逾32.2万样本、30类任务中，5-shot PathICL在24/30内部任务和10/13外部任务表现最佳，泛化稳健。",
+    "url": "https://doi.org/10.1038/s41598-026-82720-2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc8c27d15c43c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc8c27d15c43c.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "Scientific Reports",
+    "published_at": "2026-12-14T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 65.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "Journal Article",
+     "基础模型"
     ]
    }
   ]
