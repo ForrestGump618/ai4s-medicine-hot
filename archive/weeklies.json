@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T20:35:15Z",
+ "updated_at": "2026-12-18T20:46:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T20:35:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 901 条；从当前候选池保留的 901 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T20:46:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 903 条；从当前候选池保留的 903 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 901,
-    "total_items": 813,
+    "new_items": 903,
+    "total_items": 795,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -512,7 +512,7 @@
      "event_id": "evt-daf521998182",
      "title": "MalusSage 1.0：面向苹果研究的大语言模型",
      "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 11.5,
+     "heat": 11.4,
      "importance": 86,
      "participant_count": 3,
      "update_count": 3,
@@ -536,7 +536,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 6.4,
+     "heat": 6.3,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -548,7 +548,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 12.8,
+     "heat": 12.7,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -590,6 +590,7 @@
    "m054b40ffdf38",
    "m0634ac9388d2",
    "m06e28427ec00",
+   "m070044306894",
    "m07005c869f96",
    "m07654b21797f",
    "m07d12122c2f2",
@@ -1160,6 +1161,7 @@
    "maafc505a4f86",
    "mab4add4114fa",
    "mabcdc32350f8",
+   "mabd306248bb4",
    "mabde912b25fb",
    "mac1a5b2982b2",
    "maca2bba54472",
@@ -20620,6 +20622,48 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m070044306894",
+    "title": "几何分析揭示胶原网状性可作为复发和/或转移性头颈鳞癌的预后标志物",
+    "original_title": "Geometric Analysis Reveals Collagen Reticularity as a Prognostic Biomarker in Recurrent and/or Metastatic Head and Neck Squamous Cell Carcinoma",
+    "summary": "研究开发ECMQuant框架，从常规HES染色切片量化肿瘤基质胶原结构，并分析188例免疫治疗初治的复发和/或转移性头颈鳞癌患者的1889个感兴趣区。客观缓解与复合胶原指标无关，原发耐药与更高方向有序性和更低网状性相关；低方向有序性/高网状性肿瘤生存最佳，高方向有序性/低网状性肿瘤生存最差。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773183v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m070044306894",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m070044306894.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 57.0,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mabd306248bb4",
+    "title": "通过智能体集群进行细胞知识整理",
+    "original_title": "Cell knowledge curation via agent swarms",
+    "summary": "研究提出RAGNO，一种按需从文献构建定制分子相互作用网络的长时程AI智能体，并表明由细粒度指令引导的智能体集群可协同开展细胞知识整理。在三个基准上，其网络等同或优于所替代资源；用于信号通路时，从基因表达识别刺激细胞的配体比元数据库更准确。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773372v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabd306248bb4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabd306248bb4.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 51.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "科研智能体"
     ]
    }
   ]
