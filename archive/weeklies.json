@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T06:00:31Z",
+ "updated_at": "2026-12-18T06:05:41Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T06:00:31Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 800 条；周报从 800 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-18T06:05:41Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 787 条；周报从 787 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 800,
-    "total_items": 800,
+    "new_items": 787,
+    "total_items": 787,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -74,28 +74,6 @@
        ]
       },
       {
-       "id": "m3d1144bc4bdc",
-       "title": "基于AI的语言定制健康信息对鼓励青少年选择植物性食物的影响：随机对照试验方案",
-       "original_title": "Effect of AI-Based Linguistically Tailored Health Messages on Encouraging Plant-Based Food Choices in Adolescents: Protocol for a Randomized Controlled Trial.",
-       "summary": "研究探讨利用大语言模型分析青少年语言风格并定制健康信息，以促进植物性饮食。这是针对英国和爱尔兰11-16岁青少年的四臂随机对照试验方案，目标样本600人。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43202340/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d1144bc4bdc",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d1144bc4bdc.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "JMIR Res Protoc",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 90.3,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床推理与决策支持",
-        "随机对照试验",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
        "id": "mc2178c251542",
        "title": "人工智能鼻部分析基准测试：大语言模型在鼻部标志识别与美学评估中的表现",
        "original_title": "Benchmarking Nasal Analyses by Artificial Intelligence: How Do Large Language Models Perform in Landmark Identification and Aesthetic Assessment?",
@@ -113,6 +91,28 @@
        "tags": [
         "临床推理与决策支持",
         "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m774dc4995f6d",
+       "title": "人工智能聊天机器人对无保护性行为后时效性健康问题的回答：安全性、准确性、共情、信息质量与可读性的多模型比较研究",
+       "original_title": "Safety, accuracy, empathy, information quality and readability of artificial intelligence chatbot responses to time-sensitive health questions after condomless sex: a multi-model comparative study.",
+       "summary": "该横断面配对比较研究将36个无保护性行为后时效性健康问题提交ChatGPT、Gemini、DeepSeek和Doubao，共获144条回答，由5名临床评分者独立评估。研究比较回答的安全性、准确性、共情、信息质量与可读性，并用五级量表重新评估安全性。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43198092/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m774dc4995f6d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m774dc4995f6d.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Sex Health",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "横断面研究",
         "Journal Article",
         "大语言模型"
        ]
@@ -208,6 +208,77 @@
         "外部验证研究",
         "Journal Article",
         "深度学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "mabde912b25fb",
+       "title": "当前验证实践削弱外科人工智能发展",
+       "original_title": "Current validation practice undermines surgical AI development.",
+       "summary": "研究通过92名国际专家的多阶段德尔菲流程，梳理外科视频AI分析在数据、指标选择/配置及汇总报告三方面的验证陷阱。系统综述显示这些陷阱普遍存在，实验表明忽略时间和层级结构会低估不确定性、掩盖关键失效模式并改变算法排名，作者据此提出共识最佳实践。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43199534/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabde912b25fb",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabde912b25fb.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Nat Biomed Eng",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 91.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "系统综述",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "me6658a1b54d0",
+       "title": "人工神经网络在麻醉中的应用：系统综述",
+       "original_title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
+       "summary": "该系统综述检索四个数据库，纳入14项在术中麻醉场景使用新型或实质性改变神经网络架构的研究。模型主要用于麻醉深度（71.3%）、丙泊酚自动给药（28.6%）和并发症预测（7.1%），分类准确率为90.1%–100%。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6658a1b54d0",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6658a1b54d0.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Anaesth Crit Care Pain Med",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 89.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "系统综述",
+        "Journal Article",
+        "神经网络"
+       ]
+      },
+      {
+       "id": "m2761296f5176",
+       "title": "基于AI预测青少年特发性脊柱侧凸患者个体化术后3D脊柱畸形参数",
+       "original_title": "AI-based prediction of patient-specific 3D postoperative spinal deformity parameters in adolescent idiopathic scoliosis.",
+       "summary": "研究针对青少年特发性脊柱侧凸，利用术前和围术期人口学、影像及临床数据，构建人工智能框架以在术前预测术后1年的三维脊柱畸形参数。方法为回顾性队列，纳入2000—2024年澳大利亚单中心329例接受胸腔镜前路脊柱融合术的患者，并开发三种人工神经网络分类器进行探索性预测。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43190932/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2761296f5176",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2761296f5176.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Spine Deform",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 82.7,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "回顾性研究",
+        "Journal Article",
+        "神经网络"
        ]
       }
      ]
@@ -333,55 +404,6 @@
      ]
     },
     {
-     "name": "临床研究与真实世界证据",
-     "items": [
-      {
-       "id": "m7b0ecd074c3d",
-       "title": "在美国和加拿大真实世界肿瘤数据库中确定晚期癌症患者分类治疗线数：回顾性队列研究",
-       "original_title": "Determining Categorical Lines of Therapy for Patients With Advanced Cancers in US and Canadian Real-World Oncology Databases: Retrospective Cohort Study.",
-       "summary": "这项回顾性队列研究评估两种分类治疗线数算法在美国Flatiron Health与加拿大BC Cancer真实世界肿瘤数据库之间的可移植性。研究在药物记录层面应用加拿大数据训练的循环算法和美国数据训练的BERT模型预测治疗线数，并处理类别不平衡。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43186232/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b0ecd074c3d",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b0ecd074c3d.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "JMIR Cancer",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 88.1,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床研究与真实世界证据",
-        "回顾性研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "m2b41db846a28",
-       "title": "医院生成式AI助手的真实世界评估：混合方法研究",
-       "original_title": "Real-World Evaluation of a Hospital-Based Generative AI Assistant: Mixed Methods Study.",
-       "summary": "在法国昂热大学医院部署院内生成式AI助手约1年，对52名医护和行政人员开展混合方法评估。使用仍处早期且异质，主要用于文本撰写改写、信息检索和文档摘要，并收集了感知影响、局限与改进期望。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43192089/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b41db846a28",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b41db846a28.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "JMIR Med Inform",
-       "published_at": "2026-12-15T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 84.5,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床研究与真实世界证据",
-        "同行评议研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "卫生系统与健康政策",
      "items": [
       {
@@ -431,50 +453,28 @@
      ]
     },
     {
-     "name": "生理监测与数字健康",
+     "name": "临床研究与真实世界证据",
      "items": [
       {
-       "id": "mabde912b25fb",
-       "title": "当前验证实践削弱外科人工智能发展",
-       "original_title": "Current validation practice undermines surgical AI development.",
-       "summary": "研究通过92名国际专家的多阶段德尔菲流程，梳理外科视频AI分析在数据、指标选择/配置及汇总报告三方面的验证陷阱。系统综述显示这些陷阱普遍存在，实验表明忽略时间和层级结构会低估不确定性、掩盖关键失效模式并改变算法排名，作者据此提出共识最佳实践。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43199534/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabde912b25fb",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabde912b25fb.html",
+       "id": "m2b41db846a28",
+       "title": "医院生成式AI助手的真实世界评估：混合方法研究",
+       "original_title": "Real-World Evaluation of a Hospital-Based Generative AI Assistant: Mixed Methods Study.",
+       "summary": "在法国昂热大学医院部署院内生成式AI助手约1年，对52名医护和行政人员开展混合方法评估。使用仍处早期且异质，主要用于文本撰写改写、信息检索和文档摘要，并收集了感知影响、局限与改进期望。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43192089/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b41db846a28",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b41db846a28.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "Nat Biomed Eng",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "生理监测与数字健康",
+       "venue": "JMIR Med Inform",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "临床研究与真实世界证据",
        "type": "paper",
-       "score": 91.6,
+       "score": 84.5,
        "score_label": "期刊论文",
        "tags": [
-        "生理监测与数字健康",
-        "系统综述",
+        "临床研究与真实世界证据",
+        "同行评议研究",
         "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "me6658a1b54d0",
-       "title": "人工神经网络在麻醉中的应用：系统综述",
-       "original_title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
-       "summary": "该系统综述检索四个数据库，纳入14项在术中麻醉场景使用新型或实质性改变神经网络架构的研究。模型主要用于麻醉深度（71.3%）、丙泊酚自动给药（28.6%）和并发症预测（7.1%），分类准确率为90.1%–100%。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6658a1b54d0",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6658a1b54d0.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Anaesth Crit Care Pain Med",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 89.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "系统综述",
-        "Journal Article",
-        "神经网络"
+        "大语言模型"
        ]
       }
      ]
