@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T06:35:37Z",
+ "updated_at": "2026-12-18T06:40:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T06:35:37Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 799 条；周报从 799 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-18T06:40:19Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 778 条；周报从 778 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 799,
-    "total_items": 799,
+    "new_items": 778,
+    "total_items": 778,
     "selected_items": 20,
     "groups": 8,
-    "events": 1,
+    "events": 2,
     "sources_total": 190,
     "sources_ok": 186
    },
@@ -29,50 +29,6 @@
     {
      "name": "临床推理与决策支持",
      "items": [
-      {
-       "id": "mc848961ae780",
-       "title": "大语言模型与AI智能体用于眼科深度学习模型的自动化开发",
-       "original_title": "Large language models and AI agents for automated development of ophthalmic deep learning models.",
-       "summary": "研究评估大语言模型与AI智能体能否自主生成可运行代码以训练眼科疾病分类器，并比较所得模型与专家开发实现的性能。在七种模型或智能体中，六种生成了功能代码。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43186736/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc848961ae780",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc848961ae780.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Ophthalmology",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 94.6,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床推理与决策支持",
-        "横断面研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "mea329d4e46d3",
-       "title": "多模态大语言模型用于超广角眼底照相自动临床报告生成的基准测试：一项比较评估研究",
-       "original_title": "Benchmarking multimodal large language models for automated clinical reporting in ultra-widefield fundus photography: a comparative evaluation study.",
-       "summary": "研究构建422张超广角眼底图像与专家参考报告数据集，评估八种多模态大语言模型在不同提示条件下生成报告，并用自动文本指标和LLM评审框架评价临床有效性、诊断一致性、幻觉避免与安全性。结果显示当前模型对超广角眼底图像理解有限，尚不足以可靠用于真实场景。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43187086/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mea329d4e46d3",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mea329d4e46d3.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "BMJ Open Ophthalmol",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 94.6,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床推理与决策支持",
-        "同行评议研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
       {
        "id": "mc2178c251542",
        "title": "人工智能鼻部分析基准测试：大语言模型在鼻部标志识别与美学评估中的表现",
@@ -113,6 +69,50 @@
        "tags": [
         "临床推理与决策支持",
         "横断面研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m759f873f7e87",
+       "title": "ChatGPT对Reddit人工智能健康讨论的影响（2020-2026）：纵向混合方法分析",
+       "original_title": "The ChatGPT Effect on AI-Health Discourse on Reddit (2020-2026): Longitudinal Mixed Methods Analysis.",
+       "summary": "研究收集2020—2026年24个Reddit社区的153,532条记录，筛选1,379条医疗AI讨论，结合情感分类、主题模型、语言分析和回归分析。结果显示情感呈显著非单调变化，ChatGPT发布前后情感由负转正。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43192063/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m759f873f7e87",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m759f873f7e87.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "模型验证研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "mf681228b0282",
+       "title": "多模态大语言模型对比人类读者检测单期门静脉期CT局灶性肝病变的诊断准确性与失败模式",
+       "original_title": "Diagnostic Accuracy and Failure Modes of Multimodal Large Language Models Versus Human Readers for Focal Liver Lesion Detection on Single Portal Venous Phase CT Images.",
+       "summary": "回顾性纳入211幅门静脉期CT图像，比较多种多模态大模型在零样本条件下与放射科医生对局灶性肝病变的识别。医生准确率为91.5%和91.0%，ChatGPT-5.1加一次解剖方位提示后最高为83.4%；误判多与近等密度、肝缘或裂隙、血管伪似及较小病灶有关。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43190880/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf681228b0282",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf681228b0282.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Imaging Inform Med",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "回顾性研究",
         "Journal Article",
         "大语言模型"
        ]
@@ -287,28 +287,6 @@
      "name": "疾病管理与治疗决策",
      "items": [
       {
-       "id": "mb4204f6312f3",
-       "title": "HIV传播动力学的混合数据驱动数学框架：参数估计与径向基神经网络方法",
-       "original_title": "A Hybrid Data-Driven Mathematical Framework for HIV Transmission Dynamics: Parameter Estimation and Radial Basis Neural Network Approaches.",
-       "summary": "研究提出结合贝叶斯正则化的非线性监督人工神经网络NSANB-BR，用于分析台湾男男性行为人群HIV传播动态，并建立Caputo分形分数阶数学模型。模型进行正性、有界性、敏感性、平衡点与再生数分析，使用2000—2019年数据拟合，并通过分数阶Adams-Bashforth-Moulton方案进行数值模拟和网络训练评估。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43186877/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4204f6312f3",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4204f6312f3.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Math Biosci",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 92.4,
-       "score_label": "编辑精选",
-       "tags": [
-        "疾病管理与治疗决策",
-        "模型验证研究",
-        "Journal Article",
-        "神经网络"
-       ]
-      },
-      {
        "id": "m4f20c108582e",
        "title": "比较可解释视网膜图像特征与深度学习特征揭示其在基因关联和疾病预测中的互补性",
        "original_title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction.",
@@ -350,6 +328,28 @@
         "前瞻性多中心研究",
         "Journal Article",
         "深度学习"
+       ]
+      },
+      {
+       "id": "m202fc0e65461",
+       "title": "智能肩肘外科研究进展",
+       "original_title": "[Research progress in intelligent shoulder and elbow orthopedics].",
+       "summary": "综述人工智能、机器学习、深度学习、自然语言处理、三维重建、增强现实和智能交互系统在肩肘外科的应用。覆盖辅助诊断、治疗决策、手术规划、预后预测、康复管理和患者教育，并指出外部验证不足、数据异质性、可解释性有限等问题。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43193342/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m202fc0e65461",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m202fc0e65461.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Zhongguo Xiu Fu Chong Jian Wai Ke Za Zhi",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 82.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "外部验证研究",
+        "English Abstract",
+        "大语言模型"
        ]
       }
      ]
@@ -480,28 +480,28 @@
      ]
     },
     {
-     "name": "药物发现与药理",
+     "name": "分子与药物设计",
      "items": [
       {
-       "id": "m8176220e21f4",
-       "title": "基于知识图谱的计算药物重定位忠实机制解释框架",
-       "original_title": "A knowledge graph-grounded framework for faithful mechanistic explanation in computational drug repurposing.",
-       "summary": "研究提出ExDR-KG四模块深度学习框架，整合六个生物医学数据库构建异构知识图谱，并通过关系图Transformer、证据路径检索和LoRA微调BioMistral-7B推理引擎生成药物重定位的机制解释。该框架旨在同时实现结构化知识图谱推理的高预测准确性和基于分子证据的忠实、可读机制解释。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43186569/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8176220e21f4",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8176220e21f4.html",
+       "id": "m8e07f1f4dfe3",
+       "title": "CMP-DTI：用于药物-靶点相互作用预测的跨模态分子点云融合",
+       "original_title": "CMP-DTI: Cross-Modal Molecular Point Cloud Fusion for Drug-Target Interaction Prediction.",
+       "summary": "提出CMP-DTI跨模态框架，并行处理分子点云与序列信息，通过异质几何感知交互模块整合药物和靶点点云的几何与连接信息，并用CNN和Transformer提取局部与长程结构特征。序列分支采用Transformer和预训练蛋白语言模型获得互补的药物与靶点序列表示；在两个基准数据集上总体性能优于代表性最先进方法。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43197792/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8e07f1f4dfe3",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8e07f1f4dfe3.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "Comput Biol Med",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "药物发现与药理",
+       "venue": "IEEE J Biomed Health Inform",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "分子与药物设计",
        "type": "paper",
-       "score": 92.6,
+       "score": 82.0,
        "score_label": "编辑精选",
        "tags": [
-        "药物发现与药理",
+        "分子与药物设计",
         "同行评议研究",
         "Journal Article",
-        "大语言模型"
+        "蛋白质语言模型"
        ]
       }
      ]
@@ -512,13 +512,25 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 9.6,
+     "heat": 9.5,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me4c75f3e235f",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me4c75f3e235f.html",
      "url": "https://arxiv.org/abs/2612.26960"
+    },
+    {
+     "event_id": "evt-a9850c374642",
+     "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+     "summary": "arXiv:2612.27331v1 Announce Type: cross Abstract: How quickly are AI agents improving at knowledge work?",
+     "heat": 19.1,
+     "importance": 55,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m760f9cfd4a0f",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m760f9cfd4a0f.html",
+     "url": "https://arxiv.org/abs/2612.27331"
     }
    ],
    "config": {
