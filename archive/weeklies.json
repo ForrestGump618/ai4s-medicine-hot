@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T15:15:37Z",
+ "updated_at": "2026-12-18T15:20:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T15:15:37Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 852 条；从当前候选池保留的 852 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T15:20:19Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 855 条；从当前候选池保留的 855 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 852,
+    "new_items": 855,
     "total_items": 814,
     "selected_items": 20,
     "groups": 8,
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 14.9,
+     "heat": 14.8,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -577,10 +577,12 @@
    "m0a8765d14f32",
    "m0ae048830f2a",
    "m0b6c7352daf2",
+   "m0b84ba5fd60c",
    "m0bf35d490850",
    "m0c1df59fa061",
    "m0cdf3e2d9737",
    "m0d0c71cb4db3",
+   "m0e76a09c3a70",
    "m0e9d0b8a8b38",
    "m0f41eef5a2aa",
    "m0f64107482e8",
@@ -1028,6 +1030,7 @@
    "m930744b5cd39",
    "m9330189c5156",
    "m939470c6aa5a",
+   "m93b977f201e6",
    "m93fcafcaa455",
    "m93fda5665ef4",
    "m941094470cf2",
@@ -19517,6 +19520,69 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0e76a09c3a70",
+    "title": "PreciseDx® 发表里程碑式 PreciseBreast® 研究：AI 数字病理模型在 NSABP B-20 研究乳腺癌患者中的表现",
+    "original_title": "PreciseDx® Publishes Landmark PreciseBreast® Research: Performance of AI Digital Pathology Models in Breast Cancer Patients from the NSABP B-20 Study",
+    "summary": "非营利学术研究组织 NSABP 基金会与 PreciseDx 合作，发表了关于其 PreciseBreast AI 数字病理模型在 NSABP B-20 研究乳腺癌患者中的研究成果。该 AI 分级工具显示出更优的风险分层能力，有助于更早开展医患共同决策。",
+    "url": "https://www.prnewswire.com/news-releases/precisedx-publishes-landmark-precisebreast-research-performance-of-ai-digital-pathology-models-in-breast-cancer-patients-from-the-nsabp-b-20-study-302971824.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e76a09c3a70",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e76a09c3a70.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T15:18:00Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 65.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m0b84ba5fd60c",
+    "title": "直播预告 | 伦敦国王学院杜雅丽教授：从国际象棋、游戏AI到人机协作",
+    "original_title": "直播预告 | 伦敦国王学院杜雅丽教授：从国际象棋、游戏AI到人机协作",
+    "summary": "12月20日线上公益讲座中，伦敦国王学院杜雅丽博士将先从国际象棋与 AlphaZero 训练讲起，再延伸到游戏 AI、机器人及人机协作研究。内容还涵盖《胡闹厨房》、AI 足球、《星际争霸Ⅱ》和一夜狼人杀中的配合与发言策略，以及用视觉语言模型指导机械臂完成任务。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724668&idx=2&sn=b1adb7aa715132489548e2ab5bc1834e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0b84ba5fd60c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0b84ba5fd60c.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-18T02:11:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m93b977f201e6",
+    "title": "四大芯片厂商齐入局！EvoInf开源社区正式发布，以Agent驱动国模国擎国芯协同进化",
+    "original_title": "四大芯片厂商齐入局！EvoInf开源社区正式发布，以Agent驱动国模国擎国芯协同进化",
+    "summary": "无问芯穹发布智能体开源社区 EvoInf，昇腾、沐曦、海光、摩尔线程四大国产芯片平台同步完成 Day0 适配。首批开源 EvoKernel、EvoInfer、EvoEngine 三个 Agent 项目，聚焦 RSI for Infra，实现 GPU 算子自主优化与推理优化，并在四大国产芯片上取得 2.2–4.2 倍端到端加速。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724668&idx=1&sn=f590ca1b25f6e5ca9bc5c188a8a0aecc",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m93b977f201e6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m93b977f201e6.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-18T02:11:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
