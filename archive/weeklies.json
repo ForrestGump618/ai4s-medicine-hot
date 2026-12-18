@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T04:40:58Z",
+ "updated_at": "2026-12-18T04:45:12Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T04:40:58Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 805 条；周报从 805 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T04:45:12Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 834 条；周报从 834 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 805,
-    "total_items": 805,
+    "new_items": 834,
+    "total_items": 834,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
