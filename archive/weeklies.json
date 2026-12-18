@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T12:55:16Z",
+ "updated_at": "2026-12-18T13:00:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T12:55:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 832 条；从当前候选池保留的 832 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T13:00:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 833 条；从当前候选池保留的 833 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 832,
+    "new_items": 833,
     "total_items": 812,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 8.0,
+     "heat": 7.9,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1178,6 +1178,7 @@
    "mc5dfa9a11256",
    "mc5dfc37a092b",
    "mc6104adb9d05",
+   "mc63260c7de97",
    "mc6343abce02c",
    "mc64c3eb2c28a",
    "mc7570d20dfe2",
@@ -19078,6 +19079,26 @@
     "source_name": "MHRA · 药品监管动态",
     "venue": "MHRA · 药品监管动态",
     "published_at": "2026-12-18T12:45:33Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mc63260c7de97",
+    "title": "Moderna癌症疫苗令股价飙升——但膀胱癌数据何在？",
+    "original_title": "Modernaâs Cancer Vaccine Sends Shares Soaringâbut Where Are the Bladder Cancer Data?",
+    "summary": "Moderna癌症疫苗的消息推动其股价大幅上涨，但相关膀胱癌临床数据尚未公开。报道质疑该疫苗在膀胱癌领域的疗效证据是否足以支撑这一市场反应。",
+    "url": "https://trialsitenews.com/p/trialsitenews/modernas-cancer-vaccine-sends-shares-soaringbut-where-are-the-bladder-cancer-data-b040fbcb",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc63260c7de97",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc63260c7de97.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-18T13:00:01Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
