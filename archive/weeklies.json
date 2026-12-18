@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:35:16Z",
+ "updated_at": "2026-12-18T16:40:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:35:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 864 条；从当前候选池保留的 864 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:40:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 873 条；从当前候选池保留的 873 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 864,
-    "total_items": 812,
+    "new_items": 873,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 188
    },
    "sections": [
     {
@@ -284,77 +284,6 @@
      ]
     },
     {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "m4f20c108582e",
-       "title": "比较可解释视网膜图像特征与深度学习特征揭示其在基因关联和疾病预测中的互补性",
-       "original_title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction.",
-       "summary": "研究比较RETFound深度学习表征与临床可解释的实体图像特征，发现微调模型能准确预测血管密度等简单特征，但对血管迂曲度等复杂特征表现较差。全基因组关联分析显示潜在变量的遗传关联与实测或预测特征重叠很少，而联合三类特征预测血压和BMI效果最佳，表明信息互补。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43193649/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4f20c108582e",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4f20c108582e.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Nat Genet",
-       "published_at": "2026-12-15T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 89.6,
-       "score_label": "编辑精选",
-       "tags": [
-        "疾病管理与治疗决策",
-        "同行评议研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      },
-      {
-       "id": "m2619f77b8253",
-       "title": "人工智能用于社区青光眼风险分层",
-       "original_title": "Artificial intelligence (AI) for community-based glaucoma risk stratification.",
-       "summary": "这项前瞻性多中心诊断准确性研究在比利时8家医院纳入≥40岁人群，以青光眼专家评分为参考验证眼底图像深度学习模型。AI后处理结合眼压后敏感性100%、特异性74.9%、AUC 0.94，评分者间一致性为中等。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43202460/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2619f77b8253",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2619f77b8253.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Eur J Ophthalmol",
-       "published_at": "2026-12-17T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 88.2,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "前瞻性多中心研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "m202fc0e65461",
-       "title": "智能肩肘外科研究进展",
-       "original_title": "[Research progress in intelligent shoulder and elbow orthopedics].",
-       "summary": "综述人工智能、机器学习、深度学习、自然语言处理、三维重建、增强现实和智能交互系统在肩肘外科的应用。覆盖辅助诊断、治疗决策、手术规划、预后预测、康复管理和患者教育，并指出外部验证不足、数据异质性、可解释性有限等问题。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43193342/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m202fc0e65461",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m202fc0e65461.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Zhongguo Xiu Fu Chong Jian Wai Ke Za Zhi",
-       "published_at": "2026-12-15T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 82.2,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "外部验证研究",
-        "English Abstract",
-        "大语言模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "AI 安全、伦理与治理",
      "items": [
       {
@@ -396,6 +325,55 @@
        "score_label": "期刊论文",
        "tags": [
         "AI 安全、伦理与治理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "m6409817d7038",
+       "title": "机器学习算法预测马提尼克登革热疫情：预测模型研究",
+       "original_title": "Machine Learning Algorithms for the Prediction of Dengue Epidemics in Martinique: Prediction Model Study.",
+       "summary": "该研究旨在利用机器学习算法和异质性真实世界数据预测马提尼克登革热疫情，并比较支持向量机、随机森林、人工神经网络、带外生变量的ARIMA及ARIMA对2019—2021年单次疫情的预测能力。结果显示ARIMA模型在原始指标上优于所有机器学习模型。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43210000/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6409817d7038",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6409817d7038.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Public Health Surveill",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床研究与真实世界证据",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m2b41db846a28",
+       "title": "医院生成式AI助手的真实世界评估：混合方法研究",
+       "original_title": "Real-World Evaluation of a Hospital-Based Generative AI Assistant: Mixed Methods Study.",
+       "summary": "在法国昂热大学医院部署院内生成式AI助手约1年，对52名医护和行政人员开展混合方法评估。使用仍处早期且异质，主要用于文本撰写改写、信息检索和文档摘要，并收集了感知影响、局限与改进期望。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43192089/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b41db846a28",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b41db846a28.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Med Inform",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 84.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床研究与真实世界证据",
         "同行评议研究",
         "Journal Article",
         "大语言模型"
@@ -453,28 +431,50 @@
      ]
     },
     {
-     "name": "临床研究与真实世界证据",
+     "name": "疾病管理与治疗决策",
      "items": [
       {
-       "id": "m2b41db846a28",
-       "title": "医院生成式AI助手的真实世界评估：混合方法研究",
-       "original_title": "Real-World Evaluation of a Hospital-Based Generative AI Assistant: Mixed Methods Study.",
-       "summary": "在法国昂热大学医院部署院内生成式AI助手约1年，对52名医护和行政人员开展混合方法评估。使用仍处早期且异质，主要用于文本撰写改写、信息检索和文档摘要，并收集了感知影响、局限与改进期望。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43192089/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b41db846a28",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b41db846a28.html",
+       "id": "m4f20c108582e",
+       "title": "比较可解释视网膜图像特征与深度学习特征揭示其在基因关联和疾病预测中的互补性",
+       "original_title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction.",
+       "summary": "研究比较RETFound深度学习表征与临床可解释的实体图像特征，发现微调模型能准确预测血管密度等简单特征，但对血管迂曲度等复杂特征表现较差。全基因组关联分析显示潜在变量的遗传关联与实测或预测特征重叠很少，而联合三类特征预测血压和BMI效果最佳，表明信息互补。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43193649/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4f20c108582e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4f20c108582e.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "JMIR Med Inform",
+       "venue": "Nat Genet",
        "published_at": "2026-12-15T00:00:00Z",
-       "group": "临床研究与真实世界证据",
+       "group": "疾病管理与治疗决策",
        "type": "paper",
-       "score": 84.5,
-       "score_label": "期刊论文",
+       "score": 89.6,
+       "score_label": "编辑精选",
        "tags": [
-        "临床研究与真实世界证据",
+        "疾病管理与治疗决策",
         "同行评议研究",
         "Journal Article",
-        "大语言模型"
+        "基础模型"
+       ]
+      },
+      {
+       "id": "m2619f77b8253",
+       "title": "人工智能用于社区青光眼风险分层",
+       "original_title": "Artificial intelligence (AI) for community-based glaucoma risk stratification.",
+       "summary": "这项前瞻性多中心诊断准确性研究在比利时8家医院纳入≥40岁人群，以青光眼专家评分为参考验证眼底图像深度学习模型。AI后处理结合眼压后敏感性100%、特异性74.9%、AUC 0.94，评分者间一致性为中等。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43202460/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2619f77b8253",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2619f77b8253.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Eur J Ophthalmol",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 88.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "前瞻性多中心研究",
+        "Journal Article",
+        "深度学习"
        ]
       }
      ]
@@ -512,7 +512,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 7.2,
+     "heat": 7.1,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -608,8 +608,10 @@
    "m150e5aa98b67",
    "m155ba955fa72",
    "m15a7bf1ee76d",
+   "m15ccab47aa01",
    "m171f7cb31ed9",
    "m176c61011bad",
+   "m1780c0b3dda3",
    "m1816566902b5",
    "m186a76d75180",
    "m18f343869dfa",
@@ -891,6 +893,7 @@
    "m6369d2d92928",
    "m63f76de68965",
    "m64064c8accbb",
+   "m6409817d7038",
    "m645689f23aec",
    "m64703da32df6",
    "m64e6c220b8f5",
@@ -917,6 +920,7 @@
    "m6d235115f980",
    "m6d5ae5e435b5",
    "m6d91e2ca75ed",
+   "m6dbdd73566d1",
    "m6ddbfd06d89b",
    "m6e2a4667b47b",
    "m6e389d19611f",
@@ -1011,6 +1015,7 @@
    "m8a1407bc2bd4",
    "m8ac58bca959b",
    "m8c452607a557",
+   "m8c65919e7977",
    "m8c7efe57e514",
    "m8d480d113f51",
    "m8d5d38cac0ce",
@@ -1112,6 +1117,7 @@
    "mab4add4114fa",
    "mabcdc32350f8",
    "mabde912b25fb",
+   "mac1a5b2982b2",
    "maca2bba54472",
    "macb3c1849ee5",
    "mad131411087b",
@@ -1296,6 +1302,7 @@
    "me15f7cf55bf2",
    "me163f53ea5ff",
    "me1fd4c1e7030",
+   "me28146750482",
    "me2918f1a8f1c",
    "me2b2165c0631",
    "me2f3449c291c",
@@ -1318,9 +1325,11 @@
    "me71b68c3823c",
    "me85f955841c7",
    "me87237b659be",
+   "me91487000b7a",
    "me9d143e5a0ba",
    "mea6629ff0fab",
    "mea829e558476",
+   "meac88b45fcc7",
    "meaefeed7392c",
    "meb71a87ad474",
    "mec09a792c3fa",
@@ -8785,7 +8794,7 @@
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m35298f086b1c.html",
     "source_name": "GitHub 精选生物医学 AI 项目",
     "venue": "GitHub",
-    "published_at": "2026-12-17T00:00:00Z",
+    "published_at": "2026-12-18T00:00:00Z",
     "group": "基因组、单细胞与多组学",
     "type": "repository",
     "score": 63.2,
@@ -17562,7 +17571,7 @@
     "id": "m8c7efe57e514",
     "title": "OncoITE：机器学习预测晚期非小细胞肺癌个体化治疗结局",
     "original_title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
-    "summary": "研究开发OncoITE机器学习框架，通过治疗特异性随机生存森林和T-learner架构预测一线治疗对至下一次治疗时间及总生存的个体化效应。该框架应用于9812例晚期非小细胞肺癌患者的美国真实世界临床基因组数据库，并开展基于模型的分析。",
+    "summary": "研究开发OncoITE机器学习框架，通过生成一线化疗、免疫治疗、靶向治疗及联合方案的反事实至下一次治疗时间和总生存预测，评估晚期非小细胞肺癌个体化治疗效果。该框架应用于包含9,812例晚期非小细胞肺癌患者真实世界数据的美国去标识化临床基因组数据库，并进行基于模型的一致性分析。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8c7efe57e514",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8c7efe57e514.html",
@@ -19777,6 +19786,204 @@
      "同行评议研究",
      "Journal Article",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "me28146750482",
+    "title": "CryoLigATE：利用深度学习提升蛋白-配体复合物冷冻电镜图谱可解析性",
+    "original_title": "CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein-Ligand Complexes Using Deep Learning.",
+    "summary": "提出CryoLigATE深度学习框架，基于6000余个蛋白-配体复合物训练卷积-Transformer网络，增强结合口袋局部密度。独立测试649个复合物显示配体可解析性明显提升，尤其结合位点分辨差的图谱，并保留高质量实验密度。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209283/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me28146750482",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me28146750482.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Chem Inf Model",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 76.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m1780c0b3dda3",
+    "title": "利用系统发育信息深度学习框架从微生物丰度谱预测代谢组谱",
+    "original_title": "Predicting metabolomic profiles from microbial abundance profiles using a phylogeny-informed deep learning framework.",
+    "summary": "提出双分支深度学习框架PCMDM2，结合系统发育感知与全局微生物丰度表示来预测代谢组谱。在五个公开数据集上较七种代表性方法具竞争力，跨队列验证中比基线预测出更多可良好预测的代谢物。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209820/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1780c0b3dda3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1780c0b3dda3.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "mSystems",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 71.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "队列研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m15ccab47aa01",
+    "title": "利用常规实验室参数和霉酚酸浓度预测肾移植受者感染风险的机器学习模型开发与时间验证",
+    "original_title": "Development and Temporal Validation of a Machine Learning Model for Predicting Infection Risk in Kidney Transplant Recipients Using Routine Laboratory Parameters and Mycophenolic Acid Concentrations.",
+    "summary": "回顾性纳入271例肾移植受者，基于31项常规实验室及霉酚酸治疗药物监测指标比较5种机器学习模型。逻辑回归表现最佳，训练、内部验证和测试集AUC分别为0.950、0.940和0.992，时间验证AUC为0.963。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210111/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m15ccab47aa01",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m15ccab47aa01.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ther Drug Monit",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 69.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m6dbdd73566d1",
+    "title": "解析昼夜节律基因在骨关节炎中的作用：一项综合生物信息学研究",
+    "original_title": "Deciphering the role of circadian rhythm genes in osteoarthritis: A comprehensive bioinformatics study.",
+    "summary": "整合差异表达、孟德尔随机化和机器学习识别骨关节炎昼夜节律相关核心基因，并通过GSEA、免疫浸润、调控网络及人软骨组织学验证。鉴定出TREM1、TESK2、NUDT12三个高诊断价值枢纽基因，其中TREM1与炎症免疫相关且在受损人OA软骨中蛋白显著上调。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208888/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6dbdd73566d1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6dbdd73566d1.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Technol Health Care",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 69.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m8c65919e7977",
+    "title": "AcylationDB：以疾病为中心、AI就绪的人类蛋白酰化位点数据库",
+    "original_title": "AcylationDB: a disease-centred, AI-ready database for site-resolved human protein acylation.",
+    "summary": "AcylationDB整合254套质谱蛋白组数据及文献资源，经序列验证与去重后收录14,145种蛋白的314,037条酰化记录和25种酰化类型。数据库提供疾病关联、变异注释及调控因子信息并支持检索可视化，其中220,133条记录未见于五个现有PTM资源。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208875/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8c65919e7977",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8c65919e7977.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nucleic Acids Res",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "paper",
+    "score": 68.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "智能实验与科研智能体",
+     "同行评议研究",
+     "Journal Article",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "mac1a5b2982b2",
+    "title": "抑郁症和物质使用障碍自评筛查工具的诊断准确性及内在效度：精神科门诊前瞻性分诊验证研究",
+    "original_title": "Diagnostic Accuracy and Intrinsic Validity of Self-report Screening Tools for Depression and Substance Use Disorders: A Prospective Triage Validation Study for Psychiatric Outpatients.",
+    "summary": "这项前瞻性诊断准确性研究在印度一家精神科门诊纳入1110名参与者，以盲法精神科医生DSM-5诊断访谈为参照，评估PHQ-9、AUDIT、DAST-10和CAGE-AID四种自评筛查工具，并用机器学习优化特征权重与分诊阈值。结果显示印度人群的最佳阈值低于国际标准（PHQ-9≥7、AUDIT≥6、DAST-10≥1）。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208846/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mac1a5b2982b2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mac1a5b2982b2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ann Afr Med",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 66.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "meac88b45fcc7",
+    "title": "简化每日皮质醇周期分析：皮质醇正弦评分在两个研究队列中的验证与基准测试",
+    "original_title": "Simplifying Daily Cortisol Cycle Analysis: Validation and Benchmarking of the Cortisol Sine Score in 2 Study Cohorts.",
+    "summary": "研究开发皮质醇正弦评分（CSS），通过全天皮质醇测量的加权和量化每日皮质醇暴露，正值表示晨间主导、负值表示晚间偏移、近零表示节律平坦或紊乱。CSS在两个队列中与Cosinor和JTK周期法的振幅及峰值时间强相关，高/低分类AUC为0.89，并显示年龄呈倒U形关联。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209035/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meac88b45fcc7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meac88b45fcc7.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Biol Rhythms",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "me91487000b7a",
+    "title": "EnhancerAtlas 3.0：覆盖26个物种1627种组织/细胞类型的增强子注释与靶基因预测扩展资源",
+    "original_title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species.",
+    "summary": "该资源整合26个物种、1627种组织/细胞类型的45,664个数据集，生成逾4000万个共识增强子并预测602种组织/细胞类型中的逾3000万个增强子-基因互作。Dice加权多轨整合在小鼠前脑和人胎儿心脏的AUROC分别为0.8078和0.8922，并选用LightGBM（人/小鼠）和随机森林（果蝇）预测靶基因。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208860/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me91487000b7a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me91487000b7a.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nucleic Acids Res",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m6409817d7038",
+    "title": "机器学习算法预测马提尼克登革热疫情：预测模型研究",
+    "original_title": "Machine Learning Algorithms for the Prediction of Dengue Epidemics in Martinique: Prediction Model Study.",
+    "summary": "该研究旨在利用机器学习算法和异质性真实世界数据预测马提尼克登革热疫情，并比较支持向量机、随机森林、人工神经网络、带外生变量的ARIMA及ARIMA对2019—2021年单次疫情的预测能力。结果显示ARIMA模型在原始指标上优于所有机器学习模型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210000/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6409817d7038",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6409817d7038.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Public Health Surveill",
+    "published_at": "2026-12-17T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
