@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T20:20:17Z",
+ "updated_at": "2026-12-18T20:30:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T20:20:17Z",
+   "generated_at": "2026-12-18T20:30:18Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 901 条；从当前候选池保留的 901 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
     "new_items": 901,
-    "total_items": 816,
+    "total_items": 786,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 188
    },
    "sections": [
     {
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 17.2,
+     "heat": 17.1,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -2584,8 +2584,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv cs.NE",
-    "venue": "arXiv cs.NE",
+    "source_name": "arXiv q-bio.QM",
+    "venue": "arXiv q-bio.QM",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
