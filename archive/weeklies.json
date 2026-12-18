@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:45:24Z",
+ "updated_at": "2026-12-18T18:50:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:45:24Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 892 条；从当前候选池保留的 892 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T18:50:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 895 条；从当前候选池保留的 895 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 892,
-    "total_items": 799,
+    "new_items": 895,
+    "total_items": 818,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 18.0,
+     "heat": 17.9,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -573,6 +573,7 @@
   "seen_ids": [
    "m00474311d9bf",
    "m0074ea074d8b",
+   "m0084931b7b90",
    "m008a2dee511a",
    "m00d3b4af452b",
    "m00ee64e77a0d",
@@ -773,6 +774,7 @@
    "m3c2b87407565",
    "m3c999ead988c",
    "m3cb03353a177",
+   "m3d2700c83053",
    "m3d29f32e5242",
    "m3e349571864a",
    "m3e3b806c0e67",
@@ -1364,6 +1366,7 @@
    "me6658a1b54d0",
    "me66ea6060c17",
    "me6a882c2f49f",
+   "me6ccee34b381",
    "me71b68c3823c",
    "me85f955841c7",
    "me87237b659be",
@@ -20423,6 +20426,71 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3d2700c83053",
+    "title": "KmerFormer: k-mer Transformers for Short-Read Metagenomic Taxonomic Classification and Systematic Comparison with Genomic Foundation Models",
+    "original_title": "KmerFormer: k-mer Transformers for Short-Read Metagenomic Taxonomic Classification and Systematic Comparison with Genomic Foundation Models",
+    "summary": "Short-read metagenomic taxonomic classification increasingly relies on machine learning, but published comparisons differ in training data, tokenization, and evaluation design, and often evaluate reads simulated from the training reference genomes.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775114v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d2700c83053",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d2700c83053.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 72.6,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m0084931b7b90",
+    "title": "TmBench: Assessing protein language models for predicting protein thermal stability",
+    "original_title": "TmBench: Assessing protein language models for predicting protein thermal stability",
+    "summary": "Recent advances in protein language models (pLMs) have led to a wide range of methods for predicting protein thermal stability, often reporting remarkably high performance.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0084931b7b90",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0084931b7b90.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "蛋白质设计"
+    ]
+   },
+   {
+    "id": "me6ccee34b381",
+    "title": "A virtual screening pipeline for ultra-large library ranking based on Boltz-2 scoring",
+    "original_title": "A virtual screening pipeline for ultra-large library ranking based on Boltz-2 scoring",
+    "summary": "AI-based cofolding methods like Boltz-2 were shown to improve ligand prioritization but remain too expensive for navigating ultra-large chemical spaces.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775133v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6ccee34b381",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6ccee34b381.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 58.2,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
