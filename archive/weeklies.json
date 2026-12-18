@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T21:35:18Z",
+ "updated_at": "2026-12-18T21:40:35Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T21:35:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 904 条；从当前候选池保留的 904 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T21:40:35Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 905 条；从当前候选池保留的 905 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 904,
+    "new_items": 905,
     "total_items": 815,
     "selected_items": 20,
     "groups": 8,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 16.6,
+     "heat": 16.5,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -685,6 +685,7 @@
    "m257f78470b74",
    "m25fbf53bea4d",
    "m2619f77b8253",
+   "m26a504f29edc",
    "m26f546aeb498",
    "m271361d63c86",
    "m272b2c2f85ad",
@@ -20678,6 +20679,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-18T21:09:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m26a504f29edc",
+    "title": "莱斯大学将主办《经济学人》企业部首届脑健康峰会",
+    "original_title": "Rice University to host Economist Enterprise's inaugural Brain Health Summit",
+    "summary": "莱斯大学宣布将作为主办赞助方，承办《经济学人》企业部首届脑健康峰会。峰会将于2月23日在休斯敦举行，汇聚神经科学、政策、商业和患者倡导领域的全球领袖，以应对当代重大健康与经济挑战。",
+    "url": "https://www.prnewswire.com/news-releases/rice-university-to-host-economist-enterprises-inaugural-brain-health-summit-302972058.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m26a504f29edc",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m26a504f29edc.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T21:34:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
