@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T10:55:20Z",
+ "updated_at": "2026-12-18T11:05:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T10:55:20Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 822 条；从当前候选池保留的 822 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T11:05:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 825 条；从当前候选池保留的 825 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 822,
-    "total_items": 813,
+    "new_items": 825,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 174
+    "sources_ok": 175
    },
    "sections": [
     {
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 16.9,
+     "heat": 16.8,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -623,6 +623,7 @@
    "m1e48a3766acd",
    "m1e617298b5fe",
    "m1e73e403aae1",
+   "m1f1357397a93",
    "m20042a37b9dd",
    "m202f8f5be677",
    "m202fc0e65461",
@@ -962,6 +963,7 @@
    "m824ec4ded446",
    "m825a5880f64c",
    "m828dde5cd03f",
+   "m828fab3d3541",
    "m82b670b127ca",
    "m8339acd0723b",
    "m8342d2af66d1",
@@ -1095,6 +1097,7 @@
    "mad2f84889a68",
    "made49ae99c75",
    "maf08c48b3f36",
+   "maf75985fa969",
    "mafa407fe6d6f",
    "mafff9fc6dc5f",
    "mb06fe42fe43b",
@@ -18872,6 +18875,67 @@
      "病例对照研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m1f1357397a93",
+    "title": "本周不容错过的14篇新闻稿",
+    "original_title": "14 Press Releases You Need to See This Week",
+    "summary": "本周新闻稿涵盖FDA批准一款多癌种检测产品，以及纽约证券交易所实时数据通过Chainlink上链。LG电子也推出新款电视。",
+    "url": "https://www.prnewswire.com/news-releases/14-press-releases-you-need-to-see-this-week-302971419.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f1357397a93",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f1357397a93.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T11:02:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "news",
+    "score": 46.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "精准诊断与生物标志物",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m828fab3d3541",
+    "title": "Enveda首席执行官谈与Anthropic合作及在IND申报中使用AI",
+    "original_title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+    "summary": "一家生物技术公司罕见承认，其在启动临床试验所需的FDA监管申报关键部分中使用了人工智能辅助撰写。Enveda首席执行官谈及与Anthropic的合作及AI在IND申报中的应用。",
+    "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m828fab3d3541",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m828fab3d3541.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-18T11:00:02Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 65.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "maf75985fa969",
+    "title": "West将参加即将举行的投资者会议",
+    "original_title": "West to Participate in Upcoming Investor Conference",
+    "summary": "West Pharmaceutical Services宣布将参加摩根大通全球医疗健康大会并作陈述。会议时间为2027年1月11日上午9:45。",
+    "url": "https://www.prnewswire.com/news-releases/west-to-participate-in-upcoming-investor-conference-302971126.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maf75985fa969",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maf75985fa969.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T11:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
