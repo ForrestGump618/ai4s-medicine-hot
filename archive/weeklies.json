@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T19:46:02Z",
+ "updated_at": "2026-12-18T19:50:12Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T19:46:02Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 898 条；从当前候选池保留的 898 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T19:50:12Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 899 条；从当前候选池保留的 899 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 898,
-    "total_items": 813,
+    "new_items": 899,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 17.5,
+     "heat": 17.4,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -548,7 +548,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 13.1,
+     "heat": 13.0,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -940,6 +940,7 @@
    "m65f2535833a6",
    "m668cb7947f09",
    "m66f357a942fe",
+   "m67fbe6638be9",
    "m68553afd1bc0",
    "m687228009d6a",
    "m687ce1a7ce3c",
@@ -20555,6 +20556,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m67fbe6638be9",
+    "title": "ROOTS：基于本体三元组推理的实体策展活动摘要——面向比较毒理基因组学数据库",
+    "original_title": "ROOTS: Reasoning Over Ontological Triples for Summarization of Entity-based Curation Activity for the Comparative Toxicogenomics Database",
+    "summary": "ROOTS提出一种五阶段免训练神经符号流程，利用CTD数据构建知识图谱和实体子图，通过结构化思维链生成面向专家与公众的摘要，并用Scallop逻辑核验声明及指标迭代优化以减少幻觉。研究使用三个大语言模型和两类受众进行评估。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772282v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m67fbe6638be9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m67fbe6638be9.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 64.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
