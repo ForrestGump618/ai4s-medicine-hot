@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T17:45:17Z",
+ "updated_at": "2026-12-18T17:50:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T17:45:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 884 条；从当前候选池保留的 884 条中精选 20 条，覆盖 8 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-18T17:50:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 887 条；从当前候选池保留的 887 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 884,
+    "new_items": 887,
     "total_items": 818,
     "selected_items": 20,
     "groups": 8,
-    "events": 3,
+    "events": 4,
     "sources_total": 190,
     "sources_ok": 187
    },
@@ -509,6 +509,18 @@
    ],
    "events": [
     {
+     "event_id": "evt-daf521998182",
+     "title": "MalusSage 1.0：面向苹果研究的大语言模型",
+     "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
+     "heat": 12.4,
+     "importance": 86,
+     "participant_count": 3,
+     "update_count": 3,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3e3b806c0e67",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3e3b806c0e67.html",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858v1?rss=1"
+    },
+    {
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
@@ -584,6 +596,7 @@
    "m08aa5308ccf4",
    "m08ad5c606b7c",
    "m08e637888aae",
+   "m09005c24735a",
    "m0a3db34b9526",
    "m0a482da57233",
    "m0a559325c2e2",
@@ -666,6 +679,7 @@
    "m24e7daa38709",
    "m24efc60c24c9",
    "m24f0cb960e6f",
+   "m257f78470b74",
    "m25fbf53bea4d",
    "m2619f77b8253",
    "m26f546aeb498",
@@ -760,6 +774,7 @@
    "m3cb03353a177",
    "m3d29f32e5242",
    "m3e349571864a",
+   "m3e3b806c0e67",
    "m3ee7015365f6",
    "m40110bab69ed",
    "m404ada78cb8e",
@@ -20237,6 +20252,69 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m3e3b806c0e67",
+    "title": "MalusSage 1.0：面向苹果研究的大语言模型",
+    "original_title": "MalusSage 1.0: a large language model for apple research",
+    "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3e3b806c0e67",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3e3b806c0e67.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 64.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m09005c24735a",
+    "title": "OPHELIA：基于证据的蛋白质组学元数据提取智能体框架",
+    "original_title": "OPHELIA: a grounded agentic framework for proteomics metadata extraction",
+    "summary": "提出OPHELIA智能体文本挖掘框架，用三个专门智能体从文本重建数据集背景并填充38字段模式，将提取值链接证据并按社区本体归一化。消融显示专业化、规则检查与归一化对准确率比底层LLM更重要，六种模型表现相当；应用于1736个PRIDE数据集揭示仓库记录与论文的互补性。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774841v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09005c24735a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09005c24735a.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 57.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m257f78470b74",
+    "title": "在预测性潜在空间中统一分子谱模拟与结构解析",
+    "original_title": "Unifying molecular spectrum simulation and structure elucidation in a predictive latent space",
+    "summary": "提出SpectJEPA双向分子-谱基础模型，在超67万个防泄漏3D分子几何及配对质谱、红外、NMR谱上以双任务联合嵌入预测架构预训练，结合峰簇潜在预测与高斯草图学习结构不变量。该模型在七种模态的串联质谱和未见紫外-可见模拟上超越专用基线，合成有效拉曼简正模，并使多谱计算较DFT提速四至五个数量级。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772517v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m257f78470b74",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m257f78470b74.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 49.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
