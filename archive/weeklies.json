@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:45:32Z",
+ "updated_at": "2026-12-18T16:50:21Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:45:32Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 873 条；从当前候选池保留的 873 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:50:21Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 875 条；从当前候选池保留的 875 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 873,
-    "total_items": 798,
+    "new_items": 875,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -655,6 +655,7 @@
    "m25fbf53bea4d",
    "m2619f77b8253",
    "m26f546aeb498",
+   "m271361d63c86",
    "m272b2c2f85ad",
    "m2761296f5176",
    "m276433336844",
@@ -1225,6 +1226,7 @@
    "mcbf8f5d12eed",
    "mcc212ca3ae45",
    "mcc6c213c783b",
+   "mcc751a409485",
    "mcc86edb3360f",
    "mccb21b609153",
    "mccd014054dfc",
@@ -19984,6 +19986,48 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m271361d63c86",
+    "title": "【器审云课】创新审查闯关记：《上海市第二类创新医疗器械特别审查程序》解读",
+    "original_title": "【器审云课】创新审查闯关记：《上海市第二类创新医疗器械特别审查程序》解读",
+    "summary": "该资讯为上海器审发布的云课内容，解读《上海市第二类创新医疗器械特别审查程序》。文末附有上海器审地址、电话及微信打开提示。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490898&idx=1&sn=f7583b9a97b14981b138ce3600f321c1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m271361d63c86",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m271361d63c86.html",
+    "source_name": "微信公众号 · 上海器审",
+    "venue": "微信公众号 · 上海器审",
+    "published_at": "2026-12-18T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mcc751a409485",
+    "title": "利用线性变换对齐嵌入空间以实现多模态癌症数据投影",
+    "original_title": "Alignment of embedding spaces using linear transformation to enable multi-modal cancer data projection",
+    "summary": "研究提出基于正交旋转、缩放和平移的对齐变换，将不同自编码器嵌入空间相互映射，在保持潜在空间相对距离和角度的同时，实现跨组学模态的对齐、批次校正与信号插补。在多平台转录组数据上验证，变换后嵌入可降低批次特异方差，并相对常规批次校正维持或改善下游预测性能。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774647v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcc751a409485",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcc751a409485.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 55.2,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "神经网络"
     ]
    }
   ]
