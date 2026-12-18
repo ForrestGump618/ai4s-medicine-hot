@@ -10,6 +10,7 @@ from xml.sax.saxutils import escape
 from .config import SITE_NAME, SITE_URL, TAGLINE, WEB_DIR, iso, parse_iso, read_json, write_json
 from .hotscore import build_hot_ranking
 from .protocol_v2 import enrich_items
+from .publisher_extras import publish_extras
 from .sources import SOURCE_CATALOG
 from .taxonomy import TRACK_BY_ID, TRACKS
 
@@ -126,7 +127,7 @@ def sitemap_xml(now: datetime) -> str:
     return "\n".join(lines) + "\n"
 
 
-def publish(data: dict[str, Any], dist_dir: Path) -> None:
+def publish(data: dict[str, Any], dist_dir: Path, archive_dir: Path | None = None) -> None:
     now: datetime = data["now"]
     meta = data["meta"]
     items = data["items"]
@@ -198,6 +199,8 @@ def publish(data: dict[str, Any], dist_dir: Path) -> None:
     (dist_dir / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8"
     )
+    publish_extras(site_key="ai4s", dist_dir=dist_dir, site_url=SITE_URL, items=items, meta=meta, now=now, hot=hot, archive_dir=archive_dir, write_feed=False)
+    write_json(data_dir / "meta.json", meta, indent=1)
     (dist_dir / ".nojekyll").write_text("", encoding="utf-8")
 
 

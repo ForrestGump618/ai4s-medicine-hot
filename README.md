@@ -152,3 +152,10 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist-smoke
 - Targeted upstream web V2 UI: `quality_dimensions` bars (rule scores vs 未评估), event scientific importance, update count/version labels and `topics` tags in detail; tests `tests/test_web_v2.py`.
 
 - Archive/site polish: daily archive is one left-aligned row: up to 5 recent day chips on the left, right-aligned 往日 button opens the compact native popover calendar (356×251, 32px day cells) below the trigger aligned to its right edge; no layout shift, month switch in place, Esc/outside click close. Topics cards are 4-up on wide desktop, 2-up ≤1180px, 1-up on phones. Verified locally in headless Chromium (row height 34, left/right deltas 0, popover right delta 0, digest top unchanged 280px, 0 JS errors).
+
+## SEO、访问统计与独立周报
+
+- `ai4s/publisher_extras.py` 在 `publish()` 内生成可抓取静态文章页（`items/<id>.html`，canonical/OG/JSON-LD）、`weekly/` 独立周报（最新与历史归档）、完整 `sitemap.xml`、`robots.txt`、`feed.xml`（保留原有全局/分方向 RSS）。
+- 首页与静态页接入 Busuanzi（总访问/访客），主页脚展示计数；顶栏/侧栏有“周报”入口与 RSS。
+- 周报参数独立保存在根目录 `weekly_config.json`；每期快照存 `archive/weeklies.json`（保留 26 期）。数据入口 `data/weekly.json`、`data/weekly/index.json`、`data/weekly/<week_id>.json`。
+- 测试：`tests/test_publisher_extras.py`；当前套件 35 项。

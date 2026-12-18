@@ -2376,3 +2376,13 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
 .hot-method-card p { margin: 8px 0 0; font-size: 11.5px; line-height: 1.7; color: var(--text-2); }
 @keyframes hot-method-in { from { opacity: 0; transform: translateY(5px) scale(.985); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .hot-method-pop:popover-open { animation: none; } }
+
+/* Site visit footer */
+.site-visit-footer { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 18px; padding: 16px 4px calc(88px + env(safe-area-inset-bottom)); color: var(--text-3, #6b7b90); font-size: 10.5px; line-height: 1.6; }
+.site-visit-footer .visit-counter { margin: 0; }
+@media (min-width: 861px) { .site-visit-footer { padding-bottom: 26px; } }
+@media (min-width: 1025px) { html:has(.site-visit-footer) .site-visit-footer { padding-bottom: 26px; } }
+.visit-counter { display:inline-flex; flex-wrap:wrap; align-items:center; gap:3px 10px; color: var(--text-3, #6b7b90); font-size:10.5px; line-height:1.6; }
+.visit-counter b { color: var(--text, #162135); font-variant-numeric: tabular-nums; }
+.visit-fallback { opacity:.72; }
+body:has(#busuanzi_value_site_pv:not(:empty)) .visit-fallback { display:none; }

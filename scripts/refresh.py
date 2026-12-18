@@ -153,7 +153,7 @@ def main() -> int:
         translate_and_attach(data, archive_dir)
     except Exception as exc:
         print(f"[ai4s] translation skipped: {type(exc).__name__}", flush=True)
-    publish(data, dist_dir)
+    publish(data, dist_dir, archive_dir=archive_dir)
     save_state_and_archive(data, state_dir=state_dir, archive_dir=archive_dir, dist_dir=dist_dir, previous_seen=previous_seen)
     history_file = archive_dir / "research_history.json"
     if history_file.exists():
