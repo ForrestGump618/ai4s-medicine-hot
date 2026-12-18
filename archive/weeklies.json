@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:55:17Z",
+ "updated_at": "2026-12-18T17:00:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:55:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 879 条；从当前候选池保留的 879 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T17:00:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 880 条；从当前候选池保留的 880 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 879,
+    "new_items": 880,
     "total_items": 815,
     "selected_items": 20,
     "groups": 8,
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 14.2,
+     "heat": 14.1,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -628,6 +628,7 @@
    "m1ccec40a4db4",
    "m1cd118b87fac",
    "m1cd38a4cfdad",
+   "m1ce4d5c85331",
    "m1d3bde75e448",
    "m1de939943b41",
    "m1e48a3766acd",
@@ -20116,6 +20117,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m1ce4d5c85331",
+    "title": "ATR激活平台的分区决定ATR抑制剂应答",
+    "original_title": "Partitioning of ATR activation platforms governs ATR inhibitor response",
+    "summary": "研究通过CRISPR筛选及细胞、类器官和异种移植模型发现，ETAA1是ATR抑制剂应答的决定因素；其缺失使ATR信号转向TOPBP1/9-1-1通路，并在ATRi暴露下维持ATR/CHK1活性。ATRi抑制染色质结合ETAA1/ATR复合物信号并降低ETAA1表达，使TOPBP1依赖性信号相对保留，提示需调整治疗策略。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773102v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ce4d5c85331",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ce4d5c85331.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 52.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
