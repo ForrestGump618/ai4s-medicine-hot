@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T17:00:20Z",
+ "updated_at": "2026-12-18T17:05:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T17:00:20Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 880 条；从当前候选池保留的 880 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T17:05:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 882 条；从当前候选池保留的 882 条中精选 20 条，覆盖 8 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 880,
-    "total_items": 815,
+    "new_items": 882,
+    "total_items": 817,
     "selected_items": 20,
     "groups": 8,
-    "events": 2,
+    "events": 3,
     "sources_total": 190,
     "sources_ok": 188
    },
@@ -509,6 +509,18 @@
    ],
    "events": [
     {
+     "event_id": "evt-5b8ec49481e0",
+     "title": "Anthropic欲攻克生物学，需科学家助力",
+     "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
+     "heat": 18.9,
+     "importance": 55,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m560515b7e560",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m560515b7e560.html",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
@@ -845,6 +857,7 @@
    "m549799386df0",
    "m54d6dec068a5",
    "m55954bbaa753",
+   "m560515b7e560",
    "m5632c1d77599",
    "m565b868670b6",
    "m56767962af3a",
@@ -1114,6 +1127,7 @@
    "maa6790cc6cd3",
    "maa7d1cdc188c",
    "maa867ea464dd",
+   "maa9da775aca5",
    "maabd7d6956dd",
    "maad1a9cba734",
    "maaf57314bfb5",
@@ -20138,6 +20152,48 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m560515b7e560",
+    "title": "Anthropic欲攻克生物学，需科学家助力",
+    "original_title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m560515b7e560",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m560515b7e560.html",
+    "source_name": "Ars Technica · AI",
+    "venue": "Ars Technica · AI",
+    "published_at": "2026-12-18T17:00:22Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "maa9da775aca5",
+    "title": "小米大模型、具身智能等技术成果入选 AAAI 2027",
+    "original_title": "小米大模型、具身智能等技术成果入选 AAAI 2027",
+    "summary": "AAAI 2027公布录用结果，小米多篇论文入选，覆盖智能体与个性化记忆、大模型高效推理、多模态生成与视听感知、具身智能与3D物理交互等方向。会议共收42024篇有效投稿，录用5545篇，录取率13.2%，将于2027年2月在蒙特利尔举办。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&mid=2247521061&idx=1&sn=f906199650a0fb0097a83333b3146eb2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maa9da775aca5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maa9da775aca5.html",
+    "source_name": "微信公众号 · 小米技术",
+    "venue": "微信公众号 · 小米技术",
+    "published_at": "2026-12-18T02:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 69.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
