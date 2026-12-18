@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:55:35Z",
+ "updated_at": "2026-12-18T19:00:21Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:55:35Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 895 条；从当前候选池保留的 895 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T19:00:21Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 896 条；从当前候选池保留的 896 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 895,
-    "total_items": 817,
+    "new_items": 896,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 17.9,
+     "heat": 17.8,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -548,7 +548,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 13.4,
+     "heat": 13.3,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -840,6 +840,7 @@
    "m4b25288b4e28",
    "m4b7536c66587",
    "m4b89a9542e07",
+   "m4bc7e98dda4a",
    "m4bdaa11e659c",
    "m4c500427f918",
    "m4c540975e92c",
@@ -20491,6 +20492,26 @@
      "药物发现与药理",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m4bc7e98dda4a",
+    "title": "隐藏的心跳模式或可在常规预警征象出现前揭示遗传性心脏病",
+    "original_title": "Hidden Heartbeat Patterns May Reveal Inherited Heart Disease Before Conventional Warning Signs Emerge",
+    "summary": "该资讯提出，隐藏的心跳模式可能在常规预警征象出现之前揭示遗传性心脏病。这提示心跳模式或有助于更早期识别此类遗传性心脏疾病。",
+    "url": "https://trialsitenews.com/p/trialsitenews/hidden-heartbeat-patterns-may-reveal-inherited-heart-disease-before-conventional-warning-signs-emerge-06a76ce2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4bc7e98dda4a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4bc7e98dda4a.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-18T19:00:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
