@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:15:33Z",
+ "updated_at": "2026-12-18T18:20:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:15:33Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 890 条；从当前候选池保留的 890 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T18:20:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 892 条；从当前候选池保留的 892 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 890,
-    "total_items": 817,
+    "new_items": 892,
+    "total_items": 822,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-daf521998182",
      "title": "MalusSage 1.0：面向苹果研究的大语言模型",
      "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 12.3,
+     "heat": 12.2,
      "importance": 86,
      "participant_count": 3,
      "update_count": 3,
@@ -1009,6 +1009,7 @@
    "m7ff6e7109533",
    "m808ae8cd87d4",
    "m80c20caaca70",
+   "m8164c02ddfca",
    "m817917997bef",
    "m818e16d5e7a3",
    "m8199fc9061f9",
@@ -1328,6 +1329,7 @@
    "mdd5e7d3bb2db",
    "mde9c73fed781",
    "mdec53375f111",
+   "mdefbf7dec988",
    "mdf8e3100a28f",
    "mdf97dadf21fb",
    "me037192883b5",
@@ -20379,6 +20381,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mdefbf7dec988",
+    "title": "从微神经电图到数字孪生：优化的Hodgkin-Huxley模型揭示人类伤害性感受器的神经纤维亚型特异性机制",
+    "original_title": "From Microneurography to Digital Twins: Optimized Hodgkin-Huxley Models Reveal Nerve-Fibre-Subtype-Specific Mechanisms in Human Nociceptors",
+    "summary": "研究构建首个纤维类型特异性的人类C纤维Hodgkin-Huxley模型，利用粒子群优化复现各亚型电生理特征，并经多方案微神经电图和基因表达谱验证。模型揭示亚型特异性离子通道配置，为计算机药理学及精准疼痛医学的数字孪生提供平台。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774747v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdefbf7dec988",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdefbf7dec988.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 65.5,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "数字孪生"
+    ]
+   },
+   {
+    "id": "m8164c02ddfca",
+    "title": "利用IgM CH4结构域锚定单链可变片段用于哺乳动物展示",
+    "original_title": "Single-chain variable fragment anchoring with CH4 IgM for mammalian display",
+    "summary": "研究描述一种哺乳动物展示系统，通过IgM的CH4结构域将scFv锚定于细胞表面，转染HEK293T后可用流式细胞术检测。以RSV F糖蛋白为诱饵验证CH4-scFv特异性结合抗原，并证明突变互补决定区关键残基可破坏结合。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774599v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8164c02ddfca",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8164c02ddfca.html",
+    "source_name": "bioRxiv · Immunology",
+    "venue": "bioRxiv · Immunology",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 51.3,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
