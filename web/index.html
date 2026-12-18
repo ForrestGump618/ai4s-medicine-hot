@@ -77,15 +77,16 @@
           <span>每日简报</span>
           <span class="nav-spark" aria-hidden="true"></span>
         </a>
+
+        <a class="side-link" href="#/weekly" data-nav="weekly">
+          <span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M8.5 14h3M8.5 17h6"/></svg></span>
+          <span>每周周报</span>
+        </a>
         <div class="nav-caption nav-caption-second">我的</div>
         <a class="side-link" href="#/bookmarks" data-nav="bookmarks">
           <span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-4-6 4V5.5a1 1 0 0 1 1-1Z"/></svg></span>
           <span>我的收藏</span>
           <span class="nav-count" id="bookmark-count" hidden>0</span>
-        </a>
-        <a class="side-link" href="./weekly/index.html" data-nav="weekly">
-          <span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M8.5 14h3M8.5 17h6"/></svg></span>
-          <span>周报</span>
         </a>
         <a class="side-link" href="#/about" data-nav="about">
           <span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/></svg></span>
@@ -93,6 +94,14 @@
         </a>
       </nav>
 
+      <div class="site-visit-panel" aria-label="访问统计">
+        <div class="visit-title">访问统计</div>
+        <div class="visit-grid">
+          <div class="visit-metric"><small>全站访客</small><b><span id="busuanzi_container_site_uv" style="display:none"><span id="busuanzi_value_site_uv"></span></span><span class="visit-fallback">—</span></b></div>
+          <div class="visit-metric"><small>今日访客</small><b id="abacus_daily_uv">—</b></div>
+          <div class="visit-metric"><small>总访问</small><b><span id="busuanzi_container_site_pv" style="display:none"><span id="busuanzi_value_site_pv"></span></span><span class="visit-fallback">—</span></b></div>
+        </div>
+      </div>
       <div class="side-pulse" aria-label="数据更新状态">
         <div class="pulse-top">
           <span class="live-dot"></span>
@@ -122,7 +131,7 @@
           <span class="topbar-dot" aria-hidden="true"></span>
           <span id="topbar-date" class="topbar-date">医学 AI 研究索引</span>
         </div>
-        <div class="topbar-actions"><a class="weekly-top-link" href="./weekly/index.html" title="每周精选周报">周报</a>
+        <div class="topbar-actions"><a class="weekly-top-link" href="#/weekly" title="每周精选周报">周报</a>
           <button class="search-trigger" type="button" data-action="open-search" aria-label="搜索论文、方向、期刊">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/></svg>
             <span>搜索论文、方向、期刊…</span>
@@ -167,7 +176,6 @@
           </div>
         </section>
       </main>
-    <footer class="site-visit-footer" aria-label="站点信息"><span>AI4S Medicine · 医学 AI 研究索引</span><div class="visit-counter" aria-label="访问统计"><span id="busuanzi_container_site_pv" style="display:none">总访问 <b id="busuanzi_value_site_pv"></b> 次</span><span id="busuanzi_container_site_uv" style="display:none">访客 <b id="busuanzi_value_site_uv"></b> 人</span><span class="visit-fallback">访问统计加载中…</span></div></footer>
     </div>
 
     <nav class="tabbar glass" aria-label="底部导航">
@@ -211,7 +219,7 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
   <noscript>
-    <div class="noscript-card">AI4S Medicine 需要启用 JavaScript 才能呈现交互式页面。你也可以直接阅读 <a href="./llms.txt">纯文本索引</a>、<a href="./weekly/index.html">周报</a> 或订阅 <a href="./feed.xml">RSS</a>。</div>
+    <div class="noscript-card">AI4S Medicine 需要启用 JavaScript 才能呈现交互式页面。你也可以直接阅读 <a href="./llms.txt">纯文本索引</a>、<a href="#/weekly">周报</a> 或订阅 <a href="./feed.xml">RSS</a>。</div>
   </noscript>
   <script>
     (function(){
