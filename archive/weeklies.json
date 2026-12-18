@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T21:55:16Z",
+ "updated_at": "2026-12-18T22:00:31Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T21:55:16Z",
+   "generated_at": "2026-12-18T22:00:31Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 907 条；从当前候选池保留的 907 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
     "new_items": 907,
-    "total_items": 801,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -521,18 +521,6 @@
      "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858v1?rss=1"
     },
     {
-     "event_id": "evt-5b8ec49481e0",
-     "title": "Anthropic欲攻克生物学，需科学家助力",
-     "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 16.4,
-     "importance": 55,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m560515b7e560",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m560515b7e560.html",
-     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-    },
-    {
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
@@ -545,10 +533,22 @@
      "url": "https://arxiv.org/abs/2612.26960"
     },
     {
+     "event_id": "evt-5b8ec49481e0",
+     "title": "Anthropic欲攻克生物学，需科学家助力",
+     "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
+     "heat": 16.4,
+     "importance": 55,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m560515b7e560",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m560515b7e560.html",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 12.3,
+     "heat": 12.2,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
