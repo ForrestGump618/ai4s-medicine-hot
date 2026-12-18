@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T10:20:40Z",
+ "updated_at": "2026-12-18T10:25:12Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T10:20:40Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 807 条；从当前候选池保留的 807 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T10:25:12Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 808 条；从当前候选池保留的 808 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 807,
-    "total_items": 807,
+    "new_items": 808,
+    "total_items": 808,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 178
+    "sources_ok": 176
    },
    "sections": [
     {
@@ -1252,6 +1252,7 @@
    "me2f3449c291c",
    "me321b08b27cc",
    "me39025df0295",
+   "me39f343d0f5b",
    "me447462b0214",
    "me468c8df9503",
    "me491f59ae398",
@@ -7768,7 +7769,7 @@
     "published_at": "2026-12-17T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "paper",
-    "score": 85.3,
+    "score": 80.2,
     "score_label": "期刊论文",
     "tags": [
      "临床推理与决策支持",
@@ -8552,12 +8553,12 @@
     "source_name": "PubMed 期刊论文",
     "venue": "JMIR Infodemiology",
     "published_at": "2026-12-17T00:00:00Z",
-    "group": "AI 安全、伦理与治理",
+    "group": "临床推理与决策支持",
     "type": "paper",
-    "score": 67.2,
+    "score": 65.4,
     "score_label": "期刊论文",
     "tags": [
-     "AI 安全、伦理与治理",
+     "临床推理与决策支持",
      "回顾性研究",
      "Journal Article",
      "大语言模型"
@@ -18476,7 +18477,7 @@
     "published_at": "2026-12-14T00:00:00Z",
     "group": "基因组、单细胞与多组学",
     "type": "paper",
-    "score": 72.0,
+    "score": 72.1,
     "score_label": "期刊论文",
     "tags": [
      "基因组、单细胞与多组学",
@@ -18498,7 +18499,7 @@
     "published_at": "2026-12-14T00:00:00Z",
     "group": "分子与药物设计",
     "type": "paper",
-    "score": 68.6,
+    "score": 70.6,
     "score_label": "期刊论文",
     "tags": [
      "分子与药物设计",
@@ -18527,6 +18528,28 @@
      "模型验证研究",
      "Journal Article",
      "基础模型"
+    ]
+   },
+   {
+    "id": "me39f343d0f5b",
+    "title": "westlake-repl/SaprotHub：让蛋白质语言建模惠及所有生物学家",
+    "original_title": "westlake-repl/SaprotHub",
+    "summary": "该平台旨在让所有生物学家都能使用蛋白质语言建模，聚焦蛋白质语言模型与蛋白质工程。主题涵盖模型微调、基础模型、多模态蛋白质及蛋白质功能预测等。",
+    "url": "https://github.com/westlake-repl/SaprotHub",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me39f343d0f5b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me39f343d0f5b.html",
+    "source_name": "GitHub 精选生物医学 AI 项目",
+    "venue": "GitHub",
+    "published_at": "2026-12-14T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "repository",
+    "score": 60.9,
+    "score_label": "开源项目",
+    "tags": [
+     "分子与药物设计",
+     "开源代码仓库",
+     "蛋白质语言模型",
+     "蛋白质设计"
     ]
    }
   ]
