@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T14:40:23Z",
+ "updated_at": "2026-12-18T14:45:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T14:40:23Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 848 条；从当前候选池保留的 848 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T14:45:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 849 条；从当前候选池保留的 849 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 848,
-    "total_items": 811,
+    "new_items": 849,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 188
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 7.6,
+     "heat": 7.5,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -605,6 +605,7 @@
    "m15a7bf1ee76d",
    "m171f7cb31ed9",
    "m176c61011bad",
+   "m1816566902b5",
    "m186a76d75180",
    "m18f343869dfa",
    "m198a4a7e05b4",
@@ -19423,6 +19424,27 @@
     "source_name": "Medical Xpress",
     "venue": "Medical Xpress",
     "published_at": "2026-12-18T14:40:04Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m1816566902b5",
+    "title": "Endpoints在JPM：我们如何定义2027年生物制药议程",
+    "original_title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+    "summary": "Endpoints News在JPM活动的主题是生物制药权力格局的变化：传统大型药企和全球生物技术中心陷入停滞或衰落，而上海生物科技公司、AI巨头和雄心勃勃的中型企业正在崛起。活动将采访赛诺菲、Revolution Medicines、Roivant、BridgeBio、武田等高管，并讨论美中创新竞争。",
+    "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1816566902b5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1816566902b5.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-18T14:42:32Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
