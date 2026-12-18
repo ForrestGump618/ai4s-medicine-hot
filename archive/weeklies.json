@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T14:00:23Z",
+ "updated_at": "2026-12-18T14:05:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T14:00:23Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 844 条；从当前候选池保留的 844 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T14:05:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 847 条；从当前候选池保留的 847 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 844,
-    "total_items": 801,
+    "new_items": 847,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -657,6 +657,7 @@
    "m296b0fb03b7f",
    "m29b69b5f63f2",
    "m29d51e184177",
+   "m29d8f4f8b755",
    "m29e064348513",
    "m29e8f53ecf2c",
    "m2a0ee58595b3",
@@ -986,6 +987,7 @@
    "m8597e1083a6f",
    "m8629f0642411",
    "m86ea63f40c4f",
+   "m874c7f2f0282",
    "m87b107896bbb",
    "m87e175604fc7",
    "m88471dcda86e",
@@ -1080,6 +1082,7 @@
    "ma671979d8f35",
    "ma6f551417fd5",
    "ma70fb66fe6da",
+   "ma724aef9936b",
    "ma7d0fe43006b",
    "ma80a921d6f66",
    "ma8afe664c337",
@@ -19346,6 +19349,66 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "ma724aef9936b",
+    "title": "纽约IV疗法服务商IVDRIPS扩展临床服务，新增流感与新冠检测及医疗监督下静脉补铁",
+    "original_title": "New York IV Therapy Provider IVDRIPS Expands Clinical Services With Flu and COVID-19 Testing and Medically Supervised IV Iron Infusions",
+    "summary": "IVDRIPS在其上门静脉输液服务中新增流感与新冠检测，并按新临床方案开始提供静脉补铁输注。补铁逐例评估，仅在医学必要时使用；两项服务目前均已在纽约开展。",
+    "url": "https://www.prnewswire.com/news-releases/new-york-iv-therapy-provider-ivdrips-expands-clinical-services-with-flu-and-covid-19-testing-and-medically-supervised-iv-iron-infusions-302971395.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma724aef9936b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma724aef9936b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T14:02:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m874c7f2f0282",
+    "title": "凯莱英天津第二基地顺利完成首次EMA协调的上市前检查",
+    "original_title": "Asymchem Successfully Completes Its First EMA-Coordinated Pre-Approval Inspection at Tianjin 2 Site",
+    "summary": "凯莱英宣布其子公司凯莱英生命科学（天津）有限公司的天津第二基地（TJ2）顺利完成首次由欧洲药品管理局（EMA）协调的上市前检查（PAI）。该检查聚焦的具体内容在摘要中未完整披露。",
+    "url": "https://www.prnewswire.com/news-releases/asymchem-successfully-completes-its-first-ema-coordinated-pre-approval-inspection-at-tianjin-2-site-302971487.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m874c7f2f0282",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m874c7f2f0282.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m29d8f4f8b755",
+    "title": "ESMO免疫肿瘤学2026：值得关注的研究读数与创新",
+    "original_title": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+    "summary": "2026年ESMO免疫肿瘤学大会于12月14日至16日在伦敦举行，会上公布多项受关注的研究进展。文章梳理了会上值得注意的关键数据与创新亮点。",
+    "url": "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m29d8f4f8b755",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m29d8f4f8b755.html",
+    "source_name": "Labiotech · 生物科技",
+    "venue": "Labiotech · 生物科技",
+    "published_at": "2026-12-18T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
