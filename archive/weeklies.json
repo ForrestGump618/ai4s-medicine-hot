@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:20:20Z",
+ "updated_at": "2026-12-18T16:25:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:20:20Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 863 条；从当前候选池保留的 863 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:25:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 864 条；从当前候选池保留的 864 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 863,
+    "new_items": 864,
     "total_items": 816,
     "selected_items": 20,
     "groups": 8,
@@ -668,6 +668,7 @@
    "m29e064348513",
    "m29e8f53ecf2c",
    "m2a0ee58595b3",
+   "m2a23074d4397",
    "m2a8266221ab0",
    "m2b16cc2d77d5",
    "m2b35b552c6f4",
@@ -18862,7 +18863,7 @@
     "published_at": "2026-12-17T00:00:00Z",
     "group": "医学影像与计算病理",
     "type": "paper",
-    "score": 65.7,
+    "score": 67.9,
     "score_label": "期刊论文",
     "tags": [
      "医学影像与计算病理",
@@ -19754,6 +19755,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m2a23074d4397",
+    "title": "面向阿尔茨海默病的智能体AI驱动人脑类器官精准药效学建模",
+    "original_title": "Agentic AI Driven Precision Pharmacometrics Modeling in Human Brain Organoids for Alzheimer’s Disease.",
+    "summary": "阿尔茨海默病药物开发受限于临床前实验与人脑药效反应之间的定量转化不足，现有方法也少考虑药物暴露和反应的个体差异。研究构建智能体AI驱动的精准药代/药效框架，将患者来源脑类器官作为“皿中临床试验”的个体化单元，并结合自主AI智能体优化给药、采样与治疗分组，以最大化异质性类器官群体的信息增益。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203944/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a23074d4397",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a23074d4397.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Alzheimers Dement",
+    "published_at": "2026-12-17T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 70.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "科研智能体"
     ]
    }
   ]
