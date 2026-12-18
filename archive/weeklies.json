@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T04:10:20Z",
+ "updated_at": "2026-12-18T04:15:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T04:10:20Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 805 条；周报从 805 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-18T04:15:20Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 815 条；周报从 815 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 805,
-    "total_items": 805,
+    "new_items": 815,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
-    "events": 3,
+    "events": 2,
     "sources_total": 190,
     "sources_ok": 185
    },
@@ -518,18 +518,6 @@
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58c26dc3c3d4",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58c26dc3c3d4.html",
      "url": "https://pubmed.ncbi.nlm.nih.gov/43204546/"
-    },
-    {
-     "event_id": "evt-7d7fde53a19a",
-     "title": "乳腺密度分类基础模型的跨人群迁移",
-     "summary": "研究在三个筛查人群（美国两个、越南一个）上，用线性探针比较七种冻结骨干模型的乳腺密度分类表现。模型在单一群体内表现相近，但跨人群迁移差异显著，迁移损失随目标人群在特征空间中的距离增大而升高（Spearman ρ=0.80）。",
-     "heat": 7.6,
-     "importance": 82,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcfe1c13216e7",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcfe1c13216e7.html",
-     "url": "https://arxiv.org/abs/2612.26307"
     },
     {
      "event_id": "evt-bf73e86bb6f0",
