@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T15:55:18Z",
+ "updated_at": "2026-12-18T16:00:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T15:55:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 858 条；从当前候选池保留的 858 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:00:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 862 条；从当前候选池保留的 862 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 858,
-    "total_items": 813,
+    "new_items": 862,
+    "total_items": 802,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -572,6 +572,7 @@
    "m08aa5308ccf4",
    "m08ad5c606b7c",
    "m0a3db34b9526",
+   "m0a482da57233",
    "m0a571a3aa3ff",
    "m0a608f03f20b",
    "m0a8765d14f32",
@@ -688,6 +689,7 @@
    "m2eea12492260",
    "m2f2bb4160db2",
    "m2fa0af9722e7",
+   "m2fbeb20d0778",
    "m30241ff47cd9",
    "m30be41711dd7",
    "m30e2ffd07e40",
@@ -1017,6 +1019,7 @@
    "m8de787caa982",
    "m8e07f1f4dfe3",
    "m8e2bc3ea3191",
+   "m8e8ea3cda9bf",
    "m8ec84e282093",
    "m8ec95e3cc1f2",
    "m8ee9869c9b11",
@@ -1186,6 +1189,7 @@
    "mc2bbce150f75",
    "mc3cab0301998",
    "mc444d906de36",
+   "mc485054ac496",
    "mc48f7fc04d9b",
    "mc4b6a9e8ca10",
    "mc4ef818a238f",
@@ -2517,8 +2521,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv q-bio.QM",
-    "venue": "arXiv q-bio.QM",
+    "source_name": "arXiv cs.NE",
+    "venue": "arXiv cs.NE",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
@@ -19648,6 +19652,87 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mc485054ac496",
+    "title": "从早期检测到精准医疗：KISED在CES 2027展示韩国健康科技",
+    "original_title": "From Earlier Detection to Precision Care: KISED Showcases Korean HealthTech at CES 2027",
+    "summary": "九家韩国企业将展示医学影像、临床评估、患者监测和手术培训技术。医疗技术的进步正在改变医疗团队检测疾病、评估患者和提供照护的方式。",
+    "url": "https://www.prnewswire.com/news-releases/from-earlier-detection-to-precision-care-kised-showcases-korean-healthtech-at-ces-2027-302971518.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc485054ac496",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc485054ac496.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T16:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 47.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m2fbeb20d0778",
+    "title": "宾夕法尼亚州投入100万美元，试图修复美国碎片化的临床试验体系",
+    "original_title": "Pennsylvania Bets $1 Million on Fixing Americaâs Fragmented Clinical Trial System",
+    "summary": "宾夕法尼亚州投入100万美元，旨在解决美国临床试验体系分散、割裂的问题。该资讯未提供更多细节。",
+    "url": "https://trialsitenews.com/p/trialsitenews/pennsylvania-bets-1-million-on-fixing-americas-fragmented-clinical-trial-system-bd366921",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2fbeb20d0778",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2fbeb20d0778.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-18T16:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 46.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8e8ea3cda9bf",
+    "title": "STAT+：Claude“推测”出一些非常奇特的生物学发现",
+    "original_title": "STAT+: Claude ‘conjectures’ some very weird biology",
+    "summary": "Anthropic发布了一批由其AI模型Claude生成的潜在生物学发现，结果颇为奇特。此前其CEO曾预测AI可将改变领域的生物学发现速度提升10倍。",
+    "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8e8ea3cda9bf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8e8ea3cda9bf.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-18T15:58:05Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m0a482da57233",
+    "title": "HelloNation行为健康专家Cody Luke与David Spencer解释治疗频率和疗程时长",
+    "original_title": "In HelloNation, Behavioral Health Experts Cody Luke and David Spencer Explain Therapy Frequency and How Long Therapy Takes",
+    "summary": "HelloNation发布文章，解答应多久进行一次治疗以及治疗需要多长时间。文章指出，治疗频率与时长因治疗目标、进展和个人需求而异。",
+    "url": "https://www.prnewswire.com/news-releases/in-hellonation-behavioral-health-experts-cody-luke-and-david-spencer-explain-therapy-frequency-and-how-long-therapy-takes-302971846.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a482da57233",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a482da57233.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T15:52:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
