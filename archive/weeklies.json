@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T13:05:26Z",
+ "updated_at": "2026-12-18T13:20:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T13:05:26Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 841 条；从当前候选池保留的 841 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T13:20:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 842 条；从当前候选池保留的 842 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 841,
+    "new_items": 842,
     "total_items": 814,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 186
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 15.8,
+     "heat": 15.7,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1215,6 +1215,7 @@
    "mcf735d8ac516",
    "mcfd79a0e2a2a",
    "mcfe1c13216e7",
+   "md012ebe320f5",
    "md0606146ac30",
    "md08c23c11ddb",
    "md0b9b79582ea",
@@ -19280,6 +19281,27 @@
     "tags": [
      "临床推理与决策支持",
      "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "md012ebe320f5",
+    "title": "梁汝波：坚定投入AI，把模型能力转化为客户的创造力",
+    "original_title": "梁汝波：坚定投入AI，把模型能力转化为客户的创造力",
+    "summary": "字节跳动CEO梁汝波在火山引擎Force大会表示，公司将坚定投入AI，以安全信任为基础，通过计算换智能并把模型能力转化为客户创造力。他称豆包工作日活超1200万、飞书与豆包工作企业客户ARR超65亿元，AI将分阶段成为企业生产力并日趋主动。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525811&idx=1&sn=86715dabdc05b04787e711a075e12801",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md012ebe320f5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md012ebe320f5.html",
+    "source_name": "微信公众号 · 字节跳动技术团队",
+    "venue": "微信公众号 · 字节跳动技术团队",
+    "published_at": "2026-12-18T03:03:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "人工智能"
     ]
    }
