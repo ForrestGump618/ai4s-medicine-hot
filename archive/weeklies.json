@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T11:35:40Z",
+ "updated_at": "2026-12-18T11:40:13Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T11:35:40Z",
+   "generated_at": "2026-12-18T11:40:13Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 826 条；从当前候选池保留的 826 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 826,
-    "total_items": 813,
+    "total_items": 812,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 8.3,
+     "heat": 8.2,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
