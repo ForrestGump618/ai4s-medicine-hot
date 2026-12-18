@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:50:20Z",
+ "updated_at": "2026-12-18T18:55:35Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:50:20Z",
+   "generated_at": "2026-12-18T18:55:35Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 895 条；从当前候选池保留的 895 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
     "new_items": 895,
-    "total_items": 818,
+    "total_items": 817,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -512,7 +512,7 @@
      "event_id": "evt-daf521998182",
      "title": "MalusSage 1.0：面向苹果研究的大语言模型",
      "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 12.1,
+     "heat": 12.0,
      "importance": 86,
      "participant_count": 3,
      "update_count": 3,
@@ -20430,9 +20430,9 @@
    },
    {
     "id": "m3d2700c83053",
-    "title": "KmerFormer: k-mer Transformers for Short-Read Metagenomic Taxonomic Classification and Systematic Comparison with Genomic Foundation Models",
+    "title": "KmerFormer：短读宏基因组分类的k-mer Transformer及与基因组基础模型的系统比较",
     "original_title": "KmerFormer: k-mer Transformers for Short-Read Metagenomic Taxonomic Classification and Systematic Comparison with Genomic Foundation Models",
-    "summary": "Short-read metagenomic taxonomic classification increasingly relies on machine learning, but published comparisons differ in training data, tokenization, and evaluation design, and often evaluate reads simulated from the training reference genomes.",
+    "summary": "研究提出从零训练的KmerFormer用于属水平短读分类，并在肠道/土壤基准、不同分歧度基因组及参考覆盖不全群落中与NT-v2、MetaTransformer和Kraken 2比较。标注读段少时NT-v2领先，但50M读段预算下KmerFormer用6-mer分词器达69.5%而NT-v2为67.1%且参数少77倍，13-mer版本也优于MetaTransformer。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775114v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d2700c83053",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d2700c83053.html",
@@ -20452,9 +20452,9 @@
    },
    {
     "id": "m0084931b7b90",
-    "title": "TmBench: Assessing protein language models for predicting protein thermal stability",
+    "title": "TmBench：评估蛋白质语言模型预测蛋白质热稳定性",
     "original_title": "TmBench: Assessing protein language models for predicting protein thermal stability",
-    "summary": "Recent advances in protein language models (pLMs) have led to a wide range of methods for predicting protein thermal stability, often reporting remarkably high performance.",
+    "summary": "研究推出TmBench基准，整合热蛋白质组分析到差示扫描量热等多源数据，严格评估蛋白质语言模型预测热稳定性的能力与泛化性。结果显示许多先进及微调模型在严格协议、按物种评估和外部队列中性能显著下降，提示其可能预测生物体生长温度而非蛋白质熔解温度。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772873v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0084931b7b90",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0084931b7b90.html",
@@ -20474,9 +20474,9 @@
    },
    {
     "id": "me6ccee34b381",
-    "title": "A virtual screening pipeline for ultra-large library ranking based on Boltz-2 scoring",
+    "title": "基于Boltz-2评分的超大规模化合物库排序虚拟筛选流程",
     "original_title": "A virtual screening pipeline for ultra-large library ranking based on Boltz-2 scoring",
-    "summary": "AI-based cofolding methods like Boltz-2 were shown to improve ligand prioritization but remain too expensive for navigating ultra-large chemical spaces.",
+    "summary": "研究提出BoltzDock，将UniDock对接构象与Boltz-2亲和力预测结合，并用一次性机器学习代理模型实现超大规模化合物库排序。在六个靶标中其top1%富集较UniDock高三倍且比Boltz-2快38倍；AmpC半前瞻中代理模型不到一天排序14.7亿化合物，top1%富集约高八倍，实验化合物区分Ki<10 M的ROC-AUC为0.915。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775133v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6ccee34b381",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6ccee34b381.html",
