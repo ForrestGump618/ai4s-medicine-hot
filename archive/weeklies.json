@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T04:55:16Z",
+ "updated_at": "2026-12-18T05:00:25Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T04:55:16Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 815 条；周报从 815 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T05:00:25Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 802 条；周报从 802 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 815,
-    "total_items": 815,
+    "new_items": 802,
+    "total_items": 802,
     "selected_items": 20,
     "groups": 8,
-    "events": 2,
+    "events": 1,
     "sources_total": 190,
-    "sources_ok": 186
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -508,18 +508,6 @@
     }
    ],
    "events": [
-    {
-     "event_id": "evt-b32c663feeb3",
-     "title": "利用大语言模型生成结构化合成放射学报告：无需编程的灵活工作流",
-     "summary": "研究构建基于电子表格的自动化大语言模型工作流，结合可定制结构化提示模板和Google Colab中预写Python脚本，降低放射科医生无编程批量生成提示的门槛。工作流生成可调整的合成报告，3名放射科医生对清晰度和真实性评价较高，并支持定制输出或引入刻意错误。",
-     "heat": 6.8,
-     "importance": 86,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58c26dc3c3d4",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58c26dc3c3d4.html",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43204546/"
-    },
     {
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
