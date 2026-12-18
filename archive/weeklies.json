@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T14:55:21Z",
+ "updated_at": "2026-12-18T15:00:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T14:55:21Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 849 条；从当前候选池保留的 849 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T15:00:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 851 条；从当前候选池保留的 851 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 849,
-    "total_items": 814,
+    "new_items": 851,
+    "total_items": 812,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -561,6 +561,7 @@
    "m033451c5f28e",
    "m04004f32692a",
    "m0463d261878b",
+   "m048d64826676",
    "m054b40ffdf38",
    "m0634ac9388d2",
    "m06e28427ec00",
@@ -1218,6 +1219,7 @@
    "mceb148605d68",
    "mcf0f45bd3059",
    "mcf735d8ac516",
+   "mcf75e5c4541d",
    "mcfd79a0e2a2a",
    "mcfe1c13216e7",
    "md012ebe320f5",
@@ -19445,6 +19447,47 @@
     "source_name": "Endpoints News",
     "venue": "Endpoints News",
     "published_at": "2026-12-18T14:42:32Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mcf75e5c4541d",
+    "title": "超越安眠药与抗抑郁药：中药在788例患者试验中展现前景",
+    "original_title": "Beyond Sleeping Pills and Antidepressants: Chinese Herbal Medicine Shows Promise in 788-Patient Trial",
+    "summary": "一项纳入788例患者的试验显示，中药治疗展现出前景，可能成为安眠药与抗抑郁药之外的新选择。该资讯仅以标题形式介绍这一研究方向，未提供具体药物、对照设计或疗效数据。",
+    "url": "https://trialsitenews.com/p/trialsitenews/beyond-sleeping-pills-and-antidepressants-chinese-herbal-medicine-shows-promise-in-788-patient-trial-faf0a5e8",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf75e5c4541d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf75e5c4541d.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-18T15:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m048d64826676",
+    "title": "2027年生物技术领域值得关注什么",
+    "original_title": "What to expect in biotech in 2027",
+    "summary": "STAT生物技术播客《The Readout LOUD》本期回顾本年度并讨论2027年最受关注的话题，包括FDA命运、人工智能、中国和麻疹。节目还谈及小罗伯特·肯尼迪在民主党掌控国会下的处境，以及年度最佳与最差CEO名单。",
+    "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m048d64826676",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m048d64826676.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-18T14:56:13Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
