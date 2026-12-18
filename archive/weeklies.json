@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T20:06:34Z",
+ "updated_at": "2026-12-18T20:10:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T20:06:34Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 900 条；从当前候选池保留的 900 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T20:10:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 901 条；从当前候选池保留的 901 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 900,
-    "total_items": 815,
+    "new_items": 901,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -1098,6 +1098,7 @@
    "m969ff2392ea0",
    "m96ecde5c4676",
    "m970ee3c4d39c",
+   "m98f16d05320c",
    "m99418bba67bd",
    "m99b5a9f8020b",
    "m9a7968801fdf",
@@ -20598,6 +20599,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m98f16d05320c",
+    "title": "保持人类参与：衡量人类对智能体介导的AI研究的监督",
+    "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI 衡量 AI 研究中的人类监督情况，追踪 Codex 在设计实验时做出的决策。并统计研究者能识别这些决策的频率。",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m98f16d05320c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m98f16d05320c.html",
+    "source_name": "OpenAI · 新闻",
+    "venue": "OpenAI · 新闻",
+    "published_at": "2026-12-18T11:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
