@@ -1,0 +1,558 @@
+{
+ "schema": "weekly-archive-v1",
+ "updated_at": "2026-12-18T04:01:46Z",
+ "reports": {
+  "2026-W51": {
+   "schema": "weekly-report-v1",
+   "site": "ai4s",
+   "site_name": "AI4S Medicine",
+   "site_en": "医学 AI 研究索引",
+   "week_id": "2026-W51",
+   "year": 2026,
+   "week_number": 51,
+   "title": "AI4S 医学周报 · 2026-W51",
+   "date_range": "2026-12-14 — 2026-12-20",
+   "start_date": "2026-12-14",
+   "end_date": "2026-12-20",
+   "generated_at": "2026-12-18T04:01:46Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 813 条；周报从 813 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 3 个多来源事件。",
+   "stats": {
+    "new_items": 813,
+    "total_items": 813,
+    "selected_items": 20,
+    "groups": 8,
+    "events": 3,
+    "sources_total": 190,
+    "sources_ok": 185
+   },
+   "sections": [
+    {
+     "name": "临床推理与决策支持",
+     "items": [
+      {
+       "id": "mc848961ae780",
+       "title": "大语言模型与AI智能体用于眼科深度学习模型的自动化开发",
+       "original_title": "Large language models and AI agents for automated development of ophthalmic deep learning models.",
+       "summary": "研究评估大语言模型与AI智能体能否自主生成可运行代码以训练眼科疾病分类器，并比较所得模型与专家开发实现的性能。在七种模型或智能体中，六种生成了功能代码。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43186736/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc848961ae780",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc848961ae780.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Ophthalmology",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 94.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床推理与决策支持",
+        "横断面研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "mea329d4e46d3",
+       "title": "多模态大语言模型用于超广角眼底照相自动临床报告生成的基准测试：一项比较评估研究",
+       "original_title": "Benchmarking multimodal large language models for automated clinical reporting in ultra-widefield fundus photography: a comparative evaluation study.",
+       "summary": "研究构建422张超广角眼底图像与专家参考报告数据集，评估八种多模态大语言模型在不同提示条件下生成报告，并用自动文本指标和LLM评审框架评价临床有效性、诊断一致性、幻觉避免与安全性。结果显示当前模型对超广角眼底图像理解有限，尚不足以可靠用于真实场景。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43187086/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mea329d4e46d3",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mea329d4e46d3.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "BMJ Open Ophthalmol",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 94.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m3d1144bc4bdc",
+       "title": "基于AI的语言定制健康信息对鼓励青少年选择植物性食物的影响：随机对照试验方案",
+       "original_title": "Effect of AI-Based Linguistically Tailored Health Messages on Encouraging Plant-Based Food Choices in Adolescents: Protocol for a Randomized Controlled Trial.",
+       "summary": "研究探讨利用大语言模型分析青少年语言风格并定制健康信息，以促进植物性饮食。这是针对英国和爱尔兰11-16岁青少年的四臂随机对照试验方案，目标样本600人。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43202340/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d1144bc4bdc",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d1144bc4bdc.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Res Protoc",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 90.3,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床推理与决策支持",
+        "随机对照试验",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "mc2178c251542",
+       "title": "人工智能鼻部分析基准测试：大语言模型在鼻部标志识别与美学评估中的表现",
+       "original_title": "Benchmarking Nasal Analyses by Artificial Intelligence: How Do Large Language Models Perform in Landmark Identification and Aesthetic Assessment?",
+       "summary": "研究让ChatGPT-5.3、Claude Sonnet 4.6和Gemini 3等模型在面部照片上标注鼻部标志并用16项工具评估美学，与专家共识比较。模型识别鼻背的准确性较高（64.0–88.0%），对鼻背对称性和鼻长评估一致性良好，但鼻尖、鼻上区及鼻翼区一致性较差。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43200848/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc2178c251542",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc2178c251542.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Facial Plast Surg Aesthet Med",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "医学影像与计算病理",
+     "items": [
+      {
+       "id": "mb426b6133d74",
+       "title": "基于2211例全切片图像构建的用于高分化脂肪细胞肿瘤组织学诊断的联邦学习模型",
+       "original_title": "Federated Learning Model for the Histological Diagnosis of Well-Differentiated Adipocytic Tumors Built from Whole Slide Images of 2211 Cases.",
+       "summary": "研究利用法国三中心逾2000例患者的全切片图像，开发联邦学习深度学习模型，区分非典型脂肪瘤样肿瘤/高分化脂肪肉瘤与脂肪瘤，避免数据共享。交叉验证中最佳仅组织学模型AUC达0.97–0.98、准确率达0.94。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43198787/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb426b6133d74",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb426b6133d74.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Mod Pathol",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 95.7,
+       "score_label": "编辑精选",
+       "tags": [
+        "医学影像与计算病理",
+        "外部验证研究",
+        "Journal Article",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "m6ed163eeca37",
+       "title": "深度学习辅助超声评估慢性肝病脂肪变性与纤维化分级：当前性能及模型与输入数据选择对诊断准确性的系统综述",
+       "original_title": "Deep Learning-Assisted Ultrasonography for Grading Liver Steatosis and Fibrosis in Chronic Liver Disease: A Systematic Review of Current Performance and the Impact of Model and Input Data Selection on Diagnostic Accuracy.",
+       "summary": "本系统综述纳入15项研究，评估深度学习辅助超声对慢性肝病脂肪变性和纤维化分级的诊断性能，并分析模型架构与超声输入类型的影响。二分类准确率较高（约0.80–1.00），但中间分期多分类敏感性明显降低，限制可靠分期。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43193223/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6ed163eeca37",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6ed163eeca37.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Ultrasound Med Biol",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 89.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "系统综述",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "mc5dfa9a11256",
+       "title": "基于多模态融合的深度学习模型预测癌症免疫治疗联合化疗反应",
+       "original_title": "Multimodal fusion-based deep learning model for predicting the response to immunotherapy combined with chemotherapy in cancer.",
+       "summary": "研究开发可解释多模态深度学习框架MAGIC，整合组织病理图像与定量蛋白质组学，预测食管鳞癌患者对免疫联合化疗的反应。模型在内队列五折交叉验证平均AUC为0.838，并在多中心外部及前瞻性队列验证，通过注意力空间映射和积分梯度识别相关组织学与蛋白组学特征。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43193317/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc5dfa9a11256",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc5dfa9a11256.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Gut",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 89.4,
+       "score_label": "编辑精选",
+       "tags": [
+        "医学影像与计算病理",
+        "外部验证研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "m9e3173f5bc07",
+       "title": "利用空间蛋白质组图谱及AI应用绘制儿童弥漫性中线胶质瘤肿瘤微环境",
+       "original_title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application.",
+       "summary": "研究收集49例DMG、20例非DMG脑癌和10例非病理对照死后全脑，构建组织微阵列并评估22种细胞标志物，同时开发从H&E预测免疫和细胞特征的空间数字病理模型。发现原发和播散DMG富集M1样活化小胶质细胞，B7H3见于约三分之一原发DMG部位且主要由非肿瘤细胞表达，PDL1阳性细胞较对照显著增加；ONC201治疗患者祖细胞标志物减少、巨噬/小胶质细胞增加。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43197871/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9e3173f5bc07",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9e3173f5bc07.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Sci Transl Med",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 88.2,
+       "score_label": "编辑精选",
+       "tags": [
+        "医学影像与计算病理",
+        "外部验证研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "AI 安全、伦理与治理",
+     "items": [
+      {
+       "id": "m2b8e521145d5",
+       "title": "医学中的多智能体人工智能：模型异质性、临床审议与患者安全",
+       "original_title": "Multi-agent artificial intelligence in medicine: model heterogeneity, clinical deliberation, and patient safety.",
+       "summary": "文章讨论临床AI从单一模型转向多智能体架构，多个代理分工并就共享建议进行审议。作者指出，模型同源且信息相同可能产生相关误差，主张模型异质性、信息多样性、临床相关对照评估及代理组成与共识的透明报告，以保障患者安全。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43203408/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b8e521145d5",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b8e521145d5.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Ir J Med Sci",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "paper",
+       "score": 85.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m3aa1835d1e6b",
+       "title": "人工智能用于医疗与人类服务社会照护整合的价值主张：美国密歇根安全网社会照护提供者的质性见解",
+       "original_title": "Value Proposition of AI for Social Care Integration in Health Care and Human Services: Qualitative Insights From Social Care Providers in the Safety Net in Michigan, USA.",
+       "summary": "研究对美国密歇根州16家安全网医疗与人类服务机构的19名社会照护提供者进行半结构化访谈，考察其对AI聊天机器人社会风险筛查的价值主张。同时探讨提供者对用于社会照护整合的其他AI应用的价值认知。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43202361/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3aa1835d1e6b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3aa1835d1e6b.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "paper",
+       "score": 82.8,
+       "score_label": "期刊论文",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m1c402a9271c6",
+       "title": "转型中西非卫生系统的人工智能治理",
+       "original_title": "AI governance for West African health systems in transition",
+       "summary": "文章提出与转型阶段相适应的治理框架，强调按顺序部署人工智能干预并建设监管能力，同时保障安全与促进公平。以心血管诊疗为例列出情境相关验证、可问责的部署后监测及区域数据与采购协调三项优先事项，并主张以卫生人力为中心连接真实照护路径，不假设引进的保障措施会自动落地。",
+       "url": "https://www.nature.com/articles/s41746-026-03544-y",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1c402a9271c6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1c402a9271c6.html",
+       "source_name": "npj Digital Medicine",
+       "venue": "npj Digital Medicine",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "paper",
+       "score": 82.8,
+       "score_label": "编辑精选",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "同行评议研究",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "mb4204f6312f3",
+       "title": "HIV传播动力学的混合数据驱动数学框架：参数估计与径向基神经网络方法",
+       "original_title": "A Hybrid Data-Driven Mathematical Framework for HIV Transmission Dynamics: Parameter Estimation and Radial Basis Neural Network Approaches.",
+       "summary": "研究提出结合贝叶斯正则化的非线性监督人工神经网络NSANB-BR，用于分析台湾男男性行为人群HIV传播动态，并建立Caputo分形分数阶数学模型。模型进行正性、有界性、敏感性、平衡点与再生数分析，使用2000—2019年数据拟合，并通过分数阶Adams-Bashforth-Moulton方案进行数值模拟和网络训练评估。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43186877/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4204f6312f3",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4204f6312f3.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Math Biosci",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 92.4,
+       "score_label": "编辑精选",
+       "tags": [
+        "疾病管理与治疗决策",
+        "模型验证研究",
+        "Journal Article",
+        "神经网络"
+       ]
+      },
+      {
+       "id": "m4f20c108582e",
+       "title": "比较可解释视网膜图像特征与深度学习特征揭示其在基因关联和疾病预测中的互补性",
+       "original_title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction.",
+       "summary": "研究比较RETFound深度学习表征与临床可解释的实体图像特征，发现微调模型能准确预测血管密度等简单特征，但对血管迂曲度等复杂特征表现较差。全基因组关联分析显示潜在变量的遗传关联与实测或预测特征重叠很少，而联合三类特征预测血压和BMI效果最佳，表明信息互补。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43193649/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4f20c108582e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4f20c108582e.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Nat Genet",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 89.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "疾病管理与治疗决策",
+        "同行评议研究",
+        "Journal Article",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "m2619f77b8253",
+       "title": "人工智能用于社区青光眼风险分层",
+       "original_title": "Artificial intelligence (AI) for community-based glaucoma risk stratification.",
+       "summary": "这项前瞻性多中心诊断准确性研究在比利时8家医院纳入≥40岁人群，以青光眼专家评分为参考验证眼底图像深度学习模型。AI后处理结合眼压后敏感性100%、特异性74.9%、AUC 0.94，评分者间一致性为中等。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43202460/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2619f77b8253",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2619f77b8253.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Eur J Ophthalmol",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 88.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "前瞻性多中心研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "m7b0ecd074c3d",
+       "title": "在美国和加拿大真实世界肿瘤数据库中确定晚期癌症患者分类治疗线数：回顾性队列研究",
+       "original_title": "Determining Categorical Lines of Therapy for Patients With Advanced Cancers in US and Canadian Real-World Oncology Databases: Retrospective Cohort Study.",
+       "summary": "这项回顾性队列研究评估两种分类治疗线数算法在美国Flatiron Health与加拿大BC Cancer真实世界肿瘤数据库之间的可移植性。研究在药物记录层面应用加拿大数据训练的循环算法和美国数据训练的BERT模型预测治疗线数，并处理类别不平衡。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43186232/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b0ecd074c3d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b0ecd074c3d.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Cancer",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 88.1,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "回顾性研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "m2b41db846a28",
+       "title": "医院生成式AI助手的真实世界评估：混合方法研究",
+       "original_title": "Real-World Evaluation of a Hospital-Based Generative AI Assistant: Mixed Methods Study.",
+       "summary": "在法国昂热大学医院部署院内生成式AI助手约1年，对52名医护和行政人员开展混合方法评估。使用仍处早期且异质，主要用于文本撰写改写、信息检索和文档摘要，并收集了感知影响、局限与改进期望。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43192089/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b41db846a28",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b41db846a28.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Med Inform",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 84.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床研究与真实世界证据",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "mabde912b25fb",
+       "title": "当前验证实践削弱外科人工智能发展",
+       "original_title": "Current validation practice undermines surgical AI development.",
+       "summary": "研究通过92名国际专家的多阶段德尔菲流程，梳理外科视频AI分析在数据、指标选择/配置及汇总报告三方面的验证陷阱。系统综述显示这些陷阱普遍存在，实验表明忽略时间和层级结构会低估不确定性、掩盖关键失效模式并改变算法排名，作者据此提出共识最佳实践。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43199534/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabde912b25fb",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabde912b25fb.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Nat Biomed Eng",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 91.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "系统综述",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "me6658a1b54d0",
+       "title": "人工神经网络在麻醉中的应用：系统综述",
+       "original_title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
+       "summary": "该系统综述检索四个数据库，纳入14项在术中麻醉场景使用新型或实质性改变神经网络架构的研究。模型主要用于麻醉深度（71.3%）、丙泊酚自动给药（28.6%）和并发症预测（7.1%），分类准确率为90.1%–100%。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6658a1b54d0",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6658a1b54d0.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Anaesth Crit Care Pain Med",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 89.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "系统综述",
+        "Journal Article",
+        "神经网络"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "卫生系统与健康政策",
+     "items": [
+      {
+       "id": "m4444d1961bb9",
+       "title": "生成式AI与公共卫生监测中求医行为的去可读化",
+       "original_title": "Generative AI and the Delegibilization of Health-Seeking Behavior for Public Health Surveillance.",
+       "summary": "本文认为，私人使用通用生成式AI聊天机器人获取健康信息会改变公共卫生监测可观察到的内容；相关记录由企业持有，卫生机构无法常规获取。作者借用Scott的“可读性”概念，将此称为求医行为的去可读化，并提出四条关键信息。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43191913/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4444d1961bb9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4444d1961bb9.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Public Health Surveill",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "卫生系统与健康政策",
+        "同行评议研究",
+        "Journal Article",
+        "生成式模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "药物发现与药理",
+     "items": [
+      {
+       "id": "m8176220e21f4",
+       "title": "基于知识图谱的计算药物重定位忠实机制解释框架",
+       "original_title": "A knowledge graph-grounded framework for faithful mechanistic explanation in computational drug repurposing.",
+       "summary": "研究提出ExDR-KG四模块深度学习框架，整合六个生物医学数据库构建异构知识图谱，并通过关系图Transformer、证据路径检索和LoRA微调BioMistral-7B推理引擎生成药物重定位的机制解释。该框架旨在同时实现结构化知识图谱推理的高预测准确性和基于分子证据的忠实、可读机制解释。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43186569/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8176220e21f4",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8176220e21f4.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Comput Biol Med",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "药物发现与药理",
+       "type": "paper",
+       "score": 92.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "药物发现与药理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "event_id": "evt-b32c663feeb3",
+     "title": "利用大语言模型生成结构化合成放射学报告：无需编程的灵活工作流",
+     "summary": "研究构建基于电子表格的自动化大语言模型工作流，结合可定制结构化提示模板和Google Colab中预写Python脚本，降低放射科医生无编程批量生成提示的门槛。工作流生成可调整的合成报告，3名放射科医生对清晰度和真实性评价较高，并支持定制输出或引入刻意错误。",
+     "heat": 7.0,
+     "importance": 86,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58c26dc3c3d4",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58c26dc3c3d4.html",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43204546/"
+    },
+    {
+     "event_id": "evt-7d7fde53a19a",
+     "title": "乳腺密度分类基础模型的跨人群迁移",
+     "summary": "研究在三个筛查人群（美国两个、越南一个）上，用线性探针比较七种冻结骨干模型的乳腺密度分类表现。模型在单一群体内表现相近，但跨人群迁移差异显著，迁移损失随目标人群在特征空间中的距离增大而升高（Spearman ρ=0.80）。",
+     "heat": 7.7,
+     "importance": 82,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcfe1c13216e7",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcfe1c13216e7.html",
+     "url": "https://arxiv.org/abs/2612.26307"
+    },
+    {
+     "event_id": "evt-bf73e86bb6f0",
+     "title": "生成式人工智能",
+     "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
+     "heat": 10.3,
+     "importance": 76,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me4c75f3e235f",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me4c75f3e235f.html",
+     "url": "https://arxiv.org/abs/2612.26960"
+    }
+   ],
+   "config": {
+    "enabled": true,
+    "timezone_offset_hours": 8,
+    "lookback_days": 7,
+    "max_items": 20,
+    "max_per_group": 4,
+    "max_events": 5,
+    "include_events": true
+   }
+  }
+ }
+}
