@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T04:16:47Z",
+ "updated_at": "2026-12-18T04:40:58Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T04:16:47Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 815 条；周报从 815 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T04:40:58Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 805 条；周报从 805 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 815,
-    "total_items": 815,
+    "new_items": 805,
+    "total_items": 805,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-b32c663feeb3",
      "title": "利用大语言模型生成结构化合成放射学报告：无需编程的灵活工作流",
      "summary": "研究构建基于电子表格的自动化大语言模型工作流，结合可定制结构化提示模板和Google Colab中预写Python脚本，降低放射科医生无编程批量生成提示的门槛。工作流生成可调整的合成报告，3名放射科医生对清晰度和真实性评价较高，并支持定制输出或引入刻意错误。",
-     "heat": 7.0,
+     "heat": 6.9,
      "importance": 86,
      "participant_count": 2,
      "update_count": 1,
@@ -523,7 +523,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 10.2,
+     "heat": 10.1,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
