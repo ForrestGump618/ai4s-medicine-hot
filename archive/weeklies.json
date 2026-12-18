@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T10:30:31Z",
+ "updated_at": "2026-12-18T10:35:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T10:30:31Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 808 条；从当前候选池保留的 808 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T10:35:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 809 条；从当前候选池保留的 809 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 808,
-    "total_items": 783,
+    "new_items": 809,
+    "total_items": 806,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 17.1,
+     "heat": 17.0,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -652,6 +652,7 @@
    "m29d51e184177",
    "m29e064348513",
    "m29e8f53ecf2c",
+   "m2a0ee58595b3",
    "m2a8266221ab0",
    "m2b16cc2d77d5",
    "m2b35b552c6f4",
@@ -18550,6 +18551,27 @@
      "开源代码仓库",
      "蛋白质语言模型",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m2a0ee58595b3",
+    "title": "让 Agent 持续做好一件事，实操指南来了！",
+    "original_title": "让 Agent 持续做好一件事，实操指南来了！",
+    "summary": "文章介绍“目标工程”（Goal Engineering），即把更大目标交给Agent并由其判断具体任务与时机，重点解决如何保证Agent持续做对的事。文中对比提示词、上下文、Harness与目标工程，并给出目标设计模板和示例。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731581&idx=1&sn=035c333efabfe7100c654df11cf997fa",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a0ee58595b3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a0ee58595b3.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-13T15:58:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
