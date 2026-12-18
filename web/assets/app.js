@@ -1098,7 +1098,7 @@
           <section class="prose-card" style="margin-top:16px"><h2>${icon('shield', 18)}使用边界</h2><ul><li>科研信息工具，不构成医疗建议。</li><li>预印本未经同行评议；在研登记不代表疗效；新闻动态以原始发布为准。</li><li>方向标签由规则生成，可能有误判；结论摘录直接取自摘要。</li><li>标题、摘要与元数据版权属于原作者与出版方；本站不转载全文。</li></ul></section>
         </div>
       </div>
-      <footer class="about-footer"><span>AI4S Medicine · 数据生成于 ${esc(meta.site.generated_at_local || '')}（北京时间）</span><span><a href="https://github.com/ForrestGump618/ai4s-medicine-hot" target="_blank" rel="noopener noreferrer">GitHub 仓库</a></span></footer>
+      <footer class="about-footer"><span>AI4S Medicine · 数据生成于 ${esc(meta.site.generated_at_local || '')}（北京时间）</span><span><a href="https://forrestgump618.github.io/BioLib/" target="_blank" rel="noopener noreferrer">BioLib</a> · <a href="https://github.com/ForrestGump618/ai4s-medicine-hot" target="_blank" rel="noopener noreferrer">GitHub 仓库</a></span></footer>
     </div>`;
   }
 

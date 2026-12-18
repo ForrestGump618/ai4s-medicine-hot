@@ -5,6 +5,8 @@
 
 一个面向医学与临床研究的 AI 进展索引。聚合期刊论文、预印本、临床试验注册、学术索引与机构动态，按研究方向整理可追溯的记录，并以静态站点发布在 GitHub Pages。不需要常驻服务器、数据库或大模型 API Key。
 
+**科研站点网络**：与 Echo 博客、临床证据雷达互通；同网络的 [BioLib](https://forrestgump618.github.io/BioLib/) 聚焦形式化生物学与自动发现。
+
 ![界面预览](docs/assets/home-desktop.png)
 
 ## 功能概览
