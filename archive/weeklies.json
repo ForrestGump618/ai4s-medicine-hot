@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T04:45:12Z",
+ "updated_at": "2026-12-18T04:55:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T04:45:12Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 834 条；周报从 834 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T04:55:16Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 815 条；周报从 815 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 834,
-    "total_items": 834,
+    "new_items": 815,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 184
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -123,6 +123,28 @@
      "name": "医学影像与计算病理",
      "items": [
       {
+       "id": "m8ee9869c9b11",
+       "title": "多模态混合机器学习模型整合MRI影像组学、肠道菌群与临床数据及代谢组中介分析预测MASLD合并2型糖尿病进展期纤维化",
+       "original_title": "Multimodal Hybrid Machine Learning Model Integrating MRI Radiomics, Gut Microbiome, and Clinical Data, with Metabolomic Mediation Analysis, for Prediction of Advanced Fibrosis in Patients with MASLD and Type 2 Diabetes.",
+       "summary": "研究纳入1856例MASLD合并2型糖尿病患者，开发并外部验证整合MRI影像组学、肠道菌群和临床数据的多模态混合模型。混合模型内部和外部AUROC分别为0.917和0.889，优于FIB-4、MASLD纤维化评分及各单模态模型。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43206237/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8ee9869c9b11",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8ee9869c9b11.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Acad Radiol",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 96.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "医学影像与计算病理",
+        "外部验证研究",
+        "Journal Article",
+        "多模态模型"
+       ]
+      },
+      {
        "id": "mb426b6133d74",
        "title": "基于2211例全切片图像构建的用于高分化脂肪细胞肿瘤组织学诊断的联邦学习模型",
        "original_title": "Federated Learning Model for the Histological Diagnosis of Well-Differentiated Adipocytic Tumors Built from Whole Slide Images of 2211 Cases.",
@@ -186,98 +208,6 @@
         "外部验证研究",
         "Journal Article",
         "深度学习"
-       ]
-      },
-      {
-       "id": "m9e3173f5bc07",
-       "title": "利用空间蛋白质组图谱及AI应用绘制儿童弥漫性中线胶质瘤肿瘤微环境",
-       "original_title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application.",
-       "summary": "研究收集49例DMG、20例非DMG脑癌和10例非病理对照死后全脑，构建组织微阵列并评估22种细胞标志物，同时开发从H&E预测免疫和细胞特征的空间数字病理模型。发现原发和播散DMG富集M1样活化小胶质细胞，B7H3见于约三分之一原发DMG部位且主要由非肿瘤细胞表达，PDL1阳性细胞较对照显著增加；ONC201治疗患者祖细胞标志物减少、巨噬/小胶质细胞增加。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43197871/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9e3173f5bc07",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9e3173f5bc07.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Sci Transl Med",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 88.2,
-       "score_label": "编辑精选",
-       "tags": [
-        "医学影像与计算病理",
-        "外部验证研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "AI 安全、伦理与治理",
-     "items": [
-      {
-       "id": "m2b8e521145d5",
-       "title": "医学中的多智能体人工智能：模型异质性、临床审议与患者安全",
-       "original_title": "Multi-agent artificial intelligence in medicine: model heterogeneity, clinical deliberation, and patient safety.",
-       "summary": "文章讨论临床AI从单一模型转向多智能体架构，多个代理分工并就共享建议进行审议。作者指出，模型同源且信息相同可能产生相关误差，主张模型异质性、信息多样性、临床相关对照评估及代理组成与共识的透明报告，以保障患者安全。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43203408/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b8e521145d5",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b8e521145d5.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Ir J Med Sci",
-       "published_at": "2026-12-17T00:00:00Z",
-       "group": "AI 安全、伦理与治理",
-       "type": "paper",
-       "score": 85.2,
-       "score_label": "期刊论文",
-       "tags": [
-        "AI 安全、伦理与治理",
-        "同行评议研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m3aa1835d1e6b",
-       "title": "人工智能用于医疗与人类服务社会照护整合的价值主张：美国密歇根安全网社会照护提供者的质性见解",
-       "original_title": "Value Proposition of AI for Social Care Integration in Health Care and Human Services: Qualitative Insights From Social Care Providers in the Safety Net in Michigan, USA.",
-       "summary": "研究对美国密歇根州16家安全网医疗与人类服务机构的19名社会照护提供者进行半结构化访谈，考察其对AI聊天机器人社会风险筛查的价值主张。同时探讨提供者对用于社会照护整合的其他AI应用的价值认知。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43202361/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3aa1835d1e6b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3aa1835d1e6b.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Med Internet Res",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "AI 安全、伦理与治理",
-       "type": "paper",
-       "score": 82.8,
-       "score_label": "期刊论文",
-       "tags": [
-        "AI 安全、伦理与治理",
-        "同行评议研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m1c402a9271c6",
-       "title": "转型中西非卫生系统的人工智能治理",
-       "original_title": "AI governance for West African health systems in transition",
-       "summary": "文章提出与转型阶段相适应的治理框架，强调按顺序部署人工智能干预并建设监管能力，同时保障安全与促进公平。以心血管诊疗为例列出情境相关验证、可问责的部署后监测及区域数据与采购协调三项优先事项，并主张以卫生人力为中心连接真实照护路径，不假设引进的保障措施会自动落地。",
-       "url": "https://www.nature.com/articles/s41746-026-03544-y",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1c402a9271c6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1c402a9271c6.html",
-       "source_name": "npj Digital Medicine",
-       "venue": "npj Digital Medicine",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "AI 安全、伦理与治理",
-       "type": "paper",
-       "score": 82.8,
-       "score_label": "编辑精选",
-       "tags": [
-        "AI 安全、伦理与治理",
-        "同行评议研究",
-        "人工智能"
        ]
       }
      ]
@@ -354,6 +284,55 @@
      ]
     },
     {
+     "name": "AI 安全、伦理与治理",
+     "items": [
+      {
+       "id": "m2b8e521145d5",
+       "title": "医学中的多智能体人工智能：模型异质性、临床审议与患者安全",
+       "original_title": "Multi-agent artificial intelligence in medicine: model heterogeneity, clinical deliberation, and patient safety.",
+       "summary": "文章讨论临床AI从单一模型转向多智能体架构，多个代理分工并就共享建议进行审议。作者指出，模型同源且信息相同可能产生相关误差，主张模型异质性、信息多样性、临床相关对照评估及代理组成与共识的透明报告，以保障患者安全。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43203408/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b8e521145d5",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b8e521145d5.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Ir J Med Sci",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "paper",
+       "score": 85.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m3aa1835d1e6b",
+       "title": "人工智能用于医疗与人类服务社会照护整合的价值主张：美国密歇根安全网社会照护提供者的质性见解",
+       "original_title": "Value Proposition of AI for Social Care Integration in Health Care and Human Services: Qualitative Insights From Social Care Providers in the Safety Net in Michigan, USA.",
+       "summary": "研究对美国密歇根州16家安全网医疗与人类服务机构的19名社会照护提供者进行半结构化访谈，考察其对AI聊天机器人社会风险筛查的价值主张。同时探讨提供者对用于社会照护整合的其他AI应用的价值认知。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43202361/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3aa1835d1e6b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3aa1835d1e6b.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "paper",
+       "score": 82.8,
+       "score_label": "期刊论文",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "临床研究与真实世界证据",
      "items": [
       {
@@ -398,6 +377,55 @@
         "同行评议研究",
         "Journal Article",
         "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "卫生系统与健康政策",
+     "items": [
+      {
+       "id": "m47068a1c7575",
+       "title": "Denture care-AI：全口义齿随访语音驱动人工智能代理的专家评估",
+       "original_title": "Denture care-AI: An expert-based evaluation of a voice-driven artificial intelligence agent for complete denture follow-up.",
+       "summary": "研究将3个前沿大语言模型语音代理接入自动化流程，模拟10个领域的义齿随访印地语语音咨询，并由4名修复科医师评分。各领域均分2.6—2.9；情绪适当性存在模型间显著差异，评分者间信度良好。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43206243/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m47068a1c7575",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m47068a1c7575.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Prosthet Dent",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "卫生系统与健康政策",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m4444d1961bb9",
+       "title": "生成式AI与公共卫生监测中求医行为的去可读化",
+       "original_title": "Generative AI and the Delegibilization of Health-Seeking Behavior for Public Health Surveillance.",
+       "summary": "本文认为，私人使用通用生成式AI聊天机器人获取健康信息会改变公共卫生监测可观察到的内容；相关记录由企业持有，卫生机构无法常规获取。作者借用Scott的“可读性”概念，将此称为求医行为的去可读化，并提出四条关键信息。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43191913/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4444d1961bb9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4444d1961bb9.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Public Health Surveill",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "卫生系统与健康政策",
+        "同行评议研究",
+        "Journal Article",
+        "生成式模型"
        ]
       }
      ]
@@ -452,33 +480,6 @@
      ]
     },
     {
-     "name": "卫生系统与健康政策",
-     "items": [
-      {
-       "id": "m4444d1961bb9",
-       "title": "生成式AI与公共卫生监测中求医行为的去可读化",
-       "original_title": "Generative AI and the Delegibilization of Health-Seeking Behavior for Public Health Surveillance.",
-       "summary": "本文认为，私人使用通用生成式AI聊天机器人获取健康信息会改变公共卫生监测可观察到的内容；相关记录由企业持有，卫生机构无法常规获取。作者借用Scott的“可读性”概念，将此称为求医行为的去可读化，并提出四条关键信息。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43191913/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4444d1961bb9",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4444d1961bb9.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "JMIR Public Health Surveill",
-       "published_at": "2026-12-15T00:00:00Z",
-       "group": "卫生系统与健康政策",
-       "type": "paper",
-       "score": 87.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "卫生系统与健康政策",
-        "同行评议研究",
-        "Journal Article",
-        "生成式模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "药物发现与药理",
      "items": [
       {
@@ -511,7 +512,7 @@
      "event_id": "evt-b32c663feeb3",
      "title": "利用大语言模型生成结构化合成放射学报告：无需编程的灵活工作流",
      "summary": "研究构建基于电子表格的自动化大语言模型工作流，结合可定制结构化提示模板和Google Colab中预写Python脚本，降低放射科医生无编程批量生成提示的门槛。工作流生成可调整的合成报告，3名放射科医生对清晰度和真实性评价较高，并支持定制输出或引入刻意错误。",
-     "heat": 6.9,
+     "heat": 6.8,
      "importance": 86,
      "participant_count": 2,
      "update_count": 1,
@@ -523,7 +524,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 10.1,
+     "heat": 10.0,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
