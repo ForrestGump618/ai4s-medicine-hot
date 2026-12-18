@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T10:02:48Z",
+ "updated_at": "2026-12-18T10:05:52Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T10:02:48Z",
-   "overview": "2026-12-14 至 2026-12-20，本周收录 802 条；周报从累计收录的 791 条候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T10:05:52Z",
+   "overview": "2026-12-14 至 2026-12-20，本周收录 802 条；周报从累计收录的 790 条候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 802,
-    "total_items": 791,
+    "total_items": 790,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 184
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -918,7 +918,6 @@
    "m7b6d553044c6",
    "m7bad8ffe37a0",
    "m7cb42d5d28a4",
-   "m7cb75955e1d6",
    "m7cc4f0c98dff",
    "m7d1c23af5064",
    "m7d5adaf6c207",
@@ -1782,9 +1781,9 @@
    },
    {
     "id": "m3ee7015365f6",
-    "title": "富士康与乐天医疗合作开发AI驱动的头颈癌光免疫疗法3D治疗规划软件",
+    "title": "富士康与乐天医疗合作开发AI驱动的头颈癌光免疫治疗3D治疗计划软件",
     "original_title": "Foxconn and Rakuten Medical Partner on AI-Powered 3D Treatment Planning Software for Photoimmunotherapy for Head and Neck Cancer",
-    "summary": "富士康（鸿海科技集团）与乐天医疗宣布合作，开发用于头颈癌光免疫疗法的人工智能3D治疗规划软件。该软件提供患者特异性3D模型与光照模拟以支持治疗规划，并计划作为医疗器械软件申请获批。",
+    "summary": "富士康与乐天医疗宣布合作，开发用于头颈癌光免疫治疗规划的AI驱动3D治疗计划软件，包含患者特异性3D模型和光照模拟。该合作的目标是将该软件作为医疗器械软件获得审批。",
     "url": "https://www.prnewswire.com/news-releases/foxconn-and-rakuten-medical-partner-on-ai-powered-3d-treatment-planning-software-for-photoimmunotherapy-for-head-and-neck-cancer-302971635.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3ee7015365f6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3ee7015365f6.html",
@@ -18150,27 +18149,6 @@
      "疾病管理与治疗决策",
      "公开新闻 / 机构动态",
      "数字孪生"
-    ]
-   },
-   {
-    "id": "m7cb75955e1d6",
-    "title": "保险是答案吗？",
-    "original_title": "Is insurance the answer?",
-    "summary": "Dean Ball 探讨保险公司如何借助独立评估，为研究实验室内前沿AI智能体失控的风险定价。文章的核心问题是：保险机制能否成为应对这类AI失控风险的一种途径。",
-    "url": "https://openai.com/index/is-insurance-the-answer",
-    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7cb75955e1d6",
-    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7cb75955e1d6.html",
-    "source_name": "OpenAI · 新闻",
-    "venue": "OpenAI · 新闻",
-    "published_at": "2026-12-14T18:00:00Z",
-    "group": "临床推理与决策支持",
-    "type": "news",
-    "score": 53.6,
-    "score_label": "机构/产业动态",
-    "tags": [
-     "临床推理与决策支持",
-     "公开新闻 / 机构动态",
-     "科研智能体"
     ]
    }
   ]
