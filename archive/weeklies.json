@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T14:35:18Z",
+ "updated_at": "2026-12-18T14:40:23Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T14:35:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 847 条；从当前候选池保留的 847 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T14:40:23Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 848 条；从当前候选池保留的 848 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 847,
+    "new_items": 848,
     "total_items": 811,
     "selected_items": 20,
     "groups": 8,
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 15.2,
+     "heat": 15.1,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1349,6 +1349,7 @@
    "mf7e4cae68898",
    "mf827c4aae19a",
    "mf851b7185387",
+   "mf8c4c9ceb93d",
    "mf8da1f03306c",
    "mf8eb374ddcdf",
    "mf92039bb615a",
@@ -19409,6 +19410,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mf8c4c9ceb93d",
+    "title": "未来健康风险：医院数据揭示常规指标未能捕捉的信息",
+    "original_title": "Future health risks: Hospital data reveal more than conventional indices capture",
+    "summary": "两人可能年龄相同、既往疾病相似且临床风险评分一致，但健康轨迹却大不相同。早期识别这些差异有助于更准确评估后续疾病风险并更有效配置医疗资源；随着社会老龄化，多病共存给卫生系统带来的挑战日益加大。",
+    "url": "https://medicalxpress.com/news/2026-12-future-health-hospital-reveal-conventional.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf8c4c9ceb93d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf8c4c9ceb93d.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-18T14:40:04Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
