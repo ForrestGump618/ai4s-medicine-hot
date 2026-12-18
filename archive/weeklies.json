@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T17:55:13Z",
+ "updated_at": "2026-12-18T18:00:23Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T17:55:13Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 887 条；从当前候选池保留的 887 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T18:00:23Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 888 条；从当前候选池保留的 888 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 887,
-    "total_items": 819,
+    "new_items": 888,
+    "total_items": 803,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -548,7 +548,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 13.8,
+     "heat": 13.7,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1374,6 +1374,7 @@
    "mec7c16e9e208",
    "mecd9fad41ac9",
    "mecf2b473a0df",
+   "med24ebb43191",
    "med87731ac3c3",
    "medc93c77b705",
    "mede09f596f36",
@@ -2570,8 +2571,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv q-bio.QM",
-    "venue": "arXiv q-bio.QM",
+    "source_name": "arXiv cs.NE",
+    "venue": "arXiv cs.NE",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
@@ -20315,6 +20316,26 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "med24ebb43191",
+    "title": "伊维菌素抗肺癌：纳米技术使实验室效力提升近九倍，但人体疗效仍未证实",
+    "original_title": "Ivermectin Against Lung Cancer: Nanotechnology Boosts Laboratory Potency Nearly Ninefoldâbut Human Efficacy Remains Unproven",
+    "summary": "研究显示，纳米技术可使伊维菌素抗肺癌的实验室效力提高近九倍。不过该结果仅为实验室层面证据，伊维菌素在人体中的临床疗效尚未得到证实。",
+    "url": "https://trialsitenews.com/p/trialsitenews/ivermectin-against-lung-cancer-nanotechnology-boosts-laboratory-potency-nearly-ninefoldbut-human-efficacy-remains-unproven-2cd648f0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med24ebb43191",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med24ebb43191.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-18T18:00:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
