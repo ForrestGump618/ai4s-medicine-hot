@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T23:45:16Z",
+ "updated_at": "2026-12-18T23:50:33Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T23:45:16Z",
+   "generated_at": "2026-12-18T23:50:33Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 928 条；从当前候选池保留的 928 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
     "new_items": 928,
-    "total_items": 823,
+    "total_items": 804,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 186
+    "sources_ok": 188
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-daf521998182",
      "title": "MalusSage 1.0：面向苹果研究的大语言模型",
      "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 10.5,
+     "heat": 10.4,
      "importance": 86,
      "participant_count": 3,
      "update_count": 3,
@@ -536,7 +536,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 15.6,
+     "heat": 15.5,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -2611,8 +2611,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv q-bio.QM",
-    "venue": "arXiv q-bio.QM",
+    "source_name": "arXiv cs.NE",
+    "venue": "arXiv cs.NE",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
