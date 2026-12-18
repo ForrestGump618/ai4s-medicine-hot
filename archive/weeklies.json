@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:00:23Z",
+ "updated_at": "2026-12-18T18:05:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:00:23Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 888 条；从当前候选池保留的 888 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T18:05:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 889 条；从当前候选池保留的 889 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 888,
-    "total_items": 803,
+    "new_items": 889,
+    "total_items": 817,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -512,7 +512,7 @@
      "event_id": "evt-daf521998182",
      "title": "MalusSage 1.0：面向苹果研究的大语言模型",
      "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 12.4,
+     "heat": 12.3,
      "importance": 86,
      "participant_count": 3,
      "update_count": 3,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 18.4,
+     "heat": 18.3,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -758,6 +758,7 @@
    "m389516b14e48",
    "m38c89b26bd4c",
    "m38f4fa01451d",
+   "m3980e5b6bd65",
    "m3981904571ab",
    "m3a0506b747af",
    "m3a1384782090",
@@ -16977,9 +16978,9 @@
    },
    {
     "id": "m1cd38a4cfdad",
-    "title": "基于自监督编码器的单导联AI-ECG模型增强心衰预测并解析其遗传与电生理因素",
+    "title": "基于自监督编码器的单导联AI-ECG模型增强对心力衰竭遗传和电生理因素的预测与理解",
     "original_title": "Enhanced prediction and understanding of genetic and electrophysiological factors of heart failure using a self-supervised-encoder-based single-lead AI-ECG model",
-    "summary": "研究训练全监督与基于自监督编码器的单导联AI-ECG模型预测心衰，并在内外部验证队列评估；自监督模型的判别力更高。研究将最佳预测作为连续表型开展GWAS和生物信息学分析，以探索心衰预测的遗传结构与电生理机制。",
+    "summary": "研究基于自监督编码器的单导联AI-ECG模型，在UK Biobank等队列中预测未来1至12年心力衰竭，并与全监督模型比较。自监督模型判别力更高，测试集时间依赖AUC平均提高0.048，最佳预测被用于GWAS以探索遗传架构。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370412v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1cd38a4cfdad",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1cd38a4cfdad.html",
@@ -20336,6 +20337,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m3980e5b6bd65",
+    "title": "浙大、理想汽车等发布 KernelRank：面向 RSI 基础设施，横评大模型在 GPU、PPU、NPU 上的算子优化能力",
+    "original_title": "浙大、理想汽车等发布 KernelRank：面向 RSI 基础设施，横评大模型在 GPU、PPU、NPU 上的算子优化能力",
+    "summary": "KernelRank基准评测8个大模型在GPU、PPU、NPU上自主优化算子，每题提供80次候选实现。在英伟达GPU和真武上前20次评测获得约九成最终省时收益，昇腾约64%，部分题到后60次才首次超过PyTorch。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668519&idx=1&sn=9ee20c4bae4e07be3b6be1b523052a46",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3980e5b6bd65",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3980e5b6bd65.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-18T12:09:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 66.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
