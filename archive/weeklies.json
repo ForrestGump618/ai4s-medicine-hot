@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T15:00:20Z",
+ "updated_at": "2026-12-18T15:05:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T15:00:20Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 851 条；从当前候选池保留的 851 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T15:05:19Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 852 条；从当前候选池保留的 852 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 851,
-    "total_items": 812,
+    "new_items": 852,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 15.0,
+     "heat": 14.9,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -911,6 +911,7 @@
    "m6d91e2ca75ed",
    "m6ddbfd06d89b",
    "m6e2a4667b47b",
+   "m6e389d19611f",
    "m6ed163eeca37",
    "m6f9e2f2d2060",
    "m700bef90406c",
@@ -19496,6 +19497,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m6e389d19611f",
+    "title": "PearlMatrix® ASPIRE研究进一步分析显示经椎间孔腰椎椎间融合术中早期融合优于局部自体骨",
+    "original_title": "Further Analysis of PearlMatrix® ASPIRE Study Demonstrates Early Fusion Superiority versus Local Autograft in Transforaminal Lumbar Interbody (TLIF) Fusion",
+    "summary": "该补充分析显示，PearlMatrix® P-15肽增强骨移植在术后6、12及24个月的融合结果优于局部自体骨。该分析进一步支持此前复合临床成功率与融合时间数据所显示的优越性。",
+    "url": "https://www.prnewswire.com/news-releases/further-analysis-of-pearlmatrix-aspire-study-demonstrates-early-fusion-superiority-versus-local-autograft-in-transforaminal-lumbar-interbody-tlif-fusion-302971267.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6e389d19611f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6e389d19611f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T15:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
