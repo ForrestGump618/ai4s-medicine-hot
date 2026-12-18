@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T17:40:18Z",
+ "updated_at": "2026-12-18T17:45:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T17:40:18Z",
+   "generated_at": "2026-12-18T17:45:17Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 884 条；从当前候选池保留的 884 条中精选 20 条，覆盖 8 个研究方向，整理 3 个多来源事件。",
    "stats": {
     "new_items": 884,
@@ -536,7 +536,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 13.9,
+     "heat": 13.8,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -19483,9 +19483,9 @@
    },
    {
     "id": "m1816566902b5",
-    "title": "Endpoints在JPM：我们如何定义2027年生物制药议程",
+    "title": "Endpoints在JPM：我们如何定义2027年生物医药议程",
     "original_title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
-    "summary": "Endpoints News在JPM活动的主题是生物制药权力格局的变化：传统大型药企和全球生物技术中心陷入停滞或衰落，而上海生物科技公司、AI巨头和雄心勃勃的中型企业正在崛起。活动将采访赛诺菲、Revolution Medicines、Roivant、BridgeBio、武田等高管，并讨论美中创新竞争。",
+    "summary": "Endpoints News的JPM活动今年主题为生物医药权力格局变化：传统巨头与部分全球枢纽停滞或衰退，上海生物科技公司、AI巨头和雄心勃勃的中型企业正在崛起。会议将访谈赛诺菲、Revolution Medicines、Roivant、BridgeBio、武田等高管，并辩论中美创新主导权竞争。",
     "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1816566902b5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1816566902b5.html",
