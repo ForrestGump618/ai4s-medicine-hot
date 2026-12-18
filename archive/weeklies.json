@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T15:35:46Z",
+ "updated_at": "2026-12-18T15:37:48Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T15:35:46Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 855 条；从当前候选池保留的 855 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T15:37:48Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 856 条；从当前候选池保留的 856 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 855,
-    "total_items": 814,
+    "new_items": 856,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -647,6 +647,7 @@
    "m24a4eebc66e0",
    "m24e7daa38709",
    "m24efc60c24c9",
+   "m24f0cb960e6f",
    "m25fbf53bea4d",
    "m2619f77b8253",
    "m26f546aeb498",
@@ -19583,6 +19584,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m24f0cb960e6f",
+    "title": "癌症疫苗市场2036年将达547.1亿美元，年复合增长率16.84% - Market Growth Reports",
+    "original_title": "Cancer Vaccines Market to Reach USD 54.71 Billion by 2036, Growing at 16.84% CAGR - Market Growth Reports",
+    "summary": "报告称，全球癌症疫苗市场2027年估值为134.8亿美元，预计2036年达到547.1亿美元，预测期内年复合增长率为16.84%。报告提及癌症患病率上升等因素。",
+    "url": "https://www.prnewswire.com/news-releases/cancer-vaccines-market-to-reach-usd-54-71-billion-by-2036--growing-at-16-84-cagr---market-growth-reports-302971713.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24f0cb960e6f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24f0cb960e6f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T15:35:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
