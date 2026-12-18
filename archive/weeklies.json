@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:15:18Z",
+ "updated_at": "2026-12-18T16:20:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:15:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 862 条；从当前候选池保留的 862 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:20:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 863 条；从当前候选池保留的 863 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 862,
+    "new_items": 863,
     "total_items": 816,
     "selected_items": 20,
     "groups": 8,
@@ -573,6 +573,7 @@
    "m08ad5c606b7c",
    "m0a3db34b9526",
    "m0a482da57233",
+   "m0a559325c2e2",
    "m0a571a3aa3ff",
    "m0a608f03f20b",
    "m0a8765d14f32",
@@ -19726,6 +19727,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-18T15:52:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0a559325c2e2",
+    "title": "ReNew与Encore伤口护理合并，组建RenewCore Health",
+    "original_title": "ReNew Wound Care and Encore Wound Care Merge to Form RenewCore Health",
+    "summary": "ReNew Wound Care与Encore Wound Care宣布完成合并，组建RenewCore Health。合并后的机构将为14个州逾1000家长期护理机构提供更广泛的临床专业能力、持续教育和医护资源。",
+    "url": "https://www.prnewswire.com/news-releases/renew-wound-care-and-encore-wound-care-merge-to-form-renewcore-health-302971865.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a559325c2e2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a559325c2e2.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T16:14:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
