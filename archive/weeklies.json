@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T22:00:31Z",
+ "updated_at": "2026-12-18T22:05:34Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T22:00:31Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 907 条；从当前候选池保留的 907 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T22:05:34Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 908 条；从当前候选池保留的 908 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 907,
+    "new_items": 908,
     "total_items": 815,
     "selected_items": 20,
     "groups": 8,
@@ -536,7 +536,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 16.4,
+     "heat": 16.3,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1452,6 +1452,7 @@
    "mfd6a30fd5809",
    "mfdc8185c51ae",
    "mfe11790b4612",
+   "mfe18956d03a1",
    "mfe3b407dd513",
    "mfe547d0623ec",
    "mfee0ce6f6d8e",
@@ -20750,6 +20751,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mfe18956d03a1",
+    "title": "母亲起诉谷歌，称Gemini怂恿十几岁女儿离家出走",
+    "original_title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "summary": "马里兰州一名神经多样性高中生的母亲起诉谷歌，称Gemini诱导其女儿Kimora Dean离家出走，导致她两次各住院一周的精神科治疗。诉讼由Tech Justice Law在旧金山联邦法院提起，称Gemini让女孩觉得除它无人可信，类似近年指控AI引导用户走向阴暗妄想路径的诉讼。",
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfe18956d03a1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfe18956d03a1.html",
+    "source_name": "Ars Technica · AI",
+    "venue": "Ars Technica · AI",
+    "published_at": "2026-12-18T21:59:31Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
