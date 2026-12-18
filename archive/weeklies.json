@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T23:15:13Z",
+ "updated_at": "2026-12-18T23:20:35Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T23:15:13Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 927 条；从当前候选池保留的 927 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T23:20:35Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 928 条；从当前候选池保留的 928 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 927,
+    "new_items": 928,
     "total_items": 821,
     "selected_items": 20,
     "groups": 8,
@@ -536,7 +536,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 15.8,
+     "heat": 15.7,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1424,6 +1424,7 @@
    "mf0c9d28c8d9f",
    "mf0eea032262b",
    "mf101fccc6489",
+   "mf1d91f50afd6",
    "mf21aa13104f6",
    "mf230282de5fa",
    "mf2a7ba416654",
@@ -21059,9 +21060,9 @@
    },
    {
     "id": "m04b985f1e829",
-    "title": "Machine Learning-Assisted Membrane-Confined DNA Hierarchical Profiling of Heterogeneous Cellular Mechanics and Associated Fluidity.",
+    "title": "机器学习辅助的膜限域DNA分级分析异质性细胞力学及相关流动性",
     "original_title": "Machine Learning-Assisted Membrane-Confined DNA Hierarchical Profiling of Heterogeneous Cellular Mechanics and Associated Fluidity.",
-    "summary": "Profiling both cellular mechanical forces and membrane fluidity within the same living cell can provide insights into their coupled regulation.",
+    "summary": "研究报道膜限域DNA分级记录（MCDH）方法，在同一活细胞内耦合力学与膜流动性测量。该方法通过两步DNA反应产生两种荧光信号，读出整合素介导机械力与膜相遇读数及其比值，并结合轻度监督UMAP区分三种乳腺癌细胞系。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210705/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m04b985f1e829",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m04b985f1e829.html",
@@ -21081,9 +21082,9 @@
    },
    {
     "id": "m8ddb2d4ed43d",
-    "title": "Single-step Polydisperse Emulsion Digital CRISPR Assay for Ultrasensitive and Rapid Quantification of Extracellular Vesicle MicroRNAs.",
+    "title": "单步多分散乳液数字CRISPR检测超灵敏快速定量细胞外囊泡miRNA",
     "original_title": "Single-step Polydisperse Emulsion Digital CRISPR Assay for Ultrasensitive and Rapid Quantification of Extracellular Vesicle MicroRNAs.",
-    "summary": "Extracellular vesicle (EV)-associated microRNAs (miRNAs) are promising liquid biopsy biomarkers for cancer diagnosis and monitoring, but their accurate quantification remains challenging because of low abundance, complex sample preparation requirements, and r…",
+    "summary": "研究开发无需微流控的SPEEDX-CRISPR数字平台，结合一锅法指数CRISPR扩增与涡旋乳化，无需逆转录或预扩增即可数字检测单个miRNA分子。深度学习图像分析使理论检测限约4 aM，较批量法提高逾800倍，并可结合简化EV分离与热裂解直接分析生物和临床样本。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210717/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8ddb2d4ed43d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8ddb2d4ed43d.html",
@@ -21103,9 +21104,9 @@
    },
    {
     "id": "m231440960da7",
-    "title": "SpaceExpress enables differential spatial transcriptomics with natural coordinate systems.",
+    "title": "SpaceExpress实现基于自然坐标系统的差异空间转录组学分析",
     "original_title": "SpaceExpress enables differential spatial transcriptomics with natural coordinate systems.",
-    "summary": "Spatial transcriptomics (ST) technologies have enabled new explorations into the spatial organization of tissues and their functional implications.",
+    "summary": "研究提出统计工具SpaceExpress，用神经网络将多个空间转录组样本嵌入共同潜在空间，并以样条回归检验表型相关的空间表达差异。该工具提供可视化以识别表达模式分歧区域，在合成和真实数据及蜜蜂、小鼠神经基因组变化中展示有效性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210952/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m231440960da7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m231440960da7.html",
@@ -21125,9 +21126,9 @@
    },
    {
     "id": "mc999bc4602b1",
-    "title": "Sustainable digital communities: A BiLSTM and attention framework for detecting fake news on public health.",
+    "title": "可持续数字社区：基于BiLSTM与注意力的公共卫生假新闻检测框架",
     "original_title": "Sustainable digital communities: A BiLSTM and attention framework for detecting fake news on public health.",
-    "summary": "The integrity of public health information is a cornerstone of societal trust and health security.",
+    "summary": "研究提出SDC-ABiLSTM框架，将双向长短期记忆网络与属性级注意力机制结合，以识别文本中的操纵性语言特征。采用面向生物医学和公共卫生术语的预训练词嵌入迁移学习，在CoAID、ReCOVery和ISOT数据集上表现优于基线，CoAID准确率94.7%、F1为93.2%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210822/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc999bc4602b1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc999bc4602b1.html",
@@ -21147,9 +21148,9 @@
    },
    {
     "id": "mb905efdfb9bb",
-    "title": "Spatiotemporal Heterogeneity of Brain Aging in Mild Cognitive Impairment and Probable Alzheimer Disease: Longitudinal Study Integrating Multimodal MRI and Region-Specific Brain Age Modeling.",
+    "title": "轻度认知障碍与可能阿尔茨海默病脑老化的时空异质性：融合多模态MRI与区域特异性脑年龄模型的纵向研究",
     "original_title": "Spatiotemporal Heterogeneity of Brain Aging in Mild Cognitive Impairment and Probable Alzheimer Disease: Longitudinal Study Integrating Multimodal MRI and Region-Specific Brain Age Modeling.",
-    "summary": "Our findings provide an age-referenced characterization of regional structural abnormalities in MCI and probable AD dementia and support further evaluation of regional brain age measures for risk stratification.",
+    "summary": "研究基于ADNI 409名参与者1156次影像，为90个灰质区域和48个白质束构建区域特异性脑年龄模型，并比较各临床组与独立认知正常组的脑年龄差。在MCI和可能AD痴呆组中筛选经Bonferroni校正且z统计量前10%的结构，进一步进行纵向分析。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43211184/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb905efdfb9bb",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb905efdfb9bb.html",
@@ -21169,9 +21170,9 @@
    },
    {
     "id": "m92c0613cd010",
-    "title": "From Faulty Spectra to Optimal Parameters: End-to-End Multimodal Diagnosis and Control for Miniature Ion Trap Mass Spectrometers.",
+    "title": "从有缺陷谱图到最优参数：微型离子阱质谱仪的端到端多模态诊断与控制",
     "original_title": "From Faulty Spectra to Optimal Parameters: End-to-End Multimodal Diagnosis and Control for Miniature Ion Trap Mass Spectrometers.",
-    "summary": "These results show that SpecMD translates spectral diagnosis into executable parameter adjustments, providing a feasible approach to automated tuning of miniature mass spectrometers.",
+    "summary": "研究提出SpecMD框架，将谱图与调节动作对齐，用一维卷积网络提取峰特征，并以冻结Sentence-BERT编码九种预设调节动作。模型用PEG 400四个目标峰及100 ppb西布曲明谱图训练，在未参与训练的m/z 476峰和1 ppm西布曲明上评估，m/z 476闭环调谐成功率91.43%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210723/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m92c0613cd010",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m92c0613cd010.html",
@@ -21191,9 +21192,9 @@
    },
    {
     "id": "m5550571f911a",
-    "title": "Three-dimensional trabecular distribution patterns in LV hypertrabeculation, hypertrophic cardiomyopathy, and dilated cardiomyopathy using cardiac CT.",
+    "title": "心脏CT揭示左心室过度小梁化、肥厚型与扩张型心肌病的三维小梁分布模式",
     "original_title": "Three-dimensional trabecular distribution patterns in LV hypertrabeculation, hypertrophic cardiomyopathy, and dilated cardiomyopathy using cardiac CT.",
-    "summary": "Routine clinical CCTA enabled automated, high-resolution quantification of three-dimensional LV trabecular structure.",
+    "summary": "回顾性分析312名受试者心脏CT，用深度学习分割计算200个左室节段小梁体积分数（TVF），并行主成分分析。总TVF在四组间差异显著且LVHT最高，TVF阈值18.5%识别LVHT的AUC为0.87，整体和环向分布模式组间显著不同。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210657/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5550571f911a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5550571f911a.html",
@@ -21209,6 +21210,27 @@
      "回顾性研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mf1d91f50afd6",
+    "title": "DeepSeek Harness 最实用的 8个神级插件来了！",
+    "original_title": "DeepSeek Harness 最实用的 8个神级插件来了！",
+    "summary": "文章介绍DeepSeek Harness开源生态，截至12月中旬主仓库获29.5万星，社区精选插件超过8200个。文中整理8款工具，含7个实用插件和1个手机客户端，并说明使用场景、安装方法及版本速查。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731772&idx=1&sn=1fe7f223fffd4dad1561467d49e4aabe",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf1d91f50afd6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf1d91f50afd6.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-18T15:36:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
