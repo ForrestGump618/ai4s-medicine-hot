@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T20:05:28Z",
+ "updated_at": "2026-12-18T20:06:34Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T20:05:28Z",
+   "generated_at": "2026-12-18T20:06:34Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 900 条；从当前候选池保留的 900 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
     "new_items": 900,
@@ -20582,9 +20582,9 @@
    },
    {
     "id": "m6302e6df4a73",
-    "title": "1300万剂接种、91份神经系统报告：巴西登革热疫苗安全性研究究竟揭示了什么",
+    "title": "1300万剂、91例神经系统报告：巴西登革热疫苗安全性研究揭示了什么",
     "original_title": "13 Million Doses, 91 Neurological Reports: What Brazilâs Dengue Vaccine Safety Study Really Reveals",
-    "summary": "标题以巴西1300万剂登革热疫苗接种和91份神经系统报告为切入点，提出对该疫苗安全性研究实际结论的解读。原文摘要未提供更多研究细节。",
+    "summary": "巴西一项登革热疫苗安全性研究涉及约1300万剂次接种，共报告91例神经系统相关病例。该文对这项研究的结果及其实际含义进行解读。",
     "url": "https://trialsitenews.com/p/trialsitenews/13-million-doses-91-neurological-reports-what-brazils-dengue-vaccine-safety-study-really-reveals-c8cb91a1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6302e6df4a73",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6302e6df4a73.html",
