@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T08:40:19Z",
+ "updated_at": "2026-12-18T08:45:28Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T08:40:19Z",
+   "generated_at": "2026-12-18T08:45:28Z",
    "overview": "2026-12-14 至 2026-12-20，新增公开记录 801 条；周报从 801 条本周候选中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 801,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 18.0,
+     "heat": 17.9,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
