@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T15:37:48Z",
+ "updated_at": "2026-12-18T15:40:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T15:37:48Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 856 条；从当前候选池保留的 856 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T15:40:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 857 条；从当前候选池保留的 857 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 856,
-    "total_items": 813,
+    "new_items": 857,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 7.4,
+     "heat": 7.3,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1117,6 +1117,7 @@
    "maf08c48b3f36",
    "maf75985fa969",
    "mafa407fe6d6f",
+   "mafd487a06aa4",
    "mafff9fc6dc5f",
    "mb06fe42fe43b",
    "mb09345d34a56",
@@ -19604,6 +19605,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mafd487a06aa4",
+    "title": "研究利用因果机器学习为早产儿个体化脓毒症预防铺平道路",
+    "original_title": "Researchers pave way for personalized sepsis prevention in preterm infants using causal machine learning",
+    "summary": "韩国研究团队利用人工智能因果机器学习，分析早产儿肠外营养持续时间与脓毒症风险的因果关系如何随临床特征而变化。研究还识别了导致患者间治疗效果差异的因素，成果发表于《World Journal of Pediatrics》。",
+    "url": "https://medicalxpress.com/news/2026-12-pave-personalized-sepsis-preterm-infants.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mafd487a06aa4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mafd487a06aa4.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-18T15:40:02Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 66.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
+     "公开新闻 / 机构动态",
+     "机器学习"
     ]
    }
   ]
