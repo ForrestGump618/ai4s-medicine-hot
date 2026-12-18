@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:25:17Z",
+ "updated_at": "2026-12-18T16:30:35Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:25:17Z",
+   "generated_at": "2026-12-18T16:30:35Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 864 条；从当前候选池保留的 864 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 864,
-    "total_items": 816,
+    "total_items": 787,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 14.4,
+     "heat": 14.3,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -2523,8 +2523,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv cs.NE",
-    "venue": "arXiv cs.NE",
+    "source_name": "arXiv q-bio.QM",
+    "venue": "arXiv q-bio.QM",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
