@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T22:20:18Z",
+ "updated_at": "2026-12-18T22:25:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T22:20:18Z",
+   "generated_at": "2026-12-18T22:25:19Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 908 条；从当前候选池保留的 908 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
     "new_items": 908,
-    "total_items": 814,
+    "total_items": 788,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -524,7 +524,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 6.1,
+     "heat": 6.0,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -2591,8 +2591,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv cs.NE",
-    "venue": "arXiv cs.NE",
+    "source_name": "arXiv q-bio.QM",
+    "venue": "arXiv q-bio.QM",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
