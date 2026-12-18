@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T13:00:15Z",
+ "updated_at": "2026-12-18T13:05:26Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T13:00:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 833 条；从当前候选池保留的 833 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T13:05:26Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 841 条；从当前候选池保留的 841 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 833,
-    "total_items": 812,
+    "new_items": 841,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -524,7 +524,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 15.9,
+     "heat": 15.8,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -566,6 +566,7 @@
    "m06e28427ec00",
    "m07005c869f96",
    "m07654b21797f",
+   "m07d12122c2f2",
    "m086fc3bf7a99",
    "m08aa5308ccf4",
    "m08ad5c606b7c",
@@ -771,6 +772,7 @@
    "m4849a1285106",
    "m4888843342ed",
    "m48a48bee3c87",
+   "m48b0205064b9",
    "m48c53f605569",
    "m48cf7107163b",
    "m492afce16ae2",
@@ -1051,6 +1053,7 @@
    "m9e3173f5bc07",
    "m9e34cfe01034",
    "m9f28e8687ab7",
+   "m9fb5c79c45e5",
    "m9ffc52aa8105",
    "ma0d230ad31c1",
    "ma0dfbdc218d5",
@@ -1369,17 +1372,22 @@
    "mff9518551bfd",
    "mffcfc9b90b3a",
    "t0f677b8d8467",
+   "t1b28a0f68b1a",
    "t1b5b14194d18",
    "t23007c44f90c",
    "t2d476ff4b9d1",
    "t366f001f81d9",
+   "t3985323b222e",
+   "t4e6b062b253e",
    "t53b7457cd801",
    "t56a62e3de14a",
+   "ta514a9c47d32",
    "tb520d7dbf2d7",
    "tb5803ac5794f",
    "tb7f25f8c1285",
    "tbc0a313b892e",
-   "tcab8f88105ce"
+   "tcab8f88105ce",
+   "td5690f551643"
   ],
   "pool": [
    {
@@ -19106,6 +19114,173 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m48b0205064b9",
+    "title": "VCU Health识别肾衰竭高危患者并在需透析前衔接抢先活体供肾移植",
+    "original_title": "VCU Health Identifies Patients at High Risk for Kidney Failure and Connects Them to Preemptive Living Donor Transplantation Before Needing Dialysis",
+    "summary": "慢性肾病影响约3700万美国人，VCU Health的创新肾脏照护模式获美国卫生与公众服务部全国认可。该模式识别肾衰竭高危患者，并在需要透析前将其转介至抢先活体供体移植。",
+    "url": "https://www.prnewswire.com/news-releases/vcu-health-identifies-patients-at-high-risk-for-kidney-failure-and-connects-them-to-preemptive-living-donor-transplantation-before-needing-dialysis-302970931.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m48b0205064b9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m48b0205064b9.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T13:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m9fb5c79c45e5",
+    "title": "Anthropic邀科学家验证Claude数千项生物学“发现”",
+    "original_title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "summary": "Anthropic称Claude AI智能体已生成数万项潜在生物学发现。该公司提供最高1亿美元资助，邀请人类科学家在现实世界中检验这些“猜想”。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9fb5c79c45e5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9fb5c79c45e5.html",
+    "source_name": "The Verge · AI",
+    "venue": "The Verge · AI",
+    "published_at": "2026-12-18T13:00:03Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 55.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m07d12122c2f2",
+    "title": "PADCEV联合Keytruda在日本获批为顺铂不耐受肌层浸润性膀胱癌首个且唯一围手术期治疗",
+    "original_title": "PADCEV™ (enfortumab vedotin) in Combination with Keytruda® (pembrolizumab) Approved in Japan as the First and Only Perioperative Treatment Option for Cisplatin-Ineligible Adults with Muscle-Invasive Bladder Cancer",
+    "summary": "日本批准PADCEV联合Keytruda用于顺铂不耐受肌层浸润性膀胱癌成人围手术期治疗，为该人群首个且唯一选择。基于3期EV-303试验，联合治疗较单纯手术降低复发、进展或死亡风险60%，降低死亡风险50%。",
+    "url": "https://www.prnewswire.com/news-releases/padcev-enfortumab-vedotin-in-combination-with-keytruda-pembrolizumab-approved-in-japan-as-the-first-and-only-perioperative-treatment-option-for-cisplatin-ineligible-adults-with-muscle-invasive-bladder-cancer-302971703.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m07d12122c2f2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m07d12122c2f2.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T13:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 46.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "td5690f551643",
+    "title": "AI驱动的自适应放疗流程治疗中危前列腺癌",
+    "original_title": "AI-Driven, Adaptive Radiotherapy Workflow for Treating Participants With Intermediate Risk Prostate Cancer",
+    "summary": "研究纳入医生建议立体定向体部放疗的中危前列腺癌患者。旨在检验AI辅助在线自适应流程在前列腺SBRT中能否安全高效使用。",
+    "url": "https://clinicaltrials.gov/study/NCT08003671",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/td5690f551643",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/td5690f551643.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Case Comprehensive Cancer Center",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "trial",
+    "score": 71.1,
+    "score_label": "临床试验",
+    "tags": [
+     "疾病管理与治疗决策",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "t4e6b062b253e",
+    "title": "AI乳腺癌3D建模对患者和外科医生手术决策体验的影响",
+    "original_title": "Impact of Artificial Intelligence-based 3D Modelling of Breast Cancer on the Experience of Surgical Decision Making by Patients and Surgeons",
+    "summary": "单中心干预性双向队列试验将100例保乳手术患者前瞻性纳入AI 3D乳腺MRI模型干预组，并与200例既往未暴露患者回顾性比较。评估患者激活、满意度、外科医生临床实用性及共同决策等结局。",
+    "url": "https://clinicaltrials.gov/study/NCT08002553",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t4e6b062b253e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t4e6b062b253e.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "University Health Network, Toronto",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "trial",
+    "score": 70.5,
+    "score_label": "临床试验",
+    "tags": [
+     "生理监测与数字健康",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "ta514a9c47d32",
+    "title": "AI辅助临床医生利用标准化病例诊断儿童罕见疾病",
+    "original_title": "AI Support for Clinicians Diagnosing Rare Diseases in Children Using Standardized Cases",
+    "summary": "研究评估哪吒灵通人工智能诊断支持系统是否帮助临床医生识别儿童罕见疾病。医院按1:1随机分为AI辅助组和对照组，医生评估标准化儿科临床病例；主要结局是最终首选诊断与专家参考诊断一致的比例。",
+    "url": "https://clinicaltrials.gov/study/NCT08003528",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ta514a9c47d32",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ta514a9c47d32.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Tongji Hospital",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "trial",
+    "score": 69.6,
+    "score_label": "临床试验",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "t3985323b222e",
+    "title": "AI辅助临床医生从心电图图像识别胸痛病因",
+    "original_title": "AI Assistance for Clinicians Identifying Causes of Chest Pain From ECG Images",
+    "summary": "研究将评估移动心电图图像解读系统ZERO生成的报告，与无AI辅助解读相比，是否提高临床医生识别胸痛病因的能力。120名心脏科执业医生按1:1随机分配，每人最多60分钟内评估30例心电图病例，最终诊断将与事先设定且对医生保密的临床参考诊断比较。",
+    "url": "https://clinicaltrials.gov/study/NCT07946276",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t3985323b222e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t3985323b222e.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Peking University Health Science Center",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "trial",
+    "score": 69.4,
+    "score_label": "临床试验",
+    "tags": [
+     "生理监测与数字健康",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "t1b28a0f68b1a",
+    "title": "AI驱动的围手术期用血医嘱临床决策支持",
+    "original_title": "AI-driven Clinical Decision Support for Perioperative Blood Orders",
+    "summary": "研究旨在评估智能临床决策支持系统，帮助临床医生为可能需要输血的患者备血，同时避免为不需要者过度备血。该系统可能有助于在提高患者安全性的同时减少血液浪费和医疗费用。",
+    "url": "https://clinicaltrials.gov/study/NCT07223853",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t1b28a0f68b1a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t1b28a0f68b1a.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Washington University School of Medicine",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "trial",
+    "score": 67.0,
+    "score_label": "临床试验",
+    "tags": [
+     "临床推理与决策支持",
+     "在研临床试验登记",
+     "人工智能"
     ]
    }
   ]
