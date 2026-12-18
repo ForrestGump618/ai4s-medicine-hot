@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T15:40:16Z",
+ "updated_at": "2026-12-18T15:45:21Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T15:40:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 857 条；从当前候选池保留的 857 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T15:45:21Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 858 条；从当前候选池保留的 858 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 857,
-    "total_items": 815,
+    "new_items": 858,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 186
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -690,6 +690,7 @@
    "m2fa0af9722e7",
    "m30241ff47cd9",
    "m30be41711dd7",
+   "m30e2ffd07e40",
    "m31555d2a7d75",
    "m31642ead0dbb",
    "m3180c7b264a6",
@@ -19626,6 +19627,27 @@
      "生理监测与数字健康",
      "公开新闻 / 机构动态",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m30e2ffd07e40",
+    "title": "CueCut：面向纵向健康记录高效临床信息提取的非生成式事件检索",
+    "original_title": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
+    "summary": "CueCut是一种非生成式检索器，将临床叙述转为带日期的结构化事件，用于重复检索。在100例冠脉搭桥患者的694个预设问题上，其正确率92.2%且无运行失败，高于大模型原始设置的75.5%–81.4%。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30e2ffd07e40",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30e2ffd07e40.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 58.5,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
