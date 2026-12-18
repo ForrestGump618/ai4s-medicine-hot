@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T14:30:18Z",
+ "updated_at": "2026-12-18T14:35:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T14:30:18Z",
+   "generated_at": "2026-12-18T14:35:18Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 847 条；从当前候选池保留的 847 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 847,
-    "total_items": 786,
+    "total_items": 811,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -17564,14 +17564,14 @@
    },
    {
     "id": "m467fd554bd20",
-    "title": "韩国备孕女性不孕相关心理咨询参与情况及使用人工智能咨询的意愿",
-    "original_title": "Infertility-related psychological counseling and willingness to use artificial intelligence-based counseling among Korean women attempting pregnancy.",
-    "summary": "该在线横断面调查纳入500名19-49岁未避孕备孕且未孕的韩国已婚女性，分析不孕相关心理咨询参与、未满足的咨询意愿和人工智能咨询使用意愿的相关因素。既往咨询与生育子女、居住首都圈外、治疗时间较长及抑郁症状较重相关；抑郁症状较重与三项结局均相关，而人工智能咨询意愿仅为假设性，其实际应用与疗效尚需研究。",
+    "title": "韩国备孕女性不孕相关心理咨询及使用人工智能咨询的意愿",
+    "original_title": "Infertility-related psychological counseling and willingness to use artificial intelligence-based counseling among Korean women attempting pregnancy",
+    "summary": "该在线横断面调查纳入500名正在备孕的韩国已婚女性，分析其不孕相关心理咨询参与、未满足的咨询意愿及使用人工智能咨询意愿的相关因素。抑郁症状评分较高与上述三项咨询结局均相关；人工智能咨询意愿仅为假设性，其实际使用、临床效果及能否弥补未满足的咨询需求仍需进一步研究。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191783/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m467fd554bd20",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m467fd554bd20.html",
-    "source_name": "PubMed 期刊论文",
-    "venue": "J Psychosom Obstet Gynaecol",
+    "source_name": "Europe PMC 文献索引",
+    "venue": "Journal of psychosomatic obstetrics and gynaecology",
     "published_at": "2026-12-15T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "paper",
