@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T17:20:25Z",
+ "updated_at": "2026-12-18T17:25:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T17:20:25Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 883 条；从当前候选池保留的 883 条中精选 20 条，覆盖 8 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-18T17:25:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 884 条；从当前候选池保留的 884 条中精选 20 条，覆盖 8 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 883,
-    "total_items": 816,
+    "new_items": 884,
+    "total_items": 818,
     "selected_items": 20,
     "groups": 8,
     "events": 3,
@@ -1311,6 +1311,7 @@
    "mdd5e7d3bb2db",
    "mde9c73fed781",
    "mdec53375f111",
+   "mdf8e3100a28f",
    "mdf97dadf21fb",
    "me037192883b5",
    "me03ccddb7a19",
@@ -20215,6 +20216,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mdf8e3100a28f",
+    "title": "超越自身资源的营销",
+    "original_title": "Market beyond your means",
+    "summary": "ChatGPT for Marketing 推出新的 Marketing 插件，可将客户研究转化为营销活动简报、符合品牌调性的邮件、广告和视频。用户可借助该插件完成上述营销内容制作。",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdf8e3100a28f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdf8e3100a28f.html",
+    "source_name": "OpenAI · 新闻",
+    "venue": "OpenAI · 新闻",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 55.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
