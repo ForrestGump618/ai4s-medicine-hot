@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T21:45:16Z",
+ "updated_at": "2026-12-18T21:50:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T21:45:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 905 条；从当前候选池保留的 905 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T21:50:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 907 条；从当前候选池保留的 907 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 905,
-    "total_items": 811,
+    "new_items": 907,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 16.5,
+     "heat": 16.4,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -536,7 +536,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 6.2,
+     "heat": 6.1,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -635,6 +635,7 @@
    "m14227d62c0a7",
    "m150e5aa98b67",
    "m155ba955fa72",
+   "m155bc483a174",
    "m15a7bf1ee76d",
    "m15ccab47aa01",
    "m171f7cb31ed9",
@@ -1046,6 +1047,7 @@
    "m8629f0642411",
    "m86ea63f40c4f",
    "m874c7f2f0282",
+   "m87771d6671cd",
    "m87b107896bbb",
    "m87e175604fc7",
    "m88471dcda86e",
@@ -5266,13 +5268,13 @@
     "id": "m01b6f2526bef",
     "title": "量子位编辑作者招聘",
     "original_title": "量子位编辑作者招聘",
-    "summary": "量子位面向 AI 产业、AI 财经、AI 产品三个方向招聘编辑、主笔、主编等全职岗位，也接受应届生实习并可转正，工作地点为北京中关村。岗位职责包括跟进芯片、AI Infra、创投财报或终端应用进展，撰写深度原创内容并参与采访。",
-    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970974&idx=3&sn=476a1f7f307bd9b783593cacfd85653f",
+    "summary": "量子位招聘AI产业、财经、产品方向编辑、主笔、主编，全职北京中关村，社招校招均开放。提供AI一线学习、工具应用、个人影响力、行业人脉、导师指导和TOP薪资福利。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971157&idx=3&sn=b260d337ab798f935d8bd3854653af7e",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m01b6f2526bef",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m01b6f2526bef.html",
     "source_name": "微信公众号 · 量子位",
     "venue": "微信公众号 · 量子位",
-    "published_at": "2026-12-17T10:00:00Z",
+    "published_at": "2026-12-18T05:23:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
@@ -20706,6 +20708,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m87771d6671cd",
+    "title": "0℃超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
+    "original_title": "0℃超导来了！中国团队领衔，Nature论文三连发打破7年纪录",
+    "summary": "吉林大学等团队在高压镧钪氢化合物中观测到约270K（0℃）超导转变，打破LaH10约250K纪录。三篇Nature独立验证该结果，但升温最高零电阻287K受装置热传导和测温滞后影响，尚不能认定稳定超导。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971157&idx=2&sn=3661b7166f0c43949af7ddf5c5072289",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m87771d6671cd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m87771d6671cd.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-18T05:23:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 62.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m155bc483a174",
+    "title": "对话陈安妮：搞破产了都要做仿生Agent",
+    "original_title": "对话陈安妮：搞破产了都要做仿生Agent",
+    "summary": "快看漫画创始人陈安妮介绍AI原生互动叙事产品Livo，定位仿生Agent，角色具独立人格、长期记忆和自主行动。她认为Agent是AI时代新应用范式，仿生Agent将成下一代娱乐产品底层基础，不做者终将破产。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971157&idx=1&sn=ece96527d981d0cb243679953277dc40",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m155bc483a174",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m155bc483a174.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-18T05:23:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
