@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T12:25:19Z",
+ "updated_at": "2026-12-18T12:30:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T12:25:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 827 条；从当前候选池保留的 827 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T12:30:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 829 条；从当前候选池保留的 829 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 827,
-    "total_items": 815,
+    "new_items": 829,
+    "total_items": 790,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 190,
-    "sources_ok": 182
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -825,6 +825,7 @@
    "m53eaac0b7587",
    "m549799386df0",
    "m54d6dec068a5",
+   "m55954bbaa753",
    "m5632c1d77599",
    "m565b868670b6",
    "m56767962af3a",
@@ -982,6 +983,7 @@
    "m8629f0642411",
    "m86ea63f40c4f",
    "m87b107896bbb",
+   "m87e175604fc7",
    "m88471dcda86e",
    "m888cb19d5d6c",
    "m88923a8ed371",
@@ -2486,8 +2488,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv cs.NE",
-    "venue": "arXiv cs.NE",
+    "source_name": "arXiv q-bio.QM",
+    "venue": "arXiv q-bio.QM",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
@@ -18980,6 +18982,46 @@
      "智能实验与科研智能体",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m87e175604fc7",
+    "title": "COVID-19六年后：埃及综述重新审视疫苗获益、治疗争议与大流行政策失误",
+    "original_title": "COVID-19 Six Years Later: Egyptian Review Revisits Vaccine Benefits, Treatment Controversies and Pandemic Policy Failures",
+    "summary": "该综述在新冠疫情六年后重新评估疫苗获益、争议性治疗手段及大流行政策执行中的失误。研究重点围绕疫苗收益与公共卫生决策教训展开。",
+    "url": "https://trialsitenews.com/p/trialsitenews/covid-19-six-years-later-egyptian-review-revisits-vaccine-benefits-treatment-controversies-and-pandemic-policy-failures-29aba2a4",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m87e175604fc7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m87e175604fc7.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-18T12:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m55954bbaa753",
+    "title": "Racura Oncology将RC220治疗EGFR突变非小细胞肺癌的HARNESS-1 1a/b期试验扩展至四个澳大利亚中心",
+    "original_title": "Racura Oncology Expands HARNESS-1 Phase 1a/b Trial of RC220 in EGFR-Mutant Non-Small Cell Lung Cancer to Four Active Australian Sites",
+    "summary": "Racura Oncology宣布其RC220治疗EGFR突变非小细胞肺癌的HARNESS-1 1a/b期试验新增第五个中心，计划于2027年1月初启动。100 mg/m²第二队列的患者正处于最终筛选阶段。",
+    "url": "https://www.prnewswire.com/news-releases/racura-oncology-expands-harness-1-phase-1ab-trial-of-rc220-in-egfr-mutant-non-small-cell-lung-cancer-to-four-active-australian-sites-302971529.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m55954bbaa753",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m55954bbaa753.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T12:27:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
