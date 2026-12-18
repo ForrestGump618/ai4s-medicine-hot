@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:05:30Z",
+ "updated_at": "2026-12-18T16:10:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:05:30Z",
+   "generated_at": "2026-12-18T16:10:18Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 862 条；从当前候选池保留的 862 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 862,
-    "total_items": 814,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 7.3,
+     "heat": 7.2,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -18144,7 +18144,7 @@
     "id": "mcf0f45bd3059",
     "title": "PATCH：结核病异质性的患者特异性原型治疗效应情境化",
     "original_title": "PATCH: Patient-specific Archetypal Treatment-effect Contextualization of Heterogeneity in Tuberculosis",
-    "summary": "研究提出可解释模型PATCH，将患者治疗反应建模为少量共享原型的混合，并在10,653例培养阳性结核病中识别五种可重复反应谱及死亡或治疗失败风险因素。该结构可迁移至巴西国家登记队列（n=298,900），HIV富集谱为最高风险组，风险分层强于耐药类别。",
+    "summary": "研究提出可解释的情境化机器学习模型PATCH，将每例患者的治疗反应建模为少数共享患者原型的混合。基于10,653例培养阳性结核病例识别出5种可重复治疗反应表型及死亡或治疗失败的情境风险因素；该结构在后续TB Portals病例及巴西登记队列（n=298,900）中可迁移，HIV富集表型在两队列均风险最高，分层能力优于耐药类别。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370321v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf0f45bd3059",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf0f45bd3059.html",
