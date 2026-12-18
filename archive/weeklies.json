@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T12:15:19Z",
+ "updated_at": "2026-12-18T12:20:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T12:15:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 826 条；从当前候选池保留的 826 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T12:20:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 827 条；从当前候选池保留的 827 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 826,
-    "total_items": 816,
+    "new_items": 827,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -1105,6 +1105,7 @@
    "mb09345d34a56",
    "mb09707990e74",
    "mb0e0afcc6a7a",
+   "mb1335c2cc3b2",
    "mb1359b8adff2",
    "mb235130b4bd5",
    "mb25b43a7d8cc",
@@ -18958,6 +18959,27 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mb1335c2cc3b2",
+    "title": "神秘Model 7首次出手！Anthropic推出「Claude生物猜想」，悬赏1亿美元！",
+    "original_title": "神秘Model 7 首次出手！Anthropic推出「Claude生物猜想」，悬赏1亿美元！",
+    "summary": "Anthropic公布270条由Claude提出的生物学猜想，因自家实验室难以逐一验证，设立最高1亿美元悬赏，邀请全球高校和非营利实验室参与检验。团队改用内部模型Model 7后线索产出效率显著提升，目前已有4条猜想获初步实验支持。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624457&idx=1&sn=58388cb52a3ac8acdcb9d789879aa62b",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1335c2cc3b2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1335c2cc3b2.html",
+    "source_name": "微信公众号 · 夕小瑶科技说",
+    "venue": "微信公众号 · 夕小瑶科技说",
+    "published_at": "2026-12-18T02:44:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "news",
+    "score": 57.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "智能实验与科研智能体",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
