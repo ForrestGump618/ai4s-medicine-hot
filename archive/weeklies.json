@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T10:50:41Z",
+ "updated_at": "2026-12-18T10:55:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T10:50:41Z",
+   "generated_at": "2026-12-18T10:55:20Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 822 条；从当前候选池保留的 822 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 822,
-    "total_items": 799,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -18788,9 +18788,9 @@
    },
    {
     "id": "m0f41eef5a2aa",
-    "title": "Impact of the reconstruction algorithm on SUVmax quantification in digital PET/CT as clinically implemented: a comparison of OSEM, EARL 2.0 and deep progressive reconstruction (uExcel DPR).",
+    "title": "数字PET/CT临床实现中重建算法对SUVmax定量的影响：OSEM、EARL 2.0与深度渐进重建比较",
     "original_title": "Impact of the reconstruction algorithm on SUVmax quantification in digital PET/CT as clinically implemented: a comparison of OSEM, EARL 2.0 and deep progressive reconstruction (uExcel DPR).",
-    "summary": "DPR improves objective image-quality metrics and yields a higher SUVmax behaving as an approximately proportional, cohort-level shift.",
+    "summary": "研究用NEMA IEC体模和88例患者206个病灶比较uExcel DPR与OSEM、EARL 2.0临床配置。DPR提高SNR和CNR并降低肝脏噪声，DPR/OSEM的SUVmax比值约1.14–1.20，体模小球最大体素恢复存在正偏倚。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43206769/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f41eef5a2aa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f41eef5a2aa.html",
@@ -18810,9 +18810,9 @@
    },
    {
     "id": "m14227d62c0a7",
-    "title": "Machine-learning-derived CT morphometric phenotypes are associated with survival, postoperative morbidity, and follow-up functional status in malignant spinal disease.",
+    "title": "机器学习衍生的CT形态学表型与恶性脊柱疾病生存、术后并发症及随访功能状态相关",
     "original_title": "Machine-learning-derived CT morphometric phenotypes are associated with survival, postoperative morbidity, and follow-up functional status in malignant spinal disease.",
-    "summary": "CT-derived morphometric phenotypes were associated with survival, selected postoperative outcomes, and follow-up functional status among survivors.",
+    "summary": "该回顾性队列纳入285例恶性脊柱疾病手术患者，基于L3 CT肌肉指数、密度和内脏脂肪进行k-means聚类，识别四种身体成分表型。肌肉保留型生存最佳，肌脂肪变性、肌少症和恶病质样表型与生存更差、手术部位感染及更长住院相关。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207040/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m14227d62c0a7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m14227d62c0a7.html",
@@ -18832,9 +18832,9 @@
    },
    {
     "id": "m5632c1d77599",
-    "title": "Motion-Robust Submillimeter MP2RAGE and Quantitative T1 Mapping at Ultra-High Field With SAMER.",
+    "title": "SAMER实现超高场运动稳健亚毫米MP2RAGE及定量T1成像",
     "original_title": "Motion-Robust Submillimeter MP2RAGE and Quantitative T1 Mapping at Ultra-High Field With SAMER.",
-    "summary": "SAMER was successfully adapted for motion-corrected submillimeter MP2RAGE imaging at 7 T, improving both qualitative image quality and quantitative T1 accuracy.",
+    "summary": "研究将SAMER整合至7T MP2RAGE的运动知情三维深度学习重建，5名健康志愿者完成0.6 mm各向同性重复采集及五种运动模式。运动校正降低RMSE和T1 MAPE，改善T1图与参考一致性及区域体积一致性，并在0.4 mm及MPRAGE、FLAWS中显示泛化性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207262/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5632c1d77599",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5632c1d77599.html",
@@ -18854,9 +18854,9 @@
    },
    {
     "id": "m4dcd9e78383a",
-    "title": "Artificial Intelligence-assisted Quantitative Examination of Retinal Vessels in Bipolar Disorder and Major Depressive Disorder.",
+    "title": "人工智能辅助定量检查双相障碍与重性抑郁障碍的视网膜血管",
     "original_title": "Artificial Intelligence-assisted Quantitative Examination of Retinal Vessels in Bipolar Disorder and Major Depressive Disorder.",
-    "summary": "Retinal vascular differences were observed in patients with BD and MDD compared with healthy controls.",
+    "summary": "单中心横断面病例对照研究纳入120人（40例双相障碍、40例重性抑郁障碍、40例健康对照），用MATLAB算法定量视网膜动静脉直径、分形维数、迂曲度等。重性抑郁障碍组CRAE和CRVE显著高于双相障碍及对照组，双相障碍和重性抑郁障碍组的动静脉迂曲指数及分形维数亦高于对照。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43206651/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4dcd9e78383a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4dcd9e78383a.html",
