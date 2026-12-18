@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:50:21Z",
+ "updated_at": "2026-12-18T16:55:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:50:21Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 875 条；从当前候选池保留的 875 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:55:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 879 条；从当前候选池保留的 879 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 875,
-    "total_items": 813,
+    "new_items": 879,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -571,6 +571,7 @@
    "m086fc3bf7a99",
    "m08aa5308ccf4",
    "m08ad5c606b7c",
+   "m08e637888aae",
    "m0a3db34b9526",
    "m0a482da57233",
    "m0a559325c2e2",
@@ -852,6 +853,7 @@
    "m570bd02da020",
    "m5797ac711d77",
    "m57990b25f4b6",
+   "m57b54f35a685",
    "m57d0045f8f74",
    "m5807a682b0dd",
    "m5867208ffc59",
@@ -1311,8 +1313,10 @@
    "me321b08b27cc",
    "me39025df0295",
    "me39f343d0f5b",
+   "me3b60bf9c29d",
    "me447462b0214",
    "me468c8df9503",
+   "me47cebf5f467",
    "me491f59ae398",
    "me4c34487fb6f",
    "me4c75f3e235f",
@@ -20028,6 +20032,90 @@
      "预印本（未经同行评议）",
      "机器学习",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m08e637888aae",
+    "title": "突破瓶颈：用Model Specializer快速开展AI原型开发",
+    "original_title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "summary": "本条目标题为《突破瓶颈：用Model Specializer快速开展AI原型开发》，其所属领域标注为健康与生物科学。原文未提供摘要内容，因此无法进一步概述其具体方法与结论。",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m08e637888aae",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m08e637888aae.html",
+    "source_name": "Google Research · 研究博客",
+    "venue": "Google Research · 研究博客",
+    "published_at": "2026-12-18T16:53:57Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "me47cebf5f467",
+    "title": "超越噪声化的金标准：计算预测何时优于空间转录组观测？",
+    "original_title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
+    "summary": "空间转录组测量本身是含噪声的低计数样本；若预测与测量误差在给定真值时独立，二者相关性可分解为各自与真值相关性的乘积，由此给出仅凭观测数据判断预测是否更准确的准则。在前列腺Visium数据中，若干切片-基因对的预测显著优于测量，半数计数检验有96–99%在另一半确认，提示组织学预测可去噪。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773232v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me47cebf5f467",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me47cebf5f467.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 54.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "空间组学"
+    ]
+   },
+   {
+    "id": "me3b60bf9c29d",
+    "title": "从结构信息到构象系综：CABS-flex建模方案",
+    "original_title": "From Structural Information to Conformational Ensembles: Modeling Protocols with CABS-flex",
+    "summary": "本文介绍开源命令行软件CABS-flex standalone 3，用于蛋白柔性分析、多肽结构预测和柔性蛋白-多肽对接，其核心是借助距离约束将实验或预测的结构信息引入构象采样。文中给出近天然柔性模拟、线性与环状（含二硫键）多肽从头建模、全局与接触引导对接等方案，并演示系综分析与可视化及下游小分子对接。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774829v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me3b60bf9c29d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me3b60bf9c29d.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m57b54f35a685",
+    "title": "scVarSim实现单细胞转录组的核苷酸分辨率模拟",
+    "original_title": "scVarSim enables nucleotide-resolution simulation of single-cell transcriptomes",
+    "summary": "scVarSim是一种数据驱动的模拟器，可生成带有胚系变异、体细胞突变和RNA编辑单细胞真值的逼真scRNA-seq读段，并模拟单倍型、等位基因特异表达、剪接、克隆系统发育及细胞群特异性编辑。对十种检测方法的基准测试显示，遗传变异与RNA编辑互为假阳性的主要来源，不宜独立处理，且仅提高覆盖度无法消除这一模糊性。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774305v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m57b54f35a685",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m57b54f35a685.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 50.4,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
