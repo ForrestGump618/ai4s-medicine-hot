@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:05:20Z",
+ "updated_at": "2026-12-18T18:10:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:05:20Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 889 条；从当前候选池保留的 889 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-18T18:10:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 890 条；从当前候选池保留的 890 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 889,
-    "total_items": 817,
+    "new_items": 890,
+    "total_items": 818,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -536,7 +536,7 @@
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 6.9,
+     "heat": 6.8,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1121,6 +1121,7 @@
    "ma2a136d68002",
    "ma2c5f7e10996",
    "ma2fbe8833841",
+   "ma33efb35ece4",
    "ma345e221594d",
    "ma3679a8ccdbe",
    "ma39865dbcc87",
@@ -20358,6 +20359,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "ma33efb35ece4",
+    "title": "美国心脏协会和美国卒中协会表彰九家AHN医院在心脏与卒中护理中的卓越表现",
+    "original_title": "American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care",
+    "summary": "美国心脏协会/美国卒中协会向Allegheny健康网络旗下的九家医院授予多项国家级荣誉。这些表彰认可了这些医院在心力衰竭、冠状动脉疾病和卒中治疗方面的卓越表现。",
+    "url": "https://www.prnewswire.com/news-releases/american-heart-association-and-american-stroke-association-recognize-nine-ahn-hospitals-for-excellence-in-heart-and-stroke-care-302971843.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma33efb35ece4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma33efb35ece4.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T18:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
