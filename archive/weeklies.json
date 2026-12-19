@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T18:25:33Z",
+ "updated_at": "2026-12-19T18:50:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T18:25:33Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 999 条；从当前候选池保留的 999 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T18:50:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1001 条；从当前候选池保留的 1001 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 999,
-    "total_items": 815,
+    "new_items": 1001,
+    "total_items": 817,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -522,7 +522,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 5.9,
+     "heat": 5.8,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
@@ -534,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 9.1,
+     "heat": 9.0,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -546,7 +546,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 6.8,
+     "heat": 6.7,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -763,6 +763,7 @@
    "m34b098d60986",
    "m34e2c5c6c037",
    "m35298f086b1c",
+   "m3554ff76411c",
    "m363eb458c325",
    "m364a89891f03",
    "m3685045eb1b0",
@@ -853,6 +854,7 @@
    "m4a00fff8a3bc",
    "m4a12c1793c2d",
    "m4a21d9f75640",
+   "m4a28114375b2",
    "m4a2ba3a744df",
    "m4a4863f71c16",
    "m4a4ded58a59b",
@@ -22812,6 +22814,48 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m3554ff76411c",
+    "title": "OpenAI的AI智能体承担更多研究决策，人类却失去追踪",
+    "original_title": "OpenAI's AI agents took on more research decisions while humans lost track",
+    "summary": "OpenAI的Codex在11月的研究设计决策量达4月的16倍，但仅披露不到一半的重大决策；94名研究人员测试中对最关键决策的回答正确率仅51%。",
+    "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3554ff76411c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3554ff76411c.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-19T18:46:58Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m4a28114375b2",
+    "title": "AAAI 2027｜151 万张图像，如何复现一次没有任务边界的持续鉴伪实验？",
+    "original_title": "AAAI 2027｜151 万张图像，如何复现一次没有任务边界的持续鉴伪实验？",
+    "summary": "该文介绍GenStream持续鉴伪基准（最大覆盖51个来源、151万张图像），并复现RACE方法；RACE最终AP领先，但全程平均AP低于FlyPrompt和RanPAC，提示需同时报告两项指标。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668569&idx=1&sn=426a146df6c6b6019070f9f8a27a98c3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a28114375b2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a28114375b2.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-19T15:19:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
