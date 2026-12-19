@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T21:20:19Z",
+ "updated_at": "2026-12-19T21:35:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T21:20:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1146 条；从当前候选池保留的 1146 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-19T21:35:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1150 条；从当前候选池保留的 1150 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1146,
-    "total_items": 385,
+    "new_items": 1150,
+    "total_items": 390,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -679,6 +679,7 @@
    "m276433336844",
    "m2765759444ad",
    "m2868cb5d7eac",
+   "m286ff199e753",
    "m28908189f36b",
    "m28ca52794499",
    "m28e167f1590e",
@@ -695,6 +696,7 @@
    "m29ecbaebd1e5",
    "m2a0ee58595b3",
    "m2a23074d4397",
+   "m2a7b85f1e6cb",
    "m2a8266221ab0",
    "m2b16cc2d77d5",
    "m2b35b552c6f4",
@@ -1082,6 +1084,7 @@
    "m7ff6e7109533",
    "m808ae8cd87d4",
    "m80c20caaca70",
+   "m8108e8768d74",
    "m8164c02ddfca",
    "m817917997bef",
    "m818e16d5e7a3",
@@ -1594,6 +1597,7 @@
    "mf3d88cc66bce",
    "mf44083a70b66",
    "mf4709af4b860",
+   "mf47cd3f9e0f4",
    "mf4cc6681cd14",
    "mf4f3a9c8a9e3",
    "mf50a7894c4f6",
@@ -26044,6 +26048,91 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m2a7b85f1e6cb",
+    "title": "缺氧与免疫表型相关融合模型用于TACE治疗肝细胞癌的无创预后：多中心研究",
+    "original_title": "Hypoxia-related and immune phenotype-related fusion model for non-invasive prognostication of hepatocellular carcinoma treated by TACE: a multicentre study",
+    "summary": "研究纳入多国队列及随机试验的1448例患者，构建基于CT的晚期融合影像模型和临床-影像模型。该模型在生存预测上优于现有临床模型，可跨中心和治疗方案进行风险分层，并揭示免疫、缺氧和代谢表型。",
+    "url": "http://gut.bmj.com/cgi/content/short/76/1/135?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a7b85f1e6cb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a7b85f1e6cb.html",
+    "source_name": "Gut recent issues",
+    "venue": "Gut recent issues",
+    "published_at": "2026-12-08T07:45:52Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 66.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "多中心研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m286ff199e753",
+    "title": "PET衍生心肌血流储备对新发心房颤动的预测价值",
+    "original_title": "Predictive Value of PET-Derived Myocardial Flow Reserve for New-Onset Atrial Fibrillation",
+    "summary": "研究纳入10 500例无房颤史患者，中位随访640天，288例新发房颤；MFR<2者房颤发生率更高（20.5 vs 8.3/1000人年）。多变量分析显示MFR是新发房颤的显著预测因子（每IQR增加HR 0.58）。",
+    "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.019811?af=R",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m286ff199e753",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m286ff199e753.html",
+    "source_name": "Circulation: Cardiovascular Imaging",
+    "venue": "Circulation: Cardiovascular Imaging",
+    "published_at": "2026-11-13T10:00:02Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 62.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "队列研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mf47cd3f9e0f4",
+    "title": "运动信息神经网络解析Takotsubo综合征的舒张期力学",
+    "original_title": "Motion-Informed Neural Network Towards Diastolic Mechanics in Takotsubo Syndrome",
+    "summary": "开发基于超声心动图的运动信息神经网络MiNN-Echo，在1142例（596例TTS、546例前壁心梗）中训练验证，区分TTS与急性心梗的AUC为0.77，高于人工读者的0.69。舒张期心肌运动特征对鉴别诊断贡献约71%，超过收缩期。",
+    "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.020258?af=R",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf47cd3f9e0f4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf47cd3f9e0f4.html",
+    "source_name": "Circulation: Cardiovascular Imaging",
+    "venue": "Circulation: Cardiovascular Imaging",
+    "published_at": "2026-11-11T10:00:03Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 73.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "深度学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m8108e8768d74",
+    "title": "左室射血分数储备预测全因死亡、心血管死亡及冠脉造影病变：多中心REFINE PET注册研究",
+    "original_title": "Prediction of All-Cause Mortality, Cardiovascular Mortality, and Angiographic Coronary Disease From LVEF Reserve: Findings From the Multicenter REFINE PET Registry",
+    "summary": "REFINE PET注册研究纳入13中心34 976例患者，26.9% LVEF-R 5%的校正HR 1.20）。研究还评估了LVEF-R与心血管死亡及冠脉造影病变的关联。",
+    "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.020062?af=R",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8108e8768d74",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8108e8768d74.html",
+    "source_name": "Circulation: Cardiovascular Imaging",
+    "venue": "Circulation: Cardiovascular Imaging",
+    "published_at": "2026-10-28T09:01:17Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 65.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "多中心研究",
      "人工智能"
     ]
    }
