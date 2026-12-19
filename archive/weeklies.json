@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T20:45:18Z",
+ "updated_at": "2026-12-19T20:50:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T20:45:18Z",
+   "generated_at": "2026-12-19T20:50:15Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1143 条；从当前候选池保留的 1143 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1143,
@@ -8002,9 +8002,9 @@
    },
    {
     "id": "mf03363c95592",
-    "title": "Performance of large language models on brazil's medical licensing examination: an evaluation using the revalida exam",
+    "title": "大语言模型在巴西医师资格考试中的表现：基于Revalida考试评估",
     "original_title": "Performance of large language models on brazil's medical licensing examination: an evaluation using the revalida exam",
-    "summary": "Background Large Language Models (LLMs) have rapidly expanded access to medical information, raising important questions for medical education and assessment.",
+    "summary": "该研究评估六种大语言模型在2025年巴西Revalida医师资格考试中的表现，客观题含97道有效题，论述题由两名受训评分者独立评分。所有模型合计成绩均达到官方合格线，客观题准确率为86.6%–96.9%，Gemini 2.5 Pro表现最高，论述题得分范围为37.0。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43203154/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf03363c95592",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf03363c95592.html",
@@ -23022,9 +23022,9 @@
    },
    {
     "id": "m8961e2b0aaf8",
-    "title": "Community-Patient Digital Twin Framework for Oral Health Care: Prototype Development Study",
+    "title": "面向口腔健康照护的社区-患者数字孪生框架：原型开发研究",
     "original_title": "Community-Patient Digital Twin Framework for Oral Health Care: Prototype Development Study",
-    "summary": "Conclusions: This study demonstrates the feasibility of embedding oral and craniofacial DTs within a broader sociogeospatial framework.",
+    "summary": "研究提出整合患者层面临床与影像数据及社区层面背景信息的多尺度数字孪生框架，涵盖临床行为、社会经济、地理空间和政策四类数据。该原型旨在支持精准口腔健康管理，并反映影响口腔疾病发生、进展和管理的背景决定因素。",
     "url": "https://doi.org/10.2196/107366",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8961e2b0aaf8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8961e2b0aaf8.html",
@@ -23129,9 +23129,9 @@
    },
    {
     "id": "m60d0e7bfa08d",
-    "title": "Cerebrospinal fluid chloride as an independent prognostic biomarker in cryptococcal meningitis: a dual-center externally validated machine learning study with SHAP-based interpretability.",
+    "title": "脑脊液氯化物作为隐球菌性脑膜炎独立预后生物标志物：一项双中心外部验证且具SHAP可解释性的机器学习研究",
     "original_title": "Cerebrospinal fluid chloride as an independent prognostic biomarker in cryptococcal meningitis: a dual-center externally validated machine learning study with SHAP-based interpretability.",
-    "summary": "Elevated baseline CSF-Cl is independently associated with 10-week unfavorable prognosis in CM and offers incremental prognostic value beyond conventional clinical markers.",
+    "summary": "研究纳入两家三级医院253例初治隐球菌性脑膜炎患者，评估脑脊液氯化物的独立预后价值，并构建经外部验证、具SHAP可解释性的机器学习预后模型。通过比较含与不含脑脊液氯化物的配对模型，评估其增量预后价值。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212468/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m60d0e7bfa08d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m60d0e7bfa08d.html",
@@ -23591,9 +23591,9 @@
    },
    {
     "id": "m8e9f4359170e",
-    "title": "External biological validation of foundation-model gene regulatory networks: perturbation bridging, ChIP-Seq binding support, and essential-gene agreement",
+    "title": "基础模型基因调控网络的外部生物学验证：扰动桥接、ChIP-Seq结合支持与必需基因一致性",
     "original_title": "External biological validation of foundation-model gene regulatory networks: perturbation bridging, ChIP-Seq binding support, and essential-gene agreement",
-    "summary": "External support for foundation-model GRNs is narrow, tissue-specific, and highly sensitive to methodological choices, and these properties hold across a panel of eight foundation models spanning six architectures-no model recovers regulatory edges above chan…",
+    "summary": "研究提出三模态外部验证框架，用Perturb-seq、五个ChIP-seq图谱和DepMap CRISPR必需基因筛选检验基础模型基因调控网络。注意力边富集87.4倍，但仅24.3%扰动有非零召回且跨机制排序一致性弱；模拟扰动边可恢复更多支持边，绝对精度仍低，其他模型与基线表现相似。",
     "url": "https://doi.org/10.1186/s12859-026-06764-x",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8e9f4359170e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8e9f4359170e.html",
@@ -24160,9 +24160,9 @@
    },
    {
     "id": "mb4cc5583b427",
-    "title": "Alanyl aminopeptidase as a potential diagnostic and therapeutic target in carotid atherosclerotic plaques",
+    "title": "丙氨酰氨肽酶作为颈动脉粥样硬化斑块的潜在诊断和治疗靶点",
     "original_title": "Alanyl aminopeptidase as a potential diagnostic and therapeutic target in carotid atherosclerotic plaques",
-    "summary": "In this study, single-cell transcriptomics, machine learning, and clinical serum ELISA analyses established biomarker associations linking alanyl aminopeptidase (ANPEP, also known as CD13) with carotid atherosclerotic plaques.",
+    "summary": "研究结合单细胞转录组、机器学习和血清ELISA，建立丙氨酰氨肽酶（ANPEP/CD13）与颈动脉粥样硬化斑块的生物标志物关联。全血cis-eQTL孟德尔随机化提供遗传代理证据，分子对接预测人参皂苷Rg2、鞣花酸和槲皮素可与ANPEP结合。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43201840/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4cc5583b427",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4cc5583b427.html",
