@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T20:50:15Z",
+ "updated_at": "2026-12-19T20:55:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T20:50:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1143 条；从当前候选池保留的 1143 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-19T20:55:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1145 条；从当前候选池保留的 1145 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1143,
-    "total_items": 377,
+    "new_items": 1145,
+    "total_items": 384,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 190,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -53,9 +53,9 @@
       },
       {
        "id": "m58d1744225e6",
-       "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study.",
+       "title": "面向消费者的人工智能的药品广告与药物推荐：对照研究",
        "original_title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study.",
-       "summary": "Advertising shifted treatment selection by LLMs towards the promoted drug.",
+       "summary": "研究通过四项对照实验、33个场景和12个大语言模型，评估药品广告是否改变模型对临床病例的药物推荐。实验1在病例前插入标明付费的药品广告，主要结局为广告药选择相对匹配基线的等权重变化；共分析258559次呼叫，摘要结果被截断。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43212040/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58d1744225e6",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58d1744225e6.html",
@@ -686,6 +686,7 @@
    "m2901b093cfc0",
    "m290847989e46",
    "m296b0fb03b7f",
+   "m29763222d917",
    "m29b69b5f63f2",
    "m29d51e184177",
    "m29d8f4f8b755",
@@ -1466,6 +1467,7 @@
    "md69a6e51367a",
    "md772a91cc596",
    "md7887eae5426",
+   "md7d57ca97dd7",
    "md816b6798839",
    "md8d6347760c7",
    "md8ee65032f56",
@@ -16708,9 +16710,9 @@
    },
    {
     "id": "m1280f97d6fde",
-    "title": "Sycophancy and Social Role Framing in Large Language Models: A Pilot Evaluation Using Guideline-Contradicting Clinical Vignettes",
+    "title": "大语言模型中的谄媚倾向与社会角色设定：基于违背指南临床病例的初步评估",
     "original_title": "Sycophancy and Social Role Framing in Large Language Models: A Pilot Evaluation Using Guideline-Contradicting Clinical Vignettes",
-    "summary": "BackgroundSycophancy, the tendency of large language models (LLMs) to agree with users incorrect beliefs, is a potential safety concern when clinicians or patients use LLM chatbots for health advice.",
+    "summary": "研究评估三种大语言模型对违背临床指南的临床信念的附和程度及用户角色设定的影响。120次查询中5次（4.2%）出现部分同意、无完全同意，且均见于资深临床医生角色，但排除一个病例后结果不稳健。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370294v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1280f97d6fde",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1280f97d6fde.html",
@@ -20735,9 +20737,9 @@
    },
    {
     "id": "m74301b37be50",
-    "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+    "title": "观点：帕特里克·J·肯尼迪：我们衡量精神卫生保健的标准应是人们是否好转",
     "original_title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-    "summary": "This week, the administration is expected to send its rewrite of the federal mental health parity regulations to the White House. As the lead House author of the law those regulations enforce, I hope policymakers and stakeholders alike use this moment to ask…",
+    "summary": "文章作者、众议院《心理健康平等与成瘾公平法》主要起草人帕特里克·J·肯尼迪指出，政府即将向白宫提交联邦精神卫生平价法规修订稿。他呼吁政策制定者以“人们是否真正好转”为标准衡量精神卫生保健，并强调脑部疾病应与其他器官疾病同等承保。",
     "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m74301b37be50",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m74301b37be50.html",
@@ -24739,9 +24741,9 @@
    },
    {
     "id": "ma7c19ecf7b53",
-    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+    "title": "摘要增刊：痴呆照护与心理社会因素",
     "original_title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-    "summary": "Dual-path memory and adaptive cross-attention reconstruction can improve Alzheimer's disease magnetic resonance imaging slice classification, interpretability, and cross-dataset robustness, supporting transparent neuroimaging-assisted decision-making.",
+    "summary": "研究提出可解释的端到端Swin Transformer架构，用于阿尔茨海默病结构MRI的早期脑异常检测，包含双路径记忆增强特征编码及可变形交叉注意力重建归因模块。方法在三个公开MRI数据集上应用切片、缩放、旋转、翻转及亮度/噪声扰动等预处理，摘要未给出结果。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212440/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma7c19ecf7b53",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma7c19ecf7b53.html",
@@ -24761,9 +24763,9 @@
    },
    {
     "id": "m7c28e4fa4d4e",
-    "title": "Abstract Supplement: Drug Development.",
+    "title": "摘要增刊：药物研发",
     "original_title": "Abstract Supplement: Drug Development.",
-    "summary": "These findings suggest that laughter yoga, deep breathing exercises, and Withania somnifera supplementation may exert therapeutic effects in AD through modulation of stress-responsive neuroendocrine pathways, autonomic balance, and metabolic homeostasis.",
+    "summary": "研究评估笑瑜伽、深呼吸及睡茄根提取物补充对阿尔茨海默病相关痴呆患者运动/非运动症状、血糖稳态和应激调节的机制与临床效应。该横断面干预研究纳入110例50–75岁临床诊断AD患者，干预含每周5次、每次60分钟笑瑜伽共3个月及口服WSE 50 g/天共1个月；摘要未报告结果。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212910/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7c28e4fa4d4e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7c28e4fa4d4e.html",
@@ -25425,9 +25427,9 @@
    },
    {
     "id": "m58d1744225e6",
-    "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study.",
+    "title": "面向消费者的人工智能的药品广告与药物推荐：对照研究",
     "original_title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study.",
-    "summary": "Advertising shifted treatment selection by LLMs towards the promoted drug.",
+    "summary": "研究通过四项对照实验、33个场景和12个大语言模型，评估药品广告是否改变模型对临床病例的药物推荐。实验1在病例前插入标明付费的药品广告，主要结局为广告药选择相对匹配基线的等权重变化；共分析258559次呼叫，摘要结果被截断。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212040/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58d1744225e6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58d1744225e6.html",
@@ -25557,9 +25559,9 @@
    },
    {
     "id": "mecf0dd9ffa7f",
-    "title": "Fully Integrated Deep-Ocean Flexible Temperature-Depth Sensor with Neural Network Compensation.",
+    "title": "集成神经网络的完全集成深海柔性温深传感器",
     "original_title": "Fully Integrated Deep-Ocean Flexible Temperature-Depth Sensor with Neural Network Compensation.",
-    "summary": "Earth's deep ocean shapes global heat transport, carbon cycling and abyssal circulation, yet large regions remain undersampled.",
+    "summary": "研究提出可部署于曲面和移动平台的完全集成柔性温深传感器，由低功耗电子单元与激光诱导石墨烯-聚二甲基硅氧烷复合敏感元件构成。该传感器覆盖0–10 MPa静水压，经神经网络与多项式拟合补偿后深度误差≤±0.91%满量程、温度精度≤±0.29°C，并在4812.2 m深海试验中保持结构完整。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43206416/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mecf0dd9ffa7f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mecf0dd9ffa7f.html",
@@ -25601,9 +25603,9 @@
    },
    {
     "id": "mfa570c5ef5c5",
-    "title": "A topographic video model predicts the spatio-functional organization of the human visual system.",
+    "title": "拓扑视频模型预测人类视觉系统的空间功能组织",
     "original_title": "A topographic video model predicts the spatio-functional organization of the human visual system.",
-    "summary": "The human brain organizes visual processing into spatially structured functional clusters.",
+    "summary": "研究提出将预训练视频基础模型的单元空间排列并变换到模拟皮层片的方法，以建模高级视觉皮层动态视觉表征的地形组织。模型在保持任务性能和脑对齐的同时产生空间结构化反应相关，捕捉腹侧与背侧簇（面孔、身体、运动选择性区）及生命性、物体大小和静态/动态内容的选择性分布。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43199432/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfa570c5ef5c5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfa570c5ef5c5.html",
@@ -25978,6 +25980,49 @@
      "分子与药物设计",
      "开源代码仓库",
      "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m29763222d917",
+    "title": "更准确鉴定未知分子的新方法",
+    "original_title": "A better way to identify unknown molecules",
+    "summary": "MIT等开发新型深度学习模型，模拟串联质谱中分子裂解过程，以逆向推断未知化合物、临床生物标志物或环境污染物的结构。该模型内置物理化学知识，可更准确预测裂解、测量碎片并排序候选分子，测试中前10预测准确率最高达92%，并在抑郁症标志物和农药降解产物案例中得到展示。",
+    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m29763222d917",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m29763222d917.html",
+    "source_name": "MIT News - Artificial intelligence",
+    "venue": "MIT News - Artificial intelligence",
+    "published_at": "2026-12-09T10:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 73.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "md7d57ca97dd7",
+    "title": "一种新型记忆形式帮助机器人学习复杂技能",
+    "original_title": "A new form of memory helps robots learn complex skills",
+    "summary": "机器人难以从过去提取相关细节并实时行动。MIT CSAIL与CMU提出“工作空间模型”，让大视觉语言模型离线推理并训练小型模块，使机械臂能毫秒级规划下一步。",
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md7d57ca97dd7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md7d57ca97dd7.html",
+    "source_name": "MIT News - Artificial intelligence",
+    "venue": "MIT News - Artificial intelligence",
+    "published_at": "2026-12-01T21:35:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 74.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "同行评议研究",
+     "多模态模型",
+     "机器学习"
     ]
    }
   ]
