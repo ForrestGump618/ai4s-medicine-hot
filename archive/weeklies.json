@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T13:20:18Z",
+ "updated_at": "2026-12-19T13:25:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T13:20:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 991 条；从当前候选池保留的 991 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T13:25:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 992 条；从当前候选池保留的 992 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 991,
+    "new_items": 992,
     "total_items": 815,
     "selected_items": 20,
     "groups": 10,
@@ -546,7 +546,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 7.9,
+     "heat": 7.8,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1364,6 +1364,7 @@
    "md199fbc05f14",
    "md1c7c302457e",
    "md1ce70ad84db",
+   "md2807df59e25",
    "md2d28b318eca",
    "md2f0ea53a04f",
    "md33ede7d0e24",
@@ -22642,6 +22643,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "医学影像与计算病理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md2807df59e25",
+    "title": "幼儿丧失正常行走能力，九年后疫苗法院裁定其胜诉",
+    "original_title": "A Toddler Lost Her Ability to Walk Normally. Nine Years Later, Vaccine Court Rules in Her Favor.",
+    "summary": "一名幼儿丧失了正常行走能力，九年后美国疫苗法院裁定其一方胜诉。报道标题未披露所涉疫苗、具体伤情或裁决理由等细节。",
+    "url": "https://trialsitenews.com/p/trialsitenews/a-toddler-lost-her-ability-to-walk-normally.-nine-years-later-vaccine-court-rules-in-her-favor.-38020efd",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md2807df59e25",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md2807df59e25.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-19T13:22:48Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
