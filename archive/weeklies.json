@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T18:55:48Z",
+ "updated_at": "2026-12-19T19:00:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T18:55:48Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1001 条；从当前候选池保留的 1001 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T19:00:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1002 条；从当前候选池保留的 1002 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 1001,
-    "total_items": 808,
+    "new_items": 1002,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
@@ -757,6 +757,7 @@
    "m33d3721ca128",
    "m33f719cc2b67",
    "m34146a8fad1e",
+   "m341c81575d6a",
    "m34412c8f85bd",
    "m34706d4e302f",
    "m349f11c6e9a1",
@@ -22859,6 +22860,27 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m341c81575d6a",
+    "title": "全球患者数据助力AI更准确识别罕见遗传病",
+    "original_title": "Global patient data helps AI spot rare genetic disorders more accurately",
+    "summary": "现有用于诊断罕见遗传病的AI系统多基于欧洲或西方人群数据开发。国际团队（含德国波恩大学医院等）证明，这会影响其他祖源背景人群的诊断准确性，而更多元的患者数据可显著提升系统表现。",
+    "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m341c81575d6a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m341c81575d6a.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-19T19:00:08Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "news",
+    "score": 66.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "基因组、单细胞与多组学",
      "公开新闻 / 机构动态",
      "人工智能"
     ]
