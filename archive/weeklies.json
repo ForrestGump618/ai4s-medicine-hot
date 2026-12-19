@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T05:45:16Z",
+ "updated_at": "2026-12-19T05:50:37Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T05:45:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 971 条；从当前候选池保留的 971 条中精选 20 条，覆盖 9 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T05:50:37Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 974 条；从当前候选池保留的 974 条中精选 20 条，覆盖 9 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 971,
-    "total_items": 824,
+    "new_items": 974,
+    "total_items": 810,
     "selected_items": 20,
     "groups": 9,
     "events": 3,
     "sources_total": 190,
-    "sources_ok": 185
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -517,7 +517,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 8.5,
+     "heat": 8.4,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
@@ -613,6 +613,7 @@
    "m0e9d0b8a8b38",
    "m0f41eef5a2aa",
    "m0f64107482e8",
+   "m0f6da63dcb61",
    "m0f8debf35dee",
    "m0faad1bdb71c",
    "m0fe7851e6aeb",
@@ -1104,6 +1105,7 @@
    "m914582adf6d1",
    "m9184811efeba",
    "m91a69830e2a7",
+   "m91bc4ee9fbcf",
    "m926ad1b52932",
    "m92a0684e564f",
    "m92c0613cd010",
@@ -1473,6 +1475,7 @@
    "mf4709af4b860",
    "mf4cc6681cd14",
    "mf4f3a9c8a9e3",
+   "mf50a7894c4f6",
    "mf56924832825",
    "mf5a1b1a1f109",
    "mf60ca2949d2e",
@@ -22190,6 +22193,70 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mf50a7894c4f6",
+    "title": "“逼走”Jeff Dean、布林豪赌RSI：谷歌内部算力争夺战曝光",
+    "original_title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
+    "summary": "《金融时报》披露谷歌AI权力洗牌：布林回归并主导算力分配，Noam Shazeer、Jeff Dean等核心科学家相继离职。Gemini 4 Neon发布之际，谷歌内部算力争夺与人事动荡加剧。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=2&sn=407f21c2f10daeccc84124d43530f99c",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf50a7894c4f6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf50a7894c4f6.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-18T14:29:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 68.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m91bc4ee9fbcf",
+    "title": "GPT-6.3 Astra刚及格、GPT-6.2仅31分：9个大模型连考10天机器人任务，6个不足7分",
+    "original_title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
+    "summary": "阿里、腾讯与国科大团队开源Robot Daily Exam，在6个日常场景中让9个大模型Agent连续10天完成机器人子任务，满分100分。GPT-6.3 Astra以60.21分成为唯一及格者，上一代31.67分，其余6个模型不足7分。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m91bc4ee9fbcf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m91bc4ee9fbcf.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-18T14:29:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m0f6da63dcb61",
+    "title": "GPT-6.3 Astra“封神”演示视频遭质疑？",
+    "original_title": "GPT-6.3 Astra封神视频，被打假了？",
+    "summary": "网友展示GPT-6.3 Astra读眼球倒影、猜手机密码等能力，但相关演示因样本少、字体大小和密码随机性等问题受到质疑。补充测试显示其识别反射文字置信度仅0%～20%，而在5段仅拍手指动作的视频中猜对4次密码。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=1&sn=27cf0b9c4717258299d2b946edf38336",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f6da63dcb61",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f6da63dcb61.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-18T14:29:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
