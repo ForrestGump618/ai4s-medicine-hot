@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T13:45:16Z",
+ "updated_at": "2026-12-19T14:21:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T13:45:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 992 条；从当前候选池保留的 992 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T14:21:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 994 条；从当前候选池保留的 994 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 992,
-    "total_items": 815,
+    "new_items": 994,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
     "sources_total": 190,
-    "sources_ok": 185
+    "sources_ok": 188
    },
    "sections": [
     {
@@ -522,7 +522,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 6.7,
+     "heat": 6.6,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
@@ -534,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 10.4,
+     "heat": 10.2,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -546,7 +546,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 7.8,
+     "heat": 7.6,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -789,6 +789,7 @@
    "m3ba0bdabbe77",
    "m3c20e948fef0",
    "m3c2b87407565",
+   "m3c3650b11431",
    "m3c999ead988c",
    "m3cb03353a177",
    "m3d2700c83053",
@@ -1131,6 +1132,7 @@
    "m9330189c5156",
    "m939470c6aa5a",
    "m93b977f201e6",
+   "m93ba950641e8",
    "m93fcafcaa455",
    "m93fda5665ef4",
    "m941094470cf2",
@@ -22664,6 +22666,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m3c3650b11431",
+    "title": "Anthropic 推出受 Rust 启发的 Rattle 语言，可形式化验证至机器码",
+    "original_title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+    "summary": "Anthropic 发布受 Rust 启发的编程语言 Rattle，旨在将正确性形式化验证延伸至机器码层面。该项目面向 AI 模型编写大部分代码的未来，强调安全性可证明，但明确不用于生产环境。",
+    "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c3650b11431",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c3650b11431.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-19T14:17:14Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m93ba950641e8",
+    "title": "新研究或有助于按女性个体需求定制缺铁治疗",
+    "original_title": "New research could help tailor iron deficiency treatment to women's individual needs",
+    "summary": "研究人员开发机器学习模型，预测女性吸收铁的效率，有望从治疗伊始个体化调整补铁剂量。小型研究中，预计吸收更高效者仅用一半日剂量，铁储备改善无显著差异。",
+    "url": "https://medicalxpress.com/news/2026-12-tailor-iron-deficiency-treatment-women.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m93ba950641e8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m93ba950641e8.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-19T13:00:10Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "机器学习"
     ]
    }
   ]
