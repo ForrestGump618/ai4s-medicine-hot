@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T10:15:37Z",
+ "updated_at": "2026-12-19T10:40:22Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T10:15:37Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 976 条；从当前候选池保留的 976 条中精选 20 条，覆盖 9 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T10:40:22Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 986 条；从当前候选池保留的 986 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 976,
-    "total_items": 810,
+    "new_items": 986,
+    "total_items": 808,
     "selected_items": 20,
-    "groups": 9,
+    "groups": 10,
     "events": 3,
     "sources_total": 190,
     "sources_ok": 187
@@ -208,55 +208,6 @@
         "系统综述",
         "Journal Article",
         "深度学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "AI 安全、伦理与治理",
-     "items": [
-      {
-       "id": "m2b8e521145d5",
-       "title": "医学中的多智能体人工智能：模型异质性、临床审议与患者安全",
-       "original_title": "Multi-agent artificial intelligence in medicine: model heterogeneity, clinical deliberation, and patient safety.",
-       "summary": "文章讨论临床AI从单一模型转向多智能体架构，多个代理分工并就共享建议进行审议。作者指出，模型同源且信息相同可能产生相关误差，主张模型异质性、信息多样性、临床相关对照评估及代理组成与共识的透明报告，以保障患者安全。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43203408/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b8e521145d5",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b8e521145d5.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Ir J Med Sci",
-       "published_at": "2026-12-17T00:00:00Z",
-       "group": "AI 安全、伦理与治理",
-       "type": "paper",
-       "score": 85.2,
-       "score_label": "期刊论文",
-       "tags": [
-        "AI 安全、伦理与治理",
-        "同行评议研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m3aa1835d1e6b",
-       "title": "人工智能用于医疗与人类服务社会照护整合的价值主张：美国密歇根安全网社会照护提供者的质性见解",
-       "original_title": "Value Proposition of AI for Social Care Integration in Health Care and Human Services: Qualitative Insights From Social Care Providers in the Safety Net in Michigan, USA.",
-       "summary": "研究对美国密歇根州16家安全网医疗与人类服务机构的19名社会照护提供者进行半结构化访谈，考察其对AI聊天机器人社会风险筛查的价值主张。同时探讨提供者对用于社会照护整合的其他AI应用的价值认知。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43202361/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3aa1835d1e6b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3aa1835d1e6b.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Med Internet Res",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "AI 安全、伦理与治理",
-       "type": "paper",
-       "score": 82.8,
-       "score_label": "期刊论文",
-       "tags": [
-        "AI 安全、伦理与治理",
-        "同行评议研究",
-        "Journal Article",
-        "大语言模型"
        ]
       }
      ]
@@ -458,6 +409,60 @@
      ]
     },
     {
+     "name": "AI 安全、伦理与治理",
+     "items": [
+      {
+       "id": "m2b8e521145d5",
+       "title": "医学中的多智能体人工智能：模型异质性、临床审议与患者安全",
+       "original_title": "Multi-agent artificial intelligence in medicine: model heterogeneity, clinical deliberation, and patient safety.",
+       "summary": "文章讨论临床AI从单一模型转向多智能体架构，多个代理分工并就共享建议进行审议。作者指出，模型同源且信息相同可能产生相关误差，主张模型异质性、信息多样性、临床相关对照评估及代理组成与共识的透明报告，以保障患者安全。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43203408/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b8e521145d5",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b8e521145d5.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Ir J Med Sci",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "paper",
+       "score": 85.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m2ef23bdb90cd",
+       "title": "ABFormer：一种基于Transformer的模型，通过情境化抗体-抗原嵌入增强抗体-药物偶联物活性预测",
+       "original_title": "ABFormer: a transformer-based model to enhance antibody-drug conjugates activity prediction through contextualized antibody-antigen embedding.",
+       "summary": "研究提出ABFormer框架，整合预训练相互作用编码器的抗体-抗原界面信息与微调分子编码器的连接子、载荷表征，用于ADC活性预测与计算筛选。该模型在留配对评估中优于基线，22个新ADC独立测试集准确率达100%，消融显示预测主要依赖相互作用感知的抗体-抗原表征。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43212605/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2ef23bdb90cd",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2ef23bdb90cd.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Cheminform",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 84.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      }
+     ]
+    },
+    {
      "name": "智能实验与科研智能体",
      "items": [
       {
@@ -517,7 +522,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 7.4,
+     "heat": 7.3,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
@@ -529,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 11.5,
+     "heat": 11.4,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -541,7 +546,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 8.6,
+     "heat": 8.5,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -696,6 +701,7 @@
    "m2765759444ad",
    "m28908189f36b",
    "m28e167f1590e",
+   "m28e7386913c8",
    "m2901b093cfc0",
    "m290847989e46",
    "m296b0fb03b7f",
@@ -727,6 +733,7 @@
    "m2eaba3a1af03",
    "m2ec9bac6ea0f",
    "m2eea12492260",
+   "m2ef23bdb90cd",
    "m2f2bb4160db2",
    "m2fa0af9722e7",
    "m2fbeb20d0778",
@@ -808,6 +815,7 @@
    "m4444d1961bb9",
    "m447df1995b08",
    "m44a4bd2e2471",
+   "m44b0b26b24ba",
    "m44fbda1ea576",
    "m452aede3e8cc",
    "m45460f86ca51",
@@ -941,6 +949,7 @@
    "m6264685aa56e",
    "m62901b99febe",
    "m62a22281c164",
+   "m62c60bf8257c",
    "m6302e6df4a73",
    "m632969c5df18",
    "m6369d2d92928",
@@ -964,6 +973,7 @@
    "m689dfa55d1a5",
    "m68ad3449f556",
    "m6989e84e3917",
+   "m698a66b01325",
    "m69f3336e9a7d",
    "m69ff869b144b",
    "m6a326eaa91dc",
@@ -1077,6 +1087,7 @@
    "m88923a8ed371",
    "m88e27c6f3e48",
    "m88e361ab2c30",
+   "m89a2df34c2b0",
    "m89a3f3115e22",
    "m89a74ee3cc07",
    "m8a1407bc2bd4",
@@ -1300,6 +1311,7 @@
    "mc64c3eb2c28a",
    "mc6ac0f178d80",
    "mc7570d20dfe2",
+   "mc7ae0b06d46c",
    "mc7d120d925df",
    "mc81fd69255ad",
    "mc8c27d15c43c",
@@ -1359,6 +1371,7 @@
    "md59f437ceeb8",
    "md5c7cce05040",
    "md5db678a68fe",
+   "md5e892304c6a",
    "md615967bdccf",
    "md653385ffd49",
    "md772a91cc596",
@@ -1379,6 +1392,7 @@
    "mdb52d36cd511",
    "mdb9c8e10b536",
    "mdba2b44bd3ec",
+   "mdbe718082b34",
    "mdbf92532984d",
    "mdc4e8be72aff",
    "mdc5275128aff",
@@ -1519,6 +1533,7 @@
    "mfee0ce6f6d8e",
    "mff0cb934a5c8",
    "mff2e8e815787",
+   "mff4a4ee211df",
    "mff85d27ceff8",
    "mff93fb3e079c",
    "mff9518551bfd",
@@ -22301,6 +22316,226 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m2ef23bdb90cd",
+    "title": "ABFormer：一种基于Transformer的模型，通过情境化抗体-抗原嵌入增强抗体-药物偶联物活性预测",
+    "original_title": "ABFormer: a transformer-based model to enhance antibody-drug conjugates activity prediction through contextualized antibody-antigen embedding.",
+    "summary": "研究提出ABFormer框架，整合预训练相互作用编码器的抗体-抗原界面信息与微调分子编码器的连接子、载荷表征，用于ADC活性预测与计算筛选。该模型在留配对评估中优于基线，22个新ADC独立测试集准确率达100%，消融显示预测主要依赖相互作用感知的抗体-抗原表征。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212605/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2ef23bdb90cd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2ef23bdb90cd.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Cheminform",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 84.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m28e7386913c8",
+    "title": "妊娠期尿路结石的管理：机器学习能否优化手术策略？一项EAU腔内泌尿外科VISION AI研究",
+    "original_title": "Managing urolithiasis in pregnancy: can machine learning refine our surgical strategy? An EAU endourology VISION AI study.",
+    "summary": "该回顾性多中心队列纳入146例接受输尿管镜治疗的妊娠期尿路结石患者，采用机器学习并结合可解释人工智能分析变量与结石清除状态及围术期并发症的关联。多数手术在孕中期、右侧尿路和全麻下进行，早期和迟发并发症少见，结石清除率为63.3%，仅2.1%需二次输尿管镜。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212322/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m28e7386913c8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m28e7386913c8.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "World J Urol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 83.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "多中心研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mdbe718082b34",
+    "title": "临界动力学调控深度学习，提升性能、实现持续学习并缓解模型崩溃",
+    "original_title": "Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse.",
+    "summary": "研究提出以临界性框架联系深度神经网络的结构、动力学与性能：在80多个预训练模型中，接近临界性与更高性能相关，显式纳入临界性可提升学习速度和准确率。持续学习性能下降和AI生成数据训练中的模型崩溃伴随偏离临界动力学，维持近临界动力学可缓解这些损失。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212309/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdbe718082b34",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdbe718082b34.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nat Commun",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 82.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "md5e892304c6a",
+    "title": "基于18F-FDG PET/CT影像组学特征预测结直肠癌淋巴结转移的初步研究",
+    "original_title": "A Preliminary Study on the Prediction of Lymph Node Metastasis in Colorectal Cancer Based on the Radiomics Features of 18F-FDG PET/CT.",
+    "summary": "该回顾性研究纳入136例结直肠癌根治性切除患者，用LASSO构建原发肿瘤影像组学Rad-score，并结合临床病理变量评估淋巴结转移预测因素。转移组更常见低分化、T3/T4、较大肿瘤、较高CEA和Rad-score；采用ROC、Bootstrap验证、校准曲线和决策曲线评价模型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213023/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md5e892304c6a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md5e892304c6a.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Imaging Radiat Oncol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 75.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "放射组学"
+    ]
+   },
+   {
+    "id": "m698a66b01325",
+    "title": "利用深度学习设计双功能抗生素",
+    "original_title": "Design of dual-function antibiotics using deep learning.",
+    "summary": "研究提出ApexDuo深度学习流程，将肽生成与抗菌和细胞穿透性质的下游优先筛选结合，从5000万条AI生成肽中选出60条合成，52条可溶并测试。Turingcin-46可进入哺乳动物细胞并降低胞内金黄色葡萄球菌和单核细胞增生李斯特菌，在小鼠皮肤脓肿和腹膜炎模型中使细菌负荷最多降低两个数量级。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212320/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m698a66b01325",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m698a66b01325.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nat Chem Biol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 73.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m44b0b26b24ba",
+    "title": "基于成熟协变量的新生儿苯巴比妥给药机器学习：加入谷浓度能否改善性能？",
+    "original_title": "Machine learning with maturational covariates for neonatal phenobarbital dosing: Does adding a trough concentration improve performance?",
+    "summary": "该模拟研究采用成熟协变量构建机器学习模型预测新生儿苯巴比妥剂量，并比较加入第3天谷浓度前后的误差、达标率与安全性。加入谷浓度降低了所有算法的剂量误差；事后模型达标率82.3%，但两种机器学习策略毒性风险均高于标准给药，而MAPB达标率83.9%、毒性风险6.4%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212683/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m44b0b26b24ba",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m44b0b26b24ba.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Br J Clin Pharmacol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 70.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mff4a4ee211df",
+    "title": "GestaltMatcher数据库中全球人群罕见病下一代表型分析性能研究",
+    "original_title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database.",
+    "summary": "研究建立全球GestaltMatcher数据库，纳入8346例患者的10980张正面肖像，评估祖先相关面部差异对罕见病下一代表型分析性能的影响。以非欧洲病例丰富训练与参考库后，非欧洲人群Top-1准确率提高17.1个百分点，且未损害欧洲患者性能，提示全球包容性数据对公平诊断至关重要。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212348/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mff4a4ee211df",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mff4a4ee211df.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nat Genet",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 69.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m89a2df34c2b0",
+    "title": "钆塞酸增强MRI放射组学对肝细胞癌微血管侵犯的增量与预后价值：多中心开发及外部验证",
+    "original_title": "Incremental and Prognostic Value of Gadoxetic Acid-Enhanced MRI Radiomics for Microvascular Invasion in Hepatocellular Carcinoma: Multicentre Development and External Validation.",
+    "summary": "该多中心研究纳入360例手术确诊肝细胞癌患者，构建临床、常规MRI、融合放射组学、临床放射组学联合及简化模型，并在外部队列验证。微血管侵犯占41.7%，临床放射组学联合模型判别性能最高，外部验证AUC为0.77。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212733/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m89a2df34c2b0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m89a2df34c2b0.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Imaging Radiat Oncol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 67.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "Journal Article",
+     "放射组学"
+    ]
+   },
+   {
+    "id": "m62c60bf8257c",
+    "title": "非激素类神经激肽受体拮抗剂治疗绝经期血管舒缩症状的安全性：基于FAERS数据库的真实世界研究",
+    "original_title": "Safety of non-hormonal neurokinin receptor antagonists for the treatment of menopausal vasomotor symptoms: A real-world study based on the FAERS database.",
+    "summary": "该真实世界研究基于FAERS数据库分析非激素类神经激肽受体拮抗剂用于绝经期血管舒缩症状的不良事件信号，纳入2314份fezolinetant和256份elinzanetant女性报告。fezolinetant识别出26个阳性首选术语信号，主要涉及肝脏及相关实验室异常。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212680/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m62c60bf8257c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m62c60bf8257c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int J Gynaecol Obstet",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 65.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "模型验证研究",
+     "Journal Article",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "mc7ae0b06d46c",
+    "title": "Sex differences in quantitative fundus parameters measured by artificial intelligence: a cross-sectional community study.",
+    "original_title": "Sex differences in quantitative fundus parameters measured by artificial intelligence: a cross-sectional community study.",
+    "summary": "Sex differences were observed in most fundus parameters after adjustment for age and measured systemic conditions, but could not be separated from differences in ocular biometry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212491/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc7ae0b06d46c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc7ae0b06d46c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "BMC Ophthalmol",
+    "published_at": "2026-12-17T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "横断面研究",
+     "Journal Article",
      "人工智能"
     ]
    }
