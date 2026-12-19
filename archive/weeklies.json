@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T23:55:18Z",
+ "updated_at": "2026-12-19T00:00:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T23:55:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 928 条；从当前候选池保留的 928 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-19T00:00:19Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 932 条；从当前候选池保留的 932 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 928,
-    "total_items": 820,
+    "new_items": 932,
+    "total_items": 818,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 188
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -509,18 +509,6 @@
    ],
    "events": [
     {
-     "event_id": "evt-daf521998182",
-     "title": "MalusSage 1.0：面向苹果研究的大语言模型",
-     "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 10.4,
-     "importance": 86,
-     "participant_count": 3,
-     "update_count": 3,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3e3b806c0e67",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3e3b806c0e67.html",
-     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858v1?rss=1"
-    },
-    {
      "event_id": "evt-bf73e86bb6f0",
      "title": "生成式人工智能",
      "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
@@ -536,13 +524,25 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 15.5,
+     "heat": 15.4,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m560515b7e560",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m560515b7e560.html",
      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
+     "event_id": "evt-ceb956fbe41d",
+     "title": "MalusSage 1.0：面向苹果研究的大语言模型",
+     "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
+     "heat": 7.9,
+     "importance": 64,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3e3b806c0e67",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3e3b806c0e67.html",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858v1?rss=1"
     },
     {
      "event_id": "evt-a9850c374642",
@@ -1127,10 +1127,12 @@
    "m9c23de839371",
    "m9ca1a7361866",
    "m9cb996676529",
+   "m9df196b44edf",
    "m9e1c29254903",
    "m9e1f34380ccd",
    "m9e3173f5bc07",
    "m9e34cfe01034",
+   "m9e617841f662",
    "m9f28e8687ab7",
    "m9fb5c79c45e5",
    "m9ffc52aa8105",
@@ -1305,6 +1307,7 @@
    "mcf0f45bd3059",
    "mcf735d8ac516",
    "mcf75e5c4541d",
+   "mcf888d643680",
    "mcfafa86d5feb",
    "mcfd79a0e2a2a",
    "mcfe1c13216e7",
@@ -1371,6 +1374,7 @@
    "me15f7cf55bf2",
    "me163f53ea5ff",
    "me1fd4c1e7030",
+   "me2630e81b5e6",
    "me28146750482",
    "me2918f1a8f1c",
    "me2b2165c0631",
@@ -21231,6 +21235,92 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "me2630e81b5e6",
+    "title": "Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)",
+    "original_title": "Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)",
+    "summary": "BackgroundSynovial inflammation in psoriatic arthritis (PsA) lacks a validated histological classification framework.",
+    "url": "https://doi.org/10.64898/2026.11.06.26367442",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me2630e81b5e6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me2630e81b5e6.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 75.0,
+    "score_label": "编辑精选",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "mcf888d643680",
+    "title": "AI facial phenotyping informs variant classification in syndromic inborn errors of immunity",
+    "original_title": "AI facial phenotyping informs variant classification in syndromic inborn errors of immunity",
+    "summary": "Syndromic inborn errors of immunity (IEI) are often recognized late, and genetic testing frequently returns variants of uncertain significance (VUS).",
+    "url": "https://doi.org/10.64898/2026.12.08.26369484",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf888d643680",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf888d643680.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 67.0,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9df196b44edf",
+    "title": "Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy",
+    "original_title": "Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy",
+    "summary": "Background and Objectives: High-frequency oscillations (HFOs) predict post-operative seizure outcome at the group level, yet individual patient-level prognostic data are lacking.",
+    "url": "https://doi.org/10.64898/2026.12.16.26370483",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9df196b44edf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9df196b44edf.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 66.5,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m9e617841f662",
+    "title": "ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes",
+    "original_title": "ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes",
+    "summary": "Alzheimer's disease (AD) exhibits substantial biological and clinical heterogeneity, posing critical challenges for advancing precision medicine.",
+    "url": "https://doi.org/10.64898/2026.11.16.26368224",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9e617841f662",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9e617841f662.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 64.8,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
