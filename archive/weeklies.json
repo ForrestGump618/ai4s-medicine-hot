@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T10:40:22Z",
+ "updated_at": "2026-12-19T10:45:24Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T10:40:22Z",
+   "generated_at": "2026-12-19T10:45:24Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 986 条；从当前候选池保留的 986 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
     "new_items": 986,
-    "total_items": 808,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -534,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 11.4,
+     "heat": 11.3,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -22519,9 +22519,9 @@
    },
    {
     "id": "mc7ae0b06d46c",
-    "title": "Sex differences in quantitative fundus parameters measured by artificial intelligence: a cross-sectional community study.",
+    "title": "人工智能测量的定量眼底参数性别差异：一项横断面社区研究",
     "original_title": "Sex differences in quantitative fundus parameters measured by artificial intelligence: a cross-sectional community study.",
-    "summary": "Sex differences were observed in most fundus parameters after adjustment for age and measured systemic conditions, but could not be separated from differences in ocular biometry.",
+    "summary": "该横断面社区研究纳入中国赣州21,844名参与者（32,576只眼），用人工智能量化49项眼底参数，并以广义估计方程分析性别差异及全身疾病交互作用。经完全调整和FDR校正后，49项中41项存在性别差异，以视盘垂直/水平比等指标差异最大。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212491/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc7ae0b06d46c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc7ae0b06d46c.html",
