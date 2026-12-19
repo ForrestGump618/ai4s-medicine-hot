@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T01:25:19Z",
+ "updated_at": "2026-12-19T01:30:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T01:25:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 937 条；从当前候选池保留的 937 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-19T01:30:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 938 条；从当前候选池保留的 938 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 937,
-    "total_items": 815,
+    "new_items": 938,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 184
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -611,6 +611,7 @@
    "m0ae048830f2a",
    "m0b6c7352daf2",
    "m0b84ba5fd60c",
+   "m0b998a9ebd8b",
    "m0bf35d490850",
    "m0c1df59fa061",
    "m0cdf3e2d9737",
@@ -21420,6 +21421,26 @@
     "source_name": "微信公众号 · 胡大一大夫",
     "venue": "微信公众号 · 胡大一大夫",
     "published_at": "2026-12-19T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0b998a9ebd8b",
+    "title": "器官捐献者与肾病患者获国家最高服务荣誉",
+    "original_title": "Organ Donors and Kidney Patients Receive Top National Service Honors",
+    "summary": "美国肾脏病患者协会宣布，其30余名成员因在活体器官捐献者保护、疾病筛查及无党派患者选民登记等工作中的突出贡献而获得国家荣誉。该协会还提出到2028年将患者选民登记目标提升至100万人。",
+    "url": "https://www.prnewswire.com/news-releases/organ-donors-and-kidney-patients-receive-top-national-service-honors-302972112.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0b998a9ebd8b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0b998a9ebd8b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-19T01:24:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
