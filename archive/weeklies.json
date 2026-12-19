@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T20:55:16Z",
+ "updated_at": "2026-12-19T21:10:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T20:55:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1145 条；从当前候选池保留的 1145 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-19T21:10:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1146 条；从当前候选池保留的 1146 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1145,
-    "total_items": 384,
+    "new_items": 1146,
+    "total_items": 385,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1585,6 +1585,7 @@
    "mf1d91f50afd6",
    "mf21aa13104f6",
    "mf230282de5fa",
+   "mf24306bd44e4",
    "mf2a7ba416654",
    "mf2ea5a7796a1",
    "mf2f6d1c510e5",
@@ -26023,6 +26024,27 @@
      "同行评议研究",
      "多模态模型",
      "机器学习"
+    ]
+   },
+   {
+    "id": "mf24306bd44e4",
+    "title": "宣布 ProtoStar 项目：让公共资助科学为 AI 做好准备",
+    "original_title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+    "summary": "宣布 Project ProtoStar 项目，目标是使公共资助的科学为 AI 做好准备。原文未提供更多研究或资讯细节。",
+    "url": "https://huggingface.co/blog/announcing-project-protostar",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf24306bd44e4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf24306bd44e4.html",
+    "source_name": "Hugging Face · 博客",
+    "venue": "Hugging Face · 博客",
+    "published_at": "2026-10-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
