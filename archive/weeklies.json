@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T12:05:15Z",
+ "updated_at": "2026-12-19T12:10:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T12:05:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 986 条；从当前候选池保留的 986 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T12:10:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 991 条；从当前候选池保留的 991 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 986,
-    "total_items": 815,
+    "new_items": 991,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
@@ -522,7 +522,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 7.1,
+     "heat": 7.0,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
@@ -576,6 +576,7 @@
    "m008bb20c0a9a",
    "m00d3b4af452b",
    "m00ee64e77a0d",
+   "m010b74c6deaf",
    "m01b6f2526bef",
    "m01c4aadfcabd",
    "m01d2c111d970",
@@ -617,6 +618,7 @@
    "m0d0c71cb4db3",
    "m0e76a09c3a70",
    "m0e9d0b8a8b38",
+   "m0f29f5693dec",
    "m0f41eef5a2aa",
    "m0f64107482e8",
    "m0f6da63dcb61",
@@ -638,6 +640,7 @@
    "m13f79f3441a9",
    "m14227d62c0a7",
    "m150e5aa98b67",
+   "m153d24a9d6b4",
    "m155ba955fa72",
    "m155bc483a174",
    "m15a7bf1ee76d",
@@ -1045,6 +1048,7 @@
    "m7e0589f265d2",
    "m7e2f7ada11ce",
    "m7e77d1533b17",
+   "m7e862dd3812d",
    "m7f289f8ea5c6",
    "m7f34ccd48b8a",
    "m7ff6e7109533",
@@ -1327,6 +1331,7 @@
    "mcae3272a568f",
    "mcb3b5a5491f3",
    "mcb4a95b3a6b3",
+   "mcb8e5f168f02",
    "mcb942de96c82",
    "mcbdfaeefa119",
    "mcbf8f5d12eed",
@@ -22537,6 +22542,107 @@
      "横断面研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mcb8e5f168f02",
+    "title": "Anthropic将禁止Claude用户开展AI预训练研究，却豁免自家实验室",
+    "original_title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+    "summary": "Anthropic表示，从下一代Opus模型起将阻止与大型语言模型预训练相关的请求，并在训练中限制此类能力，目标是使公开版Claude的AI研究能力不明显超过Claude Opus 5.5。其自家实验室不受此限制，引发外界对安全之外动机的怀疑。",
+    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb8e5f168f02",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb8e5f168f02.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-19T12:04:45Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 68.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m010b74c6deaf",
+    "title": "FDA授予Dompé的AKC候选疗法突破性疗法认定",
+    "original_title": "FDA grants breakthrough status to Dompé’s AKC therapy candidate",
+    "summary": "Dompé的isociclosporin HCl候选疗法获FDA突破性疗法认定，用于治疗慢性眼病AKC的体征和症状，目前尚无FDA批准的特异性疗法。该药正在一项为期六周的III期随机双盲试验中与安慰剂对照，此前II期ISAAK试验显示4周后体征和症状较对照有统计学显著改善。",
+    "url": "https://www.pharmaceutical-business-review.com/news/fda-grants-breakthrough-status-to-dompes-akc-therapy-candidate/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m010b74c6deaf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m010b74c6deaf.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-18T12:05:45Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0f29f5693dec",
+    "title": "诺和诺德下一代肥胖症药物Glemway获FDA批准",
+    "original_title": "Novo’s next-gen obesity drug Glemway gains FDA approval",
+    "summary": "Glemway（原CagriSema）为每周一次注射，由司美格鲁肽和卡格列肽组成，获批用于肥胖或超重且至少有一种体重相关疾病的成人，配合低热量饮食和运动。REDEFINE 1试验中，68周时Glemway组平均减重20.4%（约48磅），安慰剂组为2.8%（约7磅），92.2%的Glemway组患者体重下降至少5%。",
+    "url": "https://www.pharmaceutical-business-review.com/news/novos-next-gen-obesity-drug-glemway-gains-fda-approval/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f29f5693dec",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f29f5693dec.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-18T12:05:42Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m153d24a9d6b4",
+    "title": "欧盟委员会批准辉瑞Talzenna联合方案治疗前列腺癌",
+    "original_title": "EC approves Pfizer’s Talzenna combo for prostate cancer",
+    "summary": "欧盟委员会批准Talzenna联合Xtandi用于携带HRR基因突变的转移性激素敏感性前列腺癌成人，此前该方案已获批用于不适合化疗的转移性去势抵抗性前列腺癌。III期TALAPRO-3研究显示，与对照组相比，Talzenna组影像学进展或死亡风险降低52%。",
+    "url": "https://www.pharmaceutical-business-review.com/news/ec-approves-pfizers-talzenna-combo/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m153d24a9d6b4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m153d24a9d6b4.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-17T11:15:16Z",
+    "group": "疾病管理与治疗决策",
+    "type": "news",
+    "score": 48.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "疾病管理与治疗决策",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m7e862dd3812d",
+    "title": "NorthStar与Ironfist合作推进实体瘤诊疗一体化",
+    "original_title": "NorthStar, Ironfist collaborate to advance solid tumour theranostics",
+    "summary": "NorthStar将为Ironfist Therapeutics提供放射性标记、分析开发和工艺确认等CDMO服务，并供应铜-64 PET显像剂和镥-177治疗候选药物，用于其即将开展的I期TAMRAD-ONE研究。该研究计划在澳大利亚启动，早期成像结果预计于2027年第一季度公布，并计划2027年中在美国增设试验中心。",
+    "url": "https://www.pharmaceutical-business-review.com/news/northstar-ironfist-collaborate-to-advance/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e862dd3812d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e862dd3812d.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-16T11:29:00Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 45.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
