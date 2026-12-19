@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T18:00:19Z",
+ "updated_at": "2026-12-19T18:15:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T18:00:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 997 条；从当前候选池保留的 997 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T18:15:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 999 条；从当前候选池保留的 999 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 997,
-    "total_items": 814,
+    "new_items": 999,
+    "total_items": 815,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
@@ -534,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 9.2,
+     "heat": 9.1,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -546,7 +546,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 6.9,
+     "heat": 6.8,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1098,6 +1098,7 @@
    "m89a3f3115e22",
    "m89a74ee3cc07",
    "m8a1407bc2bd4",
+   "m8a1ea05cb4ef",
    "m8ac58bca959b",
    "m8c452607a557",
    "m8c65919e7977",
@@ -1372,6 +1373,7 @@
    "md2d28b318eca",
    "md2f0ea53a04f",
    "md33ede7d0e24",
+   "md3564c172970",
    "md3da547ca2f1",
    "md3df8f8c96a5",
    "md48e972b96ae",
@@ -22773,6 +22775,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md3564c172970",
+    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+    "original_title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+    "summary": "张德强在MEET2027演讲中探讨AI推动生物工程走向可编程时代。生命科学正从预测结构走向设计功能，迎来关键跃迁。",
+    "url": "https://www.qbitai.com/2026/12/517993.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3564c172970",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3564c172970.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-19T00:48:24Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m8a1ea05cb4ef",
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "original_title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "summary": "菲尔兹奖得主陶哲轩一天连发3篇AI相关论文，其中用35页篇幅解释AI仅用5页给出的证明。他认为未来数学论文的价值更多体现在叙事上。",
+    "url": "https://www.qbitai.com/2026/12/517995.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8a1ea05cb4ef",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8a1ea05cb4ef.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-19T00:44:48Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
