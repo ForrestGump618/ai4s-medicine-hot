@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T09:50:16Z",
+ "updated_at": "2026-12-19T09:55:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T09:50:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 974 条；从当前候选池保留的 974 条中精选 20 条，覆盖 9 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T09:55:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 975 条；从当前候选池保留的 975 条中精选 20 条，覆盖 9 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 974,
+    "new_items": 975,
     "total_items": 810,
     "selected_items": 20,
     "groups": 9,
@@ -1015,6 +1015,7 @@
    "m7852560e687d",
    "m785bf794c3aa",
    "m78749d80f63a",
+   "m7874f9c53e3b",
    "m78a500ec5b0b",
    "m792fc87d231c",
    "m79566999cdd3",
@@ -22257,6 +22258,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m7874f9c53e3b",
+    "title": "支持协作学术环境中生物医学研究的智能体AI环境",
+    "original_title": "An agentic AI environment to support biomedical research in collaborative academic environments",
+    "summary": "智能体AI已降低生物医学研究者将计算与统计方法融入日常研究的门槛，用于项目设计、分析与论文撰写，但仍需技术能力、标准操作规程及数据隐私安全规则。作者提出Murmurent——位于智能体AI之下的共享软件层，提供多成员项目协作基础设施及面向软件开发、统计、可视化、文献检索等任务的专用智能体。",
+    "url": "https://doi.org/10.34133/csbj.0333",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7874f9c53e3b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7874f9c53e3b.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "Computational and Structural Biotechnology Journal",
+    "published_at": "2026-12-17T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "paper",
+    "score": 80.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "智能实验与科研智能体",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
     ]
    }
   ]
