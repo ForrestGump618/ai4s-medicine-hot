@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T07:30:22Z",
+ "updated_at": "2026-12-19T07:35:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T07:30:22Z",
+   "generated_at": "2026-12-19T07:35:19Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 974 条；从当前候选池保留的 974 条中精选 20 条，覆盖 9 个研究方向，整理 3 个多来源事件。",
    "stats": {
     "new_items": 974,
-    "total_items": 808,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 9,
     "events": 3,
@@ -517,7 +517,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 8.1,
+     "heat": 8.0,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
