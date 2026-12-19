@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T02:40:17Z",
+ "updated_at": "2026-12-19T02:42:04Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T02:40:17Z",
+   "generated_at": "2026-12-19T02:42:04Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 939 条；从当前候选池保留的 939 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
     "new_items": 939,
-    "total_items": 796,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 188
+    "sources_ok": 187
    },
    "sections": [
     {
