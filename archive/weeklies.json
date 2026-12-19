@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T06:05:16Z",
+ "updated_at": "2026-12-19T06:10:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T06:05:16Z",
+   "generated_at": "2026-12-19T06:10:18Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 974 条；从当前候选池保留的 974 条中精选 20 条，覆盖 9 个研究方向，整理 3 个多来源事件。",
    "stats": {
     "new_items": 974,
@@ -23,7 +23,7 @@
     "groups": 9,
     "events": 3,
     "sources_total": 190,
-    "sources_ok": 186
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -529,7 +529,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 13.0,
+     "heat": 12.9,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
