@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T04:35:14Z",
+ "updated_at": "2026-12-19T04:40:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T04:35:14Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 951 条；从当前候选池保留的 951 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-19T04:40:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 970 条；从当前候选池保留的 970 条中精选 20 条，覆盖 9 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 951,
-    "total_items": 827,
+    "new_items": 970,
+    "total_items": 812,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 9,
     "events": 4,
     "sources_total": 190,
     "sources_ok": 186
@@ -213,77 +213,6 @@
      ]
     },
     {
-     "name": "生理监测与数字健康",
-     "items": [
-      {
-       "id": "mabde912b25fb",
-       "title": "当前验证实践削弱外科人工智能发展",
-       "original_title": "Current validation practice undermines surgical AI development.",
-       "summary": "研究通过92名国际专家的多阶段德尔菲流程，梳理外科视频AI分析在数据、指标选择/配置及汇总报告三方面的验证陷阱。系统综述显示这些陷阱普遍存在，实验表明忽略时间和层级结构会低估不确定性、掩盖关键失效模式并改变算法排名，作者据此提出共识最佳实践。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43199534/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabde912b25fb",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabde912b25fb.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Nat Biomed Eng",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 91.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "系统综述",
-        "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "me6658a1b54d0",
-       "title": "人工神经网络在麻醉中的应用：系统综述",
-       "original_title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
-       "summary": "该系统综述检索四个数据库，纳入14项在术中麻醉场景使用新型或实质性改变神经网络架构的研究。模型主要用于麻醉深度（71.3%）、丙泊酚自动给药（28.6%）和并发症预测（7.1%），分类准确率为90.1%–100%。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6658a1b54d0",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6658a1b54d0.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Anaesth Crit Care Pain Med",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 89.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "系统综述",
-        "Journal Article",
-        "神经网络"
-       ]
-      },
-      {
-       "id": "m2761296f5176",
-       "title": "基于AI预测青少年特发性脊柱侧凸患者个体化术后3D脊柱畸形参数",
-       "original_title": "AI-based prediction of patient-specific 3D postoperative spinal deformity parameters in adolescent idiopathic scoliosis.",
-       "summary": "研究针对青少年特发性脊柱侧凸，利用术前和围术期人口学、影像及临床数据，构建人工智能框架以在术前预测术后1年的三维脊柱畸形参数。方法为回顾性队列，纳入2000—2024年澳大利亚单中心329例接受胸腔镜前路脊柱融合术的患者，并开发三种人工神经网络分类器进行探索性预测。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43190932/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2761296f5176",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2761296f5176.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Spine Deform",
-       "published_at": "2026-12-15T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 82.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "回顾性研究",
-        "Journal Article",
-        "神经网络"
-       ]
-      }
-     ]
-    },
-    {
      "name": "AI 安全、伦理与治理",
      "items": [
       {
@@ -431,6 +360,55 @@
      ]
     },
     {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "mabde912b25fb",
+       "title": "当前验证实践削弱外科人工智能发展",
+       "original_title": "Current validation practice undermines surgical AI development.",
+       "summary": "研究通过92名国际专家的多阶段德尔菲流程，梳理外科视频AI分析在数据、指标选择/配置及汇总报告三方面的验证陷阱。系统综述显示这些陷阱普遍存在，实验表明忽略时间和层级结构会低估不确定性、掩盖关键失效模式并改变算法排名，作者据此提出共识最佳实践。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43199534/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabde912b25fb",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabde912b25fb.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Nat Biomed Eng",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 91.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "系统综述",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "me6658a1b54d0",
+       "title": "人工神经网络在麻醉中的应用：系统综述",
+       "original_title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
+       "summary": "该系统综述检索四个数据库，纳入14项在术中麻醉场景使用新型或实质性改变神经网络架构的研究。模型主要用于麻醉深度（71.3%）、丙泊酚自动给药（28.6%）和并发症预测（7.1%），分类准确率为90.1%–100%。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6658a1b54d0",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6658a1b54d0.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Anaesth Crit Care Pain Med",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 89.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "系统综述",
+        "Journal Article",
+        "神经网络"
+       ]
+      }
+     ]
+    },
+    {
      "name": "疾病管理与治疗决策",
      "items": [
       {
@@ -505,20 +483,59 @@
        ]
       }
      ]
+    },
+    {
+     "name": "药物发现与药理",
+     "items": [
+      {
+       "id": "m383983fddd75",
+       "title": "结合高通量筛选与机器学习预测二元及三元无定形固体分散体增溶的框架",
+       "original_title": "Combined high-throughput screening and machine learning framework for predicting solubility enhancement in binary and ternary amorphous solid dispersions.",
+       "summary": "研究建立高通量筛选与机器学习结合的数据驱动框架，生成1812个二元和三元固体分散体处方。TabPFN预测性能最佳（准确率96.7%），模型解释显示API分子性质与聚合物特征为主要决定因素。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43211995/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m383983fddd75",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m383983fddd75.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Eur J Pharm Sci",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "药物发现与药理",
+       "type": "paper",
+       "score": 85.5,
+       "score_label": "编辑精选",
+       "tags": [
+        "药物发现与药理",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      }
+     ]
     }
    ],
    "events": [
     {
+     "event_id": "evt-ceb956fbe41d",
+     "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
+     "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
+     "heat": 11.3,
+     "importance": 85,
+     "participant_count": 3,
+     "update_count": 2,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m841745779994",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m841745779994.html",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211733/"
+    },
+    {
      "event_id": "evt-bf73e86bb6f0",
-     "title": "生成式人工智能",
-     "summary": "该文从哲学角度分析生成式AI（尤其语言模型），依据训练构建、行为表现与内部机制证据评估其能力与局限，并区分死记与泛化。随后讨论机制可解释性对意义指称、世界模型与接地、推理、能动性和意识的含义。",
-     "heat": 5.1,
-     "importance": 76,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me4c75f3e235f",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me4c75f3e235f.html",
-     "url": "https://arxiv.org/abs/2612.26960"
+     "title": "“人工自然智能”？测试生成式AI平台对药物-草药相互作用提供准确医学建议的能力",
+     "summary": "研究让三年级药学学生对39种FDA批准药物与10种常用草药的药物-草药相互作用风险进行编码，并由持证药师核实文献支持风险。ChatGPT4.0和Bard PaLM 2在多数组合中准确性和特异性≥70%，但敏感性未达70%，临床证据有限的草药预测价值最低。",
+     "heat": 9.4,
+     "importance": 84,
+     "participant_count": 3,
+     "update_count": 2,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/medabe172b6b0",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/medabe172b6b0.html",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211277/"
     },
     {
      "event_id": "evt-5b8ec49481e0",
@@ -531,18 +548,6 @@
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m560515b7e560",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m560515b7e560.html",
      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-    },
-    {
-     "event_id": "evt-ceb956fbe41d",
-     "title": "MalusSage 1.0：面向苹果研究的大语言模型",
-     "summary": "开发基于270亿参数骨干的苹果研究证据锚定大语言模型MalusSage 1.0，以55.6万篇领域文档持续预训练、25万条指令对微调，并用双轨RAG整合文献与多组学数据。检索增强使事实抽取准确率提升29.4–47.7个百分点，证据支持答案比例由69.33%升至86.93%，专家评分由2.10升至2.70。",
-     "heat": 6.9,
-     "importance": 64,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3e3b806c0e67",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3e3b806c0e67.html",
-     "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772858v1?rss=1"
     },
     {
      "event_id": "evt-a9850c374642",
@@ -674,6 +679,7 @@
    "m2149d904cb99",
    "m216c362a1bea",
    "m2181948864f0",
+   "m2227f2c3cfea",
    "m223d4b2f341e",
    "m226155416f8f",
    "m22ebd1ca8d52",
@@ -724,6 +730,7 @@
    "m2d08b72413b7",
    "m2d0b53479502",
    "m2d57321a5d73",
+   "m2d730d13b7b1",
    "m2dcfbf057b21",
    "m2dd42cdab33b",
    "m2dd9fd68fc47",
@@ -764,6 +771,7 @@
    "m37e0b972ea4c",
    "m37fd79522c07",
    "m38093a821644",
+   "m383983fddd75",
    "m388089dba087",
    "m389516b14e48",
    "m38c89b26bd4c",
@@ -878,6 +886,7 @@
    "m5221e36df29e",
    "m523c5d8366fb",
    "m5272a945d25e",
+   "m52f2b7d59656",
    "m5344e46c0de1",
    "m534ae5d88726",
    "m5384c195a432",
@@ -972,6 +981,7 @@
    "m6b64e9794560",
    "m6bc9cff36488",
    "m6c1a00f0dc60",
+   "m6c39166287e2",
    "m6ca38264f8d2",
    "m6ccd9519f5fb",
    "m6d235115f980",
@@ -981,6 +991,7 @@
    "m6ddbfd06d89b",
    "m6e2a4667b47b",
    "m6e389d19611f",
+   "m6eaaf831b9af",
    "m6ed163eeca37",
    "m6f9e2f2d2060",
    "m700bef90406c",
@@ -994,6 +1005,7 @@
    "m74172f546f16",
    "m74301b37be50",
    "m7471caa620a7",
+   "m751086f3c3fd",
    "m758bacd73c48",
    "m759f873f7e87",
    "m75c9e0b8346c",
@@ -1055,6 +1067,7 @@
    "m83b69841302c",
    "m83e5c9fd9b87",
    "m83f76c229269",
+   "m841745779994",
    "m841c42450bc4",
    "m846bde726b40",
    "m849834dde9a2",
@@ -1106,6 +1119,7 @@
    "m926ad1b52932",
    "m92a0684e564f",
    "m92c0613cd010",
+   "m92ed8b71347d",
    "m930744b5cd39",
    "m9330189c5156",
    "m939470c6aa5a",
@@ -1218,18 +1232,22 @@
    "mb35d68fbff3b",
    "mb36a22b99458",
    "mb3b75be258d6",
+   "mb3c7c4a93f9c",
    "mb426b6133d74",
+   "mb4728059072b",
    "mb4b8bc2c61cd",
    "mb503c52d581b",
    "mb50db959e395",
    "mb522625d390a",
    "mb5c08b73a540",
+   "mb601caa32d84",
    "mb6907b3459bb",
    "mb6e03824446e",
    "mb7e517296884",
    "mb81ae8421dca",
    "mb82e0eda3cbc",
    "mb8a8be7a2037",
+   "mb8dd6a81132d",
    "mb8ef2bbb305d",
    "mb905efdfb9bb",
    "mb9472e257c1f",
@@ -1293,6 +1311,7 @@
    "mc81fd69255ad",
    "mc8c27d15c43c",
    "mc8d72cfe5923",
+   "mc91e91a1840c",
    "mc95b9a1a28cc",
    "mc99577d4db8f",
    "mc999bc4602b1",
@@ -1331,6 +1350,7 @@
    "md0606146ac30",
    "md08c23c11ddb",
    "md0b9b79582ea",
+   "md177ee88d5ab",
    "md199fbc05f14",
    "md1c7c302457e",
    "md1ce70ad84db",
@@ -1363,6 +1383,7 @@
    "mda9ac871e25b",
    "mda9f50667c5c",
    "mdb1afa50d7b7",
+   "mdb52d36cd511",
    "mdb9c8e10b536",
    "mdba2b44bd3ec",
    "mdbf92532984d",
@@ -1379,6 +1400,7 @@
    "mdd5e7d3bb2db",
    "mde9c73fed781",
    "mdec53375f111",
+   "mded395e0f211",
    "mdefbf7dec988",
    "mdf8e3100a28f",
    "mdf97dadf21fb",
@@ -1408,6 +1430,7 @@
    "me4c75f3e235f",
    "me4ee7f271d6e",
    "me5591b94ae30",
+   "me5619836af7b",
    "me58e468b35eb",
    "me5b2f46e9be5",
    "me63596920f0f",
@@ -1435,6 +1458,7 @@
    "mecf2b473a0df",
    "med24ebb43191",
    "med87731ac3c3",
+   "medabe172b6b0",
    "medc93c77b705",
    "mede09f596f36",
    "mee67f52f0b37",
@@ -21551,14 +21575,14 @@
    },
    {
     "id": "ma704b46d4384",
-    "title": "AI助手与医生手动检索国家和地方临床指南的比较（Clinical Arena）：随机交叉研究",
+    "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
     "original_title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
-    "summary": "随机交叉研究纳入156名执业医生，比较AI助手检索并引用国家与地方指南与手动检索对临床问题作答的速度、准确性和安全性。助手组中位答题时间更短（121秒对158秒）、完全正确率更高（58%对46%），不安全回答更少（3.3%对7.6%）。",
+    "summary": "arXiv:2612.29127v1 Announce Type: cross Abstract: Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safet…",
     "url": "https://arxiv.org/abs/2612.29127",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma704b46d4384",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma704b46d4384.html",
-    "source_name": "arXiv cs.CL",
-    "venue": "arXiv cs.CL",
+    "source_name": "arXiv cs.HC",
+    "venue": "arXiv cs.HC",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -21679,14 +21703,14 @@
    },
    {
     "id": "m7e2f7ada11ce",
-    "title": "Omni-PsyBench：评估文本与语音语言模型的多会话咨询能力",
+    "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
     "original_title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
-    "summary": "推出中文基准Omni-PsyBench，模拟具有持续记忆和动态情绪认知状态的多会话CBT来访者，并从临床量表、目标、来访者状态与安全等多维度评估。评估22个文本模型和11个语音系统后发现，前沿模型同理心得分高但CBT技能较低，原生交互语音系统仍落后于级联文本转语音流程。",
+    "summary": "We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills.",
     "url": "https://arxiv.org/abs/2612.28948",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e2f7ada11ce",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e2f7ada11ce.html",
-    "source_name": "arXiv cs.AI",
-    "venue": "arXiv cs.AI",
+    "source_name": "arXiv cs.HC",
+    "venue": "arXiv cs.HC",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -21738,6 +21762,424 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m841745779994",
+    "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
+    "original_title": "UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study.",
+    "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211733/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m841745779994",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m841745779994.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Am J Clin Nutr",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 85.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "横断面研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "medabe172b6b0",
+    "title": "“人工自然智能”？测试生成式AI平台对药物-草药相互作用提供准确医学建议的能力",
+    "original_title": "\"Artificial natural intelligence\"? Testing the ability of generative AI platforms to provide accurate medical advice about drug-herb interactions in a natural medicines course.",
+    "summary": "研究让三年级药学学生对39种FDA批准药物与10种常用草药的药物-草药相互作用风险进行编码，并由持证药师核实文献支持风险。ChatGPT4.0和Bard PaLM 2在多数组合中准确性和特异性≥70%，但敏感性未达70%，临床证据有限的草药预测价值最低。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211277/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/medabe172b6b0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/medabe172b6b0.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Curr Pharm Teach Learn",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 84.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "mb8dd6a81132d",
+    "title": "CLARA：用于探索重病患者照护目标的生成式AI对话代理",
+    "original_title": "CLARA: A Generative AI Conversational Agent for Exploring Goals-of-Care in Seriously Ill Patients.",
+    "summary": "该两阶段试点研究评估AI对话代理CLARA在转移性癌症门诊患者中开展重病对话的可行性、可用性和可接受性。27名转诊患者中15名入组并完成对话与调查，可用性量表均分76.0，未出现不良事件或痛苦相关退出。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211702/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8dd6a81132d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8dd6a81132d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Pain Symptom Manage",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 83.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m383983fddd75",
+    "title": "结合高通量筛选与机器学习预测二元及三元无定形固体分散体增溶的框架",
+    "original_title": "Combined high-throughput screening and machine learning framework for predicting solubility enhancement in binary and ternary amorphous solid dispersions.",
+    "summary": "研究建立高通量筛选与机器学习结合的数据驱动框架，生成1812个二元和三元固体分散体处方。TabPFN预测性能最佳（准确率96.7%），模型解释显示API分子性质与聚合物特征为主要决定因素。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211995/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m383983fddd75",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m383983fddd75.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Eur J Pharm Sci",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 85.5,
+    "score_label": "编辑精选",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m2d730d13b7b1",
+    "title": "基于机器学习预测创伤患者脓毒症及院内死亡：全国性回顾性队列模型开发与验证",
+    "original_title": "Machine Learning-Based Prediction of Sepsis and Associated In-Hospital Mortality in Trauma Patients: A Nationwide Retrospective Cohort Study for Model Development and Validation.",
+    "summary": "研究利用韩国全国创伤数据库2017—2022年19家创伤中心数据开发并内部验证脓毒症预测模型，并用2023年4家中心数据做时间外部验证。模型基于21个院前和院内变量构建为最佳算法集成，以SHAP解释并将预测概率三分位分析与院内死亡关联。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212216/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2d730d13b7b1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2d730d13b7b1.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Surg Res",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 79.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mdb52d36cd511",
+    "title": "两种鳞癌队列复发预测中全切片聚合策略的比较评估",
+    "original_title": "Comparative Evaluation of Whole Slide Aggregation Strategies for Recurrence Prediction Across Two Squamous Carcinoma Cohorts.",
+    "summary": "研究在两个鳞状细胞癌队列中以复发预测为共同任务，系统比较病理基础模型表征及下游聚合策略。评估15个病理基础模型、4种聚合策略和5个全切片编码器，并分析性能差异及与临床变量融合的增量价值。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211730/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdb52d36cd511",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdb52d36cd511.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Lab Invest",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 76.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m2227f2c3cfea",
+    "title": "MVP-DBP：整合多视图蛋白语言模型的DNA结合蛋白识别",
+    "original_title": "MVP-DBP: Integrating multi-view protein language models for DNA-binding protein identification.",
+    "summary": "提出无比对框架MVP-DBP，融合ESM-2、ProtBert和ProtT5的残基级表征，并用Transformer编码器捕获全局序列依赖。在去同源独立测试集上MCC达0.6894，多数指标具竞争力且无需显式进化图谱，高注意力区域与已知DNA结合特征仅中度吻合。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211950/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2227f2c3cfea",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2227f2c3cfea.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int J Biol Macromol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 76.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "md177ee88d5ab",
+    "title": "利用多光子成像与深度学习对胃肠道间质瘤血管进行无标记自动检测",
+    "original_title": "Label-free, Automatic Blood Vessel Detection in Gastrointestinal Stromal Tumors Using Multiphoton Imaging and Deep Learning.",
+    "summary": "研究结合双光子激发荧光和二次谐波多光子显微成像与深度学习，构建分类网络和检测网络，实现胃肠道间质瘤无标记自动血管检测。成像可区分肿瘤与非肿瘤区域，分类网络准确性良好，血管检测模型也获得满意结果。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211729/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md177ee88d5ab",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md177ee88d5ab.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Lab Invest",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 73.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mc91e91a1840c",
+    "title": "新生儿手术围术期死亡风险计算器：AATS质量网关先天性倡议",
+    "original_title": "A novel perioperative mortality calculator for newborn surgery: an AATS Quality Gateway Congenital Initiative.",
+    "summary": "利用AATS质量网关9家试点机构的去标识数据，纳入1803例新生儿心脏手术，按80/20拆分并以随机森林构建围术期死亡预测模型。测试集ASO、ASO-VSD、永存动脉干和CoA-VSD的AUC为0.868，Norwood为0.783。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211870/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc91e91a1840c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc91e91a1840c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Thorac Cardiovasc Surg",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 72.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m751086f3c3fd",
+    "title": "利用基础模型驱动的基于内容图像检索在公开和私有数据集中发现罕见视网膜疾病图像",
+    "original_title": "Discovering rare retinal disease images across public and private datasets using foundation model-driven content-based image retrieval.",
+    "summary": "研究评估基础模型GlobeReady驱动的基于内容图像检索，从11个公开和2个私有视网膜影像数据集中挖掘56种罕见视网膜疾病图像。公开集检索到28种疾病126张图像，其中92.9%有原始标签；私有集另获27种疾病152张图像。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212083/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m751086f3c3fd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m751086f3c3fd.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Br J Ophthalmol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 72.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "me5619836af7b",
+    "title": "基于常规临床平扫头部CT准确估计患者年龄的深度学习模型",
+    "original_title": "A Deep Learning Model for Accurate Estimation of Patient Age from Routine Clinical Non-contrast Head CT.",
+    "summary": "该回顾性单中心研究利用8391例常规平扫头部CT构建深度学习模型，在5861例上训练，内部测试集平均绝对误差为3.72年，外部验证为5.71年。研究还评估了脑龄差与放射科报告的脑容量丢失及微血管缺血改变之间的年龄校正关联。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212115/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me5619836af7b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me5619836af7b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "AJNR Am J Neuroradiol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 70.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mb601caa32d84",
+    "title": "Duet-m7G：利用互补基因组与RNA语言模型可解释预测mRNA的N7-甲基鸟苷位点",
+    "original_title": "Duet-m7G: Interpretable N7-methylguanosine site prediction in messenger RNA using complementary genomic and RNA language models.",
+    "summary": "Duet-m7G是整合DNABERT（4/6-mer分词）与冻结RNA-FM的双分支框架，经自注意力和可学习池化融合，在m7G基准测试集上总体性能优于现有预测器。组分分析显示DNABERT提供主导的位置敏感表征，加入RNA-FM仅带来不确定的适度提升，且优势在二核苷酸重排后消失。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211953/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb601caa32d84",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb601caa32d84.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int J Biol Macromol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 70.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "mded395e0f211",
+    "title": "A Natural Language Processing Pipeline to Identify Intraoperative Imaging in Cholecystectomy.",
+    "original_title": "A Natural Language Processing Pipeline to Identify Intraoperative Imaging in Cholecystectomy.",
+    "summary": "A hybrid pipeline combining rule-based NLP with supervised machine learning improved identification of completed IOC relative to CPT code review and accurately identified ICG use in operative reports.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211407/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mded395e0f211",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mded395e0f211.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Surg Res",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 69.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mb3c7c4a93f9c",
+    "title": "Delving Deeper Into the Neck Disability Index: Which Components Best Predict Long-Term Satisfaction? A Diagnosis-Specific Approach Using Machine Learning.",
+    "original_title": "Delving Deeper Into the Neck Disability Index: Which Components Best Predict Long-Term Satisfaction? A Diagnosis-Specific Approach Using Machine Learning.",
+    "summary": "Long-term satisfaction after cervical spine surgery was disproportionately driven by a few NDI domains, challenging the notion that aggregate scores alone can predict surgical success.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211874/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb3c7c4a93f9c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb3c7c4a93f9c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "World Neurosurg",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 65.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "前瞻性队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m52f2b7d59656",
+    "title": "Resting frontal alpha asymmetry and alpha peak frequency do not predict depressive symptoms over 13 years: A preregistered test in community-dwelling adults.",
+    "original_title": "Resting frontal alpha asymmetry and alpha peak frequency do not predict depressive symptoms over 13 years: A preregistered test in community-dwelling adults.",
+    "summary": "Resting frontal alpha asymmetry and alpha peak frequency did not independently predict 12-year depression severity beyond baseline depressive symptoms, and thus are not yet a scalable instrument for depression risk stratification.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211846/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m52f2b7d59656",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m52f2b7d59656.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Affect Disord",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 65.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m6eaaf831b9af",
+    "title": "Bioinformatic identification of novel antimicrobial peptides from Australasian frog tissue transcripts.",
+    "original_title": "Bioinformatic identification of novel antimicrobial peptides from Australasian frog tissue transcripts.",
+    "summary": "Collectively, these results demonstrate extensive and previously undescribed AMP diversity within Australasian frogs and provide a scalable framework for AMP discovery from non-model species.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211707/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6eaaf831b9af",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6eaaf831b9af.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Dev Comp Immunol",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 64.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb4728059072b",
+    "title": "Redox Signatures of Lung Disease: Tree-Based and Logistic Classification of Four Serum Biomarkers in an Exploratory Iraqi Case-Control Cohort.",
+    "original_title": "Redox Signatures of Lung Disease: Tree-Based and Logistic Classification of Four Serum Biomarkers in an Exploratory Iraqi Case-Control Cohort.",
+    "summary": "GSH and MDA alone separated treated patients from healthy non-smokers; demographics and smoking did not.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211884/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4728059072b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4728059072b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Respir Med",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "paper",
+    "score": 64.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "精准诊断与生物标志物",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m92ed8b71347d",
+    "title": "Epicardial adipose tissue remodeling is associated with localized myocardial remodeling and ventricular arrhythmias in end-stage heart failure.",
+    "original_title": "Epicardial adipose tissue remodeling is associated with localized myocardial remodeling and ventricular arrhythmias in end-stage heart failure.",
+    "summary": "In advanced HFrEF, EAT is a dysfunctional paracrine tissue associated with localized myocardial injury and an arrhythmogenic phenotype.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211756/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m92ed8b71347d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m92ed8b71347d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Prog Cardiovasc Dis",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 60.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "放射组学"
+    ]
+   },
+   {
+    "id": "m6c39166287e2",
+    "title": "3D Gaussian Splatting with geometry guided densification for endoscopic reconstruction.",
+    "original_title": "3D Gaussian Splatting with geometry guided densification for endoscopic reconstruction.",
+    "summary": "The proposed framework provides an efficient and geometry-consistent solution for endoscopic reconstruction.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211364/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c39166287e2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c39166287e2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Comput Methods Programs Biomed",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 68.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "强化学习"
     ]
    }
   ]
