@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T00:10:18Z",
+ "updated_at": "2026-12-19T00:20:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T00:10:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 932 条；从当前候选池保留的 932 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-19T00:20:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 933 条；从当前候选池保留的 933 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 932,
+    "new_items": 933,
     "total_items": 818,
     "selected_items": 20,
     "groups": 8,
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 15.4,
+     "heat": 15.3,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -548,7 +548,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 11.5,
+     "heat": 11.4,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -787,6 +787,7 @@
    "m3e349571864a",
    "m3e3b806c0e67",
    "m3ee7015365f6",
+   "m3f705b639d63",
    "m40110bab69ed",
    "m404ada78cb8e",
    "m40582f1d71a2",
@@ -21321,6 +21322,26 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m3f705b639d63",
+    "title": "DEA法官裁定大麻仍属一类管制物质，Burke律所客户胜诉",
+    "original_title": "Burke Law Group Clients Prevail as DEA Judge Rules Marijuana Remains a Schedule I Substance",
+    "summary": "美国缉毒局首席行政法官建议大麻继续作为一类管制物质，驳回了一项提案。律所称，广泛的联邦审查证实大麻对公共健康与安全有负面影响。",
+    "url": "https://www.prnewswire.com/news-releases/burke-law-group-clients-prevail-as-dea-judge-rules-marijuana-remains-a-schedule-i-substance-302972101.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3f705b639d63",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3f705b639d63.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-19T00:13:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
