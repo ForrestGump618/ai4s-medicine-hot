@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T12:15:17Z",
+ "updated_at": "2026-12-19T12:55:52Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T12:15:17Z",
+   "generated_at": "2026-12-19T12:55:52Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 991 条；从当前候选池保留的 991 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
     "new_items": 991,
-    "total_items": 815,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
@@ -522,7 +522,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 7.0,
+     "heat": 6.9,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
@@ -534,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 10.8,
+     "heat": 10.6,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -546,7 +546,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 8.1,
+     "heat": 8.0,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
