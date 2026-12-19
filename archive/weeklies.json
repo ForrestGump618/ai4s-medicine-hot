@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T01:12:55Z",
+ "updated_at": "2026-12-19T01:20:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T01:12:55Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 934 条；从当前候选池保留的 934 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-19T01:20:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 937 条；从当前候选池保留的 937 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 934,
-    "total_items": 814,
+    "new_items": 937,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -548,7 +548,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 11.2,
+     "heat": 11.1,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1082,6 +1082,7 @@
    "m8de787caa982",
    "m8e07f1f4dfe3",
    "m8e2bc3ea3191",
+   "m8e650dd1cd5c",
    "m8e8ea3cda9bf",
    "m8ec84e282093",
    "m8ec95e3cc1f2",
@@ -1206,6 +1207,7 @@
    "mb307bdf7f703",
    "mb3141c927552",
    "mb35d68fbff3b",
+   "mb36a22b99458",
    "mb3b75be258d6",
    "mb426b6133d74",
    "mb4b8bc2c61cd",
@@ -1411,6 +1413,7 @@
    "meac88b45fcc7",
    "meaefeed7392c",
    "meb71a87ad474",
+   "mebd42d55d256",
    "mec09a792c3fa",
    "mec7869943287",
    "mec7c16e9e208",
@@ -21356,6 +21359,67 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-19T00:24:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mb36a22b99458",
+    "title": "会议报道｜从重症到家庭贯通心脏康复全链条：2026心脏康复专业技能培训班圆满举办",
+    "original_title": "会议报道 | 从重症到家庭 贯通心脏康复全链条2026“心脏康复专业技能培训课程暨长城国际心肺预防与康复精英培训班”圆满举办",
+    "summary": "2026年12月，心脏康复专业技能培训以线上课程和北京线下培训举办，由中国康复医学会心血管疾病预防与康复专业委员会主办，协和医院康复医学科与首都体育学院承办。课程自2017年引入梅奥体系，已培养近千名人才；开幕式强调全流程康复、体医融合、规范质控与双心医学。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530905&idx=3&sn=7edea3b34237a98e4c1cb75d0ca6e9a6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb36a22b99458",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb36a22b99458.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 48.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m8e650dd1cd5c",
+    "title": "热烈庆祝《大一北医同学深圳欢乐群》建群10周年",
+    "original_title": "热烈庆祝《大一北医同学深圳欢乐群》建群10周年",
+    "summary": "2016年底胡大一赴深圳主持国际长城心肺预防与康复学术会议期间，同学与弟子为便于交流建立“胡大一同学欢乐群”。建群10年来胡大一率弟子多次来深，带来健康、友谊与喜悦；周年之际两群合并更名为“大一北医同学深圳欢乐群”，并祝同学们健康长寿、家庭吉祥如意。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530905&idx=2&sn=5aa739d07d3d750f32adeb62c3697f1e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8e650dd1cd5c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8e650dd1cd5c.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mebd42d55d256",
+    "title": "胡大一：如何判断疾病的轻重？",
+    "original_title": "胡大一：如何判断疾病的轻重？",
+    "summary": "胡大一指出，冠脉CT和造影报告描述的是病变狭窄程度，不等于患者病情轻重；判断病情需综合症状、心情及生活工作经历，看有病痛的整体的人。他强调不能仅因狭窄≥70%就放支架：急性血栓闭塞支架获益明确，而慢性完全闭塞常有侧支代偿，若运动试验无或轻度缺血，支架获益小甚至有害且风险较高。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530905&idx=1&sn=0a2f58ff496c002e9221d712c0dcc8cb",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mebd42d55d256",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mebd42d55d256.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-19T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
