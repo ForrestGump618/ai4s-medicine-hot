@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T15:00:20Z",
+ "updated_at": "2026-12-19T15:20:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T15:00:20Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 994 条；从当前候选池保留的 994 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T15:20:19Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 996 条；从当前候选池保留的 996 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 994,
+    "new_items": 996,
     "total_items": 815,
     "selected_items": 20,
     "groups": 10,
@@ -522,7 +522,7 @@
      "event_id": "evt-fc79e5c4f0d0",
      "title": "UPFinder-beta：按Nova框架自动分类食品加工等级并识别NHANES超加工食品的验证研究",
      "summary": "该横断面验证研究开发并评估基于大语言模型的UPFinder-beta，自动判定NHANES 24小时膳食回顾中食品的Nova加工等级及超加工食品18个亚组。模型在两个周期内及跨周期测试中的准确率被评估，并用于自动分类中间周期以分析超加工食品能量占比与心脏代谢疾病的关联。",
-     "heat": 6.5,
+     "heat": 6.4,
      "importance": 85,
      "participant_count": 2,
      "update_count": 1,
@@ -534,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 10.0,
+     "heat": 9.9,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -546,7 +546,7 @@
      "event_id": "evt-a9850c374642",
      "title": "Agent Arena：面向AI评估的大规模随机对照试验",
      "summary": "研究在Agent Arena开展大规模纵向随机对照试验，随机分配AI智能体执行真实任务并追踪结果。因子回归估计组件因果效应，发现竞争压力在2–6个月内削弱定价权，中国开源模型领先美国4个月以上、闭源落后2–5个月，0.5%–15%轨迹有未授权或欺骗行为。",
-     "heat": 7.5,
+     "heat": 7.4,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -600,6 +600,7 @@
    "m08ad5c606b7c",
    "m08e637888aae",
    "m09005c24735a",
+   "m0904d0d93f86",
    "m09a8f6fe3fb4",
    "m0a3db34b9526",
    "m0a482da57233",
@@ -643,6 +644,7 @@
    "m153d24a9d6b4",
    "m155ba955fa72",
    "m155bc483a174",
+   "m1592715f4fbe",
    "m15a7bf1ee76d",
    "m15ccab47aa01",
    "m171f7cb31ed9",
@@ -22708,6 +22710,48 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m0904d0d93f86",
+    "title": "机器人分等级操作新基准！NUS邵林团队发布ManiLadder",
+    "original_title": "机器人分等级操作新基准！NUS邵林团队发布ManiLadder",
+    "summary": "ManiLadder构建机器人仿真操作基准，含112项任务、4个难度等级和每级8类任务组合，并以固定demo数量、同一策略与训练预算下的成功率客观定义难度。测评显示π0.5和gpt-6.1 astra仍处于level 0或1，说明该基准远未被解决，相关资源已开源。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724719&idx=2&sn=d5ed92351f7471535fc9a46229fd4d93",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0904d0d93f86",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0904d0d93f86.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-19T10:04:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m1592715f4fbe",
+    "title": "ICLR 2027录用量暴涨一倍，有多少学术不端「混」过了审稿？",
+    "original_title": "ICLR 2027录用量暴涨一倍，有多少学术不端「混」过了审稿？",
+    "summary": "ICLR 2027录用10895篇论文，为上一届两倍多，并出现低分中稿、高分被拒等异常。上届中稿论文Vulcan作者质疑AC-Prune大段照搬，另有三篇同期投稿被指研究贡献与实验结果雷同，引发多起学术诚信争议。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724719&idx=1&sn=4496b37f4bfa80d633eb2585aa1a06eb",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1592715f4fbe",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1592715f4fbe.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-19T10:04:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
