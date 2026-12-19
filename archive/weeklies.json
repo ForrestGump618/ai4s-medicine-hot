@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T03:40:30Z",
+ "updated_at": "2026-12-19T03:45:23Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T03:40:30Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 940 条；从当前候选池保留的 940 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-19T03:45:23Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 945 条；从当前候选池保留的 945 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 940,
-    "total_items": 815,
+    "new_items": 945,
+    "total_items": 812,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
@@ -839,6 +839,7 @@
    "m49bd1e675545",
    "m49de52462863",
    "m4a00fff8a3bc",
+   "m4a12c1793c2d",
    "m4a21d9f75640",
    "m4a2ba3a744df",
    "m4a4863f71c16",
@@ -929,6 +930,7 @@
    "m60027a32416f",
    "m604df8082a25",
    "m605382a1ed3a",
+   "m60f741c16e34",
    "m613685c0f5da",
    "m613b3e31319d",
    "m616ad4e44378",
@@ -955,6 +957,7 @@
    "m66f357a942fe",
    "m67fbe6638be9",
    "m68553afd1bc0",
+   "m68622094f7e8",
    "m687228009d6a",
    "m687ce1a7ce3c",
    "m689dfa55d1a5",
@@ -1164,6 +1167,7 @@
    "ma594b04388ff",
    "ma671979d8f35",
    "ma6f551417fd5",
+   "ma704b46d4384",
    "ma70fb66fe6da",
    "ma724aef9936b",
    "ma7d0fe43006b",
@@ -1420,6 +1424,7 @@
    "mec09a792c3fa",
    "mec7869943287",
    "mec7c16e9e208",
+   "mecb191debd92",
    "mecd9fad41ac9",
    "mecf2b473a0df",
    "med24ebb43191",
@@ -2623,8 +2628,8 @@
     "url": "https://arxiv.org/abs/2605.12784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a81f0ef3b18",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a81f0ef3b18.html",
-    "source_name": "arXiv q-bio.QM",
-    "venue": "arXiv q-bio.QM",
+    "source_name": "arXiv cs.NE",
+    "venue": "arXiv cs.NE",
     "published_at": "2026-12-18T05:00:00Z",
     "group": "药物发现与药理",
     "type": "preprint",
@@ -21493,6 +21498,112 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m68622094f7e8",
+    "title": "Juno：面向乳腺MRI的容积基础模型",
+    "original_title": "Juno: a Volumetric Foundation Model for Breast MRI",
+    "summary": "研究提出Juno，一个在11,260名患者的27,732例未标注乳腺MRI上以DINOv2式自监督预训练的容积视觉Transformer。统一基准显示其冻结表征在三个主要分割任务平均Dice最高，整卷微调肿瘤Dice接近nnU-Net，但病灶检测与分子分型仍具挑战。",
+    "url": "https://arxiv.org/abs/2612.29117",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m68622094f7e8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m68622094f7e8.html",
+    "source_name": "arXiv cs.CV",
+    "venue": "arXiv cs.CV",
+    "published_at": "2026-12-18T05:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 75.6,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mecb191debd92",
+    "title": "ClinTRACE：证据积累过程中的临床推理基准评测",
+    "original_title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+    "summary": "研究构建ClinTRACE纵向临床推理基准，基于真实病例的多专家实时讨论，将可用证据与专家解读、假设更新和拟议行动对齐为时间轨迹。数据集含1,464例公开病例、84,044个原子推理步骤及184例非公开测试病例，并设五项互补任务评估纵向临床推理。",
+    "url": "https://arxiv.org/abs/2612.29148",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mecb191debd92",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mecb191debd92.html",
+    "source_name": "arXiv cs.CL",
+    "venue": "arXiv cs.CL",
+    "published_at": "2026-12-18T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 66.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "ma704b46d4384",
+    "title": "AI助手与医生手动检索国家和地方临床指南的比较（Clinical Arena）：随机交叉研究",
+    "original_title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+    "summary": "随机交叉研究纳入156名执业医生，比较AI助手检索并引用国家与地方指南与手动检索对临床问题作答的速度、准确性和安全性。助手组中位答题时间更短（121秒对158秒）、完全正确率更高（58%对46%），不安全回答更少（3.3%对7.6%）。",
+    "url": "https://arxiv.org/abs/2612.29127",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma704b46d4384",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma704b46d4384.html",
+    "source_name": "arXiv cs.CL",
+    "venue": "arXiv cs.CL",
+    "published_at": "2026-12-18T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 65.5,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m60f741c16e34",
+    "title": "评估大语言模型在开放式医学问答中表现的基准与评测框架",
+    "original_title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+    "summary": "研究提出面向开放式用药相关问答的综合基准与评测框架，并构建MedicineQuAD数据集，含源自TGA官方药品信息的17,592个问答对、覆盖1,466种药物。在零样本设置下以14项词汇和语义指标评估16个大语言模型，发现回答虽流畅但多项质量维度仍不足。",
+    "url": "https://arxiv.org/abs/2612.28533",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m60f741c16e34",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m60f741c16e34.html",
+    "source_name": "arXiv cs.CL",
+    "venue": "arXiv cs.CL",
+    "published_at": "2026-12-18T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 64.7,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m4a12c1793c2d",
+    "title": "当目标仍在输入中：附加损坏如何改变医学影像掩码预训练所学内容",
+    "original_title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
+    "summary": "研究在受控设置下考察向掩码预训练加入噪声、旋转或原样复制补丁对编码器表征的影响。解剖任务上附加损坏未改善冻结特征且常削弱表征，主要源于其自身目标，而新冠病灶分割中加入噪声有益；差异在少标签冻结编码器中最明显，微调后多消失。",
+    "url": "https://arxiv.org/abs/2612.29120",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a12c1793c2d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a12c1793c2d.html",
+    "source_name": "arXiv cs.CV",
+    "venue": "arXiv cs.CV",
+    "published_at": "2026-12-18T05:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 54.6,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
