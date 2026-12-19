@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T20:00:16Z",
+ "updated_at": "2026-12-19T20:10:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T20:00:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1003 条；从当前候选池保留的 1003 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T20:10:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1004 条；从当前候选池保留的 1004 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 1003,
-    "total_items": 813,
+    "new_items": 1004,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -534,7 +534,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 8.7,
+     "heat": 8.6,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1120,6 +1120,7 @@
    "m8e8ea3cda9bf",
    "m8ec84e282093",
    "m8ec95e3cc1f2",
+   "m8ee66addad37",
    "m8ee9869c9b11",
    "m8f95e0218390",
    "m8f986a02e7c2",
@@ -22904,6 +22905,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8ee66addad37",
+    "title": "Anthropic限制AI研究是为安全，还是为打压竞争对手？",
+    "original_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "文章质疑Anthropic限制AI研究的动机，是出于安全考虑，还是为了削弱竞争对手。Anthropic表示，预计这种做法不会受欢迎。",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8ee66addad37",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8ee66addad37.html",
+    "source_name": "TechCrunch · AI",
+    "venue": "TechCrunch · AI",
+    "published_at": "2026-12-19T20:05:57Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
