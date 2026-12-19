@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T19:55:16Z",
+ "updated_at": "2026-12-19T20:00:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T19:55:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1002 条；从当前候选池保留的 1002 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
+   "generated_at": "2026-12-19T20:00:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1003 条；从当前候选池保留的 1003 条中精选 20 条，覆盖 10 个研究方向，整理 3 个多来源事件。",
    "stats": {
-    "new_items": 1002,
-    "total_items": 814,
+    "new_items": 1003,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 10,
     "events": 3,
     "sources_total": 190,
-    "sources_ok": 186
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -1463,6 +1463,7 @@
    "me6a882c2f49f",
    "me6ccee34b381",
    "me71b68c3823c",
+   "me7559ebbdfb9",
    "me85f955841c7",
    "me87237b659be",
    "me91487000b7a",
@@ -22883,6 +22884,26 @@
      "基因组、单细胞与多组学",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "me7559ebbdfb9",
+    "title": "伊维菌素、甲苯咪唑与维生素C治疗脑癌：梅奥诊所综述揭示令人担忧的研究空白",
+    "original_title": "Ivermectin, Mebendazole and Vitamin C for Brain Cancer: Mayo Clinic Review Reveals a Troubling Research Gap",
+    "summary": "梅奥诊所（Mayo Clinic）的一篇综述评估了伊维菌素、甲苯咪唑和维生素C用于治疗脑癌的研究证据。该综述指出相关研究存在明显空白，令人担忧证据尚不充分。",
+    "url": "https://trialsitenews.com/p/trialsitenews/ivermectin-mebendazole-and-vitamin-c-for-brain-cancer-mayo-clinic-review-reveals-a-troubling-research-gap-6631d9e3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me7559ebbdfb9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me7559ebbdfb9.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-19T20:00:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
