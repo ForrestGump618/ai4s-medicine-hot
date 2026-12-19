@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T02:15:15Z",
+ "updated_at": "2026-12-19T02:20:29Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T02:15:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 938 条；从当前候选池保留的 938 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
+   "generated_at": "2026-12-19T02:20:29Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 939 条；从当前候选池保留的 939 条中精选 20 条，覆盖 8 个研究方向，整理 4 个多来源事件。",
    "stats": {
-    "new_items": 938,
+    "new_items": 939,
     "total_items": 815,
     "selected_items": 20,
     "groups": 8,
     "events": 4,
     "sources_total": 190,
-    "sources_ok": 187
+    "sources_ok": 188
    },
    "sections": [
     {
@@ -524,7 +524,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 14.5,
+     "heat": 14.4,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1283,6 +1283,7 @@
    "mc7d120d925df",
    "mc81fd69255ad",
    "mc8c27d15c43c",
+   "mc8d72cfe5923",
    "mc95b9a1a28cc",
    "mc99577d4db8f",
    "mc999bc4602b1",
@@ -21448,6 +21449,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mc8d72cfe5923",
+    "title": "循环计算的机制可解释性：RNN中的时间分辨回路发现",
+    "original_title": "Mechanistic Interpretability for Recurrent Computation: Time-Resolved Circuit Discovery in RNNs",
+    "summary": "作者提出融合窗口消融与雅可比线性化隐状态轨迹的回路发现框架，估计RNN演化中的有效连接，揭示动态协同子回路如何实现任务计算。在合成任务上高精度恢复有效回路并优于相关选择方法，在Visual Behavior数据训练的解剖约束RNN中识别VIP参与意外刺激处理及时间特异性因果作用。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773303v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc8d72cfe5923",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc8d72cfe5923.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 54.5,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "神经网络"
     ]
    }
   ]
