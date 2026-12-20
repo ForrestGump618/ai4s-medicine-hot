@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T11:20:17Z",
+ "updated_at": "2026-12-20T11:25:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T11:20:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1229 条；从当前候选池保留的 1229 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T11:25:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1231 条；从当前候选池保留的 1231 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1229,
-    "total_items": 405,
+    "new_items": 1231,
+    "total_items": 408,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -453,6 +453,33 @@
      ]
     },
     {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m89680a076024",
+       "title": "深度学习算法在蛋白质结构预测与设计中的应用",
+       "original_title": "Applications of Deep Learning Algorithms in Protein Structure Prediction and Design",
+       "summary": "本文综述深度学习在蛋白质结构预测和抗体设计中的最新进展，重点介绍模板法改进与AlphaFold系列。实验数据表明，深度学习可精确预测蛋白质结构并有效提升候选物设计与筛选，为理性药物设计提供新可能。",
+       "url": "https://doi.org/10.54097/aeebgv76",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m89680a076024",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m89680a076024.html",
+       "source_name": "OpenAlex 学术索引",
+       "venue": "International Journal of Biology and Life Sciences",
+       "published_at": "2026-11-15T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      }
+     ]
+    },
+    {
      "name": "智能实验与科研智能体",
      "items": [
       {
@@ -475,33 +502,6 @@
         "同行评议研究",
         "Journal Article",
         "大语言模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "药物发现与药理",
-     "items": [
-      {
-       "id": "m383983fddd75",
-       "title": "结合高通量筛选与机器学习预测二元及三元无定形固体分散体增溶的框架",
-       "original_title": "Combined high-throughput screening and machine learning framework for predicting solubility enhancement in binary and ternary amorphous solid dispersions.",
-       "summary": "研究建立高通量筛选与机器学习结合的数据驱动框架，生成1812个二元和三元固体分散体处方。TabPFN预测性能最佳（准确率96.7%），模型解释显示API分子性质与聚合物特征为主要决定因素。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43211995/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m383983fddd75",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m383983fddd75.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Eur J Pharm Sci",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "药物发现与药理",
-       "type": "paper",
-       "score": 85.5,
-       "score_label": "编辑精选",
-       "tags": [
-        "药物发现与药理",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
        ]
       }
      ]
@@ -561,6 +561,7 @@
    "m08e637888aae",
    "m09005c24735a",
    "m0904d0d93f86",
+   "m092efc8d4300",
    "m09a8f6fe3fb4",
    "m09c125abe0bc",
    "m09f8d0f10f9e",
@@ -1180,6 +1181,7 @@
    "m88e361ab2c30",
    "m892264a069f6",
    "m8961e2b0aaf8",
+   "m89680a076024",
    "m89a2df34c2b0",
    "m89a3f3115e22",
    "m89a74ee3cc07",
@@ -27929,6 +27931,50 @@
      "外部验证研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m092efc8d4300",
+    "title": "面向临床与生物医学发现的开放式智能体AI协同科学家",
+    "original_title": "An open agentic AI co-scientist for clinical and biomedical discovery",
+    "summary": "OpenScientist是一款开源智能体AI协同科学家，可针对科学家提出的问题生成可验证、基于数据的分析，经专家在五个生物医学案例中评估，能在数分钟内完成原本需数月的工作。它涵盖阿尔茨海默病血液标志物、血浆蛋白组生存模型、tau与溶酶体酸化机制及多发性骨髓瘤假设验证，并可在完全隔离环境中用开源模型运行。",
+    "url": "https://doi.org/10.1038/s41591-026-04808-6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m092efc8d4300",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m092efc8d4300.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "Nature Medicine",
+    "published_at": "2026-11-16T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "paper",
+    "score": 78.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "智能实验与科研智能体",
+     "外部验证研究",
+     "Journal Article",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m89680a076024",
+    "title": "深度学习算法在蛋白质结构预测与设计中的应用",
+    "original_title": "Applications of Deep Learning Algorithms in Protein Structure Prediction and Design",
+    "summary": "本文综述深度学习在蛋白质结构预测和抗体设计中的最新进展，重点介绍模板法改进与AlphaFold系列。实验数据表明，深度学习可精确预测蛋白质结构并有效提升候选物设计与筛选，为理性药物设计提供新可能。",
+    "url": "https://doi.org/10.54097/aeebgv76",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m89680a076024",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m89680a076024.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "International Journal of Biology and Life Sciences",
+    "published_at": "2026-11-15T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
