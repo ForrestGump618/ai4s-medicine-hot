@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T17:50:14Z",
+ "updated_at": "2026-12-20T17:51:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T17:50:14Z",
+   "generated_at": "2026-12-20T17:51:17Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 3 条；从当前候选池保留的 3 条中精选 3 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 3,
-    "total_items": 824,
+    "total_items": 801,
     "selected_items": 3,
     "groups": 2,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 186
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -52,9 +52,9 @@
       },
       {
        "id": "m85aeb4c5fe84",
-       "title": "国会通过里程碑式医疗定制餐食立法，标志“食物即医学”运动历史性胜利",
+       "title": "国会通过里程碑式医疗定制餐立法，成“饮食即医疗”运动历史性胜利",
        "original_title": "Congress Passes Landmark Medically Tailored Meals Legislation, Marking Historic Victory for Food is Medicine Movement",
-       "summary": "两党立法将设立联邦医疗保险试点项目，评估医疗定制餐食对健康结局和医疗成本的影响。食物即医学联盟庆祝这一里程碑式两党立法的通过。",
+       "summary": "这项两党立法将设立联邦医疗保险（Medicare）试点项目，评估医疗定制餐对健康结局和医疗成本的影响。“饮食即医疗”联盟庆祝这一里程碑式两党立法的通过。",
        "url": "https://www.prnewswire.com/news-releases/congress-passes-landmark-medically-tailored-meals-legislation-marking-historic-victory-for-food-is-medicine-movement-302972340.html",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85aeb4c5fe84",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85aeb4c5fe84.html",
@@ -681,9 +681,9 @@
    },
    {
     "id": "m85aeb4c5fe84",
-    "title": "国会通过里程碑式医疗定制餐食立法，标志“食物即医学”运动历史性胜利",
+    "title": "国会通过里程碑式医疗定制餐立法，成“饮食即医疗”运动历史性胜利",
     "original_title": "Congress Passes Landmark Medically Tailored Meals Legislation, Marking Historic Victory for Food is Medicine Movement",
-    "summary": "两党立法将设立联邦医疗保险试点项目，评估医疗定制餐食对健康结局和医疗成本的影响。食物即医学联盟庆祝这一里程碑式两党立法的通过。",
+    "summary": "这项两党立法将设立联邦医疗保险（Medicare）试点项目，评估医疗定制餐对健康结局和医疗成本的影响。“饮食即医疗”联盟庆祝这一里程碑式两党立法的通过。",
     "url": "https://www.prnewswire.com/news-releases/congress-passes-landmark-medically-tailored-meals-legislation-marking-historic-victory-for-food-is-medicine-movement-302972340.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85aeb4c5fe84",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85aeb4c5fe84.html",
