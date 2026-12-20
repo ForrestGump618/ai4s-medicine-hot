@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T08:15:18Z",
+ "updated_at": "2026-12-20T08:25:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T08:15:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1199 条；从当前候选池保留的 1199 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T08:25:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1201 条；从当前候选池保留的 1201 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1199,
-    "total_items": 445,
+    "new_items": 1201,
+    "total_items": 447,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1062,6 +1062,7 @@
    "m74172f546f16",
    "m74301b37be50",
    "m7471caa620a7",
+   "m74b6f5a1160d",
    "m74c0def4eb1c",
    "m751086f3c3fd",
    "m758bacd73c48",
@@ -1493,6 +1494,7 @@
    "md199fbc05f14",
    "md1c7c302457e",
    "md1ce70ad84db",
+   "md1d7a1c1448d",
    "md2807df59e25",
    "md2d28b318eca",
    "md2f0ea53a04f",
@@ -27241,6 +27243,50 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "md1d7a1c1448d",
+    "title": "可穿戴技术与人工智能在乳酸监测中的应用：助力健美操运动表现优化",
+    "original_title": "WEARABLE TECHNOLOGIES AND ARTIFICIAL INTELLIGENCE IN LACTATE MONITORING FOR PERFORMANCE OPTIMIZATION IN AEROBIC GYMNASTICS",
+    "summary": "本文探讨可穿戴技术与人工智能在乳酸监测及解读中的作用，聚焦健美操训练，并整合乳酸生理学、生物传感与机器学习提出概念框架。文章不呈现原始实证数据，指出汗液乳酸受出汗率、环境和传感器位置影响，尚不能直接替代血乳酸测量。",
+    "url": "https://doi.org/10.51267/jehhm2026.2.04",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md1d7a1c1448d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md1d7a1c1448d.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "Journal of Education Health and Human Movement",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 73.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m74b6f5a1160d",
+    "title": "可解释的心率变异性-心理测量压力监测：面向以患者为中心且适配数字孪生的决策支持",
+    "original_title": "Explainable HRV–psychometric stress monitoring for patient-centered and digital-twin–ready decision support",
+    "summary": "该研究提出融合心率变异性、静息心率与经验证心理测量量表的计算机辅助压力监测框架，采用随机森林并借助SHAP、LIME和反事实解释生成可解释输出。框架提供分级状态警报、建议行动和面向患者的界面，支持个体化状态估计与设备端执行，为对接数字孪生和精准纵向照护奠定基础。",
+    "url": "https://doi.org/10.1016/j.array.2026.101614",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m74b6f5a1160d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m74b6f5a1160d.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "Array",
+    "published_at": "2026-12-01T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 75.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
