@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T23:05:19Z",
+ "updated_at": "2026-12-20T23:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T23:05:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 9 条；从当前候选池保留的 9 条中精选 6 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T23:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 10 条；从当前候选池保留的 10 条中精选 6 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 9,
+    "new_items": 10,
     "total_items": 806,
     "selected_items": 6,
     "groups": 2,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -73,16 +73,16 @@
        ]
       },
       {
-       "id": "m97df8c2d2002",
-       "title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排戏再拍电影",
-       "original_title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排一遍戏，再拍电影",
-       "summary": "华中科技大学等提出 Film World Model，让 AI 先将小说事件置于三维片场连续预演，再由不同机位取景，以衔接剧情变化与镜头空间关系。在连续多镜头评测 SceneWorldBench 上其六项均列第一；去除 3D 预演视频引导后，空间走位得分由 94.00 降至 64.80。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668570&idx=1&sn=b00a80e1c8758dc08671f2a2a9098306",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m97df8c2d2002",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m97df8c2d2002.html",
-       "source_name": "微信公众号 · 我爱计算机视觉",
-       "venue": "微信公众号 · 我爱计算机视觉",
-       "published_at": "2026-12-20T13:12:00Z",
+       "id": "m29bd3b39e52b",
+       "title": "提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！",
+       "original_title": "提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！",
+       "summary": "Datawhale 发起免费线上 AI 冬令营，面向在校生与在职学习者，联合高校、企业与开源社区提供项目实践，提升专业能力与就业竞争力。第一期报名时间为 2026/12/20 至 12/26，参与可获实习证明与奖学金，推荐人工智能、计算机、生物医学工程等相关专业。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731834&idx=1&sn=cb2aefa5c6ce148061ef2a934fe4ff53",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m29bd3b39e52b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m29bd3b39e52b.html",
+       "source_name": "微信公众号 · Datawhale",
+       "venue": "微信公众号 · Datawhale",
+       "published_at": "2026-12-20T15:01:00Z",
        "group": "临床推理与决策支持",
        "type": "news",
        "score": 59.0,
@@ -94,16 +94,16 @@
        ]
       },
       {
-       "id": "m4257bbe86f61",
-       "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-       "original_title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-       "summary": "文章按AI使用深度将世界分化为三类人群。其中99%为普通聊天用户，1%为AI原生加速者，另有0.0001%为前沿实验室内部人员。",
-       "url": "https://www.qbitai.com/2026/12/518024.html",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4257bbe86f61",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4257bbe86f61.html",
-       "source_name": "量子位 · QbitAI",
-       "venue": "量子位 · QbitAI",
-       "published_at": "2026-12-20T12:47:42Z",
+       "id": "m97df8c2d2002",
+       "title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排戏再拍电影",
+       "original_title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排一遍戏，再拍电影",
+       "summary": "华中科技大学等提出 Film World Model，让 AI 先将小说事件置于三维片场连续预演，再由不同机位取景，以衔接剧情变化与镜头空间关系。在连续多镜头评测 SceneWorldBench 上其六项均列第一；去除 3D 预演视频引导后，空间走位得分由 94.00 降至 64.80。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668570&idx=1&sn=b00a80e1c8758dc08671f2a2a9098306",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m97df8c2d2002",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m97df8c2d2002.html",
+       "source_name": "微信公众号 · 我爱计算机视觉",
+       "venue": "微信公众号 · 我爱计算机视觉",
+       "published_at": "2026-12-20T13:12:00Z",
        "group": "临床推理与决策支持",
        "type": "news",
        "score": 59.0,
@@ -698,6 +698,7 @@
   "week_id": "2026-W52",
   "seen_ids": [
    "m145808fecaba",
+   "m29bd3b39e52b",
    "m3273df84ca99",
    "m3faac46fad72",
    "m4257bbe86f61",
@@ -897,6 +898,27 @@
      "回顾性研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m29bd3b39e52b",
+    "title": "提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！",
+    "original_title": "提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！",
+    "summary": "Datawhale 发起免费线上 AI 冬令营，面向在校生与在职学习者，联合高校、企业与开源社区提供项目实践，提升专业能力与就业竞争力。第一期报名时间为 2026/12/20 至 12/26，参与可获实习证明与奖学金，推荐人工智能、计算机、生物医学工程等相关专业。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731834&idx=1&sn=cb2aefa5c6ce148061ef2a934fe4ff53",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m29bd3b39e52b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m29bd3b39e52b.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-20T15:01:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
