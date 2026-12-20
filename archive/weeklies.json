@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T00:40:13Z",
+ "updated_at": "2026-12-20T00:41:22Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T00:40:13Z",
+   "generated_at": "2026-12-20T00:41:22Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1161 条；从当前候选池保留的 1161 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1161,
@@ -14649,9 +14649,9 @@
    },
    {
     "id": "mbddb2ee846bc",
-    "title": "MAHLER：整合元动力学与逆折叠预测抗体-抗原动力学",
+    "title": "MAHLER：整合元动力学与逆向折叠预测抗体-抗原动力学",
     "original_title": "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics",
-    "summary": "研究提出开源机器学习/物理混合方法MAHLER，将逆折叠模型纳入分子动力学模拟，以大规模预测抗体-抗原相对驻留时间。该方法在一组点突变体中达到筛选级相对解离动力学计算精度，单张A100 GPU每次预测约4分钟，为侧重亲和力的计算设计提供动力学补充。",
+    "summary": "研究提出开源机器学习与物理混合方法MAHLER，将逆向折叠模型融入分子动力学模拟，可大规模预测抗体-抗原相对解离动力学，在点突变体家族中达到筛选级精度。初始抗原设置后单张A100 GPU每次预测仅需4分钟，远快于需数天的分子动力学模拟，为以亲和力为主的计算设计补充动力学维度。",
     "url": "https://doi.org/10.64898/2026.06.10.731383",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbddb2ee846bc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbddb2ee846bc.html",
@@ -26254,9 +26254,9 @@
    },
    {
     "id": "m05bc34a33a72",
-    "title": "蜕膜limnal细胞：广泛存在却未被充分认识、源于子宫内膜上皮并在分娩胎盘剥离中起作用的细胞",
+    "title": "蜕膜界限细胞：广泛存在却未被（充分）认识、源自子宫内膜上皮、参与分娩时胎盘剥离的细胞",
     "original_title": "Decidual limnal cells are a ubiquitous un(der)recognized, endometrial epithelial-derived cell with a role in placental separation at delivery",
-    "summary": "研究在胎盘膜中鉴定出新命名的limnal细胞，并提出蜕膜中limned腺体与血管丛构成胎盘剥离区。证据提示limned娩出膜与不良分娩及产后结局相关。",
+    "summary": "研究利用空间转录组与单细胞数据，在胎盘胎膜中鉴定出一种新型修饰子宫内膜上皮细胞，命名为界限细胞，并与早孕期胎盘数据整合、以免疫组化验证。作者提出蜕膜中由界限腺体与血管构成的网络即为胎盘剥离区，并发现分娩胎膜含界限细胞与不良分娩及产后结局相关。",
     "url": "https://doi.org/10.64898/2026.12.15.26370567",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m05bc34a33a72",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m05bc34a33a72.html",
@@ -26276,9 +26276,9 @@
    },
    {
     "id": "mbd4c845fbb2d",
-    "title": "基于11,000例罕见病病例基因组变异的疾病特异性功能特征",
+    "title": "跨11,000例罕见病病例的基因组变异揭示疾病特异性功能特征",
     "original_title": "Disease-specific functional signatures from genomic variation across 11,000 rare disease cases",
-    "summary": "研究汇总11,084例、122种罕见病患者的基因组数据，构建本地多疾病变异频率数据库FJD-DB，并进行病例对照分析以开发变异及基因-疾病关联评分。整合这些信号可指导未解病例再分析，在逾1,100例未解遗传性视网膜营养不良病例中检出32例发现，包括3例分子诊断、25例可能解决及4个候选基因。",
+    "summary": "研究汇总11,084例患者、122种疾病的基因组检测数据，构建含4500余万变异的本地多疾病变异频率数据库FJD-DB。基于32种疾病的病例对照比较开发变异与基因-疾病关联评分，指导再分析逾1100例未确诊遗传性视网膜营养不良病例，在32例中获得发现，含3例分子诊断。",
     "url": "https://doi.org/10.64898/2026.06.10.26355349",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbd4c845fbb2d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbd4c845fbb2d.html",
@@ -26297,9 +26297,9 @@
    },
    {
     "id": "me1b92858ba7f",
-    "title": "必需SpoIVA芽孢衣蛋白在发育中细菌芽孢表面的组装",
+    "title": "必需芽孢外壳蛋白SpoIVA在发育中细菌芽孢表面的组装",
     "original_title": "Assembly of the essential SpoIVA coat protein at the surface of developing bacterial spores",
-    "summary": "研究利用冷冻电子断层扫描发现，SpoIVA在枯草芽孢杆菌芽孢形成细胞中形成从母细胞近端芽孢极向远端放射的轨道样结构。AlphaFold3预测结合生物物理和功能实验提示，SpoIVA通过中部和C端二聚化促进芽孢周围定位，而聚合依赖ATP酶结构域，呈二聚体向线性聚合物转换的双重寡聚机制。",
+    "summary": "冷冻电子断层扫描显示，枯草芽孢杆菌SpoIVA在母细胞侧芽孢极至远端极形成放射状轨道样结构，亚断层平均揭示其间距均一、取向明确且嵌入外芽孢膜。AlphaFold3预测结合生物物理与功能实验表明，SpoIVA经中央和C端区域二聚化实现定位，聚合物形成依赖ATPase结构域，呈现二聚体向线性聚合物转变的双重寡聚机制。",
     "url": "https://doi.org/10.64898/2026.07.09.737436",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1b92858ba7f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1b92858ba7f.html",
@@ -26318,9 +26318,9 @@
    },
    {
     "id": "md3c6b6531670",
-    "title": "中毒性表皮坏死松解症与SJS/TEN重叠的临床结局及SCORTEN：回顾性研究",
+    "title": "中毒性表皮坏死松解症与SJS/TEN重叠患者的临床结局及SCORTEN评分：回顾性研究",
     "original_title": "Clinical Outcomes and SCORTEN in Toxic Epidermal Necrolysis and Stevens-Johnson Syndrome/TEN (SJS/TEN) Overlap: A Retrospective Study",
-    "summary": "该回顾性研究纳入伊朗两家三级医院2012—2024年的68例TEN或SJS/TEN重叠患者；ICU入住率54.4%、感染性休克10.3%、院内死亡率8.8%。较高SCORTEN与死亡和感染性休克显著相关，但与ICU入住及住院时长无关；回顾性设计、小样本和两中心设置可能限制普适性。",
+    "summary": "该回顾性研究纳入伊朗两家三级医院2012–2024年68例中毒性表皮坏死松解症或SJS/TEN重叠患者，抗生素与抗癫痫药为最常见可疑致因。ICU入住率54.4%、感染性休克10.3%、院内死亡率8.8%；较高SCORTEN评分与死亡和感染性休克显著相关，与ICU入住及住院时长无关。",
     "url": "https://doi.org/10.64898/2026.12.05.26369727",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3c6b6531670",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3c6b6531670.html",
@@ -26339,9 +26339,9 @@
    },
    {
     "id": "m2adff448da29",
-    "title": "Methodological and Clinical Validation of TholdStormDX v0.0.1: An Advanced Stochastic Engine for the Optimization of Thresholds and Multimarker Panels Applied to Oncology",
+    "title": "TholdStormDX v0.0.1的方法学与临床验证：用于肿瘤学阈值和多标志物面板优化的先进随机引擎",
     "original_title": "Methodological and Clinical Validation of TholdStormDX v0.0.1: An Advanced Stochastic Engine for the Optimization of Thresholds and Multimarker Panels Applied to Oncology",
-    "summary": "The translation of biomarkers into binary clinical decisions requires the determination of precise cut-off points.",
+    "summary": "研究验证TholdStormDX v0.0.1工具，该工具用双退火、逻辑拟合和向量化蒙特卡洛模拟，在布尔OR逻辑下优化阈值及多标志物面板。在四个诊断领域和乳腺癌预后场景中按训练/验证/测试流程评估，测试集显示单标志物有时优于复杂面板，体现临床简约性。",
     "url": "https://doi.org/10.64898/2026.04.24.26351692",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2adff448da29",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2adff448da29.html",
@@ -26360,9 +26360,9 @@
    },
    {
     "id": "m3c8acd69c51a",
-    "title": "Allostatic load, longitudinal kidney decline and ferroptosis susceptibility in diabetes: two-cohort evidence integrated with kidney multi-omics",
+    "title": "糖尿病中异静负荷、纵向肾功能下降与铁死亡易感性：整合肾脏多组学的双队列证据",
     "original_title": "Allostatic load, longitudinal kidney decline and ferroptosis susceptibility in diabetes: two-cohort evidence integrated with kidney multi-omics",
-    "summary": "AimsWhether cumulative physiological stress (\"allostatic load\", AL) is linked to ferroptosis susceptibility in diabetic kidney disease (DKD) is unknown.",
+    "summary": "研究整合NHANES糖尿病队列、肾脏多组学、单核RNA-seq、孟德尔随机化与药物重定位，评估异静负荷与铁死亡易感性及肾功能下降关联。AL≥3/7预测全因和心血管死亡，铁/氧化复合物介导16.7%；DKD肾小球GPX4/FTH1/FTL降低、SLC7A11升高，6基因特征可区分DKD但平台依赖，MR阴性。",
     "url": "https://doi.org/10.64898/2026.12.10.26370115",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c8acd69c51a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c8acd69c51a.html",
