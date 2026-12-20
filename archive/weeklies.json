@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T09:05:29Z",
+ "updated_at": "2026-12-20T09:20:27Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T09:05:29Z",
+   "generated_at": "2026-12-20T09:20:27Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1201 条；从当前候选池保留的 1201 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1201,
-    "total_items": 447,
+    "total_items": 352,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -22447,7 +22447,7 @@
     "id": "m7874f9c53e3b",
     "title": "支持协作学术环境中生物医学研究的智能体AI环境",
     "original_title": "An agentic AI environment to support biomedical research in collaborative academic environments",
-    "summary": "智能体AI已降低生物医学研究者将计算与统计方法融入日常研究的门槛，用于项目设计、分析与论文撰写，但仍需技术能力、标准操作规程及数据隐私安全规则。作者提出Murmurent——位于智能体AI之下的共享软件层，提供多成员项目协作基础设施及面向软件开发、统计、可视化、文献检索等任务的专用智能体。",
+    "summary": "本文介绍开源研究基础设施Murmurent，它构建于商业智能体AI系统之上，为研究中心提供数据管理与安全规程。其包含去中心化项目协作、多类专用智能体、分层记忆及决策记录，以弥补生物医学研究者的技术能力不足。",
     "url": "https://doi.org/10.34133/csbj.0333",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7874f9c53e3b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7874f9c53e3b.html",
@@ -22456,13 +22456,13 @@
     "published_at": "2026-12-17T00:00:00Z",
     "group": "智能实验与科研智能体",
     "type": "paper",
-    "score": 80.5,
+    "score": 80.0,
     "score_label": "期刊论文",
     "tags": [
      "智能实验与科研智能体",
      "同行评议研究",
      "Journal Article",
-     "人工智能"
+     "大语言模型"
     ]
    },
    {
@@ -24798,22 +24798,22 @@
     "id": "ma7c19ecf7b53",
     "title": "摘要增刊：痴呆照护与心理社会因素",
     "original_title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-    "summary": "研究提出可解释的端到端Swin Transformer架构，用于阿尔茨海默病结构MRI的早期脑异常检测，包含双路径记忆增强特征编码及可变形交叉注意力重建归因模块。方法在三个公开MRI数据集上应用切片、缩放、旋转、翻转及亮度/噪声扰动等预处理，摘要未给出结果。",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43212440/",
+    "summary": "该横断面研究利用2023年Medicare数据，分析医院采用患者相关AI/ML工具与ADRD按服务收费受益人总医保支出及自付费用的关联。研究采用广义线性模型估计边际效应，并按医院聚类标准误。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216213/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma7c19ecf7b53",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma7c19ecf7b53.html",
     "source_name": "PubMed 期刊论文",
     "venue": "Alzheimers Dement",
     "published_at": "2026-12-01T00:00:00Z",
-    "group": "医学影像与计算病理",
+    "group": "疾病管理与治疗决策",
     "type": "paper",
-    "score": 73.9,
+    "score": 78.4,
     "score_label": "期刊论文",
     "tags": [
-     "医学影像与计算病理",
-     "模型验证研究",
+     "疾病管理与治疗决策",
+     "横断面研究",
      "Journal Article",
-     "深度学习"
+     "机器学习"
     ]
    },
    {
