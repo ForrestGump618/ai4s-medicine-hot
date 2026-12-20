@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T06:10:21Z",
+ "updated_at": "2026-12-20T06:20:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T06:10:21Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1168 条；从当前候选池保留的 1168 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T06:20:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1169 条；从当前候选池保留的 1169 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1168,
-    "total_items": 414,
+    "new_items": 1169,
+    "total_items": 415,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -580,6 +580,7 @@
    "m0c9e944afb04",
    "m0cdf3e2d9737",
    "m0d0c71cb4db3",
+   "m0e1de49519e0",
    "m0e555a4665b9",
    "m0e577c39da41",
    "m0e76a09c3a70",
@@ -26531,6 +26532,27 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "m0e1de49519e0",
+    "title": "从头设计的蛋白质可聚焦免疫应答，产生针对β冠状病毒的广谱中和抗体",
+    "original_title": "De novo designed proteins can focus immune response to generate broadly neutralizing antibodies to β-Coronaviruses",
+    "summary": "研究者开发了AI设计的表位聚焦免疫原支架（AEGIS），用于呈现高度保守的S2亚基铰链区内两个不连续、瞬时暴露的表位；用两种构建体免疫兔后，诱导出可中和SARS-CoV-2各谱系、SARS-CoV-1及MERS-CoV的广谱抗体。研究还提示，mRNA疫苗所用的2P突变（K986P/V987P）位于其中一个保守表位，可能削弱抗体应答的广度。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774659v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e1de49519e0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e1de49519e0.html",
+    "source_name": "bioRxiv · Immunology",
+    "venue": "bioRxiv · Immunology",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 51.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
