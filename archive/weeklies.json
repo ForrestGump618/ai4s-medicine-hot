@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T22:00:17Z",
+ "updated_at": "2026-12-20T22:01:32Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T22:00:17Z",
+   "generated_at": "2026-12-20T22:01:32Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 7 条；从当前候选池保留的 7 条中精选 5 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 7,
-    "total_items": 807,
+    "total_items": 788,
     "selected_items": 5,
     "groups": 2,
     "events": 0,
@@ -811,9 +811,9 @@
    },
    {
     "id": "m3faac46fad72",
-    "title": "大睡理论爆红：火到CC之父和Tibo",
+    "title": "大睡理论，爆红！都火到CC之父和Tibo那里了",
     "original_title": "大睡理论，爆红！都火到CC之父和Tibo那里了",
-    "summary": "“大睡理论”梗全网走红，Anthropic联创Jack Clark等人认同趁假期多睡觉。Clark预测明年AI体验为今年十倍、奇点今夏已启，并称2027年或实现全面递归自我改进，但强调人类须保持控制。",
+    "summary": "Anthropic联合创始人Jack Clark预言，明年AI带来的感受将是今年的十倍，奇点或已从今夏开始；他预计2027年实现全面递归自我改进，但强调人类必须保留控制权。引发热议的“大睡理论”随之走红，他建议趁假期好好睡几觉。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750296&idx=1&sn=0b41cfb10b6a1ca6388fa49932d2d5ff",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3faac46fad72",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3faac46fad72.html",
