@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T13:15:18Z",
+ "updated_at": "2026-12-20T13:20:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T13:15:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1240 条；从当前候选池保留的 1240 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T13:20:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1241 条；从当前候选池保留的 1241 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1240,
-    "total_items": 802,
+    "new_items": 1241,
+    "total_items": 807,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -637,6 +637,7 @@
    "m1b076edcc5a9",
    "m1b12dba7e2f5",
    "m1b32f93553cb",
+   "m1b4ce8c95ceb",
    "m1b60b5e377f3",
    "m1b85db06e840",
    "m1b96ebf40fa9",
@@ -28178,6 +28179,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m1b4ce8c95ceb",
+    "title": "或许你的AI配置根本不需要一整队智能体",
+    "original_title": "Maybe your AI setup doesn't need a whole team of agents after all",
+    "summary": "剑桥大学与谷歌云AI研究团队测试多智能体系统，发现经优化的单智能体在两个模型上均能匹敌或超越所有受测智能体团队。单智能体成本通常更低，有时仅为三分之一，速度最快可达三倍；研究者建议开发者先探索单智能体的能力上限。",
+    "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1b4ce8c95ceb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1b4ce8c95ceb.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-20T13:15:42Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
