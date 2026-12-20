@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T16:13:35Z",
+ "updated_at": "2026-12-20T16:35:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T16:13:35Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1 条；从当前候选池保留的 1 条中精选 1 条，覆盖 1 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T16:35:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 2 条；从当前候选池保留的 2 条中精选 2 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1,
-    "total_items": 806,
-    "selected_items": 1,
-    "groups": 1,
+    "new_items": 2,
+    "total_items": 807,
+    "selected_items": 2,
+    "groups": 2,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 187
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -48,6 +48,33 @@
         "临床推理与决策支持",
         "公开新闻 / 机构动态",
         "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "医学影像与计算病理",
+     "items": [
+      {
+       "id": "m866605af77a9",
+       "title": "用于CEST磁共振成像超分辨率的多模型GAN",
+       "original_title": "Multi-Model GAN for Super-Resolution of CEST MR Imaging.",
+       "summary": "研究提出ESRGAN-CEST深度学习框架，采用双分支架构融合两个串联2×与一个并行4×ESRGAN模型，并以去噪输入引导加权融合，同时提升频谱与空间分辨率。在数字模体及大鼠脑肿瘤与肌肉在体数据上验证其超分辨率性能优于多种现有方法，可在缩短扫描时间的同时实现高质量CEST成像。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43217719/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m866605af77a9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m866605af77a9.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Magn Reson Med",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 62.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "同行评议研究",
+        "Journal Article",
+        "生成式模型"
        ]
       }
      ]
@@ -584,7 +611,8 @@
  "state": {
   "week_id": "2026-W52",
   "seen_ids": [
-   "m3273df84ca99"
+   "m3273df84ca99",
+   "m866605af77a9"
   ],
   "pool": [
    {
@@ -606,6 +634,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m866605af77a9",
+    "title": "用于CEST磁共振成像超分辨率的多模型GAN",
+    "original_title": "Multi-Model GAN for Super-Resolution of CEST MR Imaging.",
+    "summary": "研究提出ESRGAN-CEST深度学习框架，采用双分支架构融合两个串联2×与一个并行4×ESRGAN模型，并以去噪输入引导加权融合，同时提升频谱与空间分辨率。在数字模体及大鼠脑肿瘤与肌肉在体数据上验证其超分辨率性能优于多种现有方法，可在缩短扫描时间的同时实现高质量CEST成像。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217719/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m866605af77a9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m866605af77a9.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Magn Reson Med",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 62.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
     ]
    }
   ]
