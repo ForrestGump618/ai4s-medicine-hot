@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T16:40:14Z",
+ "updated_at": "2026-12-20T16:41:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T16:40:14Z",
+   "generated_at": "2026-12-20T16:41:15Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 2 条；从当前候选池保留的 2 条中精选 2 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 2,
@@ -57,9 +57,9 @@
      "items": [
       {
        "id": "m866605af77a9",
-       "title": "用于CEST磁共振成像超分辨率的多模型GAN",
+       "title": "用于CEST磁共振成像超分辨的多模型GAN",
        "original_title": "Multi-Model GAN for Super-Resolution of CEST MR Imaging.",
-       "summary": "研究提出ESRGAN-CEST深度学习框架，采用双分支架构融合两个串联2×与一个并行4×ESRGAN模型，并以去噪输入引导加权融合，同时提升频谱与空间分辨率。在数字模体及大鼠脑肿瘤与肌肉在体数据上验证其超分辨率性能优于多种现有方法，可在缩短扫描时间的同时实现高质量CEST成像。",
+       "summary": "研究提出基于增强超分辨GAN的ESRGAN-CEST框架，采用双分支结构提升CEST成像的光谱与空间分辨率，以缩短扫描时间。数字体模与大鼠肿瘤脑及肌肉的在体实验显示，其超分辨性能优于多种先进方法，并可适应不同组织与未见饱和功率。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43217719/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m866605af77a9",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m866605af77a9.html",
@@ -638,9 +638,9 @@
    },
    {
     "id": "m866605af77a9",
-    "title": "用于CEST磁共振成像超分辨率的多模型GAN",
+    "title": "用于CEST磁共振成像超分辨的多模型GAN",
     "original_title": "Multi-Model GAN for Super-Resolution of CEST MR Imaging.",
-    "summary": "研究提出ESRGAN-CEST深度学习框架，采用双分支架构融合两个串联2×与一个并行4×ESRGAN模型，并以去噪输入引导加权融合，同时提升频谱与空间分辨率。在数字模体及大鼠脑肿瘤与肌肉在体数据上验证其超分辨率性能优于多种现有方法，可在缩短扫描时间的同时实现高质量CEST成像。",
+    "summary": "研究提出基于增强超分辨GAN的ESRGAN-CEST框架，采用双分支结构提升CEST成像的光谱与空间分辨率，以缩短扫描时间。数字体模与大鼠肿瘤脑及肌肉的在体实验显示，其超分辨性能优于多种先进方法，并可适应不同组织与未见饱和功率。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43217719/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m866605af77a9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m866605af77a9.html",
