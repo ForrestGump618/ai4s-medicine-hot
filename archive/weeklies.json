@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T11:59:01Z",
+ "updated_at": "2026-12-20T12:02:10Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T11:59:01Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1239 条；从当前候选池保留的 1239 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T12:02:10Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1239 条；从当前候选池保留的 1239 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 1239,
-    "total_items": 810,
+    "total_items": 811,
     "selected_items": 20,
     "groups": 8,
-    "events": 0,
+    "events": 1,
     "sources_total": 188,
-    "sources_ok": 184
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -507,7 +507,20 @@
      ]
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "event_id": "evt-5b8ec49481e0",
+     "title": "Anthropic欲攻克生物学，需科学家助力",
+     "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
+     "heat": 5.5,
+     "importance": 55,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m560515b7e560",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m560515b7e560.html",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    }
+   ],
    "config": {
     "enabled": true,
     "timezone_offset_hours": 8,
