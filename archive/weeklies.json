@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T07:45:15Z",
+ "updated_at": "2026-12-20T07:50:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T07:45:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1198 条；从当前候选池保留的 1198 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T07:50:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1199 条；从当前候选池保留的 1199 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1198,
-    "total_items": 444,
+    "new_items": 1199,
+    "total_items": 445,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1474,6 +1474,7 @@
    "mce772ec2e2c6",
    "mce8b9a304377",
    "mce9070328424",
+   "mce940db3ae6c",
    "mceb148605d68",
    "mcf0f45bd3059",
    "mcf735d8ac516",
@@ -27214,6 +27215,27 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mce940db3ae6c",
+    "title": "大语言模型AGI没戏，因为它没有组织闭合！",
+    "original_title": "大语言模型AGI没戏，因为它没有组织闭合！",
+    "summary": "该理论综述追溯组织闭合在数理逻辑、控制论、一般系统理论、认知生物学与关系生物学中的思想起源，梳理自指、自创生、动力因闭合、语义闭合与约束闭合等概念的联系。作者提出生命的组织闭合可能无法被纯粹算法描述穷尽，为理解生命、心智与意义的连续性及人工智能自主性边界提供启示。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739098&idx=1&sn=d58b697a53b60bd79e0d8041cfae8489",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mce940db3ae6c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mce940db3ae6c.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-19T11:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 66.3,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
