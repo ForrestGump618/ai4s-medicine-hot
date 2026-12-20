@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T06:30:19Z",
+ "updated_at": "2026-12-20T06:35:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T06:30:19Z",
+   "generated_at": "2026-12-20T06:35:16Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1197 条；从当前候选池保留的 1197 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1197,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 0,
     "sources_total": 190,
-    "sources_ok": 183
+    "sources_ok": 182
    },
    "sections": [
     {
@@ -27113,9 +27113,9 @@
    },
    {
     "id": "m48b17e4bb37b",
-    "title": "High-level production of β-elemene in Komagataella phaffii via PLM-assisted engineering of germacrene A synthase and efflux enhancement.",
+    "title": "通过PLM辅助改造大根香叶烯A合酶并增强外排，在毕赤酵母中高水平生产β-榄香烯",
     "original_title": "High-level production of β-elemene in Komagataella phaffii via PLM-assisted engineering of germacrene A synthase and efflux enhancement.",
-    "summary": "β-Elemene is a highly valuable broad-spectrum antitumor sesquiterpene whose oral emulsion and injectable formulations have been approved by the National Medical Products Administration (NMPA) of China.",
+    "summary": "研究构建毕赤酵母细胞工厂生产β-榄香烯，利用蛋白语言模型辅助筛选与迭代诱变获得AvGASL43A/Y44L双突变体，使体内合成提高5.31倍，并过表达转运蛋白YDR65增强外排。整合酶与转运蛋白工程及前体优化后，5 L反应器结合原位双相萃取实现7.30 g/L滴度和59.94 mg/L/h生产率。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43214736/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m48b17e4bb37b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m48b17e4bb37b.html",
@@ -27135,9 +27135,9 @@
    },
    {
     "id": "m3611b1e9b3d2",
-    "title": "Intratumor microbiota and prognostic modeling in lung adenocarcinoma: insights from multi-omics, and experimental validation.",
+    "title": "肺腺癌瘤内微生物群与预后建模：多组学启示及实验验证",
     "original_title": "Intratumor microbiota and prognostic modeling in lung adenocarcinoma: insights from multi-omics, and experimental validation.",
-    "summary": "Intratumor microbiota has been implicated in the development of lung cancer.",
+    "summary": "研究整合瘤内微生物组与多组学数据，用机器学习和实验验证构建基于17个微生物分类群的肺腺癌预后模型（LUAD-IM风险），模型仍属探索性、需外部验证。低风险组显示更有利的免疫微环境，并鉴定出140个免疫-微生物差异表达基因及6个关键生物标志物。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216378/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3611b1e9b3d2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3611b1e9b3d2.html",
@@ -27157,9 +27157,9 @@
    },
    {
     "id": "m8a8d4ba7dee9",
-    "title": "Abstract Supplement: Public Health.",
+    "title": "摘要增刊：公共卫生",
     "original_title": "Abstract Supplement: Public Health.",
-    "summary": "The AI Advisor provides scalable decision support through our explainable MCI detection framework.",
+    "summary": "研究开发“AI Advisor”决策支持工具，将可解释AI框架用于基于体动记录仪的轻度认知障碍检测，以连接黑箱机器学习预测与临床使用。方法在ALBION队列用重复嵌套交叉验证构建特征管道，并部署高复杂度集成模型和简约线性模型，支持Actiwatch 2等标准体动记录仪。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43215685/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8a8d4ba7dee9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8a8d4ba7dee9.html",
@@ -27179,9 +27179,9 @@
    },
    {
     "id": "m254c53bd2499",
-    "title": "Structure-guided engineering enhances Hsp8Cas9 genome editing in human cells.",
+    "title": "结构指导的工程化增强Hsp8Cas9在人类细胞中的基因组编辑",
     "original_title": "Structure-guided engineering enhances Hsp8Cas9 genome editing in human cells.",
-    "summary": "Type II-C Cas9 nucleases are attractive genome-editing tools because of their compact size and intrinsically high specificity, yet their widespread application has been limited by poor editing activity in mammalian cells.",
+    "summary": "研究鉴定中等活性的II-C型Cas9——Hsp8Cas9，并建立结合AlphaFold3结构建模与高通量界面评分的AI引导工程流程，获得编辑效率显著提升的enHsp8Cas9。enHsp8Cas9在测试靶标上活性与SpCas9和enCjCas9相当，错配耐受高于野生型但三个位点脱靶少于SpCas9。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43214494/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m254c53bd2499",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m254c53bd2499.html",
