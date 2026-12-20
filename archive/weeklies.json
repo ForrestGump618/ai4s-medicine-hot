@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T06:35:16Z",
+ "updated_at": "2026-12-20T07:10:43Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T06:35:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1197 条；从当前候选池保留的 1197 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T07:10:43Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1198 条；从当前候选池保留的 1198 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1197,
-    "total_items": 443,
+    "new_items": 1198,
+    "total_items": 444,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 190,
-    "sources_ok": 182
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -1057,6 +1057,7 @@
    "m7121d63c8593",
    "m715fbc82eb4f",
    "m717415525f5c",
+   "m71ea0db1b4b3",
    "m72778345166a",
    "m74172f546f16",
    "m74301b37be50",
@@ -27197,6 +27198,27 @@
      "同行评议研究",
      "Journal Article",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m71ea0db1b4b3",
+    "title": "Datawhale 独家对谈 VS Code 团队完整实录",
+    "original_title": "重磅！Datawhale 独家对谈 VS Code 团队，完整实录来了！",
+    "summary": "Datawhale 独家对话微软 VS Code 核心团队，回顾其从网页编辑器 Monaco 转向桌面版、再回归浏览器的15年演进。团队表示从未有宏大规划，主要依靠开源与用户反馈持续迭代。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731800&idx=1&sn=791f18f37114c15a0cb94544f58f19fd",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71ea0db1b4b3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71ea0db1b4b3.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-19T16:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
