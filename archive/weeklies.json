@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T13:45:16Z",
+ "updated_at": "2026-12-20T13:55:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T13:45:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1241 条；从当前候选池保留的 1241 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T13:55:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1242 条；从当前候选池保留的 1242 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1241,
+    "new_items": 1242,
     "total_items": 807,
     "selected_items": 20,
     "groups": 8,
@@ -1675,6 +1675,7 @@
    "mf1d91f50afd6",
    "mf21aa13104f6",
    "mf230282de5fa",
+   "mf241a60d2d7a",
    "mf24306bd44e4",
    "mf2a7ba416654",
    "mf2ea5a7796a1",
@@ -28200,6 +28201,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mf241a60d2d7a",
+    "title": "药剂师与老年人的历史性胜利！国会立法将药剂师提供的照护纳入联邦医保",
+    "original_title": "Historic victory for pharmacists and seniors! Congress passes landmark Medicare coverage for pharmacist-provided care",
+    "summary": "历经数十年倡导，美国药剂师协会庆祝国会立法首次承认联邦医疗保险向药剂师提供的患者照护服务付费。此举将扩大美国老年人获得基本医疗服务的机会。",
+    "url": "https://www.prnewswire.com/news-releases/historic-victory-for-pharmacists-and-seniors-congress-passes-landmark-medicare-coverage-for-pharmacist-provided-care-302972324.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf241a60d2d7a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf241a60d2d7a.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-20T13:52:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
