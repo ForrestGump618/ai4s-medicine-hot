@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T16:05:49Z",
+ "updated_at": "2026-12-20T16:13:35Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,18 +14,45 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T16:05:49Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 0 条；从当前候选池保留的 0 条中精选 0 条，覆盖 0 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T16:13:35Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1 条；从当前候选池保留的 1 条中精选 1 条，覆盖 1 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 0,
+    "new_items": 1,
     "total_items": 806,
-    "selected_items": 0,
-    "groups": 0,
+    "selected_items": 1,
+    "groups": 1,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 187
    },
-   "sections": [],
+   "sections": [
+    {
+     "name": "临床推理与决策支持",
+     "items": [
+      {
+       "id": "m3273df84ca99",
+       "title": "a16z的Martin Casado在AI领域大获成功，正打造自己的《西部世界》",
+       "original_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+       "summary": "Martin Casado全力投入AI，正打造一个受《西部世界》启发的持久世界。他还把住宅交给Grokbot，由其打造“Weird Science”式住宅。",
+       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3273df84ca99",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3273df84ca99.html",
+       "source_name": "TechCrunch · AI",
+       "venue": "TechCrunch · AI",
+       "published_at": "2026-12-20T16:10:00Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 59.0,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "人工智能"
+       ]
+      }
+     ]
+    }
+   ],
    "events": [],
    "config": {
     "enabled": true,
@@ -556,7 +583,31 @@
  },
  "state": {
   "week_id": "2026-W52",
-  "seen_ids": [],
-  "pool": []
+  "seen_ids": [
+   "m3273df84ca99"
+  ],
+  "pool": [
+   {
+    "id": "m3273df84ca99",
+    "title": "a16z的Martin Casado在AI领域大获成功，正打造自己的《西部世界》",
+    "original_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "Martin Casado全力投入AI，正打造一个受《西部世界》启发的持久世界。他还把住宅交给Grokbot，由其打造“Weird Science”式住宅。",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3273df84ca99",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3273df84ca99.html",
+    "source_name": "TechCrunch · AI",
+    "venue": "TechCrunch · AI",
+    "published_at": "2026-12-20T16:10:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   }
+  ]
  }
 }
