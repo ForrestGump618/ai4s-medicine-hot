@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T09:45:17Z",
+ "updated_at": "2026-12-20T10:05:36Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T09:45:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1201 条；从当前候选池保留的 1201 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T10:05:36Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1203 条；从当前候选池保留的 1203 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1201,
-    "total_items": 364,
+    "new_items": 1203,
+    "total_items": 369,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 190,
-    "sources_ok": 182
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -674,6 +674,7 @@
    "m24e7daa38709",
    "m24efc60c24c9",
    "m24f0cb960e6f",
+   "m2525d048a6d3",
    "m254c53bd2499",
    "m25581d11fd59",
    "m257f78470b74",
@@ -1665,6 +1666,7 @@
    "mf7cd2016d6a0",
    "mf7e2b33e81c6",
    "mf7e4cae68898",
+   "mf80dae8e8efd",
    "mf827c4aae19a",
    "mf851b7185387",
    "mf8c4c9ceb93d",
@@ -5513,13 +5515,13 @@
     "id": "m01b6f2526bef",
     "title": "量子位编辑作者招聘",
     "original_title": "量子位编辑作者招聘",
-    "summary": "量子位招聘AI产业、AI财经和AI产品方向编辑，全职工作地点北京中关村，覆盖社招与校招实习转正。岗位提供前沿AI学习、工具应用、个人影响力与行业人脉等成长机会。",
-    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=3&sn=bec6398427d4271857748640db183bbe",
+    "summary": "量子位招聘AI产业、AI财经、AI产品方向编辑作者，全职工作地点北京中关村，覆盖社招、校招及实习转正。岗位提供行业资源、主编级指导与有竞争力薪资。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=4&sn=8f318259dcfa9a0fffd3af7a14fc10d8",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m01b6f2526bef",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m01b6f2526bef.html",
     "source_name": "微信公众号 · 量子位",
     "venue": "微信公众号 · 量子位",
-    "published_at": "2026-12-19T04:30:00Z",
+    "published_at": "2026-12-20T06:25:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
@@ -27287,6 +27289,48 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m2525d048a6d3",
+    "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+    "original_title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+    "summary": "面壁智能姚远判断，智能密度持续提升并与用户需求撞线时，端侧将进入通用智能新时代。其认为模型、硬件与Infra“三驾马车”协同，正推动端侧智能规模化落地。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=2&sn=c13f2cb81e9ab85dc98e41501a6c493b",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2525d048a6d3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2525d048a6d3.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-20T06:25:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mf80dae8e8efd",
+    "title": "给灵巧手装上“触觉”，抓球转物稳定执行！五种几何形状成功率从1%跨到70%",
+    "original_title": "给灵巧手装上“触觉”，抓球、转物稳定执行！五种几何形状成功率从1%跨到70%",
+    "summary": "Sharpa提出触觉引导的行为先验模型TacBPM，将接触密集型操作蒸馏为可复用的潜空间控制接口，下游策略只需微调残差动作。该方法支持手内旋转与臂手协同迁移，五种几何形状成功率从1%提升至70%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971343&idx=3&sn=f81a97325850b3d2705190cef1db7eec",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf80dae8e8efd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf80dae8e8efd.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-20T06:25:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
