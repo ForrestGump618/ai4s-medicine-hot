@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T01:15:37Z",
+ "updated_at": "2026-12-20T01:20:37Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T01:15:37Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1164 条；从当前候选池保留的 1164 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T01:20:37Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1166 条；从当前候选池保留的 1166 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1164,
-    "total_items": 406,
+    "new_items": 1166,
+    "total_items": 408,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 190,
-    "sources_ok": 186
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -1571,6 +1571,7 @@
    "meaa1e59ba1b9",
    "meac88b45fcc7",
    "meaefeed7392c",
+   "meb0e4c677960",
    "meb71a87ad474",
    "mebd42d55d256",
    "mec09a792c3fa",
@@ -1651,6 +1652,7 @@
    "mfc697e6a1906",
    "mfc6a570d2cdb",
    "mfcb57ae25c2f",
+   "mfcbf782eb158",
    "mfd134b2e994e",
    "mfd683b5903f6",
    "mfd6a30fd5809",
@@ -26444,6 +26446,46 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "机器学习"
+    ]
+   },
+   {
+    "id": "mfcbf782eb158",
+    "title": "2026美国心脏病学会声明：成人心血管健康的运动处方",
+    "original_title": "2026美国心脏病学会声明：成人心血管健康的运动处方",
+    "summary": "ACC 2026科学声明指出，运动处方应像药物一样明确频率、强度、时间、类型和进阶，从久坐到开始活动获益最明显；建议每周150～300分钟中等强度有氧并加入抗阻训练，不必执着一万步，同时打断久坐、长期坚持。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530927&idx=2&sn=6095aee4fe08cf5b42abcbba5147c48a",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfcbf782eb158",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfcbf782eb158.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "meb0e4c677960",
+    "title": "门诊视频：临床思维与人际沟通",
+    "original_title": "门诊视频：临床思维与人际沟通",
+    "summary": "本资讯为胡大一大夫门诊视频，主题涉及临床思维与人际沟通；页面仅提示点击上方播放并跳转微信打开观看，未提供更多文字内容。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530927&idx=1&sn=35814b1f6d0ca6b29c56fa70ee2f10e5",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meb0e4c677960",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meb0e4c677960.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
