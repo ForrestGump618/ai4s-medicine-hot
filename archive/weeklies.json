@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T12:10:17Z",
+ "updated_at": "2026-12-20T12:45:21Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T12:10:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1239 条；从当前候选池保留的 1239 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-20T12:45:21Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1240 条；从当前候选池保留的 1240 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1239,
-    "total_items": 811,
+    "new_items": 1240,
+    "total_items": 812,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -512,7 +512,7 @@
      "event_id": "evt-5b8ec49481e0",
      "title": "Anthropic欲攻克生物学，需科学家助力",
      "summary": "Anthropic发布由Claude及内部生物学家生成的数百项潜在发现目录，邀请科学家进一步研究并最高资助1亿美元。公司希望外部科学家帮助实验验证，但部分科学家担忧前沿AI实验室主导研究优先级。",
-     "heat": 5.4,
+     "heat": 5.3,
      "importance": 55,
      "participant_count": 2,
      "update_count": 1,
@@ -1150,6 +1150,7 @@
    "m7ff6e7109533",
    "m808ae8cd87d4",
    "m80c20caaca70",
+   "m80e8a4da0c78",
    "m8108e8768d74",
    "m8164c02ddfca",
    "m817917997bef",
@@ -18104,7 +18105,7 @@
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m717415525f5c.html",
     "source_name": "GitHub 精选生物医学 AI 项目",
     "venue": "GitHub",
-    "published_at": "2026-12-15T00:00:00Z",
+    "published_at": "2026-12-20T00:00:00Z",
     "group": "基因组、单细胞与多组学",
     "type": "repository",
     "score": 62.1,
@@ -28169,6 +28170,27 @@
      "预印本（未经同行评议）",
      "科研智能体",
      "空间组学"
+    ]
+   },
+   {
+    "id": "m80e8a4da0c78",
+    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "original_title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "summary": "紫东太初在MEET2027大会上分享多模态大模型驱动科学研究的AI4S新实践。内容聚焦多模态大模型如何重塑科学研究范式。",
+    "url": "https://www.qbitai.com/2026/12/518027.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m80e8a4da0c78",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m80e8a4da0c78.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-20T09:23:58Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
