@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T05:35:39Z",
+ "updated_at": "2026-12-20T06:05:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T05:35:39Z",
+   "generated_at": "2026-12-20T06:05:17Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1168 条；从当前候选池保留的 1168 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1168,
@@ -64,7 +64,7 @@
        "published_at": "2026-11-10T00:00:00Z",
        "group": "临床推理与决策支持",
        "type": "paper",
-       "score": 92.4,
+       "score": 92.6,
        "score_label": "期刊论文",
        "tags": [
         "临床推理与决策支持",
@@ -22261,9 +22261,9 @@
    },
    {
     "id": "mb4728059072b",
-    "title": "肺部疾病的氧化还原特征：在探索性伊拉克病例对照队列中对四种血清生物标志物的树模型和逻辑回归分类",
-    "original_title": "Redox Signatures of Lung Disease: Tree-Based and Logistic Classification of Four Serum Biomarkers in an Exploratory Iraqi Case-Control Cohort.",
-    "summary": "探索性病例对照研究纳入190名伊拉克参与者（NSCLC、哮喘、COPD和健康对照），比较树模型与逻辑回归对四种血清标志物等的分类效果。GSH和MDA在各组间无重叠，仅用二者即可达100%准确率，树模型未增加准确性，人口学/临床变量准确率63.2–73.7%。",
+    "title": "肺部疾病的氧化还原特征：伊拉克探索性病例对照队列中四种血清生物标志物的树模型与逻辑回归分类",
+    "original_title": "Redox signatures of lung disease: Tree-based and logistic classification of four serum biomarkers in an exploratory Iraqi case-control cohort.",
+    "summary": "该探索性病例对照研究比较树模型与逻辑回归，用四种血清生物标志物区分NSCLC、哮喘、COPD和健康对照。GSH在COPD最低、对照最高，MDA在COPD最高、哮喘最低，各模型准确率均达100%，仅GSH与MDA即可实现准确分类。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43211884/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4728059072b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4728059072b.html",
@@ -25460,7 +25460,7 @@
     "published_at": "2026-11-10T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "paper",
-    "score": 92.4,
+    "score": 92.6,
     "score_label": "期刊论文",
     "tags": [
      "临床推理与决策支持",
