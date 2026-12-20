@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T06:25:17Z",
+ "updated_at": "2026-12-20T06:30:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T06:25:17Z",
+   "generated_at": "2026-12-20T06:30:19Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1197 条；从当前候选池保留的 1197 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1197,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 0,
     "sources_total": 190,
-    "sources_ok": 184
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -26849,9 +26849,9 @@
    },
    {
     "id": "m9f487e40ce7e",
-    "title": "Staging-Based Traditional Chinese Medicine for Severe Acute Pancreatitis: A Retrospective Cohort Study with Propensity Score Analysis and Exploratory Machine Learning.",
+    "title": "基于分期的中医药治疗重症急性胰腺炎：倾向性评分分析与探索性机器学习的回顾性队列研究",
     "original_title": "Staging-Based Traditional Chinese Medicine for Severe Acute Pancreatitis: A Retrospective Cohort Study with Propensity Score Analysis and Exploratory Machine Learning.",
-    "summary": "In this small observational cohort, no statistically significant difference in 28-day mortality was detected after PSM.",
+    "summary": "该单中心回顾性队列纳入236例重症急性胰腺炎患者，比较指南治疗联合分期中医药与单纯指南治疗的28天结局。倾向性评分匹配后28天死亡率无显著差异，中医药组腹腔高压及呼吸机使用持续时间较短。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216744/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f487e40ce7e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f487e40ce7e.html",
@@ -26871,9 +26871,9 @@
    },
    {
     "id": "m298152c53931",
-    "title": "Thrombotic Risk of Organophosphate Flame Retardants: An Integrated Structural Characteristics and Mechanism-Anchored Quantitative Approach.",
+    "title": "有机磷阻燃剂的血栓风险：整合结构特征与机制锚定的定量方法",
     "original_title": "Thrombotic Risk of Organophosphate Flame Retardants: An Integrated Structural Characteristics and Mechanism-Anchored Quantitative Approach.",
-    "summary": "Organophosphate flame retardants (OPFRs) are widely detected in the human body, where their presence in the bloodstream may disrupt hematological homeostasis.",
+    "summary": "研究结合机器学习定量构效关系与定量作用模式分析，预测114种有机磷阻燃剂的结构相关血栓风险。体外血小板实验和暴露边际分析提示，含苯环的芳基有机磷阻燃剂血栓风险高于烷基和氯化类。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216019/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m298152c53931",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m298152c53931.html",
@@ -26893,9 +26893,9 @@
    },
    {
     "id": "m1efb4e88d808",
-    "title": "Registered Report Stage I: development and prospective evaluation of a PHES-derived psychometric age measure.",
+    "title": "注册报告第一阶段：基于PHES的心理测量年龄指标的开发与前瞻性评估",
     "original_title": "Registered Report Stage I: development and prospective evaluation of a PHES-derived psychometric age measure.",
-    "summary": "Magnetic resonance imaging-based brain age models are limited in routine practice by high costs and restricted accessibility.",
+    "summary": "该项目采用多阶段转化设计，利用分层多地区健康中国人群的标准化PHES数据训练机器学习常模模型，并在独立体检队列验证。随后在前瞻性肝硬化队列中评估所推导心理测量年龄对肝性脑病发生的增量预测价值，并探索其他临床人群。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216706/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1efb4e88d808",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1efb4e88d808.html",
@@ -26915,9 +26915,9 @@
    },
    {
     "id": "mb351e87bc5ab",
-    "title": "Integrative single-cell, spatial transcriptomic, and pathomic analyses reveal stemness-associated malignant states and therapeutic vulnerabilities in clear cell renal cell carcinoma.",
+    "title": "整合单细胞、空间转录组与病理组学分析揭示透明细胞肾细胞癌干性相关恶性状态及治疗脆弱性",
     "original_title": "Integrative single-cell, spatial transcriptomic, and pathomic analyses reveal stemness-associated malignant states and therapeutic vulnerabilities in clear cell renal cell carcinoma.",
-    "summary": "This study characterizes stemness-associated malignant states and their molecular, spatial, immune, and morphological correlates.",
+    "summary": "研究整合五个ccRCC队列的单细胞转录组数据，沿推断分化连续谱定义HiStem、MoStem和LoStem状态，并构建114基因HiStem特征。基于15个特征的病理组学模型在训练和留出验证队列中分层总生存，高风险肿瘤呈异质性免疫浸润及免疫调节、耗竭和排斥特征。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216480/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb351e87bc5ab",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb351e87bc5ab.html",
@@ -26937,9 +26937,9 @@
    },
    {
     "id": "m4b3c382f4762",
-    "title": "Multiscale analysis of the non-monotonic thermal reorganization of myofibrillar protein conformation and water dynamics in Swatow fish balls.",
+    "title": "汕头鱼丸肌原纤维蛋白构象与水动力学非单调热重排的多尺度分析",
     "original_title": "Multiscale analysis of the non-monotonic thermal reorganization of myofibrillar protein conformation and water dynamics in Swatow fish balls.",
-    "summary": "Thermal treatment induces complex structural changes in myofibrillar proteins and water within protein-based gel matrices, but transient non-monotonic states remain poorly understood.",
+    "summary": "研究对95℃加热0–60分钟的鱼肌肉蛋白凝胶进行多尺度分析，整合质构、低场核磁、影像组学、光谱及分子动力学模拟。硬度和凝胶强度总体随烹饪时间下降，约20分钟出现小幅波动，同时水分由自由态向固定态转移并伴随蛋白质构象和氢键环境变化。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216787/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4b3c382f4762",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4b3c382f4762.html",
@@ -26959,9 +26959,9 @@
    },
    {
     "id": "m390fbc6a7776",
-    "title": "Beyond static prediction: structure- and dynamics-guided design of a multi-epitope vaccine candidate against HHV-8.",
+    "title": "超越静态预测：结构与动力学指导的抗HHV-8多表位候选疫苗设计",
     "original_title": "Beyond static prediction: structure- and dynamics-guided design of a multi-epitope vaccine candidate against HHV-8.",
-    "summary": "By transitioning from static prediction to dynamic, structure-aware assessment, this study provides a computationally prioritized, dynamics-informed design of an HHV-8 vaccine candidate, whose immunogenicity and protective efficacy remain to be established ex…",
+    "summary": "针对既往疫苗设计依赖静态结合预测的局限，研究以HHV-8糖蛋白gB、gH、gL保守区为靶点，整合结构引导免疫信息学构建多表位候选疫苗。采用AlphaFold建模、分子对接、短时分子动力学及MM/GBSA评估肽-MHC稳定性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216439/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m390fbc6a7776",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m390fbc6a7776.html",
@@ -26981,9 +26981,9 @@
    },
    {
     "id": "m5118df377a88",
-    "title": "Prediction of crude fat and protein composition in beef loin using a hyperspectral imaging system combined with hybrid machine learning models.",
+    "title": "高光谱成像结合混合机器学习模型预测牛里脊粗脂肪和粗蛋白组成",
     "original_title": "Prediction of crude fat and protein composition in beef loin using a hyperspectral imaging system combined with hybrid machine learning models.",
-    "summary": "These results indicate feasibility of HSI for screening high-marbled Hanwoo beef loin, pending validation in larger cohorts.",
+    "summary": "研究利用350–1002 nm高光谱成像结合PLSR、SVR及PLSR-SVR混合模型，无损预测125份高大理石纹韩牛里脊的粗脂肪和粗蛋白。嵌套交叉验证支持筛查级预测，CARS和VIP可降维，但仍需更大队列验证。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216307/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5118df377a88",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5118df377a88.html",
@@ -27003,9 +27003,9 @@
    },
    {
     "id": "m6960d2a7f2d7",
-    "title": "An operation-parameterized physics-informed neural network for rapid prediction of multicomponent chromatographic elution profiles.",
+    "title": "操作参数化物理信息神经网络快速预测多组分色谱洗脱曲线",
     "original_title": "An operation-parameterized physics-informed neural network for rapid prediction of multicomponent chromatographic elution profiles.",
-    "summary": "Rapid prediction of multicomponent elution profiles across operating conditions can facilitate chromatographic process development and real-time control, but repeated mechanistic simulations can be computationally demanding.",
+    "summary": "研究构建操作参数化物理信息神经网络，以离子交换色谱为例融合多组分平衡-分散传输和空间位阻质量作用吸附，并用CADET数据训练。模型采用DeepONet分支-主干架构及块状残差松弛、自适应配点等策略，提升稳定性并实现多操作条件下洗脱曲线快速预测。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216576/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6960d2a7f2d7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6960d2a7f2d7.html",
@@ -27025,9 +27025,9 @@
    },
    {
     "id": "m4148081bca67",
-    "title": "Cascaded heterogeneous graph neural network modeling for water quality emulation in the urbanized watershed-estuary system.",
+    "title": "级联异质图神经网络建模用于城市化流域-河口系统水质模拟",
     "original_title": "Cascaded heterogeneous graph neural network modeling for water quality emulation in the urbanized watershed-estuary system.",
-    "summary": "The results indicated that: (1) The EstuarySTGNN model achieved an average coefficient of determination (R2) of 0.99, 0.90, and 0.83 in emulating estuarine water depth, total nitrogen (TN), and total phosphorus (TP), respectively.",
+    "summary": "研究提出EstuarySTGNN级联异质图神经网络，整合城市汇水区、排水管网、河流和海湾，以混合门控自适应图卷积学习时空动态。深圳案例中先用机理模型模拟数据预训练、再以实测水质微调，对水深、总氮和总磷的模拟R²分别为0.99、0.90和0.83。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216566/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4148081bca67",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4148081bca67.html",
@@ -27047,9 +27047,9 @@
    },
    {
     "id": "m685da73bac56",
-    "title": "A three-channel fluorescent probe for simultaneous detection of viscosity, polarity, ONOO- and its imaging in vitro and vivo.",
+    "title": "三通道荧光探针同时检测黏度、极性与ONOO⁻及体内外成像",
     "original_title": "A three-channel fluorescent probe for simultaneous detection of viscosity, polarity, ONOO- and its imaging in vitro and vivo.",
-    "summary": "The cellular microenvironment viscosity, polarity and peroxynitrite (ONOO-) are closely related to the occurrence and development of various diseases.",
+    "summary": "研究构建高选择性和线性三通道荧光探针BEQ-Tf，可同时监测线粒体黏度、极性和ONOO⁻。首次揭示急性肾损伤具有黏度升高、极性降低和ONOO⁻升高的线粒体微环境特征，白藜芦醇可经抑制氧化应激和调控SIRT3-Drp1通路缓解AKI；结合深度卷积神经网络实现AKI预测准确率93.20±7.35%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216578/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m685da73bac56",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m685da73bac56.html",
@@ -27069,9 +27069,9 @@
    },
    {
     "id": "m54c650a1ab98",
-    "title": "Stress-sum topological descriptors and machine learning for cardiovascular drug property prediction.",
+    "title": "压力-总和拓扑描述符与机器学习预测心血管药物性质",
     "original_title": "Stress-sum topological descriptors and machine learning for cardiovascular drug property prediction.",
-    "summary": "The results show that stress-sum descriptors provide a simple and reproducible basis for predicting the physicochemical properties of drug molecules within the chemical space studied.",
+    "summary": "基于氢抑制分子图中原子最短路径应激计算8种压力-总和描述符，对47种心血管及心血管代谢药物的6种理化性质建模，并在嵌套重复五折交叉验证下比较11种回归与机器学习模型。最佳模型交叉验证Q2为0.77–0.95，置换检验统计量均超过置换值，表明该描述符可为所研究化学空间内药物性质预测提供简单可复现基础。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216552/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m54c650a1ab98",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m54c650a1ab98.html",
@@ -27091,9 +27091,9 @@
    },
    {
     "id": "mcd8cabfa2aaa",
-    "title": "Governing algorithmic care: A comparative case study of AI-enabled digital health services for persons with disabilities in six global cities.",
+    "title": "治理算法化照护：六座全球城市残障人士AI数字健康服务比较案例研究",
     "original_title": "Governing algorithmic care: A comparative case study of AI-enabled digital health services for persons with disabilities in six global cities.",
-    "summary": "Artificial intelligence (AI) is reshaping health and care services for persons with disabilities, yet how cities govern these systems, and for whom, remains poorly understood.",
+    "summary": "基于六城2014–2026年71份政策与评估文件，提出算法照护四种配置类型；AI服务涵盖风险预警、多病共存决策支持、行为助推、生成式助手和情感陪伴。包容性安排关联目的限定数据、残障组织共同设计、可执行救济与激励对齐融资，但无城市兼具深度整合、强可争议性和广泛部署，据此提出可见性—脆弱性悖论与包容性算法照护框架。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216349/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcd8cabfa2aaa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcd8cabfa2aaa.html",
