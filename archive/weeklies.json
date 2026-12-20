@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T18:30:29Z",
+ "updated_at": "2026-12-20T18:35:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T18:30:29Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 4 条；从当前候选池保留的 4 条中精选 4 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T18:35:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 6 条；从当前候选池保留的 6 条中精选 5 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 4,
-    "total_items": 807,
-    "selected_items": 4,
+    "new_items": 6,
+    "total_items": 808,
+    "selected_items": 5,
     "groups": 2,
     "events": 0,
     "sources_total": 187,
@@ -72,23 +72,45 @@
        ]
       },
       {
-       "id": "m85aeb4c5fe84",
-       "title": "国会通过里程碑式医疗定制餐立法，成“饮食即医疗”运动历史性胜利",
-       "original_title": "Congress Passes Landmark Medically Tailored Meals Legislation, Marking Historic Victory for Food is Medicine Movement",
-       "summary": "这项两党立法将设立联邦医疗保险（Medicare）试点项目，评估医疗定制餐对健康结局和医疗成本的影响。“饮食即医疗”联盟庆祝这一里程碑式两党立法的通过。",
-       "url": "https://www.prnewswire.com/news-releases/congress-passes-landmark-medically-tailored-meals-legislation-marking-historic-victory-for-food-is-medicine-movement-302972340.html",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85aeb4c5fe84",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85aeb4c5fe84.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-20T17:31:00Z",
+       "id": "m4257bbe86f61",
+       "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+       "original_title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+       "summary": "文章按AI使用深度将世界分化为三类人群。其中99%为普通聊天用户，1%为AI原生加速者，另有0.0001%为前沿实验室内部人员。",
+       "url": "https://www.qbitai.com/2026/12/518024.html",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4257bbe86f61",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4257bbe86f61.html",
+       "source_name": "量子位 · QbitAI",
+       "venue": "量子位 · QbitAI",
+       "published_at": "2026-12-20T12:47:42Z",
        "group": "临床推理与决策支持",
        "type": "news",
-       "score": 43.4,
+       "score": 59.0,
        "score_label": "机构/产业动态",
        "tags": [
         "临床推理与决策支持",
-        "公开新闻 / 机构动态"
+        "公开新闻 / 机构动态",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "m145808fecaba",
+       "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+       "original_title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+       "summary": "A社禁止外部人员使用Claude开展大模型预训练研究。但该社自家模型不受这一限制。",
+       "url": "https://www.qbitai.com/2026/12/518018.html",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m145808fecaba",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m145808fecaba.html",
+       "source_name": "量子位 · QbitAI",
+       "venue": "量子位 · QbitAI",
+       "published_at": "2026-12-20T07:02:36Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 53.9,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "人工智能"
        ]
       }
      ]
@@ -652,7 +674,9 @@
  "state": {
   "week_id": "2026-W52",
   "seen_ids": [
+   "m145808fecaba",
    "m3273df84ca99",
+   "m4257bbe86f61",
    "m85aeb4c5fe84",
    "m866605af77a9",
    "m97df8c2d2002"
@@ -735,6 +759,48 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m4257bbe86f61",
+    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+    "original_title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+    "summary": "文章按AI使用深度将世界分化为三类人群。其中99%为普通聊天用户，1%为AI原生加速者，另有0.0001%为前沿实验室内部人员。",
+    "url": "https://www.qbitai.com/2026/12/518024.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4257bbe86f61",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4257bbe86f61.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-20T12:47:42Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m145808fecaba",
+    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+    "original_title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+    "summary": "A社禁止外部人员使用Claude开展大模型预训练研究。但该社自家模型不受这一限制。",
+    "url": "https://www.qbitai.com/2026/12/518018.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m145808fecaba",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m145808fecaba.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-20T07:02:36Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.9,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
