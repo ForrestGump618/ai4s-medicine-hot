@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T00:41:22Z",
+ "updated_at": "2026-12-20T00:50:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T00:41:22Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1161 条；从当前候选池保留的 1161 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T00:50:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1164 条；从当前候选池保留的 1164 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1161,
-    "total_items": 403,
+    "new_items": 1164,
+    "total_items": 406,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -680,6 +680,7 @@
    "m2761296f5176",
    "m276433336844",
    "m2765759444ad",
+   "m277e506132ba",
    "m2868cb5d7eac",
    "m286ff199e753",
    "m28908189f36b",
@@ -1068,6 +1069,7 @@
    "m7941ccf84280",
    "m79566999cdd3",
    "m79b33d5bf29e",
+   "m79e964a47f94",
    "m7a89b3359ca2",
    "m7ac3ffe64f1f",
    "m7b3a033e59c3",
@@ -1118,6 +1120,7 @@
    "m8536c058480e",
    "m854e8a22e651",
    "m8559c7d08c3a",
+   "m8560e2c6bf94",
    "m8597e1083a6f",
    "m85b031894236",
    "m8629f0642411",
@@ -26377,6 +26380,70 @@
      "药物发现与药理",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m79e964a47f94",
+    "title": "突发！Anthropic全面禁止下一代Claude大模型预训练研发",
+    "original_title": "突发！Anthropic全面禁止下一代Claude大模型预训练研发",
+    "summary": "Anthropic宣布自下一代Claude Opus起，禁止所有外部团队将Claude用于预训练数据、分词器、模型架构、优化器与Scaling五大领域研究，公开版能力设上限且无付费豁免；内部研究不受限。官方称拦截器难以精准识别，普通开发者可能被误伤，限制未来或扩至强化学习。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750205&idx=1&sn=36912c094cce58d7806b234c0f2cd04b",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m79e964a47f94",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m79e964a47f94.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-19T23:25:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m8560e2c6bf94",
+    "title": "强化学习不靠奖励、不筛选答案！CMU：完整学习曲线能从历史数据中恢复！",
+    "original_title": "强化学习不靠奖励、不筛选答案！CMU：完整学习曲线能从历史数据中恢复！",
+    "summary": "CMU、UIUC等团队发现，从相同基座按原始顺序对历史RL rollout批次仅做一次最大似然更新，无需奖励标签或区分对错，即可在多个推理基准近乎恢复原始学习曲线。理论分析显示，离线重放RL会因策略偏差与KL放大而崩溃，最大似然重放则能稳定恢复。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750205&idx=3&sn=9c97007149ea571376371001ffe88e02",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8560e2c6bf94",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8560e2c6bf94.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-19T23:25:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m277e506132ba",
+    "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
+    "original_title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
+    "summary": "香港科技大学（广州）团队提出80亿参数表格预测基础模型TabXLLM，以表格结构先验驱动强化学习，实现零样本和少样本上下文推理，无需目标任务标注或重新训练。团队还发布ZeroTabBench与FewTabBench两个评测基准，系统评估无标签和少标签下的跨数据集预测。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m277e506132ba",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m277e506132ba.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-19T12:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "机器学习"
     ]
    }
   ]
