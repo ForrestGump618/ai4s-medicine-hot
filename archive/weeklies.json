@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T00:05:30Z",
+ "updated_at": "2026-12-20T00:10:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T00:05:30Z",
+   "generated_at": "2026-12-20T00:10:19Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1161 条；从当前候选池保留的 1161 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1161,
@@ -26148,9 +26148,9 @@
    },
    {
     "id": "m2b6c088b98ba",
-    "title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
+    "title": "AI分析围术期嗓音变化检测甲状腺及甲状旁腺术后声带功能障碍：RecurrSens前瞻性纵向观察研究方案",
     "original_title": "AI-based analysis of perioperative voice changes and detection of postoperative vocal fold dysfunction following thyroid and parathyroid surgery: protocol for the RecurrSens prospective longitudinal observational study",
-    "summary": "Introduction Postoperative vocal fold paralysis is a clinically relevant complication of thyroid and parathyroid surgery.",
+    "summary": "RecurrSens前瞻性纵向观察研究拟建立经临床表征的围术期嗓音数据集，用于开发针对甲状腺或甲状旁腺术后声带麻痹的AI诊断与预后工具。研究在术前及术后第1、2、7天采集标准化嗓音，并关联喉镜、患者报告及围术期数据，计划纳入至少100例声带麻痹患者。",
     "url": "https://doi.org/10.64898/2026.12.13.26370340",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b6c088b98ba",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b6c088b98ba.html",
@@ -26169,9 +26169,9 @@
    },
    {
     "id": "m702d22c50dd0",
-    "title": "Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma",
+    "title": "基于基础模型的全切片图像分析预测皮肤鳞状细胞癌转移风险及临床结局",
     "original_title": "Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes in cutaneous squamous cell carcinoma",
-    "summary": "The addition of model-predicted metastatic status to an AJCC-8 T-stage T3 or higher (OR=96.00, 95%CI 12.98-2116.28, P<0.0001) significantly improved metastatic risk stratification compared with AJCC-8 staging alone (OR=13.42, 95%CI 4.00-52.65, P<0.0001).",
+    "summary": "研究用UNI2基础模型联合注意力多实例学习分析原发性皮肤鳞癌全切片图像，区分转移与非转移肿瘤（AUC 0.858）并识别快速转移肿瘤。注意力热图提示肿瘤微环境预后相关区域，WSI预测与临床数据结合可提升性能。",
     "url": "https://doi.org/10.64898/2026.12.15.26370499",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m702d22c50dd0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m702d22c50dd0.html",
@@ -26190,9 +26190,9 @@
    },
    {
     "id": "m0e555a4665b9",
-    "title": "STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion",
+    "title": "STAMPS：用于增强哺乳动物蛋白分泌的信号肽Transformer",
     "original_title": "STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion",
-    "summary": "While secretion plays a key role in the diverse applications of cell engineering, to date only a handful of mammalian signal peptides have been characterised in depth and systematic efforts to build novel variants remain sporadic.",
+    "summary": "STAMPS是基于约6000条哺乳动物信号肽微调的生成式自回归Transformer，用于从头设计可增强跨蛋白和宿主分泌的信号肽。候选信号肽在HEK293T和CHO细胞中优于IgKL，并在工业CHO细胞系中使VHH-Fc分泌较内部基准提高约2.3倍。",
     "url": "https://doi.org/10.1101/2025.11.20.689577",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e555a4665b9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e555a4665b9.html",
@@ -26211,9 +26211,9 @@
    },
    {
     "id": "mc6cda39e74ce",
-    "title": "A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection",
+    "title": "健康细胞状态的分层生成模型鉴定主动脉夹层候选治疗药物",
     "original_title": "A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection",
-    "summary": "Aortic dissection (AD) is a severe vascular disease involving complex changes in vascular and immune cell states, yet pharmacological strategies targeting the underlying pathology remain limited.",
+    "summary": "研究纳入26例主动脉夹层和23例对照共423,126个人主动脉细胞，用分层生成模型定义61个健康参考状态，其中12个在夹层中重建误差显著升高。异常涉及基质重塑和免疫应答；小鼠模型中三种候选药减轻主动脉扩张，两种改善生存并减少弹性蛋白降解。",
     "url": "https://doi.org/10.64898/2026.12.16.26370613",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc6cda39e74ce",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc6cda39e74ce.html",
@@ -26233,9 +26233,9 @@
    },
    {
     "id": "m3cdd05d14ab9",
-    "title": "From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria",
+    "title": "从本地预测因子到混合EuroSCORE II：阿尔及利亚孤立冠状动脉旁路移植术适配风险模型的开发与验证",
     "original_title": "From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria",
-    "summary": "Integrating these predictors into the hybrid EuroSCORE II significantly improved model fit (chi-squared = 36.02), discrimination (apparent AUC 0.919, DeLong p = 0.003 vs. EuroSCORE II; bootstrap optimism-corrected AUC 0.901), and calibration (apparent interce…",
+    "summary": "研究分析阿尔及利亚单中心2014—2024年252例连续孤立CABG患者，比较EuroSCORE II、Logistic EuroSCORE和STS-PROM，并以Firth惩罚逻辑回归建立本地模型及混合EuroSCORE II。国际评分均低估院内死亡率（观察/预期比3.79、2.26、4.73）；混合模型整合CCS心绞痛分级和近期心肌梗死等本地预测因子，并作Bootstrap内部验证。",
     "url": "https://doi.org/10.64898/2026.12.15.26370524",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3cdd05d14ab9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3cdd05d14ab9.html",
