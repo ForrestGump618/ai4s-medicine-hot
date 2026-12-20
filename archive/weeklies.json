@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T00:35:53Z",
+ "updated_at": "2026-12-20T00:40:13Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T00:35:53Z",
+   "generated_at": "2026-12-20T00:40:13Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1161 条；从当前候选池保留的 1161 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1161,
@@ -14649,9 +14649,9 @@
    },
    {
     "id": "mbddb2ee846bc",
-    "title": "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics",
+    "title": "MAHLER：整合元动力学与逆折叠预测抗体-抗原动力学",
     "original_title": "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics",
-    "summary": "Binding kinetics are crucial for antibody function, shaping pharmacokinetics and in vivo efficacy beyond what equilibrium affinity captures.",
+    "summary": "研究提出开源机器学习/物理混合方法MAHLER，将逆折叠模型纳入分子动力学模拟，以大规模预测抗体-抗原相对驻留时间。该方法在一组点突变体中达到筛选级相对解离动力学计算精度，单张A100 GPU每次预测约4分钟，为侧重亲和力的计算设计提供动力学补充。",
     "url": "https://doi.org/10.64898/2026.06.10.731383",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbddb2ee846bc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbddb2ee846bc.html",
@@ -26254,9 +26254,9 @@
    },
    {
     "id": "m05bc34a33a72",
-    "title": "Decidual limnal cells are a ubiquitous un(der)recognized, endometrial epithelial-derived cell with a role in placental separation at delivery",
+    "title": "蜕膜limnal细胞：广泛存在却未被充分认识、源于子宫内膜上皮并在分娩胎盘剥离中起作用的细胞",
     "original_title": "Decidual limnal cells are a ubiquitous un(der)recognized, endometrial epithelial-derived cell with a role in placental separation at delivery",
-    "summary": "Decreases in proportion limned was associated with abnormally adherent placenta, estimated blood loss, hemoglobin decrement, and abruption.",
+    "summary": "研究在胎盘膜中鉴定出新命名的limnal细胞，并提出蜕膜中limned腺体与血管丛构成胎盘剥离区。证据提示limned娩出膜与不良分娩及产后结局相关。",
     "url": "https://doi.org/10.64898/2026.12.15.26370567",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m05bc34a33a72",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m05bc34a33a72.html",
@@ -26276,9 +26276,9 @@
    },
    {
     "id": "mbd4c845fbb2d",
-    "title": "Disease-specific functional signatures from genomic variation across 11,000 rare disease cases",
+    "title": "基于11,000例罕见病病例基因组变异的疾病特异性功能特征",
     "original_title": "Disease-specific functional signatures from genomic variation across 11,000 rare disease cases",
-    "summary": "These results demonstrate the potential of large-scale clinical genomic data for scalable disease discovery and reanalysis of unsolved cases.",
+    "summary": "研究汇总11,084例、122种罕见病患者的基因组数据，构建本地多疾病变异频率数据库FJD-DB，并进行病例对照分析以开发变异及基因-疾病关联评分。整合这些信号可指导未解病例再分析，在逾1,100例未解遗传性视网膜营养不良病例中检出32例发现，包括3例分子诊断、25例可能解决及4个候选基因。",
     "url": "https://doi.org/10.64898/2026.06.10.26355349",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbd4c845fbb2d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbd4c845fbb2d.html",
@@ -26297,9 +26297,9 @@
    },
    {
     "id": "me1b92858ba7f",
-    "title": "Assembly of the essential SpoIVA coat protein at the surface of developing bacterial spores",
+    "title": "必需SpoIVA芽孢衣蛋白在发育中细菌芽孢表面的组装",
     "original_title": "Assembly of the essential SpoIVA coat protein at the surface of developing bacterial spores",
-    "summary": "Bacterial spores owe their remarkable resistance to a multilayered protein coat that assembles at the surface of the outer forespore membrane.",
+    "summary": "研究利用冷冻电子断层扫描发现，SpoIVA在枯草芽孢杆菌芽孢形成细胞中形成从母细胞近端芽孢极向远端放射的轨道样结构。AlphaFold3预测结合生物物理和功能实验提示，SpoIVA通过中部和C端二聚化促进芽孢周围定位，而聚合依赖ATP酶结构域，呈二聚体向线性聚合物转换的双重寡聚机制。",
     "url": "https://doi.org/10.64898/2026.07.09.737436",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1b92858ba7f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1b92858ba7f.html",
@@ -26318,9 +26318,9 @@
    },
    {
     "id": "md3c6b6531670",
-    "title": "Clinical Outcomes and SCORTEN in Toxic Epidermal Necrolysis and Stevens-Johnson Syndrome/TEN (SJS/TEN) Overlap: A Retrospective Study",
+    "title": "中毒性表皮坏死松解症与SJS/TEN重叠的临床结局及SCORTEN：回顾性研究",
     "original_title": "Clinical Outcomes and SCORTEN in Toxic Epidermal Necrolysis and Stevens-Johnson Syndrome/TEN (SJS/TEN) Overlap: A Retrospective Study",
-    "summary": "Toxic epidermal necrolysis (TEN) and Stevens-Johnson syndrome/TEN (SJS/TEN) overlap are rare, severe mucocutaneous reactions with substantial morbidity and mortality.",
+    "summary": "该回顾性研究纳入伊朗两家三级医院2012—2024年的68例TEN或SJS/TEN重叠患者；ICU入住率54.4%、感染性休克10.3%、院内死亡率8.8%。较高SCORTEN与死亡和感染性休克显著相关，但与ICU入住及住院时长无关；回顾性设计、小样本和两中心设置可能限制普适性。",
     "url": "https://doi.org/10.64898/2026.12.05.26369727",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3c6b6531670",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3c6b6531670.html",
