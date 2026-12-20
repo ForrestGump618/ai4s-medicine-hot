@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T10:55:15Z",
+ "updated_at": "2026-12-20T11:00:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T10:55:15Z",
+   "generated_at": "2026-12-20T11:00:17Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 1229 条；从当前候选池保留的 1229 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1229,
@@ -27889,9 +27889,9 @@
    },
    {
     "id": "m3a3a723f3e2f",
-    "title": "Development and validation of a machine learning model to predict the vasopressor requirement of sepsis patients in the intensive care unit.",
+    "title": "开发并验证预测ICU脓毒症患者升压药需求的机器学习模型",
     "original_title": "Development and validation of a machine learning model to predict the vasopressor requirement of sepsis patients in the intensive care unit.",
-    "summary": "The proposed model may assist clinicians in estimating early vasopressor dose requirements for patients with septic shock.",
+    "summary": "该回顾性队列研究纳入670例脓毒症休克患者，利用20项人口学、实验室和生命体征特征构建7种机器学习模型，预测去甲肾上腺素启动后2小时内最大升压药剂量分级。模型在独立测试集和Salzburg ICU外部队列中验证，分类选项1的微平均AUROC约0.906、外部验证约0.885。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43217140/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3a3a723f3e2f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3a3a723f3e2f.html",
@@ -27911,9 +27911,9 @@
    },
    {
     "id": "m2cea4f983ae8",
-    "title": "Admission-based digital risk stratification for in-hospital mortality in COVID-19 during the vaccination era: Development and external validation of a machine learning model.",
+    "title": "疫苗接种时代基于入院数据的COVID-19住院死亡数字风险分层：机器学习模型的开发与外验证",
     "original_title": "Admission-based digital risk stratification for in-hospital mortality in COVID-19 during the vaccination era: Development and external validation of a machine learning model.",
-    "summary": "The full model identified a broad admission-based prognostic signal, while the five-variable model retained most predictive performance with substantially lower input dimensionality.",
+    "summary": "该回顾性队列研究基于西班牙244例SARS-CoV-2肺炎住院成人电子病历，开发用于疫苗接种时代COVID-19住院死亡早期预测的机器学习模型，并构建五变量简化模型。全变量XGBoost内部和外部队列ROC-AUC分别为0.94和0.92，五变量模型保留大部分判别力（0.92和0.90）。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43217251/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2cea4f983ae8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2cea4f983ae8.html",
