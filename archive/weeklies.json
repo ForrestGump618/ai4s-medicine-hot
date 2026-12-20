@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T11:45:16Z",
+ "updated_at": "2026-12-20T11:50:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T11:45:16Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1231 条；从当前候选池保留的 1231 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T11:50:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1233 条；从当前候选池保留的 1233 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1231,
-    "total_items": 412,
+    "new_items": 1233,
+    "total_items": 414,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1108,6 +1108,7 @@
    "m7941ccf84280",
    "m79566999cdd3",
    "m79b33d5bf29e",
+   "m79cf64da92c0",
    "m79e964a47f94",
    "m7a89b3359ca2",
    "m7ac3ffe64f1f",
@@ -1122,6 +1123,7 @@
    "m7d5adaf6c207",
    "m7d668e3e33ee",
    "m7d74a2daa717",
+   "m7da50d0f48cf",
    "m7e0589f265d2",
    "m7e2f7ada11ce",
    "m7e5e09ac0fce",
@@ -27975,6 +27977,49 @@
      "同行评议研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m7da50d0f48cf",
+    "title": "空间多重免疫荧光语言引擎（SMILE）助力对话式蛋白质组成像分析",
+    "original_title": "Spatial Multiplex Immunofluorescence Language Engine (SMILE) facilitates conversation-based proteomics imaging analysis",
+    "summary": "SMILE是训练于实测空间指标文本的对话式视觉语言模型，可解析多重免疫荧光图像中肿瘤免疫微环境的空间结构。在589张非小细胞肺癌图像及外部平台队列中，其空间描述与选择题回答的准确性均显著优于零样本基础模型。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773501v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7da50d0f48cf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7da50d0f48cf.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 50.1,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "多模态模型",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m79cf64da92c0",
+    "title": "MADDIE：受人类监督的语言模型工作流助力非靶向代谢组学实验的分析与生物学解读",
+    "original_title": "MADDIE: A human-supervised language model workflow aids analysis and biological interpretation of untargeted metabolomics experiments",
+    "summary": "MADDIE是一种受人类监督的大语言模型技能，能围绕用户的问题、假设或项目目标为数据分析提供情境化支持。应用于公开数据集时，它重现了已发表的生物学发现、识别出未报道的模式并提出可检验的假设，同时标出数据局限性。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773540v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m79cf64da92c0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m79cf64da92c0.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 49.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
