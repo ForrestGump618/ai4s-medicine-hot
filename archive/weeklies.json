@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T17:51:17Z",
+ "updated_at": "2026-12-20T18:16:07Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T17:51:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 3 条；从当前候选池保留的 3 条中精选 3 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T18:16:07Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 4 条；从当前候选池保留的 4 条中精选 4 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 3,
-    "total_items": 801,
-    "selected_items": 3,
+    "new_items": 4,
+    "total_items": 807,
+    "selected_items": 4,
     "groups": 2,
     "events": 0,
     "sources_total": 187,
@@ -40,6 +40,27 @@
        "source_name": "TechCrunch · AI",
        "venue": "TechCrunch · AI",
        "published_at": "2026-12-20T16:10:00Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 59.0,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "m97df8c2d2002",
+       "title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排戏再拍电影",
+       "original_title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排一遍戏，再拍电影",
+       "summary": "华中科技大学等提出 Film World Model，让 AI 先将小说事件置于三维片场连续预演，再由不同机位取景，以衔接剧情变化与镜头空间关系。在连续多镜头评测 SceneWorldBench 上其六项均列第一；去除 3D 预演视频引导后，空间走位得分由 94.00 降至 64.80。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668570&idx=1&sn=b00a80e1c8758dc08671f2a2a9098306",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m97df8c2d2002",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m97df8c2d2002.html",
+       "source_name": "微信公众号 · 我爱计算机视觉",
+       "venue": "微信公众号 · 我爱计算机视觉",
+       "published_at": "2026-12-20T13:12:00Z",
        "group": "临床推理与决策支持",
        "type": "news",
        "score": 59.0,
@@ -633,7 +654,8 @@
   "seen_ids": [
    "m3273df84ca99",
    "m85aeb4c5fe84",
-   "m866605af77a9"
+   "m866605af77a9",
+   "m97df8c2d2002"
   ],
   "pool": [
    {
@@ -697,6 +719,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m97df8c2d2002",
+    "title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排戏再拍电影",
+    "original_title": "镜头一切，白发父亲又年轻了？华科团队提出 Film World Model，让 AI 先排一遍戏，再拍电影",
+    "summary": "华中科技大学等提出 Film World Model，让 AI 先将小说事件置于三维片场连续预演，再由不同机位取景，以衔接剧情变化与镜头空间关系。在连续多镜头评测 SceneWorldBench 上其六项均列第一；去除 3D 预演视频引导后，空间走位得分由 94.00 降至 64.80。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668570&idx=1&sn=b00a80e1c8758dc08671f2a2a9098306",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m97df8c2d2002",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m97df8c2d2002.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-20T13:12:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
