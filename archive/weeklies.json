@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T22:25:16Z",
+ "updated_at": "2026-12-20T22:35:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T22:25:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 7 条；从当前候选池保留的 7 条中精选 5 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T22:35:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 9 条；从当前候选池保留的 9 条中精选 6 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 7,
-    "total_items": 805,
-    "selected_items": 5,
+    "new_items": 9,
+    "total_items": 806,
+    "selected_items": 6,
     "groups": 2,
     "events": 0,
     "sources_total": 187,
@@ -29,6 +29,28 @@
     {
      "name": "临床推理与决策支持",
      "items": [
+      {
+       "id": "m9043d63b1d82",
+       "title": "医疗保健中的人工智能",
+       "original_title": "[Artificial intelligence in healthcare].",
+       "summary": "该研究调查匈牙利18-65岁人群对人工智能医疗方案的认知、接受与使用，重点关注生成式AI和聊天机器人，采用1000人代表性在线问卷。逾四分之三受访者用过AI聊天机器人，多数用于健康目的，对具体医疗AI应用的认知差异较大。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43217751/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9043d63b1d82",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9043d63b1d82.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Orv Hetil",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 83.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "English Abstract",
+        "大语言模型"
+       ]
+      },
       {
        "id": "m3273df84ca99",
        "title": "a16z的Martin Casado在AI领域大获成功，正打造自己的《西部世界》",
@@ -91,33 +113,34 @@
         "公开新闻 / 机构动态",
         "人工智能"
        ]
-      },
-      {
-       "id": "m145808fecaba",
-       "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-       "original_title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-       "summary": "A社禁止外部人员使用Claude开展大模型预训练研究。但该社自家模型不受这一限制。",
-       "url": "https://www.qbitai.com/2026/12/518018.html",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m145808fecaba",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m145808fecaba.html",
-       "source_name": "量子位 · QbitAI",
-       "venue": "量子位 · QbitAI",
-       "published_at": "2026-12-20T07:02:36Z",
-       "group": "临床推理与决策支持",
-       "type": "news",
-       "score": 53.9,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "临床推理与决策支持",
-        "公开新闻 / 机构动态",
-        "人工智能"
-       ]
       }
      ]
     },
     {
      "name": "医学影像与计算病理",
      "items": [
+      {
+       "id": "m82e62a089f58",
+       "title": "深度学习图像重建改善PET-CT低剂量肺CT外周肺结构显示",
+       "original_title": "Deep-learning image reconstructions enhance the visualization of peripheral lung structures in low-dose lung CT from PET-CT scans, a cross-sectional, retrospective study.",
+       "summary": "回顾性横断面研究纳入52例PET/CT患者，比较FBP、ASiR和DLIR不同强度共8种重建的胸部CT图像质量。DLIR H定性和定量图像质量最佳、噪声最低、SNR最高，且DLIR强度增加与噪声逐步降低相关。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43217750/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82e62a089f58",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82e62a089f58.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Insights Imaging",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 70.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "回顾性研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
       {
        "id": "m866605af77a9",
        "title": "用于CEST磁共振成像超分辨的多模型GAN",
@@ -678,8 +701,10 @@
    "m3273df84ca99",
    "m3faac46fad72",
    "m4257bbe86f61",
+   "m82e62a089f58",
    "m85aeb4c5fe84",
    "m866605af77a9",
+   "m9043d63b1d82",
    "m97df8c2d2002"
   ],
   "pool": [
@@ -828,6 +853,50 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m9043d63b1d82",
+    "title": "医疗保健中的人工智能",
+    "original_title": "[Artificial intelligence in healthcare].",
+    "summary": "该研究调查匈牙利18-65岁人群对人工智能医疗方案的认知、接受与使用，重点关注生成式AI和聊天机器人，采用1000人代表性在线问卷。逾四分之三受访者用过AI聊天机器人，多数用于健康目的，对具体医疗AI应用的认知差异较大。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217751/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9043d63b1d82",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9043d63b1d82.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Orv Hetil",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 83.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "English Abstract",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m82e62a089f58",
+    "title": "深度学习图像重建改善PET-CT低剂量肺CT外周肺结构显示",
+    "original_title": "Deep-learning image reconstructions enhance the visualization of peripheral lung structures in low-dose lung CT from PET-CT scans, a cross-sectional, retrospective study.",
+    "summary": "回顾性横断面研究纳入52例PET/CT患者，比较FBP、ASiR和DLIR不同强度共8种重建的胸部CT图像质量。DLIR H定性和定量图像质量最佳、噪声最低、SNR最高，且DLIR强度增加与噪声逐步降低相关。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217750/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82e62a089f58",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82e62a089f58.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Insights Imaging",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 70.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
