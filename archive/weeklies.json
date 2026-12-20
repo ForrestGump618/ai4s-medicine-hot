@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T02:35:17Z",
+ "updated_at": "2026-12-20T02:50:20Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T02:35:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1166 条；从当前候选池保留的 1166 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T02:50:20Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 1168 条；从当前候选池保留的 1168 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1166,
-    "total_items": 412,
+    "new_items": 1168,
+    "total_items": 414,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -629,6 +629,7 @@
    "m1aef01821357",
    "m1b076edcc5a9",
    "m1b12dba7e2f5",
+   "m1b32f93553cb",
    "m1b60b5e377f3",
    "m1b85db06e840",
    "m1b96ebf40fa9",
@@ -1090,6 +1091,7 @@
    "m7e862dd3812d",
    "m7f289f8ea5c6",
    "m7f34ccd48b8a",
+   "m7f5ff5dbd902",
    "m7ff6e7109533",
    "m808ae8cd87d4",
    "m80c20caaca70",
@@ -26486,6 +26488,49 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1b32f93553cb",
+    "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
+    "original_title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
+    "summary": "OpenAI调查内部AI Agent科研决策参与情况，发现Codex自主研究设计决策7个月内增至16倍。研究人员常不清楚AI具体做了什么，涉及研究问题与方向的高层次决策仍较少。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=2&sn=40889a8b21bd1af8504642af250c0237",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1b32f93553cb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1b32f93553cb.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-19T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m7f5ff5dbd902",
+    "title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
+    "original_title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
+    "summary": "Einsia AI联合多校推出FrontierCutBench，以225个真实任务和9类场景端到端评测13个前沿智能体。Manus 2.0以56.82分登顶，但无智能体总分达60，专用剪辑工具整体跑输通用编程智能体。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=1&sn=d6a365108a60ae9c5afb2474b144314f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7f5ff5dbd902",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7f5ff5dbd902.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-19T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
     ]
    }
   ]
