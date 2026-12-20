@@ -66,7 +66,6 @@ _AIPHAS_EXTRA_FEEDS = [
     ("nature_communications", "Nature Communications", "https://www.nature.com/ncomms.rss", "paper", "journal_feed", "高影响力期刊", "https://www.nature.com/ncomms/"),
     ("nature_computational_science", "Nature Computational Science", "https://www.nature.com/natcomputsci.rss", "paper", "journal_feed", "高影响力专科期刊", "https://www.nature.com/natcomputsci/"),
     ("communications_biology", "Communications Biology", "https://www.nature.com/commsbio.rss", "paper", "journal_feed", "高影响力期刊", "https://www.nature.com/commsbio/"),
-    ("elife", "eLife", "https://elifesciences.org/rss/recent.xml", "paper", "journal_feed", "开放获取高水平期刊", "https://elifesciences.org/"),
     ("plos_computational_biology", "PLOS Computational Biology", "https://journals.plos.org/ploscompbiol/feed/atom", "paper", "journal_feed", "开放获取高水平期刊", "https://journals.plos.org/ploscompbiol/"),
     ("plos_biology", "PLOS Biology", "https://journals.plos.org/plosbiology/feed/atom", "paper", "journal_feed", "开放获取高水平期刊", "https://journals.plos.org/plosbiology/"),
     ("biorxiv_bioinformatics", "bioRxiv · Bioinformatics", "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioinformatics", "preprint", "preprint_feed", "预印本", "https://www.biorxiv.org/"),

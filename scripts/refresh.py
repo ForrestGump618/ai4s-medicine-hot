@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import gzip
+import hashlib
 import json
 import os
 import shutil
@@ -25,6 +26,7 @@ if str(ROOT) not in sys.path:
 from ai4s.config import SITE_URL, now_utc, read_json, write_json
 from ai4s.pipeline import build_snapshot, fetch_all, is_blocked_item, load_digest_archive, save_state_and_archive
 from ai4s.publish import load_previous_site, publish
+from ai4s.snapshot_store import is_suspicious_shrink, load_snapshot, save_snapshot
 from ai4s.translate import translate_and_attach
 
 
@@ -47,6 +49,7 @@ def main() -> int:
     existing_digests = load_digest_archive(archive_dir)
     previous_version = None
     blocked_ids: set[str] = set()
+    snapshot_items: list = []
 
     if args.offline_fixture:
         from tests.fixtures import sample_raw_items
@@ -60,6 +63,11 @@ def main() -> int:
     else:
         raw_items, run_info = fetch_all(now, verbose=True, previous_health=previous_health)
         carry_items: list = []
+        snapshot_path = state_dir / "inventory-snapshot.json.gz"
+        snapshot_items = [x for x in load_snapshot(snapshot_path) if not is_blocked_item(x)]
+        if snapshot_items:
+            carry_items.extend(snapshot_items)
+            print(f"[ai4s] carry-forward: {len(snapshot_items)} records from durable inventory snapshot", flush=True)
         # Transient upstream failures must never make published records vanish.
         # Carry forward (a) the currently published snapshot and (b) an optional
         # local recovery seed, then let the normal merge/dedupe/retention logic
@@ -72,12 +80,18 @@ def main() -> int:
                     lv = ((mr.json().get("site") or {}).get("data_version") or "")
                     previous_version = lv or None
                     ir = requests.get(live_base + "data/items.json", params={"v": lv, "t": int(time.time())}, timeout=20)
-                    if ir.ok and isinstance(ir.json(), list):
+                    if not ir.ok:
+                        print(f"[ai4s] carry-forward live skipped: HTTP {ir.status_code}; using durable snapshot", flush=True)
+                    elif isinstance(ir.json(), list):
                         raw_live = ir.json()
                         blocked_ids.update(str(x.get("id")) for x in raw_live if is_blocked_item(x))
                         old = [x for x in raw_live if not is_blocked_item(x)]
                         carry_items.extend(old)
                         print(f"[ai4s] carry-forward: {len(old)} records from published snapshot", flush=True)
+                    else:
+                        print("[ai4s] carry-forward live skipped: response was not an item list; using durable snapshot", flush=True)
+                else:
+                    print(f"[ai4s] carry-forward live meta unavailable: HTTP {mr.status_code}", flush=True)
             except Exception as exc:
                 print(f"[ai4s] carry-forward live unavailable: {type(exc).__name__}", flush=True)
         seed = state_dir / "recovery-seed-items.json.gz"
@@ -149,11 +163,25 @@ def main() -> int:
                 data["meta"]["latest_run"]["status"] = "failed"
                 data["meta"]["stale_fallback"] = True
 
+        if is_suspicious_shrink(len(snapshot_items), len(data["items"])):
+            min_expected = max(1, int(len(snapshot_items) * 0.85))
+            raise RuntimeError(
+                f"[ai4s] inventory shrink guard: candidate={len(data['items'])} previous={len(snapshot_items)} "
+                f"(min_expected={min_expected}); refusing to publish a partial snapshot"
+            )
+
     try:
         translate_and_attach(data, archive_dir)
     except Exception as exc:
         print(f"[ai4s] translation skipped: {type(exc).__name__}", flush=True)
     publish(data, dist_dir, archive_dir=archive_dir)
+    if not args.offline_fixture:
+        snapshot_path = state_dir / "inventory-snapshot.json.gz"
+        old_snapshot_hash = hashlib.sha1(snapshot_path.read_bytes()).hexdigest() if snapshot_path.exists() else ""
+        save_snapshot(snapshot_path, data["items"])
+        snapshot_changed = hashlib.sha1(snapshot_path.read_bytes()).hexdigest() != old_snapshot_hash
+    else:
+        snapshot_changed = False
     save_state_and_archive(data, state_dir=state_dir, archive_dir=archive_dir, dist_dir=dist_dir, previous_seen=previous_seen)
     history_file = archive_dir / "research_history.json"
     if history_file.exists():
@@ -182,8 +210,11 @@ def main() -> int:
                 fh.write(f"health_changed={'true' if health_changed else 'false'}\n")
                 fh.write(f"version={new_version}\n")
                 fh.write(f"previous_version={previous_version or ''}\n")
+                fh.write(f"snapshot_changed={'true' if snapshot_changed else 'false'}\n")
         except OSError:
             pass
+    if not args.offline_fixture:
+        print(f"[ai4s] inventory snapshot: {len(data['items'])} records, changed={'true' if snapshot_changed else 'false'}", flush=True)
     print(
         f"[ai4s] done in {time.monotonic() - t0:.1f}s: status={data['run']['status']} "
         f"items={len(data['items'])} featured={data['meta']['stats']['featured']} "

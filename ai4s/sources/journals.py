@@ -42,12 +42,21 @@ class NatureAdapter(BaseAdapter):
         # self-identifying bot UA even for their public RSS feed. Use a
         # standard reader UA for public feed retrieval only.
         old_ua = session.headers.get("User-Agent")
-        session.headers["User-Agent"] = self.user_agent or "Mozilla/5.0 (compatible; AI4SMedicine/1.0)"
+        old_accept = session.headers.get("Accept")
+        # Several public feeds (Ars Technica, NVIDIA, The Scientist, Harvard HMS)
+        # reject the default bot UA or return an HTML challenge when Accept is */*.
+        # Request the RSS/Atom media types explicitly and use a reader UA for feed retrieval only.
+        session.headers["User-Agent"] = self.user_agent or "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+        session.headers["Accept"] = "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"
         try:
             xml = self.get_text(session, self.feed_url, timeout=(8, 25))
         finally:
             if old_ua is not None:
                 session.headers["User-Agent"] = old_ua
+            if old_accept is not None:
+                session.headers["Accept"] = old_accept
+        # Strip control characters that are not legal in XML 1.0 before parsing.
+        xml = "".join(ch for ch in xml if ch in "\t\n\r" or ord(ch) >= 32)
         root = ET.fromstring(xml)
         results: list[dict[str, Any]] = []
         for el in root.iter():
