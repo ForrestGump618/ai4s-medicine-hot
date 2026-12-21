@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T05:30:20Z",
+ "updated_at": "2026-12-21T05:35:25Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T05:30:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 35 条；从当前候选池保留的 35 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T05:35:25Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 41 条；从当前候选池保留的 41 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 35,
-    "total_items": 816,
+    "new_items": 41,
+    "total_items": 804,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -276,6 +276,77 @@
         "生成式模型",
         "单细胞组学"
        ]
+      },
+      {
+       "id": "mf2daac4536d6",
+       "title": "BioVirtualCellBench：LLM智能体能预测细胞对基因扰动的响应吗？",
+       "original_title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+       "summary": "研究推出BioVirtualCellBench，包含100个单基因和双基因扰动任务，来自9项研究的15个公开单细胞数据集，覆盖CRISPR干扰、CRISPR激活、ORF过表达和Cas13 RNA敲低。11个前沿模型在Docker离线环境中自主编写代码预测单细胞表达矩阵，最佳模型Pearson delta约0.2，约为“无变化”基线到均值基线距离的一半。",
+       "url": "https://arxiv.org/abs/2612.30162v1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf2daac4536d6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf2daac4536d6.html",
+       "source_name": "arXiv 预印本",
+       "venue": "arXiv",
+       "published_at": "2026-12-18T06:50:51Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "preprint",
+       "score": 56.7,
+       "score_label": "预印本",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "预印本（未经同行评议）",
+        "大语言模型",
+        "单细胞组学"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m613620243bb7",
+       "title": "状态空间、注意力还是混合？PRIMA：蛋白质相互作用基础模型家族",
+       "original_title": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
+       "summary": "研究构建PRIMA系列蛋白质相互作用基础模型，仅在序列混合层上不同（双向状态空间、完整FlashAttention及混合架构），经单序列预训练与PPI对后训练两阶段训练。150M规模下混合模型PRIMA-H匹配或超越数倍大的模型，但扩至650M时交互预测收益递减，新增容量多用于表征各条链。",
+       "url": "https://arxiv.org/abs/2612.31051v1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m613620243bb7",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m613620243bb7.html",
+       "source_name": "arXiv 预印本",
+       "venue": "arXiv",
+       "published_at": "2026-12-18T16:04:18Z",
+       "group": "分子与药物设计",
+       "type": "preprint",
+       "score": 66.5,
+       "score_label": "预印本",
+       "tags": [
+        "分子与药物设计",
+        "预印本（未经同行评议）",
+        "蛋白质语言模型",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "ma891f588422d",
+       "title": "循环microRNA-蛋白特征预测儿童扩张型心肌病结局",
+       "original_title": "Circulating MicroRNA-Protein Signatures Predict Outcomes in Pediatric Dilated Cardiomyopathy.",
+       "summary": "研究对急性心衰就诊时血清样本行RNA测序和SomaScan，比较儿童扩张型心肌病不良结局与左室功能恢复者的循环microRNA和蛋白特征。COL2A1、CXCL12、ADGRF5及miR-874-3p、miR-335-3p、miR-323a-3p区分效能强（AUC 0.92），通路分析提示心脏重塑、纤维化和炎症信号。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43218221/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma891f588422d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma891f588422d.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Am Heart Assoc",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 60.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "队列研究",
+        "Journal Article",
+        "机器学习"
+       ]
       }
      ]
     },
@@ -325,75 +396,6 @@
         "Journal Article",
         "人工智能"
        ]
-      },
-      {
-       "id": "m30024e0deb85",
-       "title": "多周数字化饮食记录与可穿戴活动解析葡萄糖、胰岛素、炎症和载脂蛋白B的饮食运动权衡",
-       "original_title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
-       "summary": "在2641名非糖尿病美国成人中，多周AI辅助饮食记录结合可穿戴设备、CGM和血检，用等热量替代模型评估8项生物标志物。以全植物食品替代精制食品与胰岛素、hsCRP、CGM葡萄糖和ApoB更低相关，动物食品则与ApoB更高相关；6–11天记录可恢复约80%习惯信号。",
-       "url": "https://doi.org/10.64898/2026.12.16.26370681",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30024e0deb85",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30024e0deb85.html",
-       "source_name": "medrxiv 预印本",
-       "venue": "medRxiv",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "preprint",
-       "score": 56.3,
-       "score_label": "预印本",
-       "tags": [
-        "生理监测与数字健康",
-        "预印本（未经同行评议）",
-        "人工智能"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "m7ce992697130",
-       "title": "协同心肌灌注异质性与临床动态预测PCI术后风险：17节段解剖对齐多模态深度学习",
-       "original_title": "Synergizing Myocardial Perfusion Heterogeneity and Clinical Dynamics for Post-Percutaneous Coronary Intervention Risk Stratification: A 17-Slot Anatomically Aligned Multimodal Deep Learning Approach.",
-       "summary": "该研究开发多模态深度学习框架，融合心肌灌注极图空间特征与临床动态轨迹，并按AHA 17节段对齐，预测STEMI患者直接PCI后1年MACE。447例中91例发生MACE，测试AUC 0.925（95%CI 0.871–0.979），优于对照模型。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43218247/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ce992697130",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ce992697130.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Am Heart Assoc",
-       "published_at": "2026-12-20T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 75.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "外部验证研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "m95039f3e9693",
-       "title": "呼出气冷凝液代谢组学发现尸胺与酒精相关肝病高炎症及不良结局相关",
-       "original_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
-       "summary": "研究对酒精相关肝炎、酒精相关肝硬化和健康对照的呼出气冷凝液及血浆进行UHPLC-HRMS代谢组学，发现SAH患者具有独特呼气代谢谱且与血浆高度一致。机器学习筛选生物标志物并在独立队列验证，尸胺与高炎症及30天死亡风险相关。",
-       "url": "https://doi.org/10.64898/2026.12.16.26370605",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m95039f3e9693",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m95039f3e9693.html",
-       "source_name": "medrxiv 预印本",
-       "venue": "medRxiv",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "preprint",
-       "score": 55.0,
-       "score_label": "预印本",
-       "tags": [
-        "疾病管理与治疗决策",
-        "预印本（未经同行评议）",
-        "机器学习"
-       ]
       }
      ]
     },
@@ -424,55 +426,55 @@
      ]
     },
     {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "ma891f588422d",
-       "title": "循环microRNA-蛋白特征预测儿童扩张型心肌病结局",
-       "original_title": "Circulating MicroRNA-Protein Signatures Predict Outcomes in Pediatric Dilated Cardiomyopathy.",
-       "summary": "研究对急性心衰就诊时血清样本行RNA测序和SomaScan，比较儿童扩张型心肌病不良结局与左室功能恢复者的循环microRNA和蛋白特征。COL2A1、CXCL12、ADGRF5及miR-874-3p、miR-335-3p、miR-323a-3p区分效能强（AUC 0.92），通路分析提示心脏重塑、纤维化和炎症信号。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43218221/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma891f588422d",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma891f588422d.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Am Heart Assoc",
-       "published_at": "2026-12-20T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 60.5,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "队列研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
      "name": "智能实验与科研智能体",
      "items": [
       {
-       "id": "ma4bd8a320eee",
-       "title": "规模化智能体发现揭示异常生物学现象",
-       "original_title": "Scaling agentic discovery reveals anomalous biological phenomena",
-       "summary": "AI智能体规模化探索基因组、转录组、蛋白质组和结构，记录数百万研究线索并整理候选猜想，实验验证了动物基因组中新型RNA引导核酸酶和自我剪接内含肽等四项发现。基准测试显示智能体发现可无需人工介入，效率随团队规模和模型能力提升，近几代模型效率约提高50倍。",
-       "url": "https://doi.org/10.64898/2026.12.17.774882",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4bd8a320eee",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4bd8a320eee.html",
-       "source_name": "biorxiv 预印本",
-       "venue": "bioRxiv",
-       "published_at": "2026-12-18T00:00:00Z",
+       "id": "mabf2b5357664",
+       "title": "智能体无关推断",
+       "original_title": "Agent-Agnostic Inference",
+       "summary": "提出智能体无关推断框架，使统计保证对智能体与预设提示一致成立；针对随机实验开发智能体随机化检验，通过重复调查并按预设评分规则排序报告，实现对研究者目标零假设的有限样本I类错误控制。交换性原理可推广至条件独立性与拟合优度检验，提出具非渐近误差界、一阶渐近最优的序贯程序以降低计算量。",
+       "url": "https://arxiv.org/abs/2612.30056v1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabf2b5357664",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabf2b5357664.html",
+       "source_name": "arXiv 预印本",
+       "venue": "arXiv",
+       "published_at": "2026-12-18T05:17:50Z",
        "group": "智能实验与科研智能体",
        "type": "preprint",
-       "score": 56.3,
+       "score": 61.5,
        "score_label": "预印本",
        "tags": [
         "智能实验与科研智能体",
         "预印本（未经同行评议）",
         "大语言模型",
         "科研智能体"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "m7ce992697130",
+       "title": "协同心肌灌注异质性与临床动态预测PCI术后风险：17节段解剖对齐多模态深度学习",
+       "original_title": "Synergizing Myocardial Perfusion Heterogeneity and Clinical Dynamics for Post-Percutaneous Coronary Intervention Risk Stratification: A 17-Slot Anatomically Aligned Multimodal Deep Learning Approach.",
+       "summary": "该研究开发多模态深度学习框架，融合心肌灌注极图空间特征与临床动态轨迹，并按AHA 17节段对齐，预测STEMI患者直接PCI后1年MACE。447例中91例发生MACE，测试AUC 0.925（95%CI 0.871–0.979），优于对照模型。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43218247/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ce992697130",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ce992697130.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Am Heart Assoc",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 75.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "外部验证研究",
+        "Journal Article",
+        "深度学习"
        ]
       }
      ]
@@ -1041,6 +1043,7 @@
    "m172a96245266",
    "m173e336fc3d7",
    "m1ea6378b46d4",
+   "m2117142c9083",
    "m29bd3b39e52b",
    "m30024e0deb85",
    "m3273df84ca99",
@@ -1051,6 +1054,8 @@
    "m43e2d733afbd",
    "m4b467d796252",
    "m4e725d7fb339",
+   "m5e60dae92478",
+   "m613620243bb7",
    "m6c1f3c4162b2",
    "m71ac887176d2",
    "m73e69e1fce4d",
@@ -1063,14 +1068,17 @@
    "m95039f3e9693",
    "m97df8c2d2002",
    "ma4bd8a320eee",
+   "ma607f902fdff",
    "ma891f588422d",
+   "mabf2b5357664",
    "mc0d574a7047e",
    "mc326b2d0efbb",
    "mc4f35ec76e1e",
    "mca0214f41a85",
    "mcce3922fea13",
    "md424a7ffc4b9",
-   "mf19504701ee3"
+   "mf19504701ee3",
+   "mf2daac4536d6"
   ],
   "pool": [
    {
@@ -1814,6 +1822,135 @@
      "同行评议研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "ma607f902fdff",
+    "title": "结构曲率分解建模未见数据，可准确预测多情境下的基因表达",
+    "original_title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+    "summary": "研究提出结构曲率分解（SCD），对降维中的全部失真做数学上完备的分解并选择性正则化，以建模数据本身及生成数据的潜在物理过程结构。在单细胞RNA-seq和bulk RNA-seq（发育、细胞分化、癌症基因表达）数据上，SCD对分布外数据的预测优于其他方法。",
+    "url": "https://arxiv.org/abs/2612.31348v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma607f902fdff",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma607f902fdff.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T18:54:15Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 46.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m613620243bb7",
+    "title": "状态空间、注意力还是混合？PRIMA：蛋白质相互作用基础模型家族",
+    "original_title": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
+    "summary": "研究构建PRIMA系列蛋白质相互作用基础模型，仅在序列混合层上不同（双向状态空间、完整FlashAttention及混合架构），经单序列预训练与PPI对后训练两阶段训练。150M规模下混合模型PRIMA-H匹配或超越数倍大的模型，但扩至650M时交互预测收益递减，新增容量多用于表征各条链。",
+    "url": "https://arxiv.org/abs/2612.31051v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m613620243bb7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m613620243bb7.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T16:04:18Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 66.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m5e60dae92478",
+    "title": "四分支对比学习框架：基于串联质谱的代谢物鉴定",
+    "original_title": "A four-branch contrastive learning framework for metabolite identification from tandem mass spectra",
+    "summary": "研究提出QuadCoMS四分支对比学习框架，在共享512维嵌入空间中对齐分子与质谱表征，结合推理时非对称融合，在MassSpecGym化学式约束基准上Recall@1达25.9%、Recall@5达53.8%。该框架用数据驱动的峰词汇编码质谱，无需先验化学式注释，且分析显示跨模态差距可由确定性的Procrustes对齐消除。",
+    "url": "https://arxiv.org/abs/2612.30890v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5e60dae92478",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5e60dae92478.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T14:46:36Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 49.0,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m2117142c9083",
+    "title": "三维分子采样器每一步都需要神经网络输出吗？",
+    "original_title": "Do 3D Molecular Samplers Need a Neural Network Output at Every Step?",
+    "summary": "研究提出免训练的推理方法Fresh-or-Hold（FoH），仅在选定的采样步骤计算新模型输出、其余步骤复用最近输出，同时保留所有状态更新。在五个分子生成器上，FoH使QM9和GEOM-Drugs的新输出计算量分别减少24.0–66.8%和22.6–60.0%，主要分子质量指标平均绝对变化0.52个百分点。",
+    "url": "https://arxiv.org/abs/2612.30296v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2117142c9083",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2117142c9083.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T08:30:20Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 54.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "mf2daac4536d6",
+    "title": "BioVirtualCellBench：LLM智能体能预测细胞对基因扰动的响应吗？",
+    "original_title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+    "summary": "研究推出BioVirtualCellBench，包含100个单基因和双基因扰动任务，来自9项研究的15个公开单细胞数据集，覆盖CRISPR干扰、CRISPR激活、ORF过表达和Cas13 RNA敲低。11个前沿模型在Docker离线环境中自主编写代码预测单细胞表达矩阵，最佳模型Pearson delta约0.2，约为“无变化”基线到均值基线距离的一半。",
+    "url": "https://arxiv.org/abs/2612.30162v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf2daac4536d6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf2daac4536d6.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T06:50:51Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 56.7,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "mabf2b5357664",
+    "title": "智能体无关推断",
+    "original_title": "Agent-Agnostic Inference",
+    "summary": "提出智能体无关推断框架，使统计保证对智能体与预设提示一致成立；针对随机实验开发智能体随机化检验，通过重复调查并按预设评分规则排序报告，实现对研究者目标零假设的有限样本I类错误控制。交换性原理可推广至条件独立性与拟合优度检验，提出具非渐近误差界、一阶渐近最优的序贯程序以降低计算量。",
+    "url": "https://arxiv.org/abs/2612.30056v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabf2b5357664",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabf2b5357664.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T05:17:50Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 61.5,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "科研智能体"
     ]
    }
   ]
