@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T07:15:17Z",
+ "updated_at": "2026-12-21T07:20:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T07:15:17Z",
+   "generated_at": "2026-12-21T07:20:17Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 105 条；从当前候选池保留的 105 条中精选 20 条，覆盖 10 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 105,
-    "total_items": 756,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 10,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -490,9 +490,9 @@
      "items": [
       {
        "id": "m6fd6d57b439e",
-       "title": "Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches",
+       "title": "面向超高能电子放疗的快速准确剂量计算：解析、蒙特卡洛与AI方法对比",
        "original_title": "Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches",
-       "summary": "arXiv:2612.30687v1 Announce Type: new Abstract: Background: Very high-energy electron (VHEE) beams are promising for FLASH radiotherapy (RT), combining deep penetration with potential normal-tissue sparing at ultra-high dose rates (UHDR).",
+       "summary": "研究以OpenTOPAS蒙特卡洛为金标准，比较LSTM神经网络、解析笔形束算法与快速蒙特卡洛在100、150、200 MeV超高能电子束下的剂量计算精度与速度。在水模体（含空气至钛的密度插件）中，快速蒙特卡洛与LSTM的中位伽马通过率均超99%（含金属插件最低95%），PBA超过97%。",
        "url": "https://arxiv.org/abs/2612.30687",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6fd6d57b439e",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6fd6d57b439e.html",
@@ -2280,9 +2280,9 @@
    },
    {
     "id": "mdacb084541fa",
-    "title": "Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model",
+    "title": "冻结多模态语言模型零样本解决3D脑MRI任务",
     "original_title": "Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model",
-    "summary": "arXiv:2612.30321v1 Announce Type: new Abstract: We show that a frozen generalist multimodal language model (e.g., GPT) can solve 3D brain MRI segmentation and classification out of the box, without task-specific training, labeled examples, or external medical…",
+    "summary": "研究显示，冻结的通用多模态语言模型无需任务训练，可通过编写并执行3D图像处理代码完成3D脑MRI分割与分类。在九个公开基准上，该方法多数任务达到或超过四个3D MRI基础模型及监督基线，并能适应缺乏增强扫描的术后胶质瘤队列。",
     "url": "https://arxiv.org/abs/2612.30321",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdacb084541fa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdacb084541fa.html",
@@ -2302,9 +2302,9 @@
    },
    {
     "id": "me68bd4d0b8a3",
-    "title": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
+    "title": "何处重算：学习可恢复性以实现计算高效的LLM推理",
     "original_title": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
-    "summary": "arXiv:2612.30824v1 Announce Type: cross Abstract: Test-time computation strengthens large language model reasoning only when the additional work changes the answer that the system ultimately returns, so deciding where and how much to recompute is central to c…",
+    "summary": "该研究提出可恢复性感知的计算价值（RAVEC），从随机同父干预中学习各前缀干预经选择后的修复与损害，以决定大语言模型推理中何处、重算多少。作者进一步构建有限时域控制，并证明路径信息在其决策价值超过估计遗憾时优于最佳粗粒度策略。",
     "url": "https://arxiv.org/abs/2612.30824",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me68bd4d0b8a3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me68bd4d0b8a3.html",
@@ -2323,9 +2323,9 @@
    },
    {
     "id": "mae3fb64c52b9",
-    "title": "Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning",
+    "title": "线性令牌遗忘：多模态LLM遗忘的零依赖框架",
     "original_title": "Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning",
-    "summary": "arXiv:2612.30720v1 Announce Type: new Abstract: Machine unlearning aims to eliminate the influence of designated training data from a model to preserve user privacy or remove unsafe content.",
+    "summary": "提出线性令牌遗忘（LTU）框架，利用一阶线性近似在单次反向传播中定位与序列记忆因果相关的令牌，并做令牌级优化以同时移除跨模态与单模态知识。实验显示其遗忘质量最高较现有MLLM遗忘基线提升7倍，同时保持模型效用相当。",
     "url": "https://arxiv.org/abs/2612.30720",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mae3fb64c52b9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mae3fb64c52b9.html",
@@ -2344,9 +2344,9 @@
    },
    {
     "id": "m273595351bec",
-    "title": "An interpretable algorithm unrolling network inspired by Laplace norm for fault diagnosis of rotating machinery",
+    "title": "受拉普拉斯范数启发的旋转机械故障诊断可解释算法展开网络",
     "original_title": "An interpretable algorithm unrolling network inspired by Laplace norm for fault diagnosis of rotating machinery",
-    "summary": "arXiv:2612.30547v1 Announce Type: cross Abstract: When applying intelligent fault diagnosis (IFD) to rotating machinery, most conventional deep learning models suffer from limited interpretability in their architectural design.",
+    "summary": "研究提出受拉普拉斯范数启发的可解释展开网络LaplaceMENet，将求解拉普拉斯范数正则稀疏编码的迭代差分软阈值算法展开为神经网络，并引入多层能量提取机制。在PU轴承、WT行星齿轮箱和BJTU-RAO转向架数据集上，其诊断性能在不同训练集规模和噪声水平下优于多种先进故障诊断模型。",
     "url": "https://arxiv.org/abs/2612.30547",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m273595351bec",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m273595351bec.html",
@@ -2366,9 +2366,9 @@
    },
    {
     "id": "m49ce147411b8",
-    "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
+    "title": "SonoArena：超声检查中智能体决策的建模与基准评测",
     "original_title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
-    "summary": "These results demonstrate the necessity and feasibility of evaluating and training ultrasound agents not only by how well they interpret acquired observations, but also by whether they can make the right decision about what to acquire to support their conclus…",
+    "summary": "研究将超声检查建模为部分可观测马尔可夫决策过程，并提出交互式基准SonoArena，让超声智能体序贯获取诊断证据并决定报告内容。对24种基于大语言模型的策略配置评测显示，最强任务训练策略总体优于基线但仍低于参考，表明需针对性训练方法。",
     "url": "https://arxiv.org/abs/2612.30897",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m49ce147411b8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m49ce147411b8.html",
@@ -2387,9 +2387,9 @@
    },
    {
     "id": "m5af7a0b20e91",
-    "title": "Not All Fakes Are Equal: Grading AI-Generated Image Detection by Content Sensitivity",
+    "title": "并非所有伪造图像都同等危险：按内容敏感度分级评估AI生成图像检测",
     "original_title": "Not All Fakes Are Equal: Grading AI-Generated Image Detection by Content Sensitivity",
-    "summary": "arXiv:2612.30652v1 Announce Type: new Abstract: Not all fake images are equally dangerous: a fake landscape does little harm, while a fake disaster can move public opinion.",
+    "summary": "研究提出四级内容敏感度量表（CSS），并据此构建含78K真实与AI生成图像的GREVE数据集（8个公开来源、70余种生成器），以及按敏感度加权的caAcc和caAUC指标。基准测试25个检测器和7个视觉语言模型发现，仅8个检测器达到70% mAUC和60%准确率，且多数检测器在内容越敏感时性能越差。",
     "url": "https://arxiv.org/abs/2612.30652",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5af7a0b20e91",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5af7a0b20e91.html",
@@ -2408,9 +2408,9 @@
    },
    {
     "id": "m6fd6d57b439e",
-    "title": "Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches",
+    "title": "面向超高能电子放疗的快速准确剂量计算：解析、蒙特卡洛与AI方法对比",
     "original_title": "Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches",
-    "summary": "arXiv:2612.30687v1 Announce Type: new Abstract: Background: Very high-energy electron (VHEE) beams are promising for FLASH radiotherapy (RT), combining deep penetration with potential normal-tissue sparing at ultra-high dose rates (UHDR).",
+    "summary": "研究以OpenTOPAS蒙特卡洛为金标准，比较LSTM神经网络、解析笔形束算法与快速蒙特卡洛在100、150、200 MeV超高能电子束下的剂量计算精度与速度。在水模体（含空气至钛的密度插件）中，快速蒙特卡洛与LSTM的中位伽马通过率均超99%（含金属插件最低95%），PBA超过97%。",
     "url": "https://arxiv.org/abs/2612.30687",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6fd6d57b439e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6fd6d57b439e.html",
@@ -2429,9 +2429,9 @@
    },
    {
     "id": "m9189ac7db159",
-    "title": "EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding",
+    "title": "EMDiT：面向统一脑电解码的多模态扩散Transformer",
     "original_title": "EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding",
-    "summary": "arXiv:2612.30935v1 Announce Type: new Abstract: A fundamental challenge in EEG-based brain-computer interfaces (BCIs) is to model the relationships among stimulus-evoked neural responses, perceived visual content, and natural language.",
+    "summary": "研究提出EMDiT统一条件生成框架：先通过对比学习获得图文对齐的EEG表征，再用多流MM-DiT与跨模态注意力将EEG、图像和文本作为独立token流联合建模，同时完成EEG图像重建与EEG描述生成。在THINGS-EEG上，单一模型在两项任务上均达最优，超越专用单任务模型。",
     "url": "https://arxiv.org/abs/2612.30935",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9189ac7db159",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9189ac7db159.html",
@@ -2450,9 +2450,9 @@
    },
    {
     "id": "m0404b538c141",
-    "title": "Beyond Accuracy: Robustness, Interpretability and Expressiveness of EEG Foundation Models",
+    "title": "超越准确率：EEG基础模型的鲁棒性、可解释性与表达能力",
     "original_title": "Beyond Accuracy: Robustness, Interpretability and Expressiveness of EEG Foundation Models",
-    "summary": "Our results show that conclusions about EEG-FMs depend on evaluation choices and we recommend that future evaluation of EEG-FMs should report robustness per perturbation type, produce attribution maps and examine multiple pooling strategies.",
+    "summary": "研究在十个数据集上从鲁棒性、可解释性和表达能力三方面评估六个EEG基础模型及一个有监督基线，发现没有单一模型在所有失效模式下占优，且此前归因于预训练表征质量的仅使用head性能差，主要源于池化策略。保留token级嵌入时，EEG基础模型具备充足表征能力。",
     "url": "https://arxiv.org/abs/2605.17562",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0404b538c141",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0404b538c141.html",
@@ -2471,9 +2471,9 @@
    },
    {
     "id": "m257343bc2166",
-    "title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
+    "title": "面向机器人使用智能体的诊断引导自适应恢复",
     "original_title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
-    "summary": "arXiv:2611.04226v2 Announce Type: replace Abstract: During the execution of manipulation programs generated by robot-use agents (RUAs), disturbances could affect task execution to varying degrees.",
+    "summary": "研究提出诊断引导自适应恢复方法：通过本体感知监测、关系验证和场景重定位按需收集证据，再选择并组合原程序复用、恢复技能调用与多模态大模型辅助重规划。同时构建含297个任务、十类扰动的LIBERO-Disturb基准；在匹配扰动下，Encore与RPent任务成功率分别提升27.2和13.4个百分点。",
     "url": "https://arxiv.org/abs/2611.04226",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m257343bc2166",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m257343bc2166.html",
@@ -2493,9 +2493,9 @@
    },
    {
     "id": "m2fca2567f25c",
-    "title": "pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis",
+    "title": "pvDiT：用于纵向Tau PET合成的血浆引导顶点级扩散Transformer",
     "original_title": "pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis",
-    "summary": "arXiv:2612.30026v1 Announce Type: cross Abstract: Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheimer's disease.",
+    "summary": "研究基于ADNI 113名受试者的210对纵向tau PET扫描，开发了以基线tau PET皮层表面、血浆p-tau217及扫描间隔为条件的顶点级扩散Transformer模型pvDiT。测试集上全皮层平均SUVR的归一化均方根误差为0.118，优于Transformer回归（0.138）和线性回归（0.124），并在五个皮层区域的误差均为最低。",
     "url": "https://arxiv.org/abs/2612.30026",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2fca2567f25c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2fca2567f25c.html",
@@ -2514,9 +2514,9 @@
    },
    {
     "id": "m97e66c831ab1",
-    "title": "Pathway-Guided Optimization of Deep Generative Molecular Design Models for Cancer Therapy",
+    "title": "通路引导的癌症治疗深度生成分子设计模型优化",
     "original_title": "Pathway-Guided Optimization of Deep Generative Molecular Design Models for Cancer Therapy",
-    "summary": "arXiv:2411.03460v2 Announce Type: replace-cross Abstract: The field of drug discovery has been transformed by the application of deep generative models for generating novel and optimal drug-like molecules.",
+    "summary": "研究提出用机制模型（微分方程描述的通路模型）作为新生成分子的评估器，引导式优化条件或无条件深度生成分子设计流程。并以药效动力学模型预测小分子调节癌症通路的疗效，展示了优化数据驱动分子生成模型的潜力。",
     "url": "https://arxiv.org/abs/2411.03460",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m97e66c831ab1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m97e66c831ab1.html",
