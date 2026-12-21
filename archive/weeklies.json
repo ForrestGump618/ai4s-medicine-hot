@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T12:55:14Z",
+ "updated_at": "2026-12-21T13:00:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T12:55:14Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 141 条；从当前候选池保留的 141 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T13:00:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 142 条；从当前候选池保留的 142 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 141,
-    "total_items": 798,
+    "new_items": 142,
+    "total_items": 802,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 180
+    "sources_ok": 179
    },
    "sections": [
     {
@@ -1139,6 +1139,7 @@
    "mb1f7fce58f53",
    "mbb0c9d1dcb9b",
    "mbe327ebbd401",
+   "mc069a2e7ef4b",
    "mc0d574a7047e",
    "mc326b2d0efbb",
    "mc35af3404a0f",
@@ -4182,6 +4183,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mc069a2e7ef4b",
+    "title": "九种方案，一位患者：初创公司为乳腺癌治疗选择构建数字孪生",
+    "original_title": "Nine options, one patient: a start-up builds a digital twin for breast cancer treatment choice",
+    "summary": "一家初创公司正在为乳腺癌治疗决策构建数字孪生技术，针对同一位患者面临九种治疗选项的情形。该系统旨在辅助比较不同方案，支持个体化的治疗选择。",
+    "url": "https://trialsitenews.com/p/bart/nine-options-one-patient-a-start-up-builds-a-digital-twin-for-breast-cancer-treatment-choice-25d5b797",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc069a2e7ef4b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc069a2e7ef4b.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-21T13:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "news",
+    "score": 64.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "疾病管理与治疗决策",
+     "公开新闻 / 机构动态",
+     "数字孪生"
     ]
    }
   ]
