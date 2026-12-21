@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T18:00:20Z",
+ "updated_at": "2026-12-21T18:05:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T18:00:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 199 条；从当前候选池保留的 199 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T18:05:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 200 条；从当前候选池保留的 200 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 199,
-    "total_items": 794,
+    "new_items": 200,
+    "total_items": 795,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1126,6 +1126,7 @@
    "m6caca0d1bd75",
    "m6da52795cc56",
    "m6fd6d57b439e",
+   "m6ffaf8a6a2b1",
    "m70f3af9c4bba",
    "m71ac887176d2",
    "m73e69e1fce4d",
@@ -5449,6 +5450,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m6ffaf8a6a2b1",
+    "title": "TPAMI 2026：港大提出A2Mamba，深度融合Transformer与Mamba的通用视觉Backbone",
+    "original_title": "TPAMI 2026 Transformer与Mamba深度融合！港大提出A2Mamba：全面领先的通用视觉Backbone，代码已开源！",
+    "summary": "港大提出A2Mamba混合视觉Backbone，其MASS模块以多尺度注意力增强SSM隐状态空间聚合，实现Transformer与Mamba深度融合。在ImageNet-1K、COCO检测分割与ADE20K上均优于ConvNet、Transformer和Mamba，参数量更少，代码已开源。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668613&idx=1&sn=54314de28959720bc8c0428b0d272671",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6ffaf8a6a2b1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6ffaf8a6a2b1.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-21T15:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "深度学习",
+     "神经网络"
     ]
    }
   ]
