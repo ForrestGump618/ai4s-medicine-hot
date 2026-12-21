@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T15:00:22Z",
+ "updated_at": "2026-12-21T15:05:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T15:00:22Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 161 条；从当前候选池保留的 161 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T15:05:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 168 条；从当前候选池保留的 168 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 161,
+    "new_items": 168,
     "total_items": 803,
     "selected_items": 20,
     "groups": 6,
@@ -1066,6 +1066,7 @@
    "m30024e0deb85",
    "m32360c6bd1a2",
    "m3273df84ca99",
+   "m334db0bd070f",
    "m357af7ac64fa",
    "m3680c8d1e07e",
    "m3aee335e7ef7",
@@ -1112,6 +1113,7 @@
    "m76d0c5069667",
    "m7cabded87e41",
    "m7ce992697130",
+   "m7d6acb30c7ef",
    "m7f8e09049f42",
    "m7faa8511888c",
    "m80043df10b09",
@@ -1134,6 +1136,7 @@
    "m97e66c831ab1",
    "m98d0fbee8f24",
    "m9a0ccc9ca5f9",
+   "m9b1cdb229d1f",
    "m9f6389725c93",
    "m9f6852e10446",
    "m9fcf44bac7e6",
@@ -1147,6 +1150,7 @@
    "ma8a68b962b5a",
    "ma8c96cf243ea",
    "mabf2b5357664",
+   "mad479a754b63",
    "mae3fb64c52b9",
    "mb1f7fce58f53",
    "mb453690e8550",
@@ -1159,6 +1163,7 @@
    "mc39d20a49299",
    "mc4c30f5bcce6",
    "mc4f35ec76e1e",
+   "mc857271991e6",
    "mc9265b7f7403",
    "mca0214f41a85",
    "mca2febeffdd5",
@@ -1170,6 +1175,8 @@
    "md908e9f70d46",
    "mdacb084541fa",
    "mde808bc615aa",
+   "mdebc823a9cfa",
+   "me0a246c342d2",
    "me147da9a24c6",
    "me1a9c0c2d798",
    "me1def64ac47c",
@@ -4607,6 +4614,154 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mad479a754b63",
+    "title": "三友生物助力突破性AI双靶点药物设计研究发表于Nature——AI-STAL与SAI-DA推进AI、分子发现与实验研究融合",
+    "original_title": "Sanyou Bio Contributes to Groundbreaking AI Dual-Target Drug Design Study Published in Nature--AI-STAL and SAI-DA Advance the Integration of AI, Molecular Discovery, and Experimental Research",
+    "summary": "《Nature》发表了利用ORIDTP从头设计高效双靶点治疗肽的研究文章。三友生物为该突破性AI双靶点药物设计研究作出贡献，AI-STAL与SAI-DA推动AI、分子发现与实验研究融合。",
+    "url": "https://www.prnewswire.com/news-releases/sanyou-bio-contributes-to-groundbreaking-ai-dual-target-drug-design-study-published-in-natureai-stal-and-sai-da-advance-the-integration-of-ai-molecular-discovery-and-experimental-research-302972600.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mad479a754b63",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mad479a754b63.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T15:00:00Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 62.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "me0a246c342d2",
+    "title": "Apiject宣布FDA批准注射用液体药物格隆溴铵——采用高速低成本先进制造技术",
+    "original_title": "Apiject Announces FDA Approval of Injectable Liquid Medicine -- Glycopyrrolate - Using High-Speed, Low-Cost Advanced Manufacturing Technology",
+    "summary": "Apiject宣布，FDA已批准采用其高速、低成本先进制造技术生产的注射用液体药物格隆溴铵。该创新工艺旨在使美国必需注射剂生产能与海外供应商竞争，并服务于美国仿制液体药物回流目标。",
+    "url": "https://www.prnewswire.com/news-releases/apiject-announces-fda-approval-of-injectable-liquid-medicine--glycopyrrolate--using-high-speed-low-cost-advanced-manufacturing-technology-302972394.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me0a246c342d2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me0a246c342d2.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T15:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mdebc823a9cfa",
+    "title": "DeepSeek V4.1还能这么玩？Skydive的开源探索",
+    "original_title": "DeepSeek V4.1还能这么玩？Skydive的开源探索",
+    "summary": "该文介绍MiniSkydive开源探索：无需微调，通过全双工架构将DeepSeek-V4.1-Flash-1214改造成可实时听、看、操作电脑的桌面助手，响应约320ms。项目支持多平台与插件形态，并强化流式交互、长程记忆和Agent能力。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724811&idx=1&sn=d5d4202dc5c4f7d3ffd514d2aca02f72",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdebc823a9cfa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdebc823a9cfa.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-21T10:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 62.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m9b1cdb229d1f",
+    "title": "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了",
+    "original_title": "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了",
+    "summary": "因Anthropic限制用户用Claude开展大模型预训练研究，开发者发起“DeClaude”抵制。有人推出Robotic工具收集Anthropic网络地址供网站屏蔽，MIT+NO CLAUDE许可证快速传播，英伟达和马斯克也公开表态。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081869&idx=1&sn=7375ef32a47228f62de4af469091b323",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9b1cdb229d1f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9b1cdb229d1f.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-21T04:04:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mc857271991e6",
+    "title": "Claude 犯众怒，开发者开始反向封杀 Anthropic",
+    "original_title": "Claude 犯众怒，开发者开始反向封杀 Anthropic",
+    "summary": "Anthropic宣布从下一代Claude Opus起限制用户将其用于大语言模型预训练研究，却称内部研究模型不受同样限制，引发开发者众怒。开发者推出MITNC-1.0许可证并推动“DeClaude”抵制，Łukasz Kaiser、英伟达、马斯克和Yann LeCun等公开批评。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624520&idx=1&sn=a77b50123ec23eae964720ecaea9b572",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc857271991e6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc857271991e6.html",
+    "source_name": "微信公众号 · 夕小瑶科技说",
+    "venue": "微信公众号 · 夕小瑶科技说",
+    "published_at": "2026-12-21T03:29:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 61.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m7d6acb30c7ef",
+    "title": "AI员工离真正上岗还有多远？浙大阿里提出「组织智能」框架",
+    "original_title": "AI员工离真正上岗还有多远？浙大阿里提出「组织智能」框架",
+    "summary": "浙江大学、阿里巴巴等团队联合发布系统性综述，将「组织智能」定义为AI利用真实组织上下文构建组织理解、可靠开展工作并持续改进的综合能力。作者提出CMWE统一框架（组织上下文证据、组织建模、组织工作模式、组织演化），梳理182篇论文，并从规范性、鲁棒性、可扩展性界定系统级质量。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724756&idx=2&sn=7c26c702cce7b4c4b74b23d0173a871f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7d6acb30c7ef",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7d6acb30c7ef.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-20T14:27:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m334db0bd070f",
+    "title": "同行评审变「同群评审」？ICLR被曝涉嫌串通审稿",
+    "original_title": "同行评审变「同群评审」？ICLR被曝涉嫌串通审稿",
+    "summary": "一名自称某微信互审群成员的网友匿名举报ICLR 2027存在串通审稿：群内安排部分成员任AC、协调bidding，使投稿分配给同群审稿人并互相给好评，部分小团体投稿接近全中，而整体录用率约33%。举报者建议组委会核查异常分配与循环互审关系，并称可能有PC成员也在群内；有网友指出今年ICLR审稿意愿填报只能标记不想审的论文。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724756&idx=1&sn=46fb94d7683a8518edea4377472fac06",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m334db0bd070f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m334db0bd070f.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-20T14:27:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
