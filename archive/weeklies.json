@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:25:19Z",
+ "updated_at": "2026-12-21T19:30:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:25:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 204 条；从当前候选池保留的 204 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T19:30:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 208 条；从当前候选池保留的 208 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 204,
-    "total_items": 794,
+    "new_items": 208,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -213,99 +213,6 @@
      ]
     },
     {
-     "name": "基因组、单细胞与多组学",
-     "items": [
-      {
-       "id": "m8b2051933152",
-       "title": "MechaGRN：机制引导的有向图网络用于基因调控网络推断",
-       "original_title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference.",
-       "summary": "MechaGRN整合自注意力、方向感知传播和高阶结构增强，显式建模TF-靶标有向调控及级联协同模式。多数据集基准显示其AUROC优于现有方法，AUPRC具竞争力，尤其在严重类别不平衡下。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43221849/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8b2051933152",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8b2051933152.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Bioinformatics",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 76.3,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "同行评议研究",
-        "Journal Article",
-        "图神经网络"
-       ]
-      },
-      {
-       "id": "mfd978a671126",
-       "title": "多模态深度学习预测患者来源类器官跨癌种药物敏感性",
-       "original_title": "Cross-cancer drug sensitivity prediction in patient-derived organoids via multi-modal deep learning.",
-       "summary": "研究建立整合转录组、单细胞基础模型嵌入与分子指纹的多模态深度交叉网络框架，用于预测患者来源类器官的药物敏感性。该框架在细胞系基准上优于树模型和深度药基因组基线，并可泛化至结直肠癌、胰腺癌和膀胱癌类器官及未见化合物。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219712/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfd978a671126",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfd978a671126.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "iScience",
-       "published_at": "2026-12-12T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 73.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "队列研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      },
-      {
-       "id": "m9f6389725c93",
-       "title": "利用多智能体强化学习并通过CellTRIP推断表征细胞动态与相互作用的虚拟细胞模型",
-       "original_title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
-       "summary": "本研究提出CellTRIP，一种多智能体强化学习方法，用于推断虚拟细胞模型。该模型可表征并模拟细胞在时间和空间上的动态变化与相互作用。",
-       "url": "https://www.nature.com/articles/s43588-026-01102-w",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f6389725c93",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f6389725c93.html",
-       "source_name": "Nature Computational Science",
-       "venue": "Nature Computational Science",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 70.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "同行评议研究",
-        "强化学习",
-        "虚拟细胞"
-       ]
-      },
-      {
-       "id": "m3aee335e7ef7",
-       "title": "解析多囊卵巢综合征发病中自然杀伤细胞分布的核苷酸代谢与cGAS-STING信号相关分子特征：多组学与体外研究",
-       "original_title": "Decoding Natural Killer-Distributed Nucleotide Metabolism and cGAS-STING Signal-Related Molecular Signature in the Pathogenesis of Polycystic Ovary Syndrome: A Multi-Omics and in vitro Study.",
-       "summary": "研究旨在刻画cGAS-STING-核苷酸代谢-NK细胞（CSN）转录组共表达模式在多囊卵巢综合征发病中的作用。利用批量转录组、机器学习、单细胞分析及药物筛选，并在NK-92细胞中经qRT-PCR验证枢纽基因表达。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219449/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3aee335e7ef7",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3aee335e7ef7.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Int J Womens Health",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 67.2,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "模型验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
      "name": "疾病管理与治疗决策",
      "items": [
       {
@@ -399,6 +306,77 @@
      ]
     },
     {
+     "name": "基因组、单细胞与多组学",
+     "items": [
+      {
+       "id": "m8b2051933152",
+       "title": "MechaGRN：机制引导的有向图网络用于基因调控网络推断",
+       "original_title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference.",
+       "summary": "MechaGRN整合自注意力、方向感知传播和高阶结构增强，显式建模TF-靶标有向调控及级联协同模式。多数据集基准显示其AUROC优于现有方法，AUPRC具竞争力，尤其在严重类别不平衡下。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43221849/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8b2051933152",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8b2051933152.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Bioinformatics",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 76.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "同行评议研究",
+        "Journal Article",
+        "图神经网络"
+       ]
+      },
+      {
+       "id": "mfd978a671126",
+       "title": "多模态深度学习预测患者来源类器官跨癌种药物敏感性",
+       "original_title": "Cross-cancer drug sensitivity prediction in patient-derived organoids via multi-modal deep learning.",
+       "summary": "研究建立整合转录组、单细胞基础模型嵌入与分子指纹的多模态深度交叉网络框架，用于预测患者来源类器官的药物敏感性。该框架在细胞系基准上优于树模型和深度药基因组基线，并可泛化至结直肠癌、胰腺癌和膀胱癌类器官及未见化合物。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43219712/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfd978a671126",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfd978a671126.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "iScience",
+       "published_at": "2026-12-12T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 73.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "队列研究",
+        "Journal Article",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "m9f6389725c93",
+       "title": "利用多智能体强化学习并通过CellTRIP推断表征细胞动态与相互作用的虚拟细胞模型",
+       "original_title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+       "summary": "本研究提出CellTRIP，一种多智能体强化学习方法，用于推断虚拟细胞模型。该模型可表征并模拟细胞在时间和空间上的动态变化与相互作用。",
+       "url": "https://www.nature.com/articles/s43588-026-01102-w",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f6389725c93",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f6389725c93.html",
+       "source_name": "Nature Computational Science",
+       "venue": "Nature Computational Science",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 70.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "同行评议研究",
+        "强化学习",
+        "虚拟细胞"
+       ]
+      }
+     ]
+    },
+    {
      "name": "分子与药物设计",
      "items": [
       {
@@ -448,33 +426,6 @@
      ]
     },
     {
-     "name": "临床研究与真实世界证据",
-     "items": [
-      {
-       "id": "m1d09ff5b8343",
-       "title": "大语言模型先验指导患者筛选与III期试验决策",
-       "original_title": "Large language model priors guide patient selection and phase III trial decisions",
-       "summary": "PRIMER用大语言模型解读盲法方案，以参考组织检验通路假设或用II期数据校准，并通过贝叶斯设计建议停止、富集生物标志物阳性患者或共同主要终点同时检验。基准中确认性成功由约28%升至约39%，108项已完成III期试验的主要终点成功率在共同主要、富集和无效风险建议间分别为86.6%、46.7%、18.2%。",
-       "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d09ff5b8343",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d09ff5b8343.html",
-       "source_name": "medRxiv · Health Informatics",
-       "venue": "medRxiv · Health Informatics",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "preprint",
-       "score": 70.1,
-       "score_label": "预印本",
-       "tags": [
-        "临床研究与真实世界证据",
-        "预印本（未经同行评议）",
-        "大语言模型",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
      "name": "生理监测与数字健康",
      "items": [
       {
@@ -496,6 +447,54 @@
         "生理监测与数字健康",
         "同行评议研究",
         "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "tea196f3007da",
+       "title": "经皮脊髓电刺激对脊髓损伤后神经病理性疼痛的神经调控效应：用可解释AI识别脑-痛调控生物标志物",
+       "original_title": "Neuromodulatory Effects of Transcutaneous Spinal Cord Stimulation on Neuropathic Pain After Spinal Cord Injury: Identification of Brain-Pain Modulation Biomarkers Using Explainable AI",
+       "summary": "研究分四阶段，先在健康人评估不同刺激参数，再在伴或不伴神经病理性疼痛的脊髓损伤者中评估静息和步态训练时tSCS的效果。采用EEG及疼痛量表、定量感觉测试和接触热诱发电位评估，并探索重复tSCS联合步态训练的持久效应及用可解释AI识别治疗反应生物标志物。",
+       "url": "https://clinicaltrials.gov/study/NCT08006037",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/tea196f3007da",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/tea196f3007da.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Institut Guttmann",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "trial",
+       "score": 71.6,
+       "score_label": "临床试验",
+       "tags": [
+        "生理监测与数字健康",
+        "在研临床试验登记",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "m1d09ff5b8343",
+       "title": "大语言模型先验指导患者筛选与III期试验决策",
+       "original_title": "Large language model priors guide patient selection and phase III trial decisions",
+       "summary": "PRIMER用大语言模型解读盲法方案，以参考组织检验通路假设或用II期数据校准，并通过贝叶斯设计建议停止、富集生物标志物阳性患者或共同主要终点同时检验。基准中确认性成功由约28%升至约39%，108项已完成III期试验的主要终点成功率在共同主要、富集和无效风险建议间分别为86.6%、46.7%、18.2%。",
+       "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d09ff5b8343",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d09ff5b8343.html",
+       "source_name": "medRxiv · Health Informatics",
+       "venue": "medRxiv · Health Informatics",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "preprint",
+       "score": 70.1,
+       "score_label": "预印本",
+       "tags": [
+        "临床研究与真实世界证据",
+        "预印本（未经同行评议）",
+        "大语言模型",
         "机器学习"
        ]
       }
@@ -1236,7 +1235,11 @@
    "mfa04d1195216",
    "mfafa0129eda0",
    "mfbe647b76a38",
-   "mfd978a671126"
+   "mfd978a671126",
+   "t31f8c935da57",
+   "t93b8e0cf50f7",
+   "tdff6373bfc04",
+   "tea196f3007da"
   ],
   "pool": [
    {
@@ -5558,6 +5561,90 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "t93b8e0cf50f7",
+    "title": "AI辅助的新鲜IVF周期临床决策支持",
+    "original_title": "AI-Assisted Clinical Decision Support in Fresh IVF Cycles",
+    "summary": "本研究拟纳入562名计划新鲜胚胎移植的IVF/ICSI女性，比较标准诊疗与PREDICTLIFE AI系统支持下的诊疗。主要比较启动促排卵后的持续妊娠比例和流产率，并评估卵巢反应、用药、胚胎发育、妊娠率、活产及周期取消率。",
+    "url": "https://clinicaltrials.gov/study/NCT08005582",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t93b8e0cf50f7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t93b8e0cf50f7.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Embryolab Fertility Clinic",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "trial",
+    "score": 73.3,
+    "score_label": "临床试验",
+    "tags": [
+     "临床推理与决策支持",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "tdff6373bfc04",
+    "title": "乳腺癌淋巴结放疗患者手臂肿胀：告知AI预测风险的影响",
+    "original_title": "Arm Swelling Occurence in Breast Cancer Patients With Nodal Radiotherapy: Impact of Informing Them of AI-predicted Risk",
+    "summary": "该临床试验旨在评估向患者和医生展示AI预测的乳腺癌放疗后手臂淋巴水肿风险，是否能帮助改善治疗决策。患者将随机分为可见风险指导组与不展示风险对照组，放疗本身相同，仅干预是否告知预测风险。",
+    "url": "https://clinicaltrials.gov/study/NCT07187726",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/tdff6373bfc04",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/tdff6373bfc04.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "UNICANCER",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "trial",
+    "score": 72.6,
+    "score_label": "临床试验",
+    "tags": [
+     "疾病管理与治疗决策",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "tea196f3007da",
+    "title": "经皮脊髓电刺激对脊髓损伤后神经病理性疼痛的神经调控效应：用可解释AI识别脑-痛调控生物标志物",
+    "original_title": "Neuromodulatory Effects of Transcutaneous Spinal Cord Stimulation on Neuropathic Pain After Spinal Cord Injury: Identification of Brain-Pain Modulation Biomarkers Using Explainable AI",
+    "summary": "研究分四阶段，先在健康人评估不同刺激参数，再在伴或不伴神经病理性疼痛的脊髓损伤者中评估静息和步态训练时tSCS的效果。采用EEG及疼痛量表、定量感觉测试和接触热诱发电位评估，并探索重复tSCS联合步态训练的持久效应及用可解释AI识别治疗反应生物标志物。",
+    "url": "https://clinicaltrials.gov/study/NCT08006037",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/tea196f3007da",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/tea196f3007da.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Institut Guttmann",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "trial",
+    "score": 71.6,
+    "score_label": "临床试验",
+    "tags": [
+     "生理监测与数字健康",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "t31f8c935da57",
+    "title": "数字孪生与二维图像用于准备临床模拟材料",
+    "original_title": "Digital Twin Versus Two-Dimensional Images for Preparing Clinical Simulation Materials",
+    "summary": "护理学生随机使用屏幕3D仿真房间或二维图像及参考表来熟悉模拟室材料与位置。一周后每人获得病例并在4分钟内进入实体房间收集所需材料，由两名独立评估者评分正确准备物品百分比，并考察资源可用性、感知工作负荷和书面准备。",
+    "url": "https://clinicaltrials.gov/study/NCT08005868",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t31f8c935da57",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t31f8c935da57.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Universidad Católica San Antonio de Murcia",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "trial",
+    "score": 68.1,
+    "score_label": "临床试验",
+    "tags": [
+     "疾病管理与治疗决策",
+     "在研临床试验登记",
+     "数字孪生"
     ]
    }
   ]
