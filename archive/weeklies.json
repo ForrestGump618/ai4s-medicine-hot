@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T23:55:14Z",
+ "updated_at": "2026-12-21T00:00:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T23:55:14Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 13 条；从当前候选池保留的 13 条中精选 6 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T00:00:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 23 条；从当前候选池保留的 23 条中精选 15 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 13,
-    "total_items": 808,
-    "selected_items": 6,
-    "groups": 2,
+    "new_items": 23,
+    "total_items": 786,
+    "selected_items": 15,
+    "groups": 8,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 184
@@ -48,6 +48,27 @@
         "临床推理与决策支持",
         "同行评议研究",
         "English Abstract",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m43e2d733afbd",
+       "title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+       "original_title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+       "summary": "Introduction Large language models (LLMs) show promise for improving clinical decision-making in low-resource primary healthcare (PHC) settings.",
+       "url": "https://doi.org/10.64898/2026.12.16.26370656",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43e2d733afbd",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43e2d733afbd.html",
+       "source_name": "medrxiv 预印本",
+       "venue": "medRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "preprint",
+       "score": 68.0,
+       "score_label": "预印本",
+       "tags": [
+        "临床推理与决策支持",
+        "预印本（未经同行评议）",
         "大语言模型"
        ]
       },
@@ -92,25 +113,51 @@
         "公开新闻 / 机构动态",
         "人工智能"
        ]
+      }
+     ]
+    },
+    {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m172a96245266",
+       "title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
+       "original_title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
+       "summary": "Fibrinogen can self-assemble into nanofibrous networks without thrombin-mediated cleavage, with the resulting supramolecular architecture strongly depending on the ionic environment.",
+       "url": "https://doi.org/10.64898/2026.12.17.774773",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m172a96245266",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m172a96245266.html",
+       "source_name": "biorxiv 预印本",
+       "venue": "bioRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "preprint",
+       "score": 54.0,
+       "score_label": "预印本",
+       "tags": [
+        "分子与药物设计",
+        "预印本（未经同行评议）",
+        "人工智能"
+       ]
       },
       {
-       "id": "m29bd3b39e52b",
-       "title": "提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！",
-       "original_title": "提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！",
-       "summary": "Datawhale 发起免费线上 AI 冬令营，面向在校生与在职学习者，联合高校、企业与开源社区提供项目实践，提升专业能力与就业竞争力。第一期报名时间为 2026/12/20 至 12/26，参与可获实习证明与奖学金，推荐人工智能、计算机、生物医学工程等相关专业。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731834&idx=1&sn=cb2aefa5c6ce148061ef2a934fe4ff53",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m29bd3b39e52b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m29bd3b39e52b.html",
-       "source_name": "微信公众号 · Datawhale",
-       "venue": "微信公众号 · Datawhale",
-       "published_at": "2026-12-20T15:01:00Z",
-       "group": "临床推理与决策支持",
-       "type": "news",
-       "score": 59.0,
-       "score_label": "机构/产业动态",
+       "id": "m71ac887176d2",
+       "title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
+       "original_title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
+       "summary": "The efficient delivery and insertion of peroxisomal membrane proteins (PMPs) are essential for peroxisome biogenesis and function.",
+       "url": "https://doi.org/10.64898/2026.12.17.774979",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71ac887176d2",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71ac887176d2.html",
+       "source_name": "biorxiv 预印本",
+       "venue": "bioRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "preprint",
+       "score": 53.9,
+       "score_label": "预印本",
        "tags": [
-        "临床推理与决策支持",
-        "公开新闻 / 机构动态",
+        "分子与药物设计",
+        "预印本（未经同行评议）",
         "人工智能"
        ]
       }
@@ -161,6 +208,181 @@
         "同行评议研究",
         "Journal Article",
         "生成式模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "基因组、单细胞与多组学",
+     "items": [
+      {
+       "id": "m6c1f3c4162b2",
+       "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+       "original_title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+       "summary": "Cell-cell interaction (CCI) underlies several fundamental biological processes, including development, homeostasis and disease progression.",
+       "url": "https://doi.org/10.64898/2026.03.26.714643",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c1f3c4162b2",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c1f3c4162b2.html",
+       "source_name": "biorxiv 预印本",
+       "venue": "bioRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "preprint",
+       "score": 66.5,
+       "score_label": "预印本",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "预印本（未经同行评议）",
+        "机器学习",
+        "单细胞组学"
+       ]
+      },
+      {
+       "id": "mca0214f41a85",
+       "title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
+       "original_title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
+       "summary": "Findings ASD-PGS was associated with 16 phenotype-visit outcomes in females and three in males (q<0.05), with no overlap between sexes.",
+       "url": "https://doi.org/10.64898/2026.12.16.26370419",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mca0214f41a85",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mca0214f41a85.html",
+       "source_name": "medrxiv 预印本",
+       "venue": "medRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "preprint",
+       "score": 60.9,
+       "score_label": "预印本",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "预印本（未经同行评议）",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "md424a7ffc4b9",
+       "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+       "original_title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+       "summary": "Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43216976/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md424a7ffc4b9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md424a7ffc4b9.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Curr Opin Crit Care",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 72.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m30024e0deb85",
+       "title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
+       "original_title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
+       "summary": "Cardiometabolic risk spans multiple biological domains, including glycemia, insulin resistance, inflammation, and apolipoprotein B (ApoB), so short recalls, single scores, and isolated sensors like continuous glucose monitoring (CGM) can hide opposing trade-o…",
+       "url": "https://doi.org/10.64898/2026.12.16.26370681",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30024e0deb85",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30024e0deb85.html",
+       "source_name": "medrxiv 预印本",
+       "venue": "medRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "preprint",
+       "score": 56.3,
+       "score_label": "预印本",
+       "tags": [
+        "生理监测与数字健康",
+        "预印本（未经同行评议）",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "mc4f35ec76e1e",
+       "title": "Exposome factors predict the association between sleep health and depression",
+       "original_title": "Exposome factors predict the association between sleep health and depression",
+       "summary": "Sleep health and depression are multidimensional constructs, yet their shared determinants remain obscure.",
+       "url": "https://doi.org/10.64898/2026.06.26.26356679",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc4f35ec76e1e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc4f35ec76e1e.html",
+       "source_name": "medrxiv 预印本",
+       "venue": "medRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "preprint",
+       "score": 63.6,
+       "score_label": "预印本",
+       "tags": [
+        "临床研究与真实世界证据",
+        "预印本（未经同行评议）",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "智能实验与科研智能体",
+     "items": [
+      {
+       "id": "ma4bd8a320eee",
+       "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+       "original_title": "Scaling agentic discovery reveals anomalous biological phenomena",
+       "summary": "Public biological datasets are a valuable resource for discovery, but their growth has outpaced the expert judgment needed to interpret them.",
+       "url": "https://doi.org/10.64898/2026.12.17.774882",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4bd8a320eee",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4bd8a320eee.html",
+       "source_name": "biorxiv 预印本",
+       "venue": "bioRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "preprint",
+       "score": 56.3,
+       "score_label": "预印本",
+       "tags": [
+        "智能实验与科研智能体",
+        "预印本（未经同行评议）",
+        "大语言模型",
+        "科研智能体"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "m95039f3e9693",
+       "title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+       "original_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+       "summary": "A metabolite panel comprising cadaverine (FC greater than 5), pantothenic acid (FC greater than 3), xylitol 5 phosphate, citrulline, and galactose 6 phosphate discriminated SAH from AC (FC greater than 1.5, p less than 0.05) and was associated with acute kidn…",
+       "url": "https://doi.org/10.64898/2026.12.16.26370605",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m95039f3e9693",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m95039f3e9693.html",
+       "source_name": "medrxiv 预印本",
+       "venue": "medRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "preprint",
+       "score": 55.0,
+       "score_label": "预印本",
+       "tags": [
+        "疾病管理与治疗决策",
+        "预印本（未经同行评议）",
+        "机器学习"
        ]
       }
      ]
@@ -698,18 +920,28 @@
   "week_id": "2026-W52",
   "seen_ids": [
    "m145808fecaba",
+   "m172a96245266",
    "m173e336fc3d7",
    "m29bd3b39e52b",
+   "m30024e0deb85",
    "m3273df84ca99",
    "m3faac46fad72",
    "m4257bbe86f61",
+   "m43e2d733afbd",
+   "m6c1f3c4162b2",
+   "m71ac887176d2",
    "m73e69e1fce4d",
    "m7cabded87e41",
    "m82e62a089f58",
    "m85aeb4c5fe84",
    "m866605af77a9",
    "m9043d63b1d82",
-   "m97df8c2d2002"
+   "m95039f3e9693",
+   "m97df8c2d2002",
+   "ma4bd8a320eee",
+   "mc4f35ec76e1e",
+   "mca0214f41a85",
+   "md424a7ffc4b9"
   ],
   "pool": [
    {
@@ -985,6 +1217,219 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "md424a7ffc4b9",
+    "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+    "original_title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+    "summary": "Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216976/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md424a7ffc4b9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md424a7ffc4b9.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Curr Opin Crit Care",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 72.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m43e2d733afbd",
+    "title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+    "original_title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+    "summary": "Introduction Large language models (LLMs) show promise for improving clinical decision-making in low-resource primary healthcare (PHC) settings.",
+    "url": "https://doi.org/10.64898/2026.12.16.26370656",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43e2d733afbd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43e2d733afbd.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 68.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m6c1f3c4162b2",
+    "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+    "original_title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+    "summary": "Cell-cell interaction (CCI) underlies several fundamental biological processes, including development, homeostasis and disease progression.",
+    "url": "https://doi.org/10.64898/2026.03.26.714643",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c1f3c4162b2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c1f3c4162b2.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 66.5,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "mc4f35ec76e1e",
+    "title": "Exposome factors predict the association between sleep health and depression",
+    "original_title": "Exposome factors predict the association between sleep health and depression",
+    "summary": "Sleep health and depression are multidimensional constructs, yet their shared determinants remain obscure.",
+    "url": "https://doi.org/10.64898/2026.06.26.26356679",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc4f35ec76e1e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc4f35ec76e1e.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 63.6,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mca0214f41a85",
+    "title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
+    "original_title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
+    "summary": "Findings ASD-PGS was associated with 16 phenotype-visit outcomes in females and three in males (q<0.05), with no overlap between sexes.",
+    "url": "https://doi.org/10.64898/2026.12.16.26370419",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mca0214f41a85",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mca0214f41a85.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 60.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m30024e0deb85",
+    "title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
+    "original_title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
+    "summary": "Cardiometabolic risk spans multiple biological domains, including glycemia, insulin resistance, inflammation, and apolipoprotein B (ApoB), so short recalls, single scores, and isolated sensors like continuous glucose monitoring (CGM) can hide opposing trade-o…",
+    "url": "https://doi.org/10.64898/2026.12.16.26370681",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30024e0deb85",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30024e0deb85.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 56.3,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "ma4bd8a320eee",
+    "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+    "original_title": "Scaling agentic discovery reveals anomalous biological phenomena",
+    "summary": "Public biological datasets are a valuable resource for discovery, but their growth has outpaced the expert judgment needed to interpret them.",
+    "url": "https://doi.org/10.64898/2026.12.17.774882",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4bd8a320eee",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4bd8a320eee.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 56.3,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m95039f3e9693",
+    "title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+    "original_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+    "summary": "A metabolite panel comprising cadaverine (FC greater than 5), pantothenic acid (FC greater than 3), xylitol 5 phosphate, citrulline, and galactose 6 phosphate discriminated SAH from AC (FC greater than 1.5, p less than 0.05) and was associated with acute kidn…",
+    "url": "https://doi.org/10.64898/2026.12.16.26370605",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m95039f3e9693",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m95039f3e9693.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 55.0,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m172a96245266",
+    "title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
+    "original_title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
+    "summary": "Fibrinogen can self-assemble into nanofibrous networks without thrombin-mediated cleavage, with the resulting supramolecular architecture strongly depending on the ionic environment.",
+    "url": "https://doi.org/10.64898/2026.12.17.774773",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m172a96245266",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m172a96245266.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 54.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m71ac887176d2",
+    "title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
+    "original_title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
+    "summary": "The efficient delivery and insertion of peroxisomal membrane proteins (PMPs) are essential for peroxisome biogenesis and function.",
+    "url": "https://doi.org/10.64898/2026.12.17.774979",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71ac887176d2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71ac887176d2.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.9,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
