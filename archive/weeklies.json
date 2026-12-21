@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T01:35:36Z",
+ "updated_at": "2026-12-21T02:15:49Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T01:35:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 27 条；从当前候选池保留的 27 条中精选 16 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T02:15:49Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 29 条；从当前候选池保留的 29 条中精选 18 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 27,
-    "total_items": 826,
-    "selected_items": 16,
+    "new_items": 29,
+    "total_items": 791,
+    "selected_items": 18,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 177
+    "sources_ok": 178
    },
    "sections": [
     {
@@ -229,6 +229,27 @@
         "Journal Article",
         "生成式模型"
        ]
+      },
+      {
+       "id": "m4e725d7fb339",
+       "title": "整合血浆蛋白质组学与磁共振成像分析阿尔茨海默病和认知功能",
+       "original_title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
+       "summary": "研究提出处理分块缺失数据的双机器学习框架DML-BM，在英国生物银行97,070名参与者中关联402个生物标志物特征与AD替代评分及11项认知特质。血浆GFAP、NEFL、SYT1与AD替代评分显著正相关，VGF显著负相关；视觉网络连接在认知特质间共享最广，DML-BM发现6项AD替代关联而完整病例仅2项。",
+       "url": "https://arxiv.org/abs/2612.29947v1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e725d7fb339",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e725d7fb339.html",
+       "source_name": "arXiv 预印本",
+       "venue": "arXiv",
+       "published_at": "2026-12-18T03:12:51Z",
+       "group": "医学影像与计算病理",
+       "type": "preprint",
+       "score": 51.5,
+       "score_label": "预印本",
+       "tags": [
+        "医学影像与计算病理",
+        "预印本（未经同行评议）",
+        "机器学习"
+       ]
       }
      ]
     },
@@ -276,6 +297,28 @@
         "基因组、单细胞与多组学",
         "预印本（未经同行评议）",
         "人工智能"
+       ]
+      },
+      {
+       "id": "m3eb0a8801f86",
+       "title": "MeCoGen：机制条件化的单细胞动力学生成式预测",
+       "original_title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
+       "summary": "研究指出单细胞长时程预测存在条件瓶颈，提出机制条件生成框架MeCoGen：以核心调控基因与互作的随机机制模型预测未来生物结构状态，并据此条件生成高维转录组。模型分别用离散扩散和条件流匹配学习基因出现与表达量，在三个分化/重编程时间序列系统中持续优于近期预测基线。",
+       "url": "https://arxiv.org/abs/2612.29944v1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3eb0a8801f86",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3eb0a8801f86.html",
+       "source_name": "arXiv 预印本",
+       "venue": "arXiv",
+       "published_at": "2026-12-18T03:11:39Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "preprint",
+       "score": 57.7,
+       "score_label": "预印本",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "预印本（未经同行评议）",
+        "生成式模型",
+        "单细胞组学"
        ]
       }
      ]
@@ -947,10 +990,12 @@
    "m30024e0deb85",
    "m3273df84ca99",
    "m3680c8d1e07e",
+   "m3eb0a8801f86",
    "m3faac46fad72",
    "m4257bbe86f61",
    "m43e2d733afbd",
    "m4b467d796252",
+   "m4e725d7fb339",
    "m6c1f3c4162b2",
    "m71ac887176d2",
    "m73e69e1fce4d",
@@ -1534,6 +1579,49 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4e725d7fb339",
+    "title": "整合血浆蛋白质组学与磁共振成像分析阿尔茨海默病和认知功能",
+    "original_title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
+    "summary": "研究提出处理分块缺失数据的双机器学习框架DML-BM，在英国生物银行97,070名参与者中关联402个生物标志物特征与AD替代评分及11项认知特质。血浆GFAP、NEFL、SYT1与AD替代评分显著正相关，VGF显著负相关；视觉网络连接在认知特质间共享最广，DML-BM发现6项AD替代关联而完整病例仅2项。",
+    "url": "https://arxiv.org/abs/2612.29947v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e725d7fb339",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e725d7fb339.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T03:12:51Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 51.5,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m3eb0a8801f86",
+    "title": "MeCoGen：机制条件化的单细胞动力学生成式预测",
+    "original_title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
+    "summary": "研究指出单细胞长时程预测存在条件瓶颈，提出机制条件生成框架MeCoGen：以核心调控基因与互作的随机机制模型预测未来生物结构状态，并据此条件生成高维转录组。模型分别用离散扩散和条件流匹配学习基因出现与表达量，在三个分化/重编程时间序列系统中持续优于近期预测基线。",
+    "url": "https://arxiv.org/abs/2612.29944v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3eb0a8801f86",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3eb0a8801f86.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T03:11:39Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 57.7,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "单细胞组学"
     ]
    }
   ]
