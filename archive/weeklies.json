@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:40:19Z",
+ "updated_at": "2026-12-21T17:45:35Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:40:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 194 条；从当前候选池保留的 194 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:45:35Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 196 条；从当前候选池保留的 196 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 194,
+    "new_items": 196,
     "total_items": 793,
     "selected_items": 20,
-    "groups": 6,
+    "groups": 7,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 185
@@ -444,27 +444,32 @@
         "Journal Article",
         "机器学习"
        ]
-      },
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
       {
-       "id": "m613620243bb7",
-       "title": "状态空间、注意力还是混合？PRIMA：蛋白质相互作用基础模型家族",
-       "original_title": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
-       "summary": "研究构建PRIMA系列蛋白质相互作用基础模型，仅在序列混合层上不同（双向状态空间、完整FlashAttention及混合架构），经单序列预训练与PPI对后训练两阶段训练。150M规模下混合模型PRIMA-H匹配或超越数倍大的模型，但扩至650M时交互预测收益递减，新增容量多用于表征各条链。",
-       "url": "https://arxiv.org/abs/2612.31051v1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m613620243bb7",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m613620243bb7.html",
-       "source_name": "arXiv 预印本",
-       "venue": "arXiv",
-       "published_at": "2026-12-18T16:04:18Z",
-       "group": "分子与药物设计",
+       "id": "m1d09ff5b8343",
+       "title": "Large language model priors guide patient selection and phase III trial decisions",
+       "original_title": "Large language model priors guide patient selection and phase III trial decisions",
+       "summary": "About 40% to 50% of phase III trials fail, often because broad enrollment dilutes benefit in a biological subset.",
+       "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d09ff5b8343",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d09ff5b8343.html",
+       "source_name": "medRxiv · Health Informatics",
+       "venue": "medRxiv · Health Informatics",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "临床研究与真实世界证据",
        "type": "preprint",
-       "score": 66.5,
+       "score": 70.1,
        "score_label": "预印本",
        "tags": [
-        "分子与药物设计",
+        "临床研究与真实世界证据",
         "预印本（未经同行评议）",
-        "蛋白质语言模型",
-        "基础模型"
+        "大语言模型",
+        "机器学习"
        ]
       }
      ]
@@ -1051,7 +1056,9 @@
    "m1782b42bcc28",
    "m17bc2cd6376c",
    "m196ff28ced79",
+   "m1a40de0e2a25",
    "m1c552db8dd5f",
+   "m1d09ff5b8343",
    "m1ea6378b46d4",
    "m1edfe627817b",
    "m1fc30f35d097",
@@ -5335,6 +5342,49 @@
      "临床研究与真实世界证据",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m1d09ff5b8343",
+    "title": "Large language model priors guide patient selection and phase III trial decisions",
+    "original_title": "Large language model priors guide patient selection and phase III trial decisions",
+    "summary": "About 40% to 50% of phase III trials fail, often because broad enrollment dilutes benefit in a biological subset.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d09ff5b8343",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d09ff5b8343.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 70.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m1a40de0e2a25",
+    "title": "From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction",
+    "original_title": "From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction",
+    "summary": "Social determinants of health (SDOH) impact patient health outcomes across diseases but are often described in unstructured clinical notes, making them difficult to capture at scale.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a40de0e2a25",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a40de0e2a25.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 64.4,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
