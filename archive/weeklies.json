@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T07:30:17Z",
+ "updated_at": "2026-12-21T07:35:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T07:30:17Z",
+   "generated_at": "2026-12-21T07:35:17Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 105 条；从当前候选池保留的 105 条中精选 20 条，覆盖 10 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 105,
@@ -3026,9 +3026,9 @@
    },
    {
     "id": "m0c6f8e9d035a",
-    "title": "A Survey of Multimodal Ophthalmic Diagnostics: From Task-Specific Approaches to Foundational Models",
+    "title": "多模态眼科诊断综述：从任务特定方法到基础模型",
     "original_title": "A Survey of Multimodal Ophthalmic Diagnostics: From Task-Specific Approaches to Foundational Models",
-    "summary": "arXiv:2508.03734v2 Announce Type: replace Abstract: Ophthalmic diagnosis often requires clinicians to relate structural changes on retinal images to functional measurements and clinical history.",
+    "summary": "该综述回顾80项任务特定研究与31项基础模型研究，比较影像模态、数据集和评价指标。多模态整合结构影像、功能测量与临床病史，但患者选择、成像方案和标签差异妨碍性能比较，其临床价值取决于对同一患者决策的改善。",
     "url": "https://arxiv.org/abs/2508.03734",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c6f8e9d035a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c6f8e9d035a.html",
@@ -3048,9 +3048,9 @@
    },
    {
     "id": "m3df28cf4c9b3",
-    "title": "REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials",
+    "title": "REPEAT：面向大规模自主试验的真实世界评估平台",
     "original_title": "REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials",
-    "summary": "arXiv:2612.30665v1 Announce Type: new Abstract: Evaluating robot policies at the reliability levels required for industrial deployment demands thousands of consecutive real-world episodes, a scale made impractical by the human labor of manual environment rese…",
+    "summary": "REPEAT是围绕自复位操作任务构建的真实世界评估平台，包含五项覆盖接触丰富插入、可变形物体操作和顺序拾放的任务，具备程序化成功检测与自动重置机制。它通过重置固定初始状态分布，减少人为干预和评估方差，并支持对π0.5的基准测试及在线强化学习微调。",
     "url": "https://arxiv.org/abs/2612.30665",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3df28cf4c9b3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3df28cf4c9b3.html",
@@ -3069,9 +3069,9 @@
    },
    {
     "id": "m00153d77113c",
-    "title": "Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation",
+    "title": "压缩、选择与门控：迈向高效医学图像去标注",
     "original_title": "Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation",
-    "summary": "arXiv:2612.30647v1 Announce Type: new Abstract: Clinical annotations in medical images obscure anatomy and induce spurious correlations; their removal requires anatomically coherent restoration.",
+    "summary": "临床标注遮挡解剖结构并引入虚假相关，去除标注需解剖一致的恢复。作者提出CSG冗余感知潜在扩散框架，通过压缩潜在通道、选择关键区域和门控分配恢复能力，将扩散计算集中于标注影响区域，无需推理时掩膜输入，并在超声、CT、MRI和X射线数据上取得强重建效果。",
     "url": "https://arxiv.org/abs/2612.30647",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m00153d77113c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m00153d77113c.html",
@@ -3090,9 +3090,9 @@
    },
    {
     "id": "m7f8e09049f42",
-    "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
+    "title": "知识诱导因果效应估计的诊断半径",
     "original_title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
-    "summary": "arXiv:2612.29594v1 Announce Type: new Abstract: Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph.",
+    "summary": "观测因果发现通常识别因果图等价类，背景知识可约束不确定边方向并传播逻辑后果。该研究提出查询特定的诊断半径证书，计算固定调整集失效前必须被反驳的最少闭包方向数；在合成图和已发表网络上，该半径对知识损坏下生存性的排序相关性优于结构汉明距离。",
     "url": "https://arxiv.org/abs/2612.29594",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7f8e09049f42",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7f8e09049f42.html",
@@ -3111,9 +3111,9 @@
    },
    {
     "id": "me1def64ac47c",
-    "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+    "title": "同一问题，不同故障：在匹配轨迹上测试智能体故障归因",
     "original_title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
-    "summary": "arXiv:2612.30344v1 Announce Type: new Abstract: Can a large language model locate an injected fault when its position varies across attempts at the same task?",
+    "summary": "研究使用339对同题同执行者序列但注入位置不同的Who&When Pro轨迹，测试模型故障定位。Gemma、DeepSeek和GLM分别定位73.8%、70.4%和54.8%的单个注入，但配对成功数在打乱命中后落入参考范围，提示配对成功对跨对话推理的证据有限。",
     "url": "https://arxiv.org/abs/2612.30344",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1def64ac47c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1def64ac47c.html",
