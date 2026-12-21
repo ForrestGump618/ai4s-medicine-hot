@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T12:15:18Z",
+ "updated_at": "2026-12-21T12:40:49Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T12:15:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 137 条；从当前候选池保留的 137 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T12:40:49Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 141 条；从当前候选池保留的 141 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 137,
-    "total_items": 799,
+    "new_items": 141,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 179
+    "sources_ok": 181
    },
    "sections": [
     {
@@ -1097,6 +1097,7 @@
    "m70f3af9c4bba",
    "m71ac887176d2",
    "m73e69e1fce4d",
+   "m74f5c4f804b6",
    "m76d0c5069667",
    "m7cabded87e41",
    "m7ce992697130",
@@ -1108,6 +1109,7 @@
    "m85aeb4c5fe84",
    "m866605af77a9",
    "m881f1db770ea",
+   "m8ad90ac40f48",
    "m8cc37a8a5b20",
    "m8cc54748acef",
    "m9043d63b1d82",
@@ -1119,6 +1121,7 @@
    "m97da678c2306",
    "m97df8c2d2002",
    "m97e66c831ab1",
+   "m98d0fbee8f24",
    "m9a0ccc9ca5f9",
    "m9f6389725c93",
    "m9fcf44bac7e6",
@@ -1141,6 +1144,7 @@
    "mc35af3404a0f",
    "mc4f35ec76e1e",
    "mca0214f41a85",
+   "mca2febeffdd5",
    "mcae7e8aee844",
    "mcaf74da39dd5",
    "mcce3922fea13",
@@ -4095,6 +4099,89 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8ad90ac40f48",
+    "title": "Racura Oncology报告RC220联合多柔比星1期CPACS试验进展，韩国中心推进至第2队列",
+    "original_title": "Racura Oncology Reports Progress in Phase 1 CPACS Trial of RC220 with Doxorubicin as South Korean Sites Advance Cohort 2",
+    "summary": "两例患者完成80 mg/m2 RC220联合多柔比星第1周期，迄今未报告安全性问题。导入周期在RC220给药前筛除多柔比星不耐受患者，第7家中心计划于2026年12月23日启动。",
+    "url": "https://www.prnewswire.com/news-releases/racura-oncology-reports-progress-in-phase-1-cpacs-trial-of-rc220-with-doxorubicin-as-south-korean-sites-advance-cohort-2-302972431.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8ad90ac40f48",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8ad90ac40f48.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T12:23:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m98d0fbee8f24",
+    "title": "「小冰之父」造出AI版《楚门的世界》！一整座岛，只有你是人类",
+    "original_title": "「小冰之父」造出AI版《楚门的世界》！一整座岛，只有你是人类",
+    "summary": "李笛发布新App“小团子”，用户可用一句话组建AI群组，AI群友各有时间线并可互动、退群和复盘淘汰。应用结合小样本认知模型与大语言模型，支持按职业或真人参考创建AI角色。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750572&idx=2&sn=f4da68259a6db8398ca7654c1ea05e77",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m98d0fbee8f24",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m98d0fbee8f24.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-21T08:20:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m74f5c4f804b6",
+    "title": "业内首次！国产AI读懂30分钟长视频，声音随意改，视频创作彻底变天",
+    "original_title": "业内首次！国产AI读懂30分钟长视频，声音随意改，视频创作彻底变天",
+    "summary": "云上曲率发布多模态音频生成与编辑模型ViiTor-Resona，可用一条自然语言指令生成完整声景，并支持长达30分钟音频的处理与生成。模型引入视觉理解，能对已有视频声音进行精准编辑，涵盖原声分离、音色克隆、情感驱动和口型重绘。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750572&idx=1&sn=faf835b4bf2285546cf55affa7d463ad",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m74f5c4f804b6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m74f5c4f804b6.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-21T08:20:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mca2febeffdd5",
+    "title": "先规划，再生成：EmbroMaster把苏绣工艺经验变成可编辑的针法方案",
+    "original_title": "先规划，再生成：EmbroMaster把苏绣工艺经验变成可编辑的针法方案",
+    "summary": "南京大学等团队提出EmbroMaster，结合苏绣工艺知识先规划针法再生成多针法图像，支持六类针法组合及装饰、写实风格与区域针法编辑。该方法以可编辑刺绣蓝图连接工艺感知规划与多针法合成，用户可查看并修改区域针法方案后指导生成。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750572&idx=3&sn=571a4752017b93062ded1a077944239d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mca2febeffdd5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mca2febeffdd5.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-21T08:20:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
