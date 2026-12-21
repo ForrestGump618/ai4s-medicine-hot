@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T20:35:21Z",
+ "updated_at": "2026-12-21T20:45:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T20:35:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 212 条；从当前候选池保留的 212 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T20:45:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 213 条；从当前候选池保留的 213 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 212,
-    "total_items": 795,
+    "new_items": 213,
+    "total_items": 794,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -1111,6 +1111,7 @@
    "m4e4f283c2d0d",
    "m4e725d7fb339",
    "m4f53cad9b4eb",
+   "m537de598f005",
    "m5480334a6405",
    "m563f0ab6f322",
    "m566f5a96cb91",
@@ -5737,6 +5738,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m537de598f005",
+    "title": "分层意图驱动合成：结合异构神经分类器与大语言模型的闭环神经IDE架构，用于自主代码生成",
+    "original_title": "Hierarchical intent-driven synthesis: A closed-loop neuro-IDE architecture combining heterogeneous neural classifiers and large language models for autonomous code generation",
+    "summary": "提出分层意图驱动合成（HIDS）架构，结合离散意图解码器、运动想象解码器与大语言模型接口，并分别以五折分层交叉验证评估两解码器。运动想象任务平均准确率73.33%（κ=0.471），模拟内部言语四命令任务随机森林达80.00%（κ=0.733）；软件演示以预设代码示例说明任务选择与提议批准或拒绝，集成流程仍需真实内部言语记录和前瞻性用户测试验证。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370833v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m537de598f005",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m537de598f005.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 56.1,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "机器学习"
     ]
    }
   ]
