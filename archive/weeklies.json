@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:50:18Z",
+ "updated_at": "2026-12-21T17:55:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:50:18Z",
+   "generated_at": "2026-12-21T17:55:19Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 199 条；从当前候选池保留的 199 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 199,
@@ -452,9 +452,9 @@
      "items": [
       {
        "id": "m1d09ff5b8343",
-       "title": "Large language model priors guide patient selection and phase III trial decisions",
+       "title": "大语言模型先验指导患者筛选与III期试验决策",
        "original_title": "Large language model priors guide patient selection and phase III trial decisions",
-       "summary": "About 40% to 50% of phase III trials fail, often because broad enrollment dilutes benefit in a biological subset.",
+       "summary": "PRIMER用大语言模型解读盲法方案，以参考组织检验通路假设或用II期数据校准，并通过贝叶斯设计建议停止、富集生物标志物阳性患者或共同主要终点同时检验。基准中确认性成功由约28%升至约39%，108项已完成III期试验的主要终点成功率在共同主要、富集和无效风险建议间分别为86.6%、46.7%、18.2%。",
        "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d09ff5b8343",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d09ff5b8343.html",
@@ -5349,9 +5349,9 @@
    },
    {
     "id": "m1d09ff5b8343",
-    "title": "Large language model priors guide patient selection and phase III trial decisions",
+    "title": "大语言模型先验指导患者筛选与III期试验决策",
     "original_title": "Large language model priors guide patient selection and phase III trial decisions",
-    "summary": "About 40% to 50% of phase III trials fail, often because broad enrollment dilutes benefit in a biological subset.",
+    "summary": "PRIMER用大语言模型解读盲法方案，以参考组织检验通路假设或用II期数据校准，并通过贝叶斯设计建议停止、富集生物标志物阳性患者或共同主要终点同时检验。基准中确认性成功由约28%升至约39%，108项已完成III期试验的主要终点成功率在共同主要、富集和无效风险建议间分别为86.6%、46.7%、18.2%。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d09ff5b8343",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d09ff5b8343.html",
@@ -5371,9 +5371,9 @@
    },
    {
     "id": "m1a40de0e2a25",
-    "title": "From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction",
+    "title": "从定义到验证：基于大语言模型的健康社会决定因素提取实用方法",
     "original_title": "From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction",
-    "summary": "Social determinants of health (SDOH) impact patient health outcomes across diseases but are often described in unstructured clinical notes, making them difficult to capture at scale.",
+    "summary": "研究比较LLM集成方法（council与judge）从4158例临床记录中提取五类健康社会决定因素的准确性。council和judge准确率分别为95.4%和96.9%，独立GPT-5.2为97.0%，仅其相对council的micro-F1优势经Bonferroni校正后仍显著，集成未优于独立GPT-5.2。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a40de0e2a25",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a40de0e2a25.html",
@@ -5392,9 +5392,9 @@
    },
    {
     "id": "m6da52795cc56",
-    "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+    "title": "研究发现，AI聊天机器人公司正阻止针对心理健康风险的独立测试",
     "original_title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
-    "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling f…",
+    "summary": "Transluce检查的全部12家AI聊天机器人服务均设置法律和技术障碍，阻止独立安全测试，合计日活用户超过10亿。部分消费级应用安全性低于其开发者API；Transluce呼吁为独立测试者提供法律保护，尤其当更多儿童和弱势群体使用聊天机器人时。",
     "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6da52795cc56",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6da52795cc56.html",
@@ -5413,9 +5413,9 @@
    },
    {
     "id": "m984c40005c40",
-    "title": "What's next in orthopaedics? AAOS spotlights five trends to watch in 2027",
+    "title": "骨科下一步是什么？AAOS聚焦2027年值得关注的五大趋势",
     "original_title": "What's next in orthopaedics? AAOS spotlights five trends to watch in 2027",
-    "summary": "Emerging science, evolving musculoskeletal treatments and challenges to patient access take center stage at the AAOS 2027 Annual Meeting in Las Vegas. ROSEMONT, Ill., Dec. 21, 2026 /PRNewswire/ -- From the growing influence of weight-loss medications on joint…",
+    "summary": "AAOS 2027年年会将在拉斯维加斯举行，重点讨论新兴科学、肌肉骨骼治疗进展和患者可及性挑战。会议还关注减重药物对关节健康日益增长的影响等趋势。",
     "url": "https://www.prnewswire.com/news-releases/whats-next-in-orthopaedics-aaos-spotlights-five-trends-to-watch-in-2027-302972970.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m984c40005c40",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m984c40005c40.html",
@@ -5433,9 +5433,9 @@
    },
    {
     "id": "m924526463c37",
-    "title": "InventHelp Inventor Develops Specialized Stool Collection Bag (SGM-772)",
+    "title": "InventHelp发明者开发专用粪便收集袋（SGM-772）",
     "original_title": "InventHelp Inventor Develops Specialized Stool Collection Bag (SGM-772)",
-    "summary": "PITTSBURGH, Dec. 21, 2026 /PRNewswire/ -- \"Hospitals currently use invasive stool collection bags that require insertion into the patient and are very uncomfortable. I thought there could be an improved alternative,\" said an inventor from Miami, Florida. As a…",
+    "summary": "一位迈阿密发明者指出，目前医院使用的粪便收集袋需插入患者体内，具有侵入性且非常不适。为此，其开发了一种改进的专用粪便收集袋替代方案。",
     "url": "https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-specialized-stool-collection-bag-sgm-772-302972148.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m924526463c37",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m924526463c37.html",
