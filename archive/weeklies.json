@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T11:55:21Z",
+ "updated_at": "2026-12-21T12:00:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T11:55:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 136 条；从当前候选池保留的 136 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T12:00:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 137 条；从当前候选池保留的 137 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 136,
-    "total_items": 802,
+    "new_items": 137,
+    "total_items": 801,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 175
+    "sources_ok": 182
    },
    "sections": [
     {
@@ -1142,6 +1142,7 @@
    "mc4f35ec76e1e",
    "mca0214f41a85",
    "mcae7e8aee844",
+   "mcaf74da39dd5",
    "mcce3922fea13",
    "md424a7ffc4b9",
    "md908e9f70d46",
@@ -4074,6 +4075,26 @@
      "横断面研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mcaf74da39dd5",
+    "title": "意识形态凌驾于证据：政治激进主义如何俘获儿科医学与公立学校",
+    "original_title": "Ideology Over Evidence: How Political Activism Captured Pediatric Medicine and Public Schools",
+    "summary": "该文题为“意识形态凌驾于证据”，讨论政治激进主义对儿科医学和公立学校的影响。原文未提供摘要内容，无法概括具体研究或资讯要点。",
+    "url": "https://trialsitenews.com/p/fm1/ideology-over-evidence-how-political-activism-captured-pediatric-medicine-and-public-schools-7c6e2e09",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcaf74da39dd5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcaf74da39dd5.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-21T12:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
