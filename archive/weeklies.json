@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T15:50:18Z",
+ "updated_at": "2026-12-21T15:55:33Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T15:50:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 173 条；从当前候选池保留的 173 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T15:55:33Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 174 条；从当前候选池保留的 174 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 173,
+    "new_items": 174,
     "total_items": 796,
     "selected_items": 20,
     "groups": 6,
@@ -1049,6 +1049,7 @@
    "m173e336fc3d7",
    "m1782b42bcc28",
    "m196ff28ced79",
+   "m1c552db8dd5f",
    "m1ea6378b46d4",
    "m1edfe627817b",
    "m1fc30f35d097",
@@ -4868,6 +4869,27 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m1c552db8dd5f",
+    "title": "晶泰科技AI驱动罕见病合作取得进展：ReviR公布RTX-117的I期积极结果",
+    "original_title": "XtalPi's AI-Driven Rare Disease Collaboration Advances as ReviR Reports Positive Phase 1 Results for RTX-117",
+    "summary": "RTX-117是中国首个获批开展临床试验的腓骨肌萎缩症（CMT）1类创新药，靶向可能为多种遗传学亚型共有的细胞应激反应通路。初步结果显示其安全性和耐受性良好。",
+    "url": "https://www.prnewswire.com/news-releases/xtalpis-ai-driven-rare-disease-collaboration-advances-as-revir-reports-positive-phase-1-results-for-rtx-117-302972893.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1c552db8dd5f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1c552db8dd5f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T15:50:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "news",
+    "score": 59.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "基因组、单细胞与多组学",
      "公开新闻 / 机构动态",
      "人工智能"
     ]
