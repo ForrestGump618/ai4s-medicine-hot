@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T14:15:20Z",
+ "updated_at": "2026-12-21T14:25:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T14:15:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 157 条；从当前候选池保留的 157 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T14:25:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 158 条；从当前候选池保留的 158 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 157,
-    "total_items": 799,
+    "new_items": 158,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
@@ -1132,6 +1132,7 @@
    "m98d0fbee8f24",
    "m9a0ccc9ca5f9",
    "m9f6389725c93",
+   "m9f6852e10446",
    "m9fcf44bac7e6",
    "ma11f9c05db51",
    "ma4bd8a320eee",
@@ -4521,6 +4522,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m9f6852e10446",
+    "title": "年终国会医疗方案纳入物理治疗师医保支付增长与关键改革",
+    "original_title": "Medicare Payment Increase and Critical Reforms for Physical Therapists Included in Year-End Congressional Healthcare Package",
+    "summary": "美国物理治疗协会表示，年终立法将实施截至2027年的医疗保险支付增长，并推进旨在减少行政负担、改善患者获得照护的改革。该协会于12月21日宣布了这一消息。",
+    "url": "https://www.prnewswire.com/news-releases/medicare-payment-increase-and-critical-reforms-for-physical-therapists-included-in-year-end-congressional-healthcare-package-302972816.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f6852e10446",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f6852e10446.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T14:19:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "news",
+    "score": 47.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "卫生系统与健康政策",
      "公开新闻 / 机构动态"
     ]
    }
