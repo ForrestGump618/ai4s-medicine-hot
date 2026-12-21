@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T16:50:20Z",
+ "updated_at": "2026-12-21T17:00:22Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T16:50:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 189 条；从当前候选池保留的 189 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:00:22Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 190 条；从当前候选池保留的 190 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 189,
+    "new_items": 190,
     "total_items": 798,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -1182,6 +1182,7 @@
    "mc39d20a49299",
    "mc4c30f5bcce6",
    "mc4f35ec76e1e",
+   "mc5f4b0765079",
    "mc857271991e6",
    "mc9265b7f7403",
    "mca0214f41a85",
@@ -5228,6 +5229,26 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "mc5f4b0765079",
+    "title": "英国法院在爽身粉致癌诉讼中命令扩大披露，强生面临更深入审查",
+    "original_title": "Johnson & Johnson Faces Deeper Scrutiny as UK Court Orders Expanded Disclosure in Baby Powder Cancer Litigation",
+    "summary": "英国法院在强生爽身粉致癌诉讼中命令扩大信息披露范围，强生因此面临更严格的审查。此举显示围绕婴儿爽身粉与癌症关联的法律和监管压力持续升级。",
+    "url": "https://trialsitenews.com/p/trialsitenews/johnson-johnson-faces-deeper-scrutiny-as-uk-court-orders-expanded-disclosure-in-baby-powder-cancer-litigation-8aad5aad",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc5f4b0765079",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc5f4b0765079.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-21T17:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
