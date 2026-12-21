@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T00:00:19Z",
+ "updated_at": "2026-12-21T00:05:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T00:00:19Z",
+   "generated_at": "2026-12-21T00:05:20Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 23 条；从当前候选池保留的 23 条中精选 15 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 23,
-    "total_items": 786,
+    "total_items": 803,
     "selected_items": 15,
     "groups": 8,
     "events": 0,
@@ -53,9 +53,9 @@
       },
       {
        "id": "m43e2d733afbd",
-       "title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+       "title": "在资源受限环境中评估大语言模型临床决策支持：多国前瞻性观察平台研究方案（silentMOOVE）",
        "original_title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
-       "summary": "Introduction Large language models (LLMs) show promise for improving clinical decision-making in low-resource primary healthcare (PHC) settings.",
+       "summary": "该多国多中心前瞻性观察研究方案旨在评估大语言模型在低收入基层医疗中的临床决策支持，首用例覆盖坦桑尼亚、肯尼亚和马拉维。研究每国招募1000名基层患者并第7、28天电话随访，用去标识化数据生成临床情景，由独立专家和至少三个LLM评审模型与医生诊疗方案。",
        "url": "https://doi.org/10.64898/2026.12.16.26370656",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43e2d733afbd",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43e2d733afbd.html",
@@ -121,9 +121,9 @@
      "items": [
       {
        "id": "m172a96245266",
-       "title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
+       "title": "离子特异性界面组织与纤维蛋白原构象动力学：全长原子建模与实验启示",
        "original_title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
-       "summary": "Fibrinogen can self-assemble into nanofibrous networks without thrombin-mediated cleavage, with the resulting supramolecular architecture strongly depending on the ionic environment.",
+       "summary": "结合模板辅助AlphaFold2、原子分子动力学、DLS和EDS，重建六链纤维蛋白原，揭示C结构域与N端相互作用调控的紧凑、伸展及不对称中间构象。含磷酸盐环境在组装相关区域呈构象依赖性离子吸附，却未一致诱导C结构域解离，盐依赖流体力学半径变化还可能反映分子间缔合。",
        "url": "https://doi.org/10.64898/2026.12.17.774773",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m172a96245266",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m172a96245266.html",
@@ -142,9 +142,9 @@
       },
       {
        "id": "m71ac887176d2",
-       "title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
+       "title": "膜蛋白分子伴侣PEX19的α4螺旋促进底物溶解性及复合物稳定性",
        "original_title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
-       "summary": "The efficient delivery and insertion of peroxisomal membrane proteins (PMPs) are essential for peroxisome biogenesis and function.",
+       "summary": "结合AlphaFold3预测与生化动力学分析，研究PEX19如何识别并保护尾锚定过氧化物酶体膜蛋白PEX26。PEX26 C端尾区缺失降低跨膜域与PEX19接触概率并削弱抗聚集保护；PEX19 α4螺旋三精氨酸突变降低底物溶解性，并使复合物估计解离速率增大约20倍。",
        "url": "https://doi.org/10.64898/2026.12.17.774979",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71ac887176d2",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71ac887176d2.html",
@@ -217,9 +217,9 @@
      "items": [
       {
        "id": "m6c1f3c4162b2",
-       "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+       "title": "CCIDeconv：单细胞数据中亚细胞细胞间相互作用解卷积的分层模型",
        "original_title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
-       "summary": "Cell-cell interaction (CCI) underlies several fundamental biological processes, including development, homeostasis and disease progression.",
+       "summary": "研究开发分层模型CCIDeconv，将非空间单细胞转录组推断的细胞间相互作用通信评分解卷积到细胞质和细胞核亚细胞区室。模型整合Human Protein Atlas蛋白定位数据，在9个人类亚细胞空间转录组数据集留一验证中位复合评分0.75，细胞质和核相关评分平均R²分别为0.87和0.80。",
        "url": "https://doi.org/10.64898/2026.03.26.714643",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c1f3c4162b2",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c1f3c4162b2.html",
@@ -239,9 +239,9 @@
       },
       {
        "id": "mca0214f41a85",
-       "title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
+       "title": "祖先多样化青少年队列中自闭症多基因风险评分表型关联的发育与激素调节：全表型关联研究",
        "original_title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
-       "summary": "Findings ASD-PGS was associated with 16 phenotype-visit outcomes in females and three in males (q<0.05), with no overlap between sexes.",
+       "summary": "研究在ABCD队列多达7771名青少年中按性别分层开展全表型关联分析，检验ASD多基因评分与表型的关联及与青春期阶段、年龄和性激素的交互。ASD-PGS在女性关联16个、男性关联3个表型-访视结果且无重叠，女性主要涉及认知迟缓、内化症状、暴食和嗜睡等共存状况。",
        "url": "https://doi.org/10.64898/2026.12.16.26370419",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mca0214f41a85",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mca0214f41a85.html",
@@ -265,9 +265,9 @@
      "items": [
       {
        "id": "md424a7ffc4b9",
-       "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+       "title": "接受体外循环相关操作的心脏手术患者ICU管理进展",
        "original_title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
-       "summary": "Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation.",
+       "summary": "综述体外循环患者ICU管理近期进展，聚焦血流动力学优化、器官保护和加速康复方案。近期证据支持AI辅助血流动力学监测、生物标志物指导的急性肾损伤预防，以及超快通道拔管和早期活动；抗炎策略和预防性机械循环支持正在重塑临床分层。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43216976/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md424a7ffc4b9",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md424a7ffc4b9.html",
@@ -287,9 +287,9 @@
       },
       {
        "id": "m30024e0deb85",
-       "title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
+       "title": "多周数字化饮食记录与可穿戴活动解析葡萄糖、胰岛素、炎症和载脂蛋白B的饮食运动权衡",
        "original_title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
-       "summary": "Cardiometabolic risk spans multiple biological domains, including glycemia, insulin resistance, inflammation, and apolipoprotein B (ApoB), so short recalls, single scores, and isolated sensors like continuous glucose monitoring (CGM) can hide opposing trade-o…",
+       "summary": "在2641名非糖尿病美国成人中，多周AI辅助饮食记录结合可穿戴设备、CGM和血检，用等热量替代模型评估8项生物标志物。以全植物食品替代精制食品与胰岛素、hsCRP、CGM葡萄糖和ApoB更低相关，动物食品则与ApoB更高相关；6–11天记录可恢复约80%习惯信号。",
        "url": "https://doi.org/10.64898/2026.12.16.26370681",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30024e0deb85",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30024e0deb85.html",
@@ -313,9 +313,9 @@
      "items": [
       {
        "id": "mc4f35ec76e1e",
-       "title": "Exposome factors predict the association between sleep health and depression",
+       "title": "暴露组因素预测睡眠健康与抑郁之间的关联",
        "original_title": "Exposome factors predict the association between sleep health and depression",
-       "summary": "Sleep health and depression are multidimensional constructs, yet their shared determinants remain obscure.",
+       "summary": "研究整合正则化典型相关分析和嵌套交叉验证机器学习，在英国生物银行识别睡眠相关抑郁共享表型并由暴露组因素预测。暴露组因素对睡眠相关抑郁预测中等（r=0.25，R²=0.06），主要预测因素包括较少向他人倾诉、较少剧烈体力活动、被动吸烟暴露和较多久坐看电视；模型在独立样本和临床抑郁亚样本中验证。",
        "url": "https://doi.org/10.64898/2026.06.26.26356679",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc4f35ec76e1e",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc4f35ec76e1e.html",
@@ -339,9 +339,9 @@
      "items": [
       {
        "id": "ma4bd8a320eee",
-       "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+       "title": "规模化智能体发现揭示异常生物学现象",
        "original_title": "Scaling agentic discovery reveals anomalous biological phenomena",
-       "summary": "Public biological datasets are a valuable resource for discovery, but their growth has outpaced the expert judgment needed to interpret them.",
+       "summary": "AI智能体规模化探索基因组、转录组、蛋白质组和结构，记录数百万研究线索并整理候选猜想，实验验证了动物基因组中新型RNA引导核酸酶和自我剪接内含肽等四项发现。基准测试显示智能体发现可无需人工介入，效率随团队规模和模型能力提升，近几代模型效率约提高50倍。",
        "url": "https://doi.org/10.64898/2026.12.17.774882",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4bd8a320eee",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4bd8a320eee.html",
@@ -366,9 +366,9 @@
      "items": [
       {
        "id": "m95039f3e9693",
-       "title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+       "title": "呼出气冷凝液代谢组学发现尸胺与酒精相关肝病高炎症及不良结局相关",
        "original_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
-       "summary": "A metabolite panel comprising cadaverine (FC greater than 5), pantothenic acid (FC greater than 3), xylitol 5 phosphate, citrulline, and galactose 6 phosphate discriminated SAH from AC (FC greater than 1.5, p less than 0.05) and was associated with acute kidn…",
+       "summary": "研究对酒精相关肝炎、酒精相关肝硬化和健康对照的呼出气冷凝液及血浆进行UHPLC-HRMS代谢组学，发现SAH患者具有独特呼气代谢谱且与血浆高度一致。机器学习筛选生物标志物并在独立队列验证，尸胺与高炎症及30天死亡风险相关。",
        "url": "https://doi.org/10.64898/2026.12.16.26370605",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m95039f3e9693",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m95039f3e9693.html",
@@ -1221,9 +1221,9 @@
    },
    {
     "id": "md424a7ffc4b9",
-    "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+    "title": "接受体外循环相关操作的心脏手术患者ICU管理进展",
     "original_title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
-    "summary": "Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation.",
+    "summary": "综述体外循环患者ICU管理近期进展，聚焦血流动力学优化、器官保护和加速康复方案。近期证据支持AI辅助血流动力学监测、生物标志物指导的急性肾损伤预防，以及超快通道拔管和早期活动；抗炎策略和预防性机械循环支持正在重塑临床分层。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216976/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md424a7ffc4b9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md424a7ffc4b9.html",
@@ -1243,9 +1243,9 @@
    },
    {
     "id": "m43e2d733afbd",
-    "title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
+    "title": "在资源受限环境中评估大语言模型临床决策支持：多国前瞻性观察平台研究方案（silentMOOVE）",
     "original_title": "Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)",
-    "summary": "Introduction Large language models (LLMs) show promise for improving clinical decision-making in low-resource primary healthcare (PHC) settings.",
+    "summary": "该多国多中心前瞻性观察研究方案旨在评估大语言模型在低收入基层医疗中的临床决策支持，首用例覆盖坦桑尼亚、肯尼亚和马拉维。研究每国招募1000名基层患者并第7、28天电话随访，用去标识化数据生成临床情景，由独立专家和至少三个LLM评审模型与医生诊疗方案。",
     "url": "https://doi.org/10.64898/2026.12.16.26370656",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43e2d733afbd",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43e2d733afbd.html",
@@ -1264,9 +1264,9 @@
    },
    {
     "id": "m6c1f3c4162b2",
-    "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+    "title": "CCIDeconv：单细胞数据中亚细胞细胞间相互作用解卷积的分层模型",
     "original_title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
-    "summary": "Cell-cell interaction (CCI) underlies several fundamental biological processes, including development, homeostasis and disease progression.",
+    "summary": "研究开发分层模型CCIDeconv，将非空间单细胞转录组推断的细胞间相互作用通信评分解卷积到细胞质和细胞核亚细胞区室。模型整合Human Protein Atlas蛋白定位数据，在9个人类亚细胞空间转录组数据集留一验证中位复合评分0.75，细胞质和核相关评分平均R²分别为0.87和0.80。",
     "url": "https://doi.org/10.64898/2026.03.26.714643",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c1f3c4162b2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c1f3c4162b2.html",
@@ -1286,9 +1286,9 @@
    },
    {
     "id": "mc4f35ec76e1e",
-    "title": "Exposome factors predict the association between sleep health and depression",
+    "title": "暴露组因素预测睡眠健康与抑郁之间的关联",
     "original_title": "Exposome factors predict the association between sleep health and depression",
-    "summary": "Sleep health and depression are multidimensional constructs, yet their shared determinants remain obscure.",
+    "summary": "研究整合正则化典型相关分析和嵌套交叉验证机器学习，在英国生物银行识别睡眠相关抑郁共享表型并由暴露组因素预测。暴露组因素对睡眠相关抑郁预测中等（r=0.25，R²=0.06），主要预测因素包括较少向他人倾诉、较少剧烈体力活动、被动吸烟暴露和较多久坐看电视；模型在独立样本和临床抑郁亚样本中验证。",
     "url": "https://doi.org/10.64898/2026.06.26.26356679",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc4f35ec76e1e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc4f35ec76e1e.html",
@@ -1307,9 +1307,9 @@
    },
    {
     "id": "mca0214f41a85",
-    "title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
+    "title": "祖先多样化青少年队列中自闭症多基因风险评分表型关联的发育与激素调节：全表型关联研究",
     "original_title": "Developmental and hormonal moderation of phenotypic associations with autism polygenic risk scores in an ancestrally diverse adolescent cohort: a phenome-wide association study",
-    "summary": "Findings ASD-PGS was associated with 16 phenotype-visit outcomes in females and three in males (q<0.05), with no overlap between sexes.",
+    "summary": "研究在ABCD队列多达7771名青少年中按性别分层开展全表型关联分析，检验ASD多基因评分与表型的关联及与青春期阶段、年龄和性激素的交互。ASD-PGS在女性关联16个、男性关联3个表型-访视结果且无重叠，女性主要涉及认知迟缓、内化症状、暴食和嗜睡等共存状况。",
     "url": "https://doi.org/10.64898/2026.12.16.26370419",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mca0214f41a85",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mca0214f41a85.html",
@@ -1328,9 +1328,9 @@
    },
    {
     "id": "m30024e0deb85",
-    "title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
+    "title": "多周数字化饮食记录与可穿戴活动解析葡萄糖、胰岛素、炎症和载脂蛋白B的饮食运动权衡",
     "original_title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
-    "summary": "Cardiometabolic risk spans multiple biological domains, including glycemia, insulin resistance, inflammation, and apolipoprotein B (ApoB), so short recalls, single scores, and isolated sensors like continuous glucose monitoring (CGM) can hide opposing trade-o…",
+    "summary": "在2641名非糖尿病美国成人中，多周AI辅助饮食记录结合可穿戴设备、CGM和血检，用等热量替代模型评估8项生物标志物。以全植物食品替代精制食品与胰岛素、hsCRP、CGM葡萄糖和ApoB更低相关，动物食品则与ApoB更高相关；6–11天记录可恢复约80%习惯信号。",
     "url": "https://doi.org/10.64898/2026.12.16.26370681",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30024e0deb85",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30024e0deb85.html",
@@ -1349,9 +1349,9 @@
    },
    {
     "id": "ma4bd8a320eee",
-    "title": "Scaling agentic discovery reveals anomalous biological phenomena",
+    "title": "规模化智能体发现揭示异常生物学现象",
     "original_title": "Scaling agentic discovery reveals anomalous biological phenomena",
-    "summary": "Public biological datasets are a valuable resource for discovery, but their growth has outpaced the expert judgment needed to interpret them.",
+    "summary": "AI智能体规模化探索基因组、转录组、蛋白质组和结构，记录数百万研究线索并整理候选猜想，实验验证了动物基因组中新型RNA引导核酸酶和自我剪接内含肽等四项发现。基准测试显示智能体发现可无需人工介入，效率随团队规模和模型能力提升，近几代模型效率约提高50倍。",
     "url": "https://doi.org/10.64898/2026.12.17.774882",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4bd8a320eee",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4bd8a320eee.html",
@@ -1371,9 +1371,9 @@
    },
    {
     "id": "m95039f3e9693",
-    "title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+    "title": "呼出气冷凝液代谢组学发现尸胺与酒精相关肝病高炎症及不良结局相关",
     "original_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
-    "summary": "A metabolite panel comprising cadaverine (FC greater than 5), pantothenic acid (FC greater than 3), xylitol 5 phosphate, citrulline, and galactose 6 phosphate discriminated SAH from AC (FC greater than 1.5, p less than 0.05) and was associated with acute kidn…",
+    "summary": "研究对酒精相关肝炎、酒精相关肝硬化和健康对照的呼出气冷凝液及血浆进行UHPLC-HRMS代谢组学，发现SAH患者具有独特呼气代谢谱且与血浆高度一致。机器学习筛选生物标志物并在独立队列验证，尸胺与高炎症及30天死亡风险相关。",
     "url": "https://doi.org/10.64898/2026.12.16.26370605",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m95039f3e9693",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m95039f3e9693.html",
@@ -1392,9 +1392,9 @@
    },
    {
     "id": "m172a96245266",
-    "title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
+    "title": "离子特异性界面组织与纤维蛋白原构象动力学：全长原子建模与实验启示",
     "original_title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
-    "summary": "Fibrinogen can self-assemble into nanofibrous networks without thrombin-mediated cleavage, with the resulting supramolecular architecture strongly depending on the ionic environment.",
+    "summary": "结合模板辅助AlphaFold2、原子分子动力学、DLS和EDS，重建六链纤维蛋白原，揭示C结构域与N端相互作用调控的紧凑、伸展及不对称中间构象。含磷酸盐环境在组装相关区域呈构象依赖性离子吸附，却未一致诱导C结构域解离，盐依赖流体力学半径变化还可能反映分子间缔合。",
     "url": "https://doi.org/10.64898/2026.12.17.774773",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m172a96245266",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m172a96245266.html",
@@ -1413,9 +1413,9 @@
    },
    {
     "id": "m71ac887176d2",
-    "title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
+    "title": "膜蛋白分子伴侣PEX19的α4螺旋促进底物溶解性及复合物稳定性",
     "original_title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
-    "summary": "The efficient delivery and insertion of peroxisomal membrane proteins (PMPs) are essential for peroxisome biogenesis and function.",
+    "summary": "结合AlphaFold3预测与生化动力学分析，研究PEX19如何识别并保护尾锚定过氧化物酶体膜蛋白PEX26。PEX26 C端尾区缺失降低跨膜域与PEX19接触概率并削弱抗聚集保护；PEX19 α4螺旋三精氨酸突变降低底物溶解性，并使复合物估计解离速率增大约20倍。",
     "url": "https://doi.org/10.64898/2026.12.17.774979",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71ac887176d2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71ac887176d2.html",
