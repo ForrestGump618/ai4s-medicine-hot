@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:55:20Z",
+ "updated_at": "2026-12-21T20:00:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:55:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 210 条；从当前候选池保留的 210 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T20:00:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 211 条；从当前候选池保留的 211 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 210,
-    "total_items": 796,
+    "new_items": 211,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1236,6 +1236,7 @@
    "mf2daac4536d6",
    "mf3e3ee615470",
    "mf467dcbd901e",
+   "mf5257f2b55b0",
    "mf64a15a2cb23",
    "mf7dc4163d3f9",
    "mfa04d1195216",
@@ -5693,6 +5694,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mf5257f2b55b0",
+    "title": "Y Combinator如何为AI重塑自我 | Jared Friedman",
+    "original_title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+    "summary": "YC合伙人Jared Friedman表示，AI编码代理改变了初创公司和YC的软件开发方式，YC代码库九个月内从不足百万行增至逾四百万行，并推出CRM、法务财务后台和AI办公时间等工具。部分YC公司四人做到千万美元ARR，早期团队每名工程师配两名销售；他还谈及LLM写作退化、太空数据中心、Boom Supersonic发动机测试和GPU集群售罄。",
+    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf5257f2b55b0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf5257f2b55b0.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-21T19:58:55Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 71.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "强化学习"
     ]
    }
   ]
