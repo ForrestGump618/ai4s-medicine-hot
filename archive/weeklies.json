@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T13:50:20Z",
+ "updated_at": "2026-12-21T13:55:35Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T13:50:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 149 条；从当前候选池保留的 149 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T13:55:35Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 151 条；从当前候选池保留的 151 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 149,
+    "new_items": 151,
     "total_items": 801,
     "selected_items": 20,
     "groups": 6,
@@ -1047,6 +1047,7 @@
    "m1782b42bcc28",
    "m196ff28ced79",
    "m1ea6378b46d4",
+   "m1edfe627817b",
    "m1fc30f35d097",
    "m1ff3737b9a14",
    "m2117142c9083",
@@ -1070,6 +1071,7 @@
    "m3faac46fad72",
    "m4257bbe86f61",
    "m43e2d733afbd",
+   "m4566b9569013",
    "m470f6d6b6123",
    "m47a620e13b03",
    "m48287e89b2d1",
@@ -4352,6 +4354,46 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m4566b9569013",
+    "title": "Fusion举办第七届年度假日活动，关爱儿童癌症患者及幸存者家庭",
+    "original_title": "Fusion Hosts 7th Annual Holiday Event for Families of Pediatric Cancer Patients and Survivors",
+    "summary": "奥马哈医疗公司Fusion与非营利组织Angels Among Us合作，为受儿童癌症影响的家庭举办假日聚会。AAU为这些家庭提供情感和经济支持。",
+    "url": "https://www.prnewswire.com/news-releases/fusion-hosts-7th-annual-holiday-event-for-families-of-pediatric-cancer-patients-and-survivors-302971941.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4566b9569013",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4566b9569013.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:54:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1edfe627817b",
+    "title": "牙科专家Dr. Scott Martinka谈牙齿贴面治疗前应考虑的事项",
+    "original_title": "Dental Expert Dr. Scott Martinka Discusses What Patients Should Consider Before Getting Veneers in HelloNation",
+    "summary": "文章指出牙齿健康、牙釉质、咬合、材料、维护及长期预期都会影响美容贴面治疗的决策。HelloNation发布了该文章。",
+    "url": "https://www.prnewswire.com/news-releases/dental-expert-dr-scott-martinka-discusses-what-patients-should-consider-before-getting-veneers-in-hellonation-302967686.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1edfe627817b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1edfe627817b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:52:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
