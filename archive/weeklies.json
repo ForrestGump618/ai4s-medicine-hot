@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T13:00:20Z",
+ "updated_at": "2026-12-21T13:05:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T13:00:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 142 条；从当前候选池保留的 142 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T13:05:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 148 条；从当前候选池保留的 148 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 142,
-    "total_items": 802,
+    "new_items": 148,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 179
+    "sources_ok": 180
    },
    "sections": [
     {
@@ -1071,6 +1071,7 @@
    "m4257bbe86f61",
    "m43e2d733afbd",
    "m470f6d6b6123",
+   "m47a620e13b03",
    "m48287e89b2d1",
    "m49ce147411b8",
    "m4a0c617db969",
@@ -1093,6 +1094,7 @@
    "m673b54014555",
    "m6b1bef014b57",
    "m6c1f3c4162b2",
+   "m6c21b585fabb",
    "m6fd6d57b439e",
    "m70f3af9c4bba",
    "m71ac887176d2",
@@ -1143,7 +1145,10 @@
    "mc0d574a7047e",
    "mc326b2d0efbb",
    "mc35af3404a0f",
+   "mc39d20a49299",
+   "mc4c30f5bcce6",
    "mc4f35ec76e1e",
+   "mc9265b7f7403",
    "mca0214f41a85",
    "mca2febeffdd5",
    "mcae7e8aee844",
@@ -1168,6 +1173,7 @@
    "mf467dcbd901e",
    "mf7dc4163d3f9",
    "mfa04d1195216",
+   "mfafa0129eda0",
    "mfbe647b76a38",
    "mfd978a671126"
   ],
@@ -4204,6 +4210,126 @@
      "疾病管理与治疗决策",
      "公开新闻 / 机构动态",
      "数字孪生"
+    ]
+   },
+   {
+    "id": "mc39d20a49299",
+    "title": "美国糖尿病协会分享6条实用建议：管理糖尿病同时享受节日餐食",
+    "original_title": "The American Diabetes Association Shares 6 Practical Tips for Enjoying Holiday Meals While Managing Diabetes",
+    "summary": "美国糖尿病协会发布节日饮食建议，指出作息改变、高碳水餐食和节日压力会给糖尿病患者带来挑战。协会分享6条实用提示，帮助患者在节日聚餐中兼顾血糖管理与享受美食。",
+    "url": "https://www.prnewswire.com/news-releases/the-american-diabetes-association-shares-6-practical-tips-for-enjoying-holiday-meals-while-managing-diabetes-302971853.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc39d20a49299",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc39d20a49299.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m47a620e13b03",
+    "title": "cAMPfield Therapeutics与信立泰就口服α4β7整合素抑制剂达成全球独家许可",
+    "original_title": "cAMPfield Therapeutics and Salubris Announce Exclusive Worldwide License for Oral α4β7 Integrin Inhibitor",
+    "summary": "cAMPfield获得SAL0117（CAMP002）的全球独家权利，该口服α4β7整合素抑制剂初期开发聚焦炎症性肠病。α4β7是炎症性肠病中经临床验证的肠道选择性靶点。",
+    "url": "https://www.prnewswire.com/news-releases/campfield-therapeutics-and-salubris-announce-exclusive-worldwide-license-for-oral-47-integrin-inhibitor-302972756.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m47a620e13b03",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m47a620e13b03.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mfafa0129eda0",
+    "title": "CareVet 2026年临床结局报告：兽医在急诊上一致，在日常病例上分歧",
+    "original_title": "CareVet's 2026 Clinical Outcomes Report Finds Veterinarians Align in Emergencies but Split on Everyday Cases",
+    "summary": "CareVet基于一年每周病例调查发布2026年临床结局报告，发现兽医在急诊病例上几乎完全一致，而在日常决策上分歧广泛。该机构公开结果，供全行业学习借鉴。",
+    "url": "https://www.prnewswire.com/news-releases/carevets-2026-clinical-outcomes-report-finds-veterinarians-align-in-emergencies-but-split-on-everyday-cases-302972017.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfafa0129eda0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfafa0129eda0.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mc4c30f5bcce6",
+    "title": "NeuroSense探索性2b期ALS分析：较早使用PrimeC使NfL降低35%（p<0.001）",
+    "original_title": "NeuroSense Reports 35% Lower Nerve-Damage Biomarker NfL (p<0.001) with Earlier PrimeC Treatment in Exploratory Phase 2b ALS Analysis",
+    "summary": "在基线ALSFRS-R≥35参与者的探索性分析中，较早启用PrimeC者较延迟6个月启动者在15个月时NfL低35.3%、18个月时低27.2%（p<0.001）。该分析将纳入PrimeC首个上市申请。",
+    "url": "https://www.prnewswire.com/news-releases/neurosense-reports-35-lower-nerve-damage-biomarker-nfl-p0-001-with-earlier-primec-treatment-in-exploratory-phase-2b-als-analysis-302972731.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc4c30f5bcce6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc4c30f5bcce6.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mc9265b7f7403",
+    "title": "SystImmune宣布曲妥珠单抗brengitecan二线转移性尿路上皮癌全球3期试验首例给药",
+    "original_title": "SystImmune Announces First Patient Dosed in Global Phase 3 Trial of Trastuzumab Brengitecan in Second Line Metastatic Urothelial Cancer",
+    "summary": "SystImmune宣布HERclues-Bladder01全球3期注册试验已完成首例患者给药，评估trastuzumab brengitecan用于二线转移性尿路上皮癌。该试验编号为NCT07869836。",
+    "url": "https://www.prnewswire.com/news-releases/systimmune-announces-first-patient-dosed-in-global-phase-3-trial-of-trastuzumab-brengitecan-in-second-line-metastatic-urothelial-cancer-302972358.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc9265b7f7403",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc9265b7f7403.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m6c21b585fabb",
+    "title": "Perimeter与CDC扩大旅行者基因组监测项目至更多口岸与病原体靶标，强化生物威胁早期预警",
+    "original_title": "Perimeter and CDC Expand Traveler-based Genomic Surveillance Program to Additional Ports and Pathogen Targets, Strengthening Early Warning System for Biothreat Detection",
+    "summary": "Perimeter与CDC联合宣布扩大基于旅行者的基因组监测项目，以加强早期预警系统对生物威胁的检测。该计划迄今已覆盖逾120万名国际旅行者。",
+    "url": "https://www.prnewswire.com/news-releases/perimeter-and-cdc-expand-traveler-based-genomic-surveillance-program-to-additional-ports-and-pathogen-targets-strengthening-early-warning-system-for-biothreat-detection-302972366.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c21b585fabb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c21b585fabb.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
