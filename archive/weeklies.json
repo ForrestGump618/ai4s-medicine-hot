@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T22:00:15Z",
+ "updated_at": "2026-12-21T22:05:43Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T22:00:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 216 条；从当前候选池保留的 216 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T22:05:43Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 217 条；从当前候选池保留的 217 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 216,
+    "new_items": 217,
     "total_items": 792,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 187
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -1071,6 +1071,7 @@
    "m1ff3737b9a14",
    "m2117142c9083",
    "m225bad5dba39",
+   "m22f74d9f80e3",
    "m231b57537ee6",
    "m24d16b51455c",
    "m257343bc2166",
@@ -5824,6 +5825,27 @@
     "tags": [
      "临床研究与真实世界证据",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m22f74d9f80e3",
+    "title": "常用工具或低估乳腺癌幸存者的心脏病风险",
+    "original_title": "A widely used tool may underestimate heart disease risk among breast cancer survivors",
+    "summary": "NIH研究者将PREVENT心血管风险预测模型应用于逾1.2万名乳腺癌患者，发现其预测准确性存在偏差。预测在最年轻女性及接受过潜在心脏损伤性抗癌治疗者中最不准确。",
+    "url": "https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m22f74d9f80e3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m22f74d9f80e3.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-21T22:00:06Z",
+    "group": "疾病管理与治疗决策",
+    "type": "news",
+    "score": 59.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "疾病管理与治疗决策",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
