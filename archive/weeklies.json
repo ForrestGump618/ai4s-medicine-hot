@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:30:20Z",
+ "updated_at": "2026-12-21T17:35:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:30:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 190 条；从当前候选池保留的 190 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:35:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 192 条；从当前候选池保留的 192 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 190,
-    "total_items": 792,
+    "new_items": 192,
+    "total_items": 793,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -1058,6 +1058,7 @@
    "m1fd423aa5720",
    "m1ff3737b9a14",
    "m2117142c9083",
+   "m225bad5dba39",
    "m231b57537ee6",
    "m24d16b51455c",
    "m257343bc2166",
@@ -1206,6 +1207,7 @@
    "me886eb53be01",
    "me8f1e7af7c04",
    "meaba54144dbb",
+   "mec6897a1358f",
    "mef1ffc3ffd33",
    "mf19504701ee3",
    "mf2237287adb3",
@@ -5242,6 +5244,46 @@
     "source_name": "TrialSite News · 临床试验",
     "venue": "TrialSite News · 临床试验",
     "published_at": "2026-12-21T17:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mec6897a1358f",
+    "title": "SK bioscience获准启动RSV预防性抗体1b期临床试验",
+    "original_title": "SK bioscience Secures Approval to Initiate a Phase 1b Clinical Trial for RSV Preventive Antibody",
+    "summary": "SK bioscience获南非监管批准，将开展RSM01的1b期临床试验，拟入组约76名健康婴儿评估安全性、耐受性和药代动力学。首例受试者给药预计于2027年初进行。",
+    "url": "https://www.prnewswire.com/news-releases/sk-bioscience-secures-approval-to-initiate-a-phase-1b-clinical-trial-for-rsv-preventive-antibody-302972993.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mec6897a1358f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mec6897a1358f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T17:32:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 46.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m225bad5dba39",
+    "title": "美国糖尿病协会分享6条实用建议，帮助糖尿病患者享受节日餐食",
+    "original_title": "La Asociación Americana de la Diabetes comparte 6 consejos prácticos para disfrutar de las comidas navideñas mientras cuidas tu diabetes",
+    "summary": "美国糖尿病协会发布6条实用建议，帮助糖尿病患者在节日聚餐时享受美食并管理疾病。其背景是节日期间日常作息和饮食安排发生变化。",
+    "url": "https://www.prnewswire.com/news-releases/la-asociacion-americana-de-la-diabetes-comparte-6-consejos-practicos-para-disfrutar-de-las-comidas-navidenas-mientras-cuidas-tu-diabetes-825810649.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m225bad5dba39",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m225bad5dba39.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T17:27:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
