@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T00:10:21Z",
+ "updated_at": "2026-12-21T00:15:31Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T00:10:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 23 条；从当前候选池保留的 23 条中精选 15 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T00:15:31Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 24 条；从当前候选池保留的 24 条中精选 16 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 23,
-    "total_items": 806,
-    "selected_items": 15,
+    "new_items": 24,
+    "total_items": 808,
+    "selected_items": 16,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 178
+    "sources_ok": 177
    },
    "sections": [
     {
@@ -159,6 +159,26 @@
         "分子与药物设计",
         "预印本（未经同行评议）",
         "人工智能"
+       ]
+      },
+      {
+       "id": "mc326b2d0efbb",
+       "title": "歌礼启动ASC36_37o FDC美国I期研究：潜在同类首创每周一次口服四重肽激动剂，靶向四个已验证靶点，用于肥胖治疗",
+       "original_title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
+       "summary": "歌礼宣布ASC36_37o FDC美国I期研究启动。该固定剂量复方为潜在同类首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖；非人灵长类数据显示其半衰期长达约200小时，支持每周一次口服给药。",
+       "url": "https://www.prnewswire.com/news-releases/ascletis-announces-initiation-of-us-phase-i-study-of-asc3637o-fdc-a-potentially-first-in-class-once-weekly-oral-quadruple-peptide-agonist-targeting-amylin-receptor-glp-1r-gipr-and-gcgr-for-the-treatment-of-obesity-302971744.html",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc326b2d0efbb",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc326b2d0efbb.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T00:10:00Z",
+       "group": "分子与药物设计",
+       "type": "news",
+       "score": 44.0,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "分子与药物设计",
+        "公开新闻 / 机构动态"
        ]
       }
      ]
@@ -939,6 +959,7 @@
    "m95039f3e9693",
    "m97df8c2d2002",
    "ma4bd8a320eee",
+   "mc326b2d0efbb",
    "mc4f35ec76e1e",
    "mca0214f41a85",
    "md424a7ffc4b9"
@@ -1430,6 +1451,26 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mc326b2d0efbb",
+    "title": "歌礼启动ASC36_37o FDC美国I期研究：潜在同类首创每周一次口服四重肽激动剂，靶向四个已验证靶点，用于肥胖治疗",
+    "original_title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
+    "summary": "歌礼宣布ASC36_37o FDC美国I期研究启动。该固定剂量复方为潜在同类首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖；非人灵长类数据显示其半衰期长达约200小时，支持每周一次口服给药。",
+    "url": "https://www.prnewswire.com/news-releases/ascletis-announces-initiation-of-us-phase-i-study-of-asc3637o-fdc-a-potentially-first-in-class-once-weekly-oral-quadruple-peptide-agonist-targeting-amylin-receptor-glp-1r-gipr-and-gcgr-for-the-treatment-of-obesity-302971744.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc326b2d0efbb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc326b2d0efbb.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T00:10:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 44.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
