@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:40:41Z",
+ "updated_at": "2026-12-21T19:45:27Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:40:41Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 209 条；从当前候选池保留的 209 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T19:45:27Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 210 条；从当前候选池保留的 210 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 209,
+    "new_items": 210,
     "total_items": 797,
     "selected_items": 20,
     "groups": 8,
@@ -1050,6 +1050,7 @@
    "m0db5e035ae2e",
    "m1016b05f27f2",
    "m11c4bd6ecd29",
+   "m12937b406650",
    "m13ad3b2b47bd",
    "m145808fecaba",
    "m1610777bdcd9",
@@ -5670,6 +5671,27 @@
     "tags": [
      "智能实验与科研智能体",
      "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m12937b406650",
+    "title": "生物学家为何预感AI清算将至",
+    "original_title": "Why biologists sense an AI reckoning ahead",
+    "summary": "Anthropic用Claude分析基因组数据，发布250多个未证实的生物学猜想，引发部分学者批评为琐碎无用。纽约大学研究者却感到不安，担忧AI指出自己未发现的问题，并质疑自身研究价值是否会被取代。",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m12937b406650",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m12937b406650.html",
+    "source_name": "MIT Technology Review · AI",
+    "venue": "MIT Technology Review · AI",
+    "published_at": "2026-12-21T19:26:41Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 65.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "大语言模型"
     ]
    }
