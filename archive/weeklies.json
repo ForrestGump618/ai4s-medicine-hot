@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T15:55:33Z",
+ "updated_at": "2026-12-21T16:00:38Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T15:55:33Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 174 条；从当前候选池保留的 174 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T16:00:38Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 175 条；从当前候选池保留的 175 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 174,
+    "new_items": 175,
     "total_items": 796,
     "selected_items": 20,
     "groups": 6,
@@ -1076,6 +1076,7 @@
    "m3d3e02e6dd70",
    "m3df28cf4c9b3",
    "m3eb0a8801f86",
+   "m3f3c232b9e87",
    "m3faac46fad72",
    "m4257bbe86f61",
    "m43e2d733afbd",
@@ -4892,6 +4893,26 @@
      "基因组、单细胞与多组学",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3f3c232b9e87",
+    "title": "AdventHealth坦帕院区引入无创超声治疗肝肿瘤技术",
+    "original_title": "AdventHealth Tampa Introduces Noninvasive Ultrasound Treatment for Liver Tumors",
+    "summary": "美国佛罗里达州AdventHealth坦帕院区宣布引入用于肝肿瘤的无创组织碎化术（histotripsy），并完成该院首例治疗。院方称，这将为坦帕湾地区的患者及其家庭提供更多治疗选择。",
+    "url": "https://www.prnewswire.com/news-releases/adventhealth-tampa-introduces-noninvasive-ultrasound-treatment-for-liver-tumors-302972899.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3f3c232b9e87",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3f3c232b9e87.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T15:56:00Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 46.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
