@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T01:10:36Z",
+ "updated_at": "2026-12-21T01:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T01:10:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 24 条；从当前候选池保留的 24 条中精选 16 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T01:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 27 条；从当前候选池保留的 27 条中精选 16 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 24,
-    "total_items": 823,
+    "new_items": 27,
+    "total_items": 821,
     "selected_items": 16,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 181
+    "sources_ok": 182
    },
    "sections": [
     {
@@ -942,12 +942,15 @@
    "m145808fecaba",
    "m172a96245266",
    "m173e336fc3d7",
+   "m1ea6378b46d4",
    "m29bd3b39e52b",
    "m30024e0deb85",
    "m3273df84ca99",
+   "m3680c8d1e07e",
    "m3faac46fad72",
    "m4257bbe86f61",
    "m43e2d733afbd",
+   "m4b467d796252",
    "m6c1f3c4162b2",
    "m71ac887176d2",
    "m73e69e1fce4d",
@@ -1470,6 +1473,66 @@
     "score_label": "机构/产业动态",
     "tags": [
      "分子与药物设计",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m3680c8d1e07e",
+    "title": "胡大一院士团队莅临浙大-丽水联创中心调研交流",
+    "original_title": "胡大一院士团队莅临浙大-丽水联创中心调研交流",
+    "summary": "国际欧亚科学院院士胡大一率团队赴浙江大学-丽水生命健康联合创新中心调研，双方就中心平台建设、成果转化体系及团队研究方向座谈交流。胡大一围绕产品创新升级、技术成果转化、人才梯队培育提出指导意见，团队还实地参观DNA甲基化实验室，并寻求合作契合点推动临床医疗、健康科研与产业转化融合。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530942&idx=3&sn=fe74911aceadfc3a41a21d4c9a895508",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3680c8d1e07e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3680c8d1e07e.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1ea6378b46d4",
+    "title": "血脂正常也会心梗？",
+    "original_title": "血脂正常也会心梗？",
+    "summary": "《Nature》与《Cell》两篇研究揭示冠心病残余风险的其他驱动机制：《Nature》显示肠道均一拟杆菌来源的十五烷酸C15:0可抑制胆固醇合成限速酶HMGCR、降低斑块；《Cell》显示GIMAP6缺失可在血脂不高时自发引发血管炎症、斑块乃至心梗。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530942&idx=2&sn=01400eaecb4b386659cb18fd53a39651",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ea6378b46d4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ea6378b46d4.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4b467d796252",
+    "title": "胡大一：睡眠足 不过累",
+    "original_title": "胡大一：睡眠足 不过累",
+    "summary": "胡大一指出睡眠管理是慢病管理的重要组成部分，需个体化做好睡眠评估与管理，睡眠障碍常与焦虑抑郁并存并可致血压波动。他引用英国26所大学3755名学生的研究：改善睡眠的数字认知行为治疗可减轻失眠并减少偏执与幻觉，倡导从青少年起重视睡眠。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530942&idx=1&sn=775dc905617245c84634e048583ca625",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4b467d796252",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4b467d796252.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
