@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T10:45:18Z",
+ "updated_at": "2026-12-21T10:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T10:45:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 129 条；从当前候选池保留的 129 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T10:50:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 132 条；从当前候选池保留的 132 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 129,
+    "new_items": 132,
     "total_items": 803,
     "selected_items": 20,
     "groups": 7,
@@ -31,9 +31,9 @@
      "items": [
       {
        "id": "meaba54144dbb",
-       "title": "Integration of a Large Language Model (ChatGPT 4o-mini) as a support tool for obstructive sleep apnea in outpatient consultations - an exploratory prospective Study.",
+       "title": "大型语言模型（ChatGPT 4o-mini）作为阻塞性睡眠呼吸暂停门诊咨询辅助工具的整合——一项探索性前瞻性研究",
        "original_title": "Integration of a Large Language Model (ChatGPT 4o-mini) as a support tool for obstructive sleep apnea in outpatient consultations - an exploratory prospective Study.",
-       "summary": "Our exploratory, single centre study involving 31 patients suggests that the preliminary conversation with an LLM on OSA and APAP therapy prior to the routine doctor's consultation may result in better informed patients and more effective doctor-patient conve…",
+       "summary": "这项前瞻性、单盲、随机、单中心研究纳入31例新诊断阻塞性睡眠呼吸暂停并建议APAP治疗的患者，分为对照组和干预组；干预组在咨询前向ChatGPT-4o mini提问。盲法医生评估患者知识水平、提问连贯性和信心，结果显示干预组患者知识水平评分显著更高。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43219429/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meaba54144dbb",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meaba54144dbb.html",
@@ -97,9 +97,9 @@
       },
       {
        "id": "m4c34a2938df4",
-       "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
+       "title": "视觉Transformer评估超声心动图适用性可改善心衰结局预测",
        "original_title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
-       "summary": "This study aimed to develop a deep learning (DL) network to assess suitability of echocardiograms and to evaluate its relevance for assessing clinical outcome.",
+       "summary": "研究开发视觉Transformer网络评估超声心动图适用性，其与认证心脏科医师的一致性（Kappa=0.61）优于训练中的医师（0.28）。自动与手动LVEF对心衰恶化的预测性能相当，但自动LVEF仅在图像适用时具预测力（HR 1.96），提示自动适用性评估可作为可靠深度学习质控步骤。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43218590/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c34a2938df4",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c34a2938df4.html",
@@ -239,9 +239,9 @@
       },
       {
        "id": "m3d3e02e6dd70",
-       "title": "Machine Learning-based Construction of Ferroptosis- and Cuproptosis-related Gene Signature for Prognostic Risk Assessment of Glioblastoma.",
+       "title": "机器学习构建铁死亡和铜死亡相关基因特征用于胶质母细胞瘤预后风险评估",
        "original_title": "Machine Learning-based Construction of Ferroptosis- and Cuproptosis-related Gene Signature for Prognostic Risk Assessment of Glioblastoma.",
-       "summary": "Our findings might provide new insights into risk assessment and therapeutic strategies for GBM to restrain its progression and guide clinical medication for patients in a risk score-specific manner.",
+       "summary": "研究基于铁死亡和铜死亡相关基因，经共识聚类和Lasso-Cox回归构建13基因预后风险特征；公共数据验证显示高危患者预后更差，免疫通路及免疫细胞浸润更高。药物分析提示伊立替康、托泊替康和顺铂与风险评分正相关且低危患者更敏感，AZD8186和uprosertib与风险评分负相关且高危患者更敏感，仍需实验验证。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43219181/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d3e02e6dd70",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d3e02e6dd70.html",
@@ -332,9 +332,9 @@
       },
       {
        "id": "m48287e89b2d1",
-       "title": "Identification of Potential Drug Targets for Systemic Lupus Erythematosus from Genetic Insights: A Mendelian Randomization Study.",
+       "title": "遗传学视角识别系统性红斑狼疮潜在药物靶点：孟德尔随机化研究",
        "original_title": "Identification of Potential Drug Targets for Systemic Lupus Erythematosus from Genetic Insights: A Mendelian Randomization Study.",
-       "summary": "This study identified eight potential druggable genes associated with SLE risk, offering preliminary insights that may guide experimental validation and future therapies development.",
+       "summary": "研究采用两样本孟德尔随机化，结合可成药基因cis-eQTL与UK Biobank/FinnGen的SLE数据，五种方法一致识别出8个与SLE风险显著相关的候选基因。可解释机器学习、富集分析、药物预测和分子对接支持这些靶点的免疫相关机制及潜在可成药性。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43219225/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m48287e89b2d1",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m48287e89b2d1.html",
@@ -381,9 +381,9 @@
      "items": [
       {
        "id": "m3aee335e7ef7",
-       "title": "Decoding Natural Killer-Distributed Nucleotide Metabolism and cGAS-STING Signal-Related Molecular Signature in the Pathogenesis of Polycystic Ovary Syndrome: A Multi-Omics and in vitro Study.",
+       "title": "解析多囊卵巢综合征发病中自然杀伤细胞分布的核苷酸代谢与cGAS-STING信号相关分子特征：多组学与体外研究",
        "original_title": "Decoding Natural Killer-Distributed Nucleotide Metabolism and cGAS-STING Signal-Related Molecular Signature in the Pathogenesis of Polycystic Ovary Syndrome: A Multi-Omics and in vitro Study.",
-       "summary": "This study pioneers the characterization of a CSN‑associated transcriptomic co‑expression pattern in PCOS pathogenesis, offering novel insights into immune‑metabolic‑epigenetic crosstalk in PCOS.",
+       "summary": "研究旨在刻画cGAS-STING-核苷酸代谢-NK细胞（CSN）转录组共表达模式在多囊卵巢综合征发病中的作用。利用批量转录组、机器学习、单细胞分析及药物筛选，并在NK-92细胞中经qRT-PCR验证枢纽基因表达。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43219449/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3aee335e7ef7",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3aee335e7ef7.html",
@@ -1034,6 +1034,7 @@
   "seen_ids": [
    "m00153d77113c",
    "m0404b538c141",
+   "m087ef0c73656",
    "m08be7a4f4e30",
    "m0ab08c9c581b",
    "m0acf6922cd33",
@@ -1100,6 +1101,7 @@
    "m70f3af9c4bba",
    "m71ac887176d2",
    "m73e69e1fce4d",
+   "m76d0c5069667",
    "m7cabded87e41",
    "m7ce992697130",
    "m7f8e09049f42",
@@ -1113,6 +1115,7 @@
    "m8cc37a8a5b20",
    "m8cc54748acef",
    "m9043d63b1d82",
+   "m9076919c9032",
    "m90a29b7b5fa1",
    "m90e7a64e3bef",
    "m9189ac7db159",
@@ -3746,9 +3749,9 @@
    },
    {
     "id": "m4c34a2938df4",
-    "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
+    "title": "视觉Transformer评估超声心动图适用性可改善心衰结局预测",
     "original_title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
-    "summary": "This study aimed to develop a deep learning (DL) network to assess suitability of echocardiograms and to evaluate its relevance for assessing clinical outcome.",
+    "summary": "研究开发视觉Transformer网络评估超声心动图适用性，其与认证心脏科医师的一致性（Kappa=0.61）优于训练中的医师（0.28）。自动与手动LVEF对心衰恶化的预测性能相当，但自动LVEF仅在图像适用时具预测力（HR 1.96），提示自动适用性评估可作为可靠深度学习质控步骤。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43218590/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c34a2938df4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c34a2938df4.html",
@@ -3768,9 +3771,9 @@
    },
    {
     "id": "m48287e89b2d1",
-    "title": "Identification of Potential Drug Targets for Systemic Lupus Erythematosus from Genetic Insights: A Mendelian Randomization Study.",
+    "title": "遗传学视角识别系统性红斑狼疮潜在药物靶点：孟德尔随机化研究",
     "original_title": "Identification of Potential Drug Targets for Systemic Lupus Erythematosus from Genetic Insights: A Mendelian Randomization Study.",
-    "summary": "This study identified eight potential druggable genes associated with SLE risk, offering preliminary insights that may guide experimental validation and future therapies development.",
+    "summary": "研究采用两样本孟德尔随机化，结合可成药基因cis-eQTL与UK Biobank/FinnGen的SLE数据，五种方法一致识别出8个与SLE风险显著相关的候选基因。可解释机器学习、富集分析、药物预测和分子对接支持这些靶点的免疫相关机制及潜在可成药性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219225/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m48287e89b2d1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m48287e89b2d1.html",
@@ -3790,9 +3793,9 @@
    },
    {
     "id": "m881f1db770ea",
-    "title": "CBAM-ConvNeXt: Attention-Enhanced Hybrid Optimization for Four-Class Alzheimer's MRI Classification with Subject-Level and Cross-Dataset Evaluation.",
+    "title": "CBAM-ConvNeXt：注意力增强混合优化用于四分类阿尔茨海默病MRI分类",
     "original_title": "CBAM-ConvNeXt: Attention-Enhanced Hybrid Optimization for Four-Class Alzheimer's MRI Classification with Subject-Level and Cross-Dataset Evaluation.",
-    "summary": "CBAM-ConvNeXt achieves near-ceiling accuracy under slice-level evaluation and moderate four-class performance on unseen subjects (macro- AUC 0.79-0.83), with negligible computational overhead from attention.",
+    "summary": "研究提出CBAM-ConvNeXt框架用于四分类阿尔茨海默病分期，以ConvNeXt-Tiny结合CBAM进行通道与空间特征重校准，并采用两阶段混合优化、CLAHE、Mixup和类别加权焦点损失。模型在OASIS-1上同时进行切片层面和严格受试者层面五折交叉验证，并开展消融、基线比较、超参数敏感性、Grad-CAM及误差分析。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219229/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m881f1db770ea",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m881f1db770ea.html",
@@ -3812,9 +3815,9 @@
    },
    {
     "id": "m1ff3737b9a14",
-    "title": "Predictors of Antiretroviral Therapy Failure Among Older People Living with HIV: A Random Forest and SHAP Analysis.",
+    "title": "老年HIV感染者抗逆转录病毒治疗失败预测因素：随机森林与SHAP分析",
     "original_title": "Predictors of Antiretroviral Therapy Failure Among Older People Living with HIV: A Random Forest and SHAP Analysis.",
-    "summary": "The RF model combined with SHAP showed good predictive performance and interpretability for identifying older PLWH at a higher predicted probability of ART failure.",
+    "summary": "该横断面研究纳入50岁及以上接受抗逆转录病毒治疗的HIV感染者，随机森林模型预测治疗失败的AUC为0.793，失败率为10.8%。初始CD4检测值和年龄是最重要预测因素，分别占变量重要性的52.6%和25.1%，SHAP分析进一步确认其主导贡献。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219233/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ff3737b9a14",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ff3737b9a14.html",
@@ -3834,9 +3837,9 @@
    },
    {
     "id": "m3d3e02e6dd70",
-    "title": "Machine Learning-based Construction of Ferroptosis- and Cuproptosis-related Gene Signature for Prognostic Risk Assessment of Glioblastoma.",
+    "title": "机器学习构建铁死亡和铜死亡相关基因特征用于胶质母细胞瘤预后风险评估",
     "original_title": "Machine Learning-based Construction of Ferroptosis- and Cuproptosis-related Gene Signature for Prognostic Risk Assessment of Glioblastoma.",
-    "summary": "Our findings might provide new insights into risk assessment and therapeutic strategies for GBM to restrain its progression and guide clinical medication for patients in a risk score-specific manner.",
+    "summary": "研究基于铁死亡和铜死亡相关基因，经共识聚类和Lasso-Cox回归构建13基因预后风险特征；公共数据验证显示高危患者预后更差，免疫通路及免疫细胞浸润更高。药物分析提示伊立替康、托泊替康和顺铂与风险评分正相关且低危患者更敏感，AZD8186和uprosertib与风险评分负相关且高危患者更敏感，仍需实验验证。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219181/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d3e02e6dd70",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d3e02e6dd70.html",
@@ -3856,9 +3859,9 @@
    },
    {
     "id": "meaba54144dbb",
-    "title": "Integration of a Large Language Model (ChatGPT 4o-mini) as a support tool for obstructive sleep apnea in outpatient consultations - an exploratory prospective Study.",
+    "title": "大型语言模型（ChatGPT 4o-mini）作为阻塞性睡眠呼吸暂停门诊咨询辅助工具的整合——一项探索性前瞻性研究",
     "original_title": "Integration of a Large Language Model (ChatGPT 4o-mini) as a support tool for obstructive sleep apnea in outpatient consultations - an exploratory prospective Study.",
-    "summary": "Our exploratory, single centre study involving 31 patients suggests that the preliminary conversation with an LLM on OSA and APAP therapy prior to the routine doctor's consultation may result in better informed patients and more effective doctor-patient conve…",
+    "summary": "这项前瞻性、单盲、随机、单中心研究纳入31例新诊断阻塞性睡眠呼吸暂停并建议APAP治疗的患者，分为对照组和干预组；干预组在咨询前向ChatGPT-4o mini提问。盲法医生评估患者知识水平、提问连贯性和信心，结果显示干预组患者知识水平评分显著更高。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219429/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meaba54144dbb",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meaba54144dbb.html",
@@ -3878,9 +3881,9 @@
    },
    {
     "id": "m3aee335e7ef7",
-    "title": "Decoding Natural Killer-Distributed Nucleotide Metabolism and cGAS-STING Signal-Related Molecular Signature in the Pathogenesis of Polycystic Ovary Syndrome: A Multi-Omics and in vitro Study.",
+    "title": "解析多囊卵巢综合征发病中自然杀伤细胞分布的核苷酸代谢与cGAS-STING信号相关分子特征：多组学与体外研究",
     "original_title": "Decoding Natural Killer-Distributed Nucleotide Metabolism and cGAS-STING Signal-Related Molecular Signature in the Pathogenesis of Polycystic Ovary Syndrome: A Multi-Omics and in vitro Study.",
-    "summary": "This study pioneers the characterization of a CSN‑associated transcriptomic co‑expression pattern in PCOS pathogenesis, offering novel insights into immune‑metabolic‑epigenetic crosstalk in PCOS.",
+    "summary": "研究旨在刻画cGAS-STING-核苷酸代谢-NK细胞（CSN）转录组共表达模式在多囊卵巢综合征发病中的作用。利用批量转录组、机器学习、单细胞分析及药物筛选，并在NK-92细胞中经qRT-PCR验证枢纽基因表达。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219449/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3aee335e7ef7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3aee335e7ef7.html",
@@ -3900,9 +3903,9 @@
    },
    {
     "id": "m2d35f6a477ed",
-    "title": "Development and validation of a four-gene prognostic signature derived from interleukin signaling-related genes in hepatitis B virus-associated hepatocellular carcinoma.",
+    "title": "基于白细胞介素信号相关基因的乙型肝炎病毒相关肝细胞癌四基因预后特征的开发与验证",
     "original_title": "Development and validation of a four-gene prognostic signature derived from interleukin signaling-related genes in hepatitis B virus-associated hepatocellular carcinoma.",
-    "summary": "This study aimed to develop and validate a prognostic signature derived from interleukin signaling-related genes (IRGs) and to characterize its associated molecular and immune features in hepatitis B virus-associated hepatocellular carcinoma (HBV-HCC).",
+    "summary": "研究利用公共数据库筛选白细胞介素信号相关差异基因，经Cox回归和机器学习构建四基因（BIRC5、LMNB1、MMP1、CCL20）风险模型并验证，可显著分层生存但外部队列区分度较有限。GSVA显示低风险组氧化磷酸化激活、高风险组糖酵解和未折叠蛋白反应激活，RT-qPCR证实四基因在HBV-HCC组织中上调。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219085/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2d35f6a477ed",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2d35f6a477ed.html",
@@ -3918,6 +3921,72 @@
      "队列研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m9076919c9032",
+    "title": "SenSeeQ通过细胞类型特异性机器学习揭示细胞衰老的异质性",
+    "original_title": "SenSeeQ reveals the heterogeneity of cellular senescence via cell-type-specific machine learning",
+    "summary": "SenSeeQ是基于机器学习的计算框架，可在单细胞和单核RNA测序数据中识别细胞类型特异性衰老特征，整合衰老评分与支持向量机特征选择和分类。应用于人肺和脑数据揭示衰老相关转录特征高度异质、跨细胞类型预测特征重叠有限，并识别与肺病及阿尔茨海默病衰老细胞负荷相关的细胞类型。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773641v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9076919c9032",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9076919c9032.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 62.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m76d0c5069667",
+    "title": "从序列到机制：微生物视紫红质光谱调谐的可解释机器学习与多尺度分子分析",
+    "original_title": "From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins",
+    "summary": "研究提出可解释机器学习框架，结合序列预测与多尺度分子分析，识别与光谱调谐相关的残基并探究其分子效应。基于878条微生物视紫红质序列评估多种经典回归器，最佳XGBoost模型测试集R²为0.91、平均绝对误差6.5 nm，SHAP识别关键发色团邻近残基并优先两个已实验表征的突变用于机制研究。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773608v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m76d0c5069667",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m76d0c5069667.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 59.3,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m087ef0c73656",
+    "title": "不确定性校准的单细胞表面蛋白质组学可防止错误发现并揭示转录后解偶联",
+    "original_title": "Uncertainty-calibrated single-cell surface proteomics prevents false discoveries and uncovers post-transcriptional uncoupling",
+    "summary": "单细胞与空间图谱多仅测RNA，应用基础模型预测表面蛋白时存在跨平台崩溃、嵌入不及局部回归及差异蛋白假发现率升至19%–35%等问题。作者提出模型无关的Simplex-Conformal校准框架，在8个人类队列和9个基础模型中改善92.2%迁移并最多降低61%仿射对齐翻译误差，还结合流形去噪与自适应共形风险控制应对稀疏、漂移和扰动。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773636v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m087ef0c73656",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m087ef0c73656.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 53.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "单细胞组学"
     ]
    }
   ]
