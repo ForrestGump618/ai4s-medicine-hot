@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T21:30:19Z",
+ "updated_at": "2026-12-21T21:35:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T21:30:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 214 条；从当前候选池保留的 214 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T21:35:15Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 216 条；从当前候选池保留的 216 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 214,
+    "new_items": 216,
     "total_items": 792,
     "selected_items": 20,
     "groups": 8,
@@ -1042,6 +1042,7 @@
    "m087ef0c73656",
    "m08be7a4f4e30",
    "m09420fa1ab24",
+   "m0a465ca71bcd",
    "m0ab08c9c581b",
    "m0acf6922cd33",
    "m0b5d001ba8a9",
@@ -1091,6 +1092,7 @@
    "m36f76c817cb8",
    "m3aee335e7ef7",
    "m3b6954973713",
+   "m3ce973ec7895",
    "m3d3e02e6dd70",
    "m3df28cf4c9b3",
    "m3eb0a8801f86",
@@ -5782,6 +5784,46 @@
      "AI 安全、伦理与治理",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3ce973ec7895",
+    "title": "罗氏Gazyvaro获欧盟批准用于SLE附加治疗",
+    "original_title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
+    "summary": "欧盟委员会批准Gazyvaro用于系统性红斑狼疮（SLE）附加治疗，依据III期ALLEGORY试验。该试验中obinutuzumab联合标准治疗较安慰剂显著提高第52周SRI-4应答率，并达到激素减量、缓解及低疾病活动度等次要终点。",
+    "url": "https://www.pharmaceutical-business-review.com/news/roche-receives-ec-approval-for-gazyvaro-as-add-on-therapy-for-sle/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3ce973ec7895",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3ce973ec7895.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-21T12:00:37Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0a465ca71bcd",
+    "title": "Dupixent获日本批准用于儿童慢性自发性荨麻疹",
+    "original_title": "Dupixent secures Japan approval for paediatric CSU",
+    "summary": "Dupixent获日本批准用于2至11岁儿童慢性自发性荨麻疹，成为该国首个覆盖该年龄组的生物制剂。支持数据来自LIBERTY-CUPID项目，CUPIDKids单臂试验显示第24周瘙痒严重度较基线降低54%，常见治疗相关不良事件包括腹部不适、腹泻、注射部位反应和失眠。",
+    "url": "https://www.pharmaceutical-business-review.com/news/dupixent-secures-japan-approval-for-paediatric-csu/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a465ca71bcd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a465ca71bcd.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-21T12:00:35Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 43.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
