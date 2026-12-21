@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T14:30:37Z",
+ "updated_at": "2026-12-21T14:55:54Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T14:30:37Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 158 条；从当前候选池保留的 158 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T14:55:54Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 160 条；从当前候选池保留的 160 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 158,
-    "total_items": 800,
+    "new_items": 160,
+    "total_items": 802,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 181
+    "sources_ok": 182
    },
    "sections": [
     {
@@ -1041,6 +1041,7 @@
    "m0db5e035ae2e",
    "m1016b05f27f2",
    "m11c4bd6ecd29",
+   "m13ad3b2b47bd",
    "m145808fecaba",
    "m1610777bdcd9",
    "m1656fb9317a6",
@@ -1084,6 +1085,7 @@
    "m4b467d796252",
    "m4c34a2938df4",
    "m4dba5f751dc8",
+   "m4e4f283c2d0d",
    "m4e725d7fb339",
    "m4f53cad9b4eb",
    "m563f0ab6f322",
@@ -4543,6 +4545,47 @@
     "tags": [
      "卫生系统与健康政策",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4e4f283c2d0d",
+    "title": "Riboscience将在Keystone先天免疫会议展示首创ENPP1抑制剂RBS2418的临床前及临床机制、安全性和疗效数据",
+    "original_title": "Riboscience to Present Preclinical and Clinical Mechanism of Action, Safety and Efficacy Data for First-in-Class ENPP1 Inhibitor RBS2418 at Keystone Symposia Innate Immunity Conference",
+    "summary": "Riboscience联合创始人兼总裁Klaus Klumpp将于2027年1月14日在加拿大班夫举行的Keystone先天免疫研讨会作报告。报告将回顾首创ENPP1抑制剂RBS2418的临床前和临床疗效数据，包括免疫激活机制等。",
+    "url": "https://www.prnewswire.com/news-releases/riboscience-to-present-preclinical-and-clinical-mechanism-of-action-safety-and-efficacy-data-for-first-in-class-enpp1-inhibitor-rbs2418-at-keystone-symposia-innate-immunity-conference-302972393.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e4f283c2d0d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e4f283c2d0d.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T14:55:00Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 47.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m13ad3b2b47bd",
+    "title": "STAT+：Pharmalittle：关注FDA临床试验计划、机构大规模招聘等",
+    "original_title": "STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
+    "summary": "FDA提出加快临床试验的拟议规则，并指定9家公司参与试点项目，目标将早期临床试验开发时间缩短6至12个月。这些举措属于美国卫生与公众服务部6月启动的Operation TrialBlazer，旨在让企业更快进入临床试验阶段。",
+    "url": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m13ad3b2b47bd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m13ad3b2b47bd.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-21T14:41:50Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 59.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
