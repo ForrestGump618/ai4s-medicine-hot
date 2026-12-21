@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:35:15Z",
+ "updated_at": "2026-12-21T19:40:41Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:35:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 208 条；从当前候选池保留的 208 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T19:40:41Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 209 条；从当前候选池保留的 209 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 208,
-    "total_items": 798,
+    "new_items": 209,
+    "total_items": 797,
     "selected_items": 20,
-    "groups": 7,
+    "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 186
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -377,55 +377,6 @@
      ]
     },
     {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "m27512015a9e6",
-       "title": "异质深度学习整合几何与统计能量用于RNA-小分子结合模式评分",
-       "original_title": "Heterogeneous Deep Learning Integrates Geometry and Statistical Energies for RNA-Small-Molecule Binding Mode Scoring.",
-       "summary": "研究提出ZHMolRLIS，在核苷酸层面编码几何与构象信息、原子层面保留配体理化性质，并利用知识统计能量评分候选RNA-小分子结合模式。在rDock和XDock诱饵集上，局部对接Top1成功率为44.83%和46.55%，全局为12.93%和31.03%，并较Atomic/Residue EGNN偏差更小、相互作用恢复更准确。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219127/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m27512015a9e6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m27512015a9e6.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Inf Model",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 81.7,
-       "score_label": "编辑精选",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "m48287e89b2d1",
-       "title": "遗传学视角识别系统性红斑狼疮潜在药物靶点：孟德尔随机化研究",
-       "original_title": "Identification of Potential Drug Targets for Systemic Lupus Erythematosus from Genetic Insights: A Mendelian Randomization Study.",
-       "summary": "研究采用两样本孟德尔随机化，结合可成药基因cis-eQTL与UK Biobank/FinnGen的SLE数据，五种方法一致识别出8个与SLE风险显著相关的候选基因。可解释机器学习、富集分析、药物预测和分子对接支持这些靶点的免疫相关机制及潜在可成药性。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219225/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m48287e89b2d1",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m48287e89b2d1.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Endocr Metab Immune Disord Drug Targets",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 68.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "队列研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
      "name": "生理监测与数字健康",
      "items": [
       {
@@ -496,6 +447,59 @@
         "预印本（未经同行评议）",
         "大语言模型",
         "机器学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m27512015a9e6",
+       "title": "异质深度学习整合几何与统计能量用于RNA-小分子结合模式评分",
+       "original_title": "Heterogeneous Deep Learning Integrates Geometry and Statistical Energies for RNA-Small-Molecule Binding Mode Scoring.",
+       "summary": "研究提出ZHMolRLIS，在核苷酸层面编码几何与构象信息、原子层面保留配体理化性质，并利用知识统计能量评分候选RNA-小分子结合模式。在rDock和XDock诱饵集上，局部对接Top1成功率为44.83%和46.55%，全局为12.93%和31.03%，并较Atomic/Residue EGNN偏差更小、相互作用恢复更准确。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43219127/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m27512015a9e6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m27512015a9e6.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 81.7,
+       "score_label": "编辑精选",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "智能实验与科研智能体",
+     "items": [
+      {
+       "id": "m860a1d58805e",
+       "title": "临床基因组数据分析的智能体AI基准评测",
+       "original_title": "Benchmarking Agentic AI for Clinico-Genomic Data Analysis",
+       "summary": "研究构建基于AACR Project GENIE BPC数据的ChatBPC基准，含205个临床基因组研究问题，用于评估LLM智能编码系统在评估和分析任务上的表现。10个模型中Gemini 4 Neon两项得分最高（评估90.2%、分析100.0%），8个模型分析得分≥88.7%。",
+       "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m860a1d58805e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m860a1d58805e.html",
+       "source_name": "medRxiv · Health Informatics",
+       "venue": "medRxiv · Health Informatics",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "preprint",
+       "score": 69.6,
+       "score_label": "预印本",
+       "tags": [
+        "智能实验与科研智能体",
+        "预印本（未经同行评议）",
+        "大语言模型"
        ]
       }
      ]
@@ -1144,6 +1148,7 @@
    "m837e8b2eb71f",
    "m83d3b8b6796d",
    "m85aeb4c5fe84",
+   "m860a1d58805e",
    "m866605af77a9",
    "m881f1db770ea",
    "m8ad90ac40f48",
@@ -5645,6 +5650,27 @@
      "疾病管理与治疗决策",
      "在研临床试验登记",
      "数字孪生"
+    ]
+   },
+   {
+    "id": "m860a1d58805e",
+    "title": "临床基因组数据分析的智能体AI基准评测",
+    "original_title": "Benchmarking Agentic AI for Clinico-Genomic Data Analysis",
+    "summary": "研究构建基于AACR Project GENIE BPC数据的ChatBPC基准，含205个临床基因组研究问题，用于评估LLM智能编码系统在评估和分析任务上的表现。10个模型中Gemini 4 Neon两项得分最高（评估90.2%、分析100.0%），8个模型分析得分≥88.7%。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m860a1d58805e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m860a1d58805e.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 69.6,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
