@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:35:19Z",
+ "updated_at": "2026-12-21T17:40:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:35:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 192 条；从当前候选池保留的 192 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:40:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 194 条；从当前候选池保留的 194 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 192,
+    "new_items": 194,
     "total_items": 793,
     "selected_items": 20,
     "groups": 6,
@@ -1196,10 +1196,12 @@
    "md424a7ffc4b9",
    "md908e9f70d46",
    "mdacb084541fa",
+   "mdbff2ede6da2",
    "mde808bc615aa",
    "mdebc823a9cfa",
    "me0a246c342d2",
    "me147da9a24c6",
+   "me14b24bf712a",
    "me1a9c0c2d798",
    "me1def64ac47c",
    "me55a3729fc5b",
@@ -5291,6 +5293,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me14b24bf712a",
+    "title": "隐藏的基因开关揭示前列腺癌新的抑癌基因",
+    "original_title": "Hidden genetic switches reveal new tumor suppressor genes in prostate cancer",
+    "summary": "国际研究联盟发现前列腺癌细胞通过此前未被充分探索的机制关闭机体天然防癌防御，并识别出可能促进癌症发生发展的基因。Pan Prostate Cancer Group利用2000多名患者数据测试新计算方法Epi2Hit，以识别传统方法遗漏的致癌驱动基因。",
+    "url": "https://medicalxpress.com/news/2026-12-hidden-genetic-reveal-tumor-suppressor.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me14b24bf712a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me14b24bf712a.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-21T17:40:08Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mdbff2ede6da2",
+    "title": "OpenAI限制其新的GPT-Ada研究模型仅向精选“Voyager”合作伙伴开放",
+    "original_title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+    "summary": "OpenAI的Voyager项目让精选合作伙伴访问仍在开发中的AI模型，首款为GPT-Ada。该模型可优化AI软硬件、构建3D环境并执行控制机器人等现实任务，但因可能加速AI发展且存在重大网络安全风险，目前限制访问。",
+    "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdbff2ede6da2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdbff2ede6da2.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-21T17:38:31Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 54.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
