@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T15:05:17Z",
+ "updated_at": "2026-12-21T15:10:42Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T15:05:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 168 条；从当前候选池保留的 168 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T15:10:42Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 170 条；从当前候选池保留的 170 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 168,
-    "total_items": 803,
+    "new_items": 170,
+    "total_items": 754,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 182
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -1055,6 +1055,7 @@
    "m1fd423aa5720",
    "m1ff3737b9a14",
    "m2117142c9083",
+   "m231b57537ee6",
    "m257343bc2166",
    "m273595351bec",
    "m27512015a9e6",
@@ -1098,6 +1099,7 @@
    "m61e688a52b81",
    "m61f5e37fb130",
    "m632d862c0af6",
+   "m64f3a2887792",
    "m65ea937d021c",
    "m66738359ffe4",
    "m673b54014555",
@@ -4762,6 +4764,46 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m64f3a2887792",
+    "title": "Trenibotulinumtoxin E（Boey）获批用于暂时改善眉间纹",
+    "original_title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+    "summary": "英国MHRA批准trenibotulinumtoxin E，用于暂时治疗成人中重度眉间纹。该适应证适用于眉间纹对患者造成重要心理影响的情况。",
+    "url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m64f3a2887792",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m64f3a2887792.html",
+    "source_name": "MHRA · 药品监管动态",
+    "venue": "MHRA · 药品监管动态",
+    "published_at": "2026-12-21T15:10:26Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m231b57537ee6",
+    "title": "O Positiv Health推出首款7天阴道内保湿环，缓解干燥并提升舒适度",
+    "original_title": "O Positiv Health Debuts First-of-Its-Kind 7-Day Intravaginal Moisture Ring for Dryness Relief and Comfort",
+    "summary": "O Positiv Health宣布推出获FDA许可、经临床研究且不含激素的专利阴道内保湿环，可补充阴道湿润最长7天。该公司称其为女性性与阴道健康领域的首创产品。",
+    "url": "https://www.prnewswire.com/news-releases/o-positiv-health-debuts-first-of-its-kind-7-day-intravaginal-moisture-ring-for-dryness-relief-and-comfort-302972849.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m231b57537ee6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m231b57537ee6.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T15:10:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
