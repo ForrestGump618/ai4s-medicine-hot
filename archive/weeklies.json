@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T10:55:31Z",
+ "updated_at": "2026-12-21T11:00:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T10:55:31Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 132 条；从当前候选池保留的 132 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T11:00:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 133 条；从当前候选池保留的 133 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 132,
-    "total_items": 808,
+    "new_items": 133,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -380,6 +380,28 @@
      "name": "基因组、单细胞与多组学",
      "items": [
       {
+       "id": "m9f6389725c93",
+       "title": "利用多智能体强化学习并通过CellTRIP推断表征细胞动态与相互作用的虚拟细胞模型",
+       "original_title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+       "summary": "本研究提出CellTRIP，一种多智能体强化学习方法，用于推断虚拟细胞模型。该模型可表征并模拟细胞在时间和空间上的动态变化与相互作用。",
+       "url": "https://www.nature.com/articles/s43588-026-01102-w",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f6389725c93",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f6389725c93.html",
+       "source_name": "Nature Computational Science",
+       "venue": "Nature Computational Science",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 70.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "同行评议研究",
+        "强化学习",
+        "虚拟细胞"
+       ]
+      },
+      {
        "id": "m3aee335e7ef7",
        "title": "解析多囊卵巢综合征发病中自然杀伤细胞分布的核苷酸代谢与cGAS-STING信号相关分子特征：多组学与体外研究",
        "original_title": "Decoding Natural Killer-Distributed Nucleotide Metabolism and cGAS-STING Signal-Related Molecular Signature in the Pathogenesis of Polycystic Ovary Syndrome: A Multi-Omics and in vitro Study.",
@@ -426,6 +448,32 @@
      ]
     },
     {
+     "name": "卫生系统与健康政策",
+     "items": [
+      {
+       "id": "m8cc54748acef",
+       "title": "STAT+：临床AI会推高成本还是让医疗更可负担？这位研究者正紧追不舍",
+       "original_title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
+       "summary": "明尼苏达大学健康经济学家Hannah Neprash关注临床AI对医疗支出的影响。她发现Medicare已开始为AI付费，包括分诊工具，并研究支付政策如何塑造可负担且高质量的医疗体系。",
+       "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8cc54748acef",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8cc54748acef.html",
+       "source_name": "STAT News",
+       "venue": "STAT News",
+       "published_at": "2026-12-21T09:30:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "news",
+       "score": 66.3,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "卫生系统与健康政策",
+        "公开新闻 / 机构动态",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
      "name": "生理监测与数字健康",
      "items": [
       {
@@ -448,54 +496,6 @@
         "同行评议研究",
         "Journal Article",
         "机器学习"
-       ]
-      },
-      {
-       "id": "m0ab08c9c581b",
-       "title": "丝素微纤维纺织体域传感器网络用于可穿戴生理监测",
-       "original_title": "Silk Microfiber-Based Textile Body-Area Sensor Network for Wearable Physiological Monitoring.",
-       "summary": "研究构建丝素微纤维基压阻纺织体域传感器网络，模块化可多部位集成，兼具可穿戴性、贴合性和生物相容性，并在≤12 kPa范围具124.1 kPa−1灵敏度、<20 ms响应和0.9 Pa检测限。结合深度学习可识别运动状态相关脉搏模式，准确率98.4%。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43218196/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ab08c9c581b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ab08c9c581b.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Adv Sci (Weinh)",
-       "published_at": "2026-12-20T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 65.3,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "同行评议研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "卫生系统与健康政策",
-     "items": [
-      {
-       "id": "m8cc54748acef",
-       "title": "STAT+：临床AI会推高成本还是让医疗更可负担？这位研究者正紧追不舍",
-       "original_title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
-       "summary": "明尼苏达大学健康经济学家Hannah Neprash关注临床AI对医疗支出的影响。她发现Medicare已开始为AI付费，包括分诊工具，并研究支付政策如何塑造可负担且高质量的医疗体系。",
-       "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8cc54748acef",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8cc54748acef.html",
-       "source_name": "STAT News",
-       "venue": "STAT News",
-       "published_at": "2026-12-21T09:30:00Z",
-       "group": "卫生系统与健康政策",
-       "type": "news",
-       "score": 66.3,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "卫生系统与健康政策",
-        "公开新闻 / 机构动态",
-        "人工智能"
        ]
       }
      ]
@@ -1124,6 +1124,7 @@
    "m97df8c2d2002",
    "m97e66c831ab1",
    "m9a0ccc9ca5f9",
+   "m9f6389725c93",
    "m9fcf44bac7e6",
    "ma11f9c05db51",
    "ma4bd8a320eee",
@@ -3987,6 +3988,28 @@
      "预印本（未经同行评议）",
      "基础模型",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m9f6389725c93",
+    "title": "利用多智能体强化学习并通过CellTRIP推断表征细胞动态与相互作用的虚拟细胞模型",
+    "original_title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+    "summary": "本研究提出CellTRIP，一种多智能体强化学习方法，用于推断虚拟细胞模型。该模型可表征并模拟细胞在时间和空间上的动态变化与相互作用。",
+    "url": "https://www.nature.com/articles/s43588-026-01102-w",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f6389725c93",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f6389725c93.html",
+    "source_name": "Nature Computational Science",
+    "venue": "Nature Computational Science",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 70.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "强化学习",
+     "虚拟细胞"
     ]
    }
   ]
