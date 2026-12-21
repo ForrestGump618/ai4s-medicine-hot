@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:05:15Z",
+ "updated_at": "2026-12-21T19:10:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:05:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 202 条；从当前候选池保留的 202 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T19:10:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 203 条；从当前候选池保留的 203 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 202,
-    "total_items": 746,
+    "new_items": 203,
+    "total_items": 794,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -1071,6 +1071,7 @@
    "m257343bc2166",
    "m273595351bec",
    "m27512015a9e6",
+   "m293fe526b9bb",
    "m29bd3b39e52b",
    "m2a9642afeb20",
    "m2c4642dae43b",
@@ -5514,6 +5515,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m293fe526b9bb",
+    "title": "Anthropic推出新模型，对AI研究施加争议性限制",
+    "original_title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "Anthropic发布Claude Opus 5.6和Claude Sonnet 5.6，称其为用于日常编程和专业工作的更智能模型。但发布前已宣布，Anthropic正阻止其模型协助更多形式的AI研究，这被认为是此次发布的最大新闻。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m293fe526b9bb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m293fe526b9bb.html",
+    "source_name": "The Verge · AI",
+    "venue": "The Verge · AI",
+    "published_at": "2026-12-21T19:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
