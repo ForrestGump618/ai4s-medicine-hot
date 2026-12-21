@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:10:18Z",
+ "updated_at": "2026-12-21T19:15:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:10:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 203 条；从当前候选池保留的 203 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T19:15:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 204 条；从当前候选池保留的 204 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 203,
+    "new_items": 204,
     "total_items": 794,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -1106,6 +1106,7 @@
    "m4e4f283c2d0d",
    "m4e725d7fb339",
    "m4f53cad9b4eb",
+   "m5480334a6405",
    "m563f0ab6f322",
    "m566f5a96cb91",
    "m5a1ae53d8cd4",
@@ -5536,6 +5537,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m5480334a6405",
+    "title": "OpenAI的GPT-Ada解决了一个困扰专家多年的研究问题",
+    "original_title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+    "summary": "GPT-Ada 在 48 小时内自主搭建了扑克机器人，被研究者称为目前最强的单挑无限注德州扑克机器人，并解决了研究者读博六年未能破解的优化问题。研究者认为 AI 在科研中的快速进展才刚刚开始。",
+    "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5480334a6405",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5480334a6405.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-21T18:55:59Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
