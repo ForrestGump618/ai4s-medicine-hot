@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T23:05:19Z",
+ "updated_at": "2026-12-21T23:10:14Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T23:05:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 238 条；从当前候选池保留的 238 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-21T23:10:14Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 239 条；从当前候选池保留的 239 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 238,
-    "total_items": 789,
+    "new_items": 239,
+    "total_items": 790,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 186
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 11.1,
+     "heat": 11.0,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1255,6 +1255,7 @@
    "md612c0f297ae",
    "md908e9f70d46",
    "mdacb084541fa",
+   "mdbce29c8baaa",
    "mdbff2ede6da2",
    "mde808bc615aa",
    "mdebc823a9cfa",
@@ -6343,6 +6344,26 @@
      "模型验证研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mdbce29c8baaa",
+    "title": "USAP与FTC共同请求法院批准最终和解条款",
+    "original_title": "USAP Joins FTC in Seeking Court Approval of Final Settlement Terms",
+    "summary": "USAP与FTC共同请求法院批准最终和解条款。该和解不包含USAP承认或被认定过错，其医生主导的执业将继续在得克萨斯州及其他地区服务患者。",
+    "url": "https://www.prnewswire.com/news-releases/usap-joins-ftc-in-seeking-court-approval-of-final-settlement-terms-302973188.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdbce29c8baaa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdbce29c8baaa.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T23:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
