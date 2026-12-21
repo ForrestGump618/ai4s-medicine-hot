@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T21:05:20Z",
+ "updated_at": "2026-12-21T21:10:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T21:05:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 213 条；从当前候选池保留的 213 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T21:10:15Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 214 条；从当前候选池保留的 214 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 213,
+    "new_items": 214,
     "total_items": 792,
     "selected_items": 20,
     "groups": 8,
@@ -1141,6 +1141,7 @@
    "m73e69e1fce4d",
    "m74f5c4f804b6",
    "m76d0c5069667",
+   "m7bac8520d600",
    "m7cabded87e41",
    "m7ce992697130",
    "m7d6acb30c7ef",
@@ -5760,6 +5761,27 @@
      "预印本（未经同行评议）",
      "大语言模型",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m7bac8520d600",
+    "title": "当AI能超越我们思考，人类还凭什么独特？",
+    "original_title": "When AI can outthink us, what still makes humans special?",
+    "summary": "圣母大学获礼来基金会5080万美元资助，支持新成立的DELTA Network构建“共享的、基于信仰的”AI伦理框架，这是该校史上最大私人基金会捐赠。该网络由罗德学者、哲学教授Meghan Sullivan领导。",
+    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7bac8520d600",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7bac8520d600.html",
+    "source_name": "Ars Technica · AI",
+    "venue": "Ars Technica · AI",
+    "published_at": "2026-12-21T21:08:03Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "news",
+    "score": 63.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
