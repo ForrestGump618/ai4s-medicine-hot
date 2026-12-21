@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T15:40:23Z",
+ "updated_at": "2026-12-21T15:45:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T15:40:23Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 171 条；从当前候选池保留的 171 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T15:45:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 173 条；从当前候选池保留的 173 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 171,
-    "total_items": 796,
+    "new_items": 173,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
@@ -1103,6 +1103,7 @@
    "m65ea937d021c",
    "m66738359ffe4",
    "m673b54014555",
+   "m69b412b8d2f3",
    "m6b1bef014b57",
    "m6c1f3c4162b2",
    "m6c21b585fabb",
@@ -1161,6 +1162,7 @@
    "mbe327ebbd401",
    "mc069a2e7ef4b",
    "mc0d574a7047e",
+   "mc1ccc3891e17",
    "mc326b2d0efbb",
    "mc35af3404a0f",
    "mc39d20a49299",
@@ -4821,6 +4823,48 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mc1ccc3891e17",
+    "title": "PlaqueSAM——一款由人工智能驱动的智能手机系统，用于高效检测学龄前儿童牙菌斑",
+    "original_title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
+    "summary": "香港大学牙医学院团队开发了PlaqueSAM系统，可利用智能手机拍摄的口内照片检测学龄前儿童牙菌斑，并生成详细的口腔卫生报告。研究结果已发表于npj Digital Medicine。",
+    "url": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc1ccc3891e17",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc1ccc3891e17.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-21T15:40:10Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m69b412b8d2f3",
+    "title": "问答：遗传分析将14个基因与先天性心脏缺陷关联，包括四个新候选基因",
+    "original_title": "Q&A: Genetic analysis ties 14 genes to congenital heart defects, including four new candidates",
+    "summary": "奥尔登堡大学人类遗传学研究人员展示了生物信息学如何大幅加速寻找心脏缺陷遗传病因的过程。该研究发表于npj Genomic Medicine，遗传分析将14个基因与先天性心脏缺陷关联，其中四个为新候选基因。",
+    "url": "https://medicalxpress.com/news/2026-12-qa-genetic-analysis-genes-congenital.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m69b412b8d2f3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m69b412b8d2f3.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-21T15:40:06Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
