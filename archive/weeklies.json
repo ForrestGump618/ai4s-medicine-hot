@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T16:45:36Z",
+ "updated_at": "2026-12-21T16:50:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T16:45:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 181 条；从当前候选池保留的 181 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T16:50:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 189 条；从当前候选池保留的 189 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 181,
-    "total_items": 800,
+    "new_items": 189,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
@@ -145,6 +145,28 @@
        ]
       },
       {
+       "id": "ma3d64b7ba345",
+       "title": "人工智能辅助髂股血管评估预测经股动脉TAVR血管并发症",
+       "original_title": "Artificial Intelligence-Enabled Iliofemoral Vessel Assessment for Predicting Vascular Complications in Transfemoral TAVR.",
+       "summary": "研究纳入930例重度主动脉瓣狭窄行经股TAVR患者，比较AI自动测量髂股血管与专家评估的一致性及SIFAR对血管并发症的预测价值。AI与专家SIFAR判别血管并发症表现相当；主要而非次要血管并发症与5年全因死亡独立相关。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43220443/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma3d64b7ba345",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma3d64b7ba345.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Eur Heart J Cardiovasc Imaging",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 76.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "队列研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
        "id": "mf19504701ee3",
        "title": "AI辅助癌症诊断中的情境依赖性信任及对人类监督与解释的期望",
        "original_title": "Context-dependent trust in AI-assisted cancer diagnostics and expectations for human oversight and explanation.",
@@ -187,34 +209,34 @@
         "Journal Article",
         "深度学习"
        ]
-      },
-      {
-       "id": "m82e62a089f58",
-       "title": "深度学习图像重建改善PET-CT低剂量肺CT外周肺结构显示",
-       "original_title": "Deep-learning image reconstructions enhance the visualization of peripheral lung structures in low-dose lung CT from PET-CT scans, a cross-sectional, retrospective study.",
-       "summary": "回顾性横断面研究纳入52例PET/CT患者，比较FBP、ASiR和DLIR不同强度共8种重建的胸部CT图像质量。DLIR H定性和定量图像质量最佳、噪声最低、SNR最高，且DLIR强度增加与噪声逐步降低相关。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43217750/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82e62a089f58",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82e62a089f58.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Insights Imaging",
-       "published_at": "2026-12-20T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 70.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "回顾性研究",
-        "Journal Article",
-        "深度学习"
-       ]
       }
      ]
     },
     {
      "name": "基因组、单细胞与多组学",
      "items": [
+      {
+       "id": "m8b2051933152",
+       "title": "MechaGRN：机制引导的有向图网络用于基因调控网络推断",
+       "original_title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference.",
+       "summary": "MechaGRN整合自注意力、方向感知传播和高阶结构增强，显式建模TF-靶标有向调控及级联协同模式。多数据集基准显示其AUROC优于现有方法，AUPRC具竞争力，尤其在严重类别不平衡下。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43221849/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8b2051933152",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8b2051933152.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Bioinformatics",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 76.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "同行评议研究",
+        "Journal Article",
+        "图神经网络"
+       ]
+      },
       {
        "id": "mfd978a671126",
        "title": "多模态深度学习预测患者来源类器官跨癌种药物敏感性",
@@ -279,28 +301,6 @@
         "模型验证研究",
         "Journal Article",
         "机器学习"
-       ]
-      },
-      {
-       "id": "m6c1f3c4162b2",
-       "title": "CCIDeconv：单细胞数据中亚细胞细胞间相互作用解卷积的分层模型",
-       "original_title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
-       "summary": "研究开发分层模型CCIDeconv，将非空间单细胞转录组推断的细胞间相互作用通信评分解卷积到细胞质和细胞核亚细胞区室。模型整合Human Protein Atlas蛋白定位数据，在9个人类亚细胞空间转录组数据集留一验证中位复合评分0.75，细胞质和核相关评分平均R²分别为0.87和0.80。",
-       "url": "https://doi.org/10.64898/2026.03.26.714643",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c1f3c4162b2",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c1f3c4162b2.html",
-       "source_name": "biorxiv 预印本",
-       "venue": "bioRxiv",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "preprint",
-       "score": 66.5,
-       "score_label": "预印本",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "预印本（未经同行评议）",
-        "机器学习",
-        "单细胞组学"
        ]
       }
      ]
@@ -1029,6 +1029,7 @@
   "week_id": "2026-W52",
   "seen_ids": [
    "m00153d77113c",
+   "m01ea60254984",
    "m0404b538c141",
    "m087ef0c73656",
    "m08be7a4f4e30",
@@ -1048,6 +1049,7 @@
    "m172a96245266",
    "m173e336fc3d7",
    "m1782b42bcc28",
+   "m17bc2cd6376c",
    "m196ff28ced79",
    "m1c552db8dd5f",
    "m1ea6378b46d4",
@@ -1107,6 +1109,7 @@
    "m64f3a2887792",
    "m65ea937d021c",
    "m66738359ffe4",
+   "m66e11c58d8f2",
    "m673b54014555",
    "m69b412b8d2f3",
    "m6b1bef014b57",
@@ -1132,6 +1135,7 @@
    "m866605af77a9",
    "m881f1db770ea",
    "m8ad90ac40f48",
+   "m8b2051933152",
    "m8cc37a8a5b20",
    "m8cc54748acef",
    "m9043d63b1d82",
@@ -1139,17 +1143,20 @@
    "m90a29b7b5fa1",
    "m90e7a64e3bef",
    "m9189ac7db159",
+   "m9434c73c04e1",
    "m95039f3e9693",
    "m97da678c2306",
    "m97df8c2d2002",
    "m97e66c831ab1",
    "m98d0fbee8f24",
    "m9a0ccc9ca5f9",
+   "m9a484b0ab458",
    "m9b1cdb229d1f",
    "m9f6389725c93",
    "m9f6852e10446",
    "m9fcf44bac7e6",
    "ma11f9c05db51",
+   "ma3d64b7ba345",
    "ma4bd8a320eee",
    "ma4ff4c7d00aa",
    "ma55f37b442bf",
@@ -1169,6 +1176,7 @@
    "mc069a2e7ef4b",
    "mc0d574a7047e",
    "mc1ccc3891e17",
+   "mc2f816d49a95",
    "mc326b2d0efbb",
    "mc35af3404a0f",
    "mc39d20a49299",
@@ -5046,6 +5054,180 @@
      "分子与药物设计",
      "公开新闻 / 机构动态",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m17bc2cd6376c",
+    "title": "Ro首日以最佳可用现金价格在全国推出诺和诺德的Glemway®",
+    "original_title": "Ro Launches Novo's Glemway® Nationwide on Day One at the Best Available Cash Price",
+    "summary": "Ro宣布与诺和诺德合作，于首日在全国推出诺和诺德的新药Glemway®，并以最佳可用现金价格提供。该药加入后，Ro为患者提供更多个性化减重选择。",
+    "url": "https://www.prnewswire.com/news-releases/ro-launches-novos-glemway-nationwide-on-day-one-at-the-best-available-cash-price-302972958.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m17bc2cd6376c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m17bc2cd6376c.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T16:47:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "ma3d64b7ba345",
+    "title": "人工智能辅助髂股血管评估预测经股动脉TAVR血管并发症",
+    "original_title": "Artificial Intelligence-Enabled Iliofemoral Vessel Assessment for Predicting Vascular Complications in Transfemoral TAVR.",
+    "summary": "研究纳入930例重度主动脉瓣狭窄行经股TAVR患者，比较AI自动测量髂股血管与专家评估的一致性及SIFAR对血管并发症的预测价值。AI与专家SIFAR判别血管并发症表现相当；主要而非次要血管并发症与5年全因死亡独立相关。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43220443/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma3d64b7ba345",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma3d64b7ba345.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Eur Heart J Cardiovasc Imaging",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 76.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m8b2051933152",
+    "title": "MechaGRN：机制引导的有向图网络用于基因调控网络推断",
+    "original_title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference.",
+    "summary": "MechaGRN整合自注意力、方向感知传播和高阶结构增强，显式建模TF-靶标有向调控及级联协同模式。多数据集基准显示其AUROC优于现有方法，AUPRC具竞争力，尤其在严重类别不平衡下。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221849/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8b2051933152",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8b2051933152.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 76.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "图神经网络"
+    ]
+   },
+   {
+    "id": "m9a484b0ab458",
+    "title": "基于深度学习的儿童及先天性心脏病超声心动图自动测量",
+    "original_title": "Deep Learning-Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease.",
+    "summary": "研究开发EchoFocus-Measure，可从完整超声心动图自动提取18项定量参数和10项定性评估，并在内部、转诊及EchoNet-Peds队列验证。以LVEF为主要终点，中位绝对误差分别为2.8%、3.8%和6.7%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221958/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a484b0ab458",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a484b0ab458.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "NEJM AI",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 74.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mc2f816d49a95",
+    "title": "红细胞细胞外囊泡生物标志物特征可区分帕金森病",
+    "original_title": "A Biomarker Signature from Erythrocyte Extracellular Vesicles Distinguishes Parkinson's Disease.",
+    "summary": "多中心横断面研究对201例帕金森病患者和156名对照的离体生成红细胞来源细胞外囊泡进行蛋白质组分析。七蛋白特征在留出测试集中区分患者的ROC-AUC为0.84，MEMO1为反复重采样中最稳定入选特征。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43220099/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc2f816d49a95",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc2f816d49a95.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Mov Disord",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "paper",
+    "score": 65.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "精准诊断与生物标志物",
+     "多中心研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m66e11c58d8f2",
+    "title": "机器学习揭示女性运动员复发性骨应力损伤的蛋白质组特征",
+    "original_title": "Machine Learning Unveils Proteomic Signatures of Recurrent Bone Stress Injuries in Female Athletes.",
+    "summary": "研究对30名胫骨骨应力损伤女性休闲运动员进行为期一年的血清蛋白质组纵向检测，发现诊断后三周内的早期特征可区分后续复发者。基于sPLS-DA特征的分类模型准确性高，临床变量单独判别能力有限；复发者中112种蛋白差异表达并富集凝血通路。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221980/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m66e11c58d8f2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m66e11c58d8f2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Bone Miner Res",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m01ea60254984",
+    "title": "机器学习辅助利用拉曼特征识别混合物中关键类胡萝卜素构象体",
+    "original_title": "Machine-learning-assisted identification of key carotenoid conformers in mixture using Raman signatures.",
+    "summary": "研究针对α-胡萝卜素构象高度柔性导致光谱表征困难，构建机器学习辅助量子化学流程，对146个构象体的非对角库仑矩阵描述符进行三种聚类，获得化学意义明确的构象簇。该流程识别出少量代表性构象体，可降低复杂介质中光谱模拟的计算成本。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43221935/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m01ea60254984",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m01ea60254984.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Chem Phys",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9434c73c04e1",
+    "title": "通过迭代用户输入构建更好的自杀风险筛查与测量计算机自适应测试：可用性研究",
+    "original_title": "Building a Better Computerized Adaptive Test for Suicide Risk Screening and Measurement Through Iterative User Input: Usability Study.",
+    "summary": "研究针对急诊自杀风险筛查工具效率低、范围窄及工作流整合难，开发并评估整合计算机自适应测试与电子健康记录机器学习的CAT-SSE。开发采用以用户为中心的4阶段设计，纳入急诊临床医生和患者迭代反馈，并评估可用性、可接受性、适当性和可行性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222054/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9434c73c04e1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9434c73c04e1.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Form Res",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 64.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
