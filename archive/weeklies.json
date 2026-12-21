@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T16:30:37Z",
+ "updated_at": "2026-12-21T16:35:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T16:30:37Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 180 条；从当前候选池保留的 180 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T16:35:37Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 181 条；从当前候选池保留的 181 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 180,
-    "total_items": 799,
+    "new_items": 181,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
@@ -1194,6 +1194,7 @@
    "me1def64ac47c",
    "me55a3729fc5b",
    "me68bd4d0b8a3",
+   "me886eb53be01",
    "me8f1e7af7c04",
    "meaba54144dbb",
    "mef1ffc3ffd33",
@@ -5024,6 +5025,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me886eb53be01",
+    "title": "本科生用蛋白质工程研究肺癌",
+    "original_title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
+    "summary": "高中生戈尔茨坦在斯坦福实验室用蛋白质工程研究肺癌，并加深了对遗传学和表观遗传调控的理解。现为斯坦福本科生的他通过SIMR进入Chua实验室，聚焦NAD⁺依赖性赖氨酸去乙酰化酶SIRT7，构建选择性丧失去乙酰化酶功能的突变体，以研究其催化活性哪些部分影响肺癌的癌症表型。",
+    "url": "https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me886eb53be01",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me886eb53be01.html",
+    "source_name": "GEN · Genetic Engineering & Biotechnology News",
+    "venue": "GEN · Genetic Engineering & Biotechnology News",
+    "published_at": "2026-12-21T16:29:51Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 54.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态",
+     "蛋白质设计"
     ]
    }
   ]
