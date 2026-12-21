@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:45:35Z",
+ "updated_at": "2026-12-21T17:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:45:35Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 196 条；从当前候选池保留的 196 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:50:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 199 条；从当前候选池保留的 199 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 196,
-    "total_items": 793,
+    "new_items": 199,
+    "total_items": 794,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1124,6 +1124,7 @@
    "m6c1f3c4162b2",
    "m6c21b585fabb",
    "m6caca0d1bd75",
+   "m6da52795cc56",
    "m6fd6d57b439e",
    "m70f3af9c4bba",
    "m71ac887176d2",
@@ -1151,11 +1152,13 @@
    "m90a29b7b5fa1",
    "m90e7a64e3bef",
    "m9189ac7db159",
+   "m924526463c37",
    "m9434c73c04e1",
    "m95039f3e9693",
    "m97da678c2306",
    "m97df8c2d2002",
    "m97e66c831ab1",
+   "m984c40005c40",
    "m98d0fbee8f24",
    "m9a0ccc9ca5f9",
    "m9a484b0ab458",
@@ -5385,6 +5388,67 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m6da52795cc56",
+    "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+    "original_title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+    "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling f…",
+    "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6da52795cc56",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6da52795cc56.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-21T17:47:33Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 69.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m984c40005c40",
+    "title": "What's next in orthopaedics? AAOS spotlights five trends to watch in 2027",
+    "original_title": "What's next in orthopaedics? AAOS spotlights five trends to watch in 2027",
+    "summary": "Emerging science, evolving musculoskeletal treatments and challenges to patient access take center stage at the AAOS 2027 Annual Meeting in Las Vegas. ROSEMONT, Ill., Dec. 21, 2026 /PRNewswire/ -- From the growing influence of weight-loss medications on joint…",
+    "url": "https://www.prnewswire.com/news-releases/whats-next-in-orthopaedics-aaos-spotlights-five-trends-to-watch-in-2027-302972970.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m984c40005c40",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m984c40005c40.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T17:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m924526463c37",
+    "title": "InventHelp Inventor Develops Specialized Stool Collection Bag (SGM-772)",
+    "original_title": "InventHelp Inventor Develops Specialized Stool Collection Bag (SGM-772)",
+    "summary": "PITTSBURGH, Dec. 21, 2026 /PRNewswire/ -- \"Hospitals currently use invasive stool collection bags that require insertion into the patient and are very uncomfortable. I thought there could be an improved alternative,\" said an inventor from Miami, Florida. As a…",
+    "url": "https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-specialized-stool-collection-bag-sgm-772-302972148.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m924526463c37",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m924526463c37.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T17:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
