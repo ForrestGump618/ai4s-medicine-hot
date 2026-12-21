@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T08:15:15Z",
+ "updated_at": "2026-12-21T08:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T08:15:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 105 条；从当前候选池保留的 105 条中精选 20 条，覆盖 10 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T08:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 107 条；从当前候选池保留的 107 条中精选 20 条，覆盖 10 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 105,
-    "total_items": 799,
+    "new_items": 107,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 10,
     "events": 0,
@@ -1066,6 +1066,7 @@
    "m2fca2567f25c",
    "m30024e0deb85",
    "m3273df84ca99",
+   "m357af7ac64fa",
    "m3680c8d1e07e",
    "m3b6954973713",
    "m3df28cf4c9b3",
@@ -1138,6 +1139,7 @@
    "mdacb084541fa",
    "mde808bc615aa",
    "me147da9a24c6",
+   "me1a9c0c2d798",
    "me1def64ac47c",
    "me68bd4d0b8a3",
    "mef1ffc3ffd33",
@@ -3381,6 +3383,48 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "多模态模型"
+    ]
+   },
+   {
+    "id": "me1a9c0c2d798",
+    "title": "Couzin 模型：从昆虫聚集到鸟群齐飞，集体记忆如何涌现？",
+    "original_title": "Couzin 模型：从昆虫聚集到鸟群齐飞，集体记忆如何涌现？",
+    "summary": "Couzin模型用排斥、对齐与吸引三种局部相互作用规则，揭示仅改变相互作用空间范围即可产生不同集体运动状态。群体即使个体没有显式记忆能力，也能保留过去影响并表现出集体记忆。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739157&idx=2&sn=ddd8f97f571f38c5bf64188724e7fe08",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1a9c0c2d798",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1a9c0c2d798.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-21T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m357af7ac64fa",
+    "title": "PNAS：全球轮耕森林的自适应自组织",
+    "original_title": "PNAS：全球轮耕森林的⾃适应⾃组织",
+    "summary": "全球18个轮耕森林研究区中16个的斑块规模呈幂律分布，空间相关长度约548米。基于主体模型显示，农户劳动互惠、社会规范与选址习惯可通过局部互动自发形成跨尺度空间秩序，在农业生产与森林恢复间维持动态平衡。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739157&idx=1&sn=c93893b97b1c6e994863659a41308d1f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m357af7ac64fa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m357af7ac64fa.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-21T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
