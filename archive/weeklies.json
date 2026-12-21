@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T16:15:18Z",
+ "updated_at": "2026-12-21T16:20:23Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T16:15:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 175 条；从当前候选池保留的 175 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T16:20:23Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 178 条；从当前候选池保留的 178 条中精选 20 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 175,
-    "total_items": 796,
+    "new_items": 178,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 6,
     "events": 0,
@@ -353,6 +353,28 @@
        ]
       },
       {
+       "id": "md2aec93bae29",
+       "title": "迈向AI辅助风险评估与早期诊断决策支持系统的实施",
+       "original_title": "Towards the Implementation of an AI‐assisted Decision Support System for Risk Assessment and Early Diagnosis.",
+       "summary": "PREDICTOM开发分阶段AI辅助框架，整合数字、生物和多模态标志物用于阿尔茨海默病风险评估。模型覆盖家庭自评、初级保健和记忆门诊三阶段，示例模型显示多模态数据分阶段风险预测的可行性。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43215778/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md2aec93bae29",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md2aec93bae29.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Alzheimers Dement",
+       "published_at": "2026-12-19T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 79.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "队列研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
        "id": "m7ce992697130",
        "title": "协同心肌灌注异质性与临床动态预测PCI术后风险：17节段解剖对齐多模态深度学习",
        "original_title": "Synergizing Myocardial Perfusion Heterogeneity and Clinical Dynamics for Post-Percutaneous Coronary Intervention Risk Stratification: A 17-Slot Anatomically Aligned Multimodal Deep Learning Approach.",
@@ -372,28 +394,6 @@
         "外部验证研究",
         "Journal Article",
         "深度学习"
-       ]
-      },
-      {
-       "id": "m4a0c617db969",
-       "title": "开发专用机器学习力场以捕捉水相金属离子的多体效应",
-       "original_title": "Capturing Many-Body Effects for Metal Ions in Aqueous Phase through Developing Specialized Machine Learning Force Fields.",
-       "summary": "研究指出现有材料训练的MACE基础模型会错误预测水相Zn2+配位数，遂用CREST增强采样生成量子力学参考数据，并为Zn2+、Ca2+和La3+训练专用E(3)等变MACE模型。模型准确重现水合结构、配位数分布和水交换动力学，与实验及AIMD高度一致，并优于经典力场。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219119/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a0c617db969",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a0c617db969.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Theory Comput",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 69.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "模型验证研究",
-        "Journal Article",
-        "基础模型"
        ]
       }
      ]
@@ -1062,6 +1062,7 @@
    "m27512015a9e6",
    "m29bd3b39e52b",
    "m2a9642afeb20",
+   "m2c4642dae43b",
    "m2c7e9b3414a0",
    "m2d35f6a477ed",
    "m2fca2567f25c",
@@ -1123,6 +1124,7 @@
    "m7faa8511888c",
    "m80043df10b09",
    "m82e62a089f58",
+   "m837e8b2eb71f",
    "m83d3b8b6796d",
    "m85aeb4c5fe84",
    "m866605af77a9",
@@ -1178,6 +1180,7 @@
    "mcaf74da39dd5",
    "mcce3922fea13",
    "mcf5bba83a19f",
+   "md2aec93bae29",
    "md424a7ffc4b9",
    "md908e9f70d46",
    "mdacb084541fa",
@@ -4913,6 +4916,72 @@
     "tags": [
      "医学影像与计算病理",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md2aec93bae29",
+    "title": "迈向AI辅助风险评估与早期诊断决策支持系统的实施",
+    "original_title": "Towards the Implementation of an AI‐assisted Decision Support System for Risk Assessment and Early Diagnosis.",
+    "summary": "PREDICTOM开发分阶段AI辅助框架，整合数字、生物和多模态标志物用于阿尔茨海默病风险评估。模型覆盖家庭自评、初级保健和记忆门诊三阶段，示例模型显示多模态数据分阶段风险预测的可行性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215778/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md2aec93bae29",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md2aec93bae29.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Alzheimers Dement",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 79.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "队列研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m837e8b2eb71f",
+    "title": "一个用于阿尔茨海默病群体水平因果建模的文献驱动框架",
+    "original_title": "A Literature‐driven Framework for Population‐level Causal Modeling of Alzheimer's Disease.",
+    "summary": "研究旨在构建文献驱动的群体水平ADRD有向无环图，系统提取高质量研究中的因果知识。流程包括摘要筛选、基于LLM和PICO的因果三元组提取及人工验证，并用100篇摘要人工标注评估质量。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215593/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m837e8b2eb71f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m837e8b2eb71f.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Alzheimers Dement",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 71.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "随机对照试验",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m2c4642dae43b",
+    "title": "应用影像报告自然语言处理识别>1 cm脑出血及淀粉样蛋白相关影像异常",
+    "original_title": "Natural Language Processing of Imaging Reports to Identify Intracerebral Hemorrhage >1 cm and Amyloid‐related Imaging Abnormalities.",
+    "summary": "研究开发并验证基于电子病历影像报告叙述的NLP算法，以识别ARIA-E、ARIA-H和>1 cm脑出血。算法使用Healthix健康信息交换平台2022年至2025年65岁以上患者的影像报告数据。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215764/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2c4642dae43b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2c4642dae43b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Alzheimers Dement",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 64.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "自然语言处理"
     ]
    }
   ]
