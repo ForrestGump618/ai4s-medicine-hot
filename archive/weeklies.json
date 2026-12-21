@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T04:30:36Z",
+ "updated_at": "2026-12-21T04:35:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T04:30:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 29 条；从当前候选池保留的 29 条中精选 18 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T04:35:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 35 条；从当前候选池保留的 35 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 29,
-    "total_items": 818,
-    "selected_items": 18,
-    "groups": 8,
+    "new_items": 35,
+    "total_items": 816,
+    "selected_items": 20,
+    "groups": 9,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 184
@@ -117,75 +117,52 @@
      ]
     },
     {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "m172a96245266",
-       "title": "离子特异性界面组织与纤维蛋白原构象动力学：全长原子建模与实验启示",
-       "original_title": "Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments",
-       "summary": "结合模板辅助AlphaFold2、原子分子动力学、DLS和EDS，重建六链纤维蛋白原，揭示C结构域与N端相互作用调控的紧凑、伸展及不对称中间构象。含磷酸盐环境在组装相关区域呈构象依赖性离子吸附，却未一致诱导C结构域解离，盐依赖流体力学半径变化还可能反映分子间缔合。",
-       "url": "https://doi.org/10.64898/2026.12.17.774773",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m172a96245266",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m172a96245266.html",
-       "source_name": "biorxiv 预印本",
-       "venue": "bioRxiv",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "preprint",
-       "score": 54.0,
-       "score_label": "预印本",
-       "tags": [
-        "分子与药物设计",
-        "预印本（未经同行评议）",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "m71ac887176d2",
-       "title": "膜蛋白分子伴侣PEX19的α4螺旋促进底物溶解性及复合物稳定性",
-       "original_title": "The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability",
-       "summary": "结合AlphaFold3预测与生化动力学分析，研究PEX19如何识别并保护尾锚定过氧化物酶体膜蛋白PEX26。PEX26 C端尾区缺失降低跨膜域与PEX19接触概率并削弱抗聚集保护；PEX19 α4螺旋三精氨酸突变降低底物溶解性，并使复合物估计解离速率增大约20倍。",
-       "url": "https://doi.org/10.64898/2026.12.17.774979",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71ac887176d2",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71ac887176d2.html",
-       "source_name": "biorxiv 预印本",
-       "venue": "bioRxiv",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "preprint",
-       "score": 53.9,
-       "score_label": "预印本",
-       "tags": [
-        "分子与药物设计",
-        "预印本（未经同行评议）",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "mc326b2d0efbb",
-       "title": "歌礼启动ASC36_37o FDC美国I期研究：潜在同类首创每周一次口服四重肽激动剂，靶向四个已验证靶点，用于肥胖治疗",
-       "original_title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
-       "summary": "歌礼宣布ASC36_37o FDC美国I期研究启动。该固定剂量复方为潜在同类首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖；非人灵长类数据显示其半衰期长达约200小时，支持每周一次口服给药。",
-       "url": "https://www.prnewswire.com/news-releases/ascletis-announces-initiation-of-us-phase-i-study-of-asc3637o-fdc-a-potentially-first-in-class-once-weekly-oral-quadruple-peptide-agonist-targeting-amylin-receptor-glp-1r-gipr-and-gcgr-for-the-treatment-of-obesity-302971744.html",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc326b2d0efbb",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc326b2d0efbb.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-21T00:10:00Z",
-       "group": "分子与药物设计",
-       "type": "news",
-       "score": 44.0,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "分子与药物设计",
-        "公开新闻 / 机构动态"
-       ]
-      }
-     ]
-    },
-    {
      "name": "医学影像与计算病理",
      "items": [
+      {
+       "id": "mf19504701ee3",
+       "title": "AI辅助癌症诊断中的情境依赖性信任及对人类监督与解释的期望",
+       "original_title": "Context-dependent trust in AI-assisted cancer diagnostics and expectations for human oversight and explanation.",
+       "summary": "横断面便利调查中386名成人按固定顺序评价放射二次阅片、数字病理、风险分层及AI-医生分歧四种癌症诊断情境，评分依次降低（4.12至3.31/5）。同意度≥4分别为79.0%、69.2%、50.3%、44.3%，并考察临床实施前对医生责任与解释的期望。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43217856/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf19504701ee3",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf19504701ee3.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Int J Med Inform",
+       "published_at": "2026-12-19T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 75.8,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "横断面研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "mcce3922fea13",
+       "title": "FD3-Net：用于组织病理图像分类的模糊双流三色融合网络",
+       "original_title": "FD3-Net: Fuzzy Dual-Stream Tri-chromatic Fusion Network for histopathology image classification.",
+       "summary": "提出FD3-Net模糊双流三色融合网络，并行处理RGB、HSV和CIELUV图像，以跨颜色注意力和模糊秩集成头融合决策，并加入FFT高通滤波。模型仅1.05M参数，较ResNet-50减少95%，在BreakHis上评估。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43217877/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcce3922fea13",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcce3922fea13.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Comput Biol Chem",
+       "published_at": "2026-12-19T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 70.2,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "同行评议研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
       {
        "id": "m82e62a089f58",
        "title": "深度学习图像重建改善PET-CT低剂量肺CT外周肺结构显示",
@@ -228,27 +205,6 @@
         "同行评议研究",
         "Journal Article",
         "生成式模型"
-       ]
-      },
-      {
-       "id": "m4e725d7fb339",
-       "title": "血浆蛋白质组学与磁共振成像整合分析用于阿尔茨海默病和认知功能",
-       "original_title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
-       "summary": "提出处理分块缺失数据的双机器学习框架DML-BM，在UK Biobank 97,070人中关联402个生物标志物特征与AD替代评分及11项认知性状。血浆GFAP、NEFL、SYT1与AD替代评分显著正相关，VGF负相关；视觉网络连接在认知性状中最共享，DML-BM发现6项AD替代关联而完整病例仅2项。",
-       "url": "https://arxiv.org/abs/2612.29947v1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e725d7fb339",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e725d7fb339.html",
-       "source_name": "arXiv 预印本",
-       "venue": "arXiv",
-       "published_at": "2026-12-18T03:12:51Z",
-       "group": "医学影像与计算病理",
-       "type": "preprint",
-       "score": 51.5,
-       "score_label": "预印本",
-       "tags": [
-        "医学影像与计算病理",
-        "预印本（未经同行评议）",
-        "机器学习"
        ]
       }
      ]
@@ -349,6 +305,28 @@
        ]
       },
       {
+       "id": "m0ab08c9c581b",
+       "title": "丝素微纤维纺织体域传感器网络用于可穿戴生理监测",
+       "original_title": "Silk Microfiber-Based Textile Body-Area Sensor Network for Wearable Physiological Monitoring.",
+       "summary": "研究构建丝素微纤维基压阻纺织体域传感器网络，模块化可多部位集成，兼具可穿戴性、贴合性和生物相容性，并在≤12 kPa范围具124.1 kPa−1灵敏度、<20 ms响应和0.9 Pa检测限。结合深度学习可识别运动状态相关脉搏模式，准确率98.4%。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43218196/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ab08c9c581b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ab08c9c581b.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Adv Sci (Weinh)",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 65.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "同行评议研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
        "id": "m30024e0deb85",
        "title": "多周数字化饮食记录与可穿戴活动解析葡萄糖、胰岛素、炎症和载脂蛋白B的饮食运动权衡",
        "original_title": "Multiweek digital food logging and wearable activity resolve diet and exercise trade-offs across glucose, insulin, inflammation, and apolipoprotein B",
@@ -367,6 +345,54 @@
         "生理监测与数字健康",
         "预印本（未经同行评议）",
         "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "m7ce992697130",
+       "title": "协同心肌灌注异质性与临床动态预测PCI术后风险：17节段解剖对齐多模态深度学习",
+       "original_title": "Synergizing Myocardial Perfusion Heterogeneity and Clinical Dynamics for Post-Percutaneous Coronary Intervention Risk Stratification: A 17-Slot Anatomically Aligned Multimodal Deep Learning Approach.",
+       "summary": "该研究开发多模态深度学习框架，融合心肌灌注极图空间特征与临床动态轨迹，并按AHA 17节段对齐，预测STEMI患者直接PCI后1年MACE。447例中91例发生MACE，测试AUC 0.925（95%CI 0.871–0.979），优于对照模型。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43218247/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ce992697130",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ce992697130.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Am Heart Assoc",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 75.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "外部验证研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "m95039f3e9693",
+       "title": "呼出气冷凝液代谢组学发现尸胺与酒精相关肝病高炎症及不良结局相关",
+       "original_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
+       "summary": "研究对酒精相关肝炎、酒精相关肝硬化和健康对照的呼出气冷凝液及血浆进行UHPLC-HRMS代谢组学，发现SAH患者具有独特呼气代谢谱且与血浆高度一致。机器学习筛选生物标志物并在独立队列验证，尸胺与高炎症及30天死亡风险相关。",
+       "url": "https://doi.org/10.64898/2026.12.16.26370605",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m95039f3e9693",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m95039f3e9693.html",
+       "source_name": "medrxiv 预印本",
+       "venue": "medRxiv",
+       "published_at": "2026-12-18T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "preprint",
+       "score": 55.0,
+       "score_label": "预印本",
+       "tags": [
+        "疾病管理与治疗决策",
+        "预印本（未经同行评议）",
+        "机器学习"
        ]
       }
      ]
@@ -393,6 +419,33 @@
         "临床研究与真实世界证据",
         "预印本（未经同行评议）",
         "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "ma891f588422d",
+       "title": "循环microRNA-蛋白特征预测儿童扩张型心肌病结局",
+       "original_title": "Circulating MicroRNA-Protein Signatures Predict Outcomes in Pediatric Dilated Cardiomyopathy.",
+       "summary": "研究对急性心衰就诊时血清样本行RNA测序和SomaScan，比较儿童扩张型心肌病不良结局与左室功能恢复者的循环microRNA和蛋白特征。COL2A1、CXCL12、ADGRF5及miR-874-3p、miR-335-3p、miR-323a-3p区分效能强（AUC 0.92），通路分析提示心脏重塑、纤维化和炎症信号。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43218221/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma891f588422d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma891f588422d.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Am Heart Assoc",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 60.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "队列研究",
+        "Journal Article",
+        "机器学习"
        ]
       }
      ]
@@ -425,26 +478,27 @@
      ]
     },
     {
-     "name": "疾病管理与治疗决策",
+     "name": "精准诊断与生物标志物",
      "items": [
       {
-       "id": "m95039f3e9693",
-       "title": "呼出气冷凝液代谢组学发现尸胺与酒精相关肝病高炎症及不良结局相关",
-       "original_title": "Exhaled Breath Condensate Metabolomics Identifies Cadaverine linked to Hyper-inflammation and Poor Outcomes in Alcohol-Associated Liver Disease",
-       "summary": "研究对酒精相关肝炎、酒精相关肝硬化和健康对照的呼出气冷凝液及血浆进行UHPLC-HRMS代谢组学，发现SAH患者具有独特呼气代谢谱且与血浆高度一致。机器学习筛选生物标志物并在独立队列验证，尸胺与高炎症及30天死亡风险相关。",
-       "url": "https://doi.org/10.64898/2026.12.16.26370605",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m95039f3e9693",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m95039f3e9693.html",
-       "source_name": "medrxiv 预印本",
-       "venue": "medRxiv",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "preprint",
-       "score": 55.0,
-       "score_label": "预印本",
+       "id": "mc0d574a7047e",
+       "title": "颗粒蛋白冠增强唾液深度蛋白质组学用于鼻咽癌诊断",
+       "original_title": "Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.",
+       "summary": "研究开发ProteoCoro-Sal流程，结合深度谱库构建与颗粒富集，构建逾万种蛋白谱库，并确定10 µm SiO2富集最佳，使鉴定数增加89%。临床唾液鉴定7000余种蛋白，机器学习筛选的20蛋白组合区分鼻咽癌与健康对照AUC 0.972；NME1验证显示细胞背景依赖效应。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43218191/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc0d574a7047e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc0d574a7047e.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Adv Sci (Weinh)",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "精准诊断与生物标志物",
+       "type": "paper",
+       "score": 64.8,
+       "score_label": "期刊论文",
        "tags": [
-        "疾病管理与治疗决策",
-        "预印本（未经同行评议）",
+        "精准诊断与生物标志物",
+        "同行评议研究",
+        "Journal Article",
         "机器学习"
        ]
       }
@@ -982,6 +1036,7 @@
  "state": {
   "week_id": "2026-W52",
   "seen_ids": [
+   "m0ab08c9c581b",
    "m145808fecaba",
    "m172a96245266",
    "m173e336fc3d7",
@@ -1000,6 +1055,7 @@
    "m71ac887176d2",
    "m73e69e1fce4d",
    "m7cabded87e41",
+   "m7ce992697130",
    "m82e62a089f58",
    "m85aeb4c5fe84",
    "m866605af77a9",
@@ -1007,10 +1063,14 @@
    "m95039f3e9693",
    "m97df8c2d2002",
    "ma4bd8a320eee",
+   "ma891f588422d",
+   "mc0d574a7047e",
    "mc326b2d0efbb",
    "mc4f35ec76e1e",
    "mca0214f41a85",
-   "md424a7ffc4b9"
+   "mcce3922fea13",
+   "md424a7ffc4b9",
+   "mf19504701ee3"
   ],
   "pool": [
    {
@@ -1622,6 +1682,138 @@
      "预印本（未经同行评议）",
      "生成式模型",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m7ce992697130",
+    "title": "协同心肌灌注异质性与临床动态预测PCI术后风险：17节段解剖对齐多模态深度学习",
+    "original_title": "Synergizing Myocardial Perfusion Heterogeneity and Clinical Dynamics for Post-Percutaneous Coronary Intervention Risk Stratification: A 17-Slot Anatomically Aligned Multimodal Deep Learning Approach.",
+    "summary": "该研究开发多模态深度学习框架，融合心肌灌注极图空间特征与临床动态轨迹，并按AHA 17节段对齐，预测STEMI患者直接PCI后1年MACE。447例中91例发生MACE，测试AUC 0.925（95%CI 0.871–0.979），优于对照模型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218247/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ce992697130",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ce992697130.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Am Heart Assoc",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 75.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m0ab08c9c581b",
+    "title": "丝素微纤维纺织体域传感器网络用于可穿戴生理监测",
+    "original_title": "Silk Microfiber-Based Textile Body-Area Sensor Network for Wearable Physiological Monitoring.",
+    "summary": "研究构建丝素微纤维基压阻纺织体域传感器网络，模块化可多部位集成，兼具可穿戴性、贴合性和生物相容性，并在≤12 kPa范围具124.1 kPa−1灵敏度、<20 ms响应和0.9 Pa检测限。结合深度学习可识别运动状态相关脉搏模式，准确率98.4%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218196/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ab08c9c581b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ab08c9c581b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Adv Sci (Weinh)",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 65.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mc0d574a7047e",
+    "title": "颗粒蛋白冠增强唾液深度蛋白质组学用于鼻咽癌诊断",
+    "original_title": "Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis.",
+    "summary": "研究开发ProteoCoro-Sal流程，结合深度谱库构建与颗粒富集，构建逾万种蛋白谱库，并确定10 µm SiO2富集最佳，使鉴定数增加89%。临床唾液鉴定7000余种蛋白，机器学习筛选的20蛋白组合区分鼻咽癌与健康对照AUC 0.972；NME1验证显示细胞背景依赖效应。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218191/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc0d574a7047e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc0d574a7047e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Adv Sci (Weinh)",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "paper",
+    "score": 64.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "精准诊断与生物标志物",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "ma891f588422d",
+    "title": "循环microRNA-蛋白特征预测儿童扩张型心肌病结局",
+    "original_title": "Circulating MicroRNA-Protein Signatures Predict Outcomes in Pediatric Dilated Cardiomyopathy.",
+    "summary": "研究对急性心衰就诊时血清样本行RNA测序和SomaScan，比较儿童扩张型心肌病不良结局与左室功能恢复者的循环microRNA和蛋白特征。COL2A1、CXCL12、ADGRF5及miR-874-3p、miR-335-3p、miR-323a-3p区分效能强（AUC 0.92），通路分析提示心脏重塑、纤维化和炎症信号。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218221/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma891f588422d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma891f588422d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Am Heart Assoc",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 60.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mf19504701ee3",
+    "title": "AI辅助癌症诊断中的情境依赖性信任及对人类监督与解释的期望",
+    "original_title": "Context-dependent trust in AI-assisted cancer diagnostics and expectations for human oversight and explanation.",
+    "summary": "横断面便利调查中386名成人按固定顺序评价放射二次阅片、数字病理、风险分层及AI-医生分歧四种癌症诊断情境，评分依次降低（4.12至3.31/5）。同意度≥4分别为79.0%、69.2%、50.3%、44.3%，并考察临床实施前对医生责任与解释的期望。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217856/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf19504701ee3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf19504701ee3.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int J Med Inform",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 75.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "横断面研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mcce3922fea13",
+    "title": "FD3-Net：用于组织病理图像分类的模糊双流三色融合网络",
+    "original_title": "FD3-Net: Fuzzy Dual-Stream Tri-chromatic Fusion Network for histopathology image classification.",
+    "summary": "提出FD3-Net模糊双流三色融合网络，并行处理RGB、HSV和CIELUV图像，以跨颜色注意力和模糊秩集成头融合决策，并加入FFT高通滤波。模型仅1.05M参数，较ResNet-50减少95%，在BreakHis上评估。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217877/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcce3922fea13",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcce3922fea13.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Comput Biol Chem",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 70.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
