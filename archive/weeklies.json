@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T20:00:17Z",
+ "updated_at": "2026-12-21T20:05:42Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T20:00:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 211 条；从当前候选池保留的 211 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T20:05:42Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 212 条；从当前候选池保留的 212 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 211,
-    "total_items": 797,
+    "new_items": 212,
+    "total_items": 795,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1088,6 +1088,7 @@
    "m334db0bd070f",
    "m357af7ac64fa",
    "m3680c8d1e07e",
+   "m36f76c817cb8",
    "m3aee335e7ef7",
    "m3b6954973713",
    "m3d3e02e6dd70",
@@ -5716,6 +5717,26 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "强化学习"
+    ]
+   },
+   {
+    "id": "m36f76c817cb8",
+    "title": "全美首个社区药房用药错误报告项目揭示主要用药错误风险",
+    "original_title": "Nation's First Community Pharmacy Error Reporting Program Reveals Top Medication Error Risks",
+    "summary": "加州药房委员会推出了全美首个由州政府强制要求、专门针对社区药房的用药错误报告项目。该项目首次提供洞见，说明如何在这一独特的执业环境中改进安全性。",
+    "url": "https://www.prnewswire.com/news-releases/nations-first-community-pharmacy-error-reporting-program-reveals-top-medication-error-risks-302973105.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m36f76c817cb8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m36f76c817cb8.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T20:04:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
