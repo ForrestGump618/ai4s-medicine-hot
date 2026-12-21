@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T23:35:15Z",
+ "updated_at": "2026-12-21T23:40:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T23:35:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 239 条；从当前候选池保留的 239 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-21T23:40:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 240 条；从当前候选池保留的 240 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 239,
+    "new_items": 240,
     "total_items": 789,
     "selected_items": 20,
     "groups": 8,
@@ -1144,6 +1144,7 @@
    "m5a1ae53d8cd4",
    "m5a7c062afa2f",
    "m5af7a0b20e91",
+   "m5d26c76bff70",
    "m5e60dae92478",
    "m60159fdecb0d",
    "m613620243bb7",
@@ -6364,6 +6365,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m5d26c76bff70",
+    "title": "2型糖尿病风险模型的跨机构验证：评估两个临床队列中局部特征归因稳定性与人口学子组校准",
+    "original_title": "Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts",
+    "summary": "研究按TRIPOD+AI指南在两个独立成人队列（共2768人）进行多队列验证，分别用于模型开发与漂移压力测试、跨机构外部验证。评估随机森林、XGBoost、直方图梯度提升和加权逻辑回归在七种临床偏移及三种测量噪声下的个体解释一致性和亚组校准。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5d26c76bff70",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5d26c76bff70.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 66.3,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
