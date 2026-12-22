@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T04:30:33Z",
+ "updated_at": "2026-12-22T04:35:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T04:30:33Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 275 条；从当前候选池保留的 275 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T04:35:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 298 条；从当前候选池保留的 298 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 275,
-    "total_items": 784,
+    "new_items": 298,
+    "total_items": 788,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -96,23 +96,23 @@
        ]
       },
       {
-       "id": "m6a7ae0022445",
-       "title": "监督机器学习与大语言模型基于粤语儿童声调序列表现筛查言语相关困难的比较评估",
-       "original_title": "A Comparative Evaluation of Supervised Machine Learning and Large Language Models for Screening Speech-Related Difficulties From Tone-Sequencing Performance in Cantonese-Speaking Children.",
-       "summary": "研究评估监督机器学习与提示式大语言模型能否基于粤语儿童声调序列任务表现进行探索性筛查分类，样本含63名典型发育儿童和37名临床非典型儿童。在声调一致性特征下，少样本思维树条件平均F1为0.578，接近支持向量机最佳结果0.574。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43222484/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6a7ae0022445",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6a7ae0022445.html",
+       "id": "m34ba140028a2",
+       "title": "大语言模型增强的生存分析",
+       "original_title": "Large language models-enhanced survival analysis.",
+       "summary": "研究提出LLM-SA框架，将生成式人工智能整合到生存分析中，自动把结构化协变量转化为融入临床相关背景知识的文本表示。该框架让大语言模型结合患者协变量与人群层面临床预后知识，生成数值预后估计和自由文本临床叙述，并以堆叠集成融合异质信号。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43223293/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m34ba140028a2",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m34ba140028a2.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "J Speech Lang Hear Res",
+       "venue": "J Biomed Inform",
        "published_at": "2026-12-21T00:00:00Z",
        "group": "临床推理与决策支持",
        "type": "paper",
-       "score": 85.9,
+       "score": 86.2,
        "score_label": "期刊论文",
        "tags": [
         "临床推理与决策支持",
-        "同行评议研究",
+        "队列研究",
         "Journal Article",
         "大语言模型"
        ]
@@ -142,6 +142,28 @@
         "同行评议研究",
         "Journal Article",
         "深度学习"
+       ]
+      },
+      {
+       "id": "ma186e909fbf2",
+       "title": "TearSense：基于元集成机器学习架构的2,369例肩袖再撕裂预测器",
+       "original_title": "TearSense: Rotator Cuff Retear Predictor Using a Meta-Ensemble Machine Learning Architecture on 2,369 Cases.",
+       "summary": "研究基于2369例原发性关节镜肩袖修复患者开发并验证机器学习工具TearSense，采用双层元集成架构，以CatBoost、XGBoost、随机森林和LightGBM为基学习器。模型利用折外预测训练以减少数据泄漏，并结合特征工程与特征扩展来估计再撕裂概率。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43223341/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma186e909fbf2",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma186e909fbf2.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Shoulder Elbow Surg",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 78.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "前瞻性队列研究",
+        "Journal Article",
+        "机器学习"
        ]
       },
       {
@@ -186,28 +208,6 @@
         "队列研究",
         "Journal Article",
         "机器学习"
-       ]
-      },
-      {
-       "id": "mf19504701ee3",
-       "title": "AI辅助癌症诊断中的情境依赖性信任及对人类监督与解释的期望",
-       "original_title": "Context-dependent trust in AI-assisted cancer diagnostics and expectations for human oversight and explanation.",
-       "summary": "横断面便利调查中386名成人按固定顺序评价放射二次阅片、数字病理、风险分层及AI-医生分歧四种癌症诊断情境，评分依次降低（4.12至3.31/5）。同意度≥4分别为79.0%、69.2%、50.3%、44.3%，并考察临床实施前对医生责任与解释的期望。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43217856/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf19504701ee3",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf19504701ee3.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Int J Med Inform",
-       "published_at": "2026-12-19T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 75.8,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "横断面研究",
-        "Journal Article",
-        "人工智能"
        ]
       }
      ]
@@ -377,6 +377,82 @@
      ]
     },
     {
+     "name": "药物发现与药理",
+     "items": [
+      {
+       "id": "m910d012c946b",
+       "title": "HYDeepGen: A hybrid deep learning and genetic algorithm framework for multi-property optimization in de novo anticancer drug design.",
+       "original_title": "HYDeepGen: A hybrid deep learning and genetic algorithm framework for multi-property optimization in de novo anticancer drug design.",
+       "summary": "Chemical space, approximating 1060 compounds, remains a major barrier to anticancer drug discovery.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43222922/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m910d012c946b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m910d012c946b.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Comput Biol Chem",
+       "published_at": "2026-12-19T00:00:00Z",
+       "group": "药物发现与药理",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "药物发现与药理",
+        "同行评议研究",
+        "Journal Article",
+        "生成式模型"
+       ]
+      },
+      {
+       "id": "m931a7af19683",
+       "title": "面向候选药物分子性质自由形式与开放式预测的多模态大语言模型",
+       "original_title": "A multi-modal large language model for free-form and open-ended prediction of properties of candidate drug molecules.",
+       "summary": "研究提出多模态大语言模型DrugChat，将分子图与图像编码器同指令微调大语言模型结合，可自由文本预测适应证、药效学和作用机制等复杂性质。该模型经大规模分子-生物活性记录预训练，支持基于提示的多任务泛化与多轮交互，在自由形式和结构化任务（含留出FS-Mol任务）上表现良好。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43223195/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m931a7af19683",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m931a7af19683.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Cell Rep Methods",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "药物发现与药理",
+       "type": "paper",
+       "score": 86.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "药物发现与药理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "m777d86c93487",
+       "title": "从被动存储库到推理基础设施：将神经符号AI与计算伦理嵌入下一代电子健康记录",
+       "original_title": "From Passive Repositories to Reasoning Infrastructure: Embedding Neuro-Symbolic AI and Computational Ethics into Next-Generation Electronic Health Records.",
+       "summary": "电子健康记录虽已普及，却仍是受文档和付费需求塑造的被动存储库，AI多以附加模型查询静态数据库的方式整合。研究提出可计算EHR参考架构，整合可执行知识对象、透明神经符号推理引擎与运行时治理层，并以合成心衰病例评估可行性。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43223619/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m777d86c93487",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m777d86c93487.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Methods Inf Med",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 75.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床研究与真实世界证据",
+        "模型验证研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -399,55 +475,6 @@
         "同行评议研究",
         "Journal Article",
         "图神经网络"
-       ]
-      },
-      {
-       "id": "mfd978a671126",
-       "title": "多模态深度学习预测患者来源类器官跨癌种药物敏感性",
-       "original_title": "Cross-cancer drug sensitivity prediction in patient-derived organoids via multi-modal deep learning.",
-       "summary": "研究建立整合转录组、单细胞基础模型嵌入与分子指纹的多模态深度交叉网络框架，用于预测患者来源类器官的药物敏感性。该框架在细胞系基准上优于树模型和深度药基因组基线，并可泛化至结直肠癌、胰腺癌和膀胱癌类器官及未见化合物。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219712/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfd978a671126",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfd978a671126.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "iScience",
-       "published_at": "2026-12-12T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 73.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "队列研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "生理监测与数字健康",
-     "items": [
-      {
-       "id": "md424a7ffc4b9",
-       "title": "接受体外循环相关操作的心脏手术患者ICU管理进展",
-       "original_title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
-       "summary": "综述体外循环患者ICU管理近期进展，聚焦血流动力学优化、器官保护和加速康复方案。近期证据支持AI辅助血流动力学监测、生物标志物指导的急性肾损伤预防，以及超快通道拔管和早期活动；抗炎策略和预防性机械循环支持正在重塑临床分层。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43216976/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md424a7ffc4b9",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md424a7ffc4b9.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Curr Opin Crit Care",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 72.5,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
        ]
       }
      ]
@@ -478,33 +505,6 @@
        ]
       }
      ]
-    },
-    {
-     "name": "药物发现与药理",
-     "items": [
-      {
-       "id": "m4e9e264c5b04",
-       "title": "MAPLE-Drug：用于药物发现的模型无关物理信息主动学习框架",
-       "original_title": "MAPLE-Drug: Model-Agnostic Physics-Informed Active Learning Framework for Drug Discovery.",
-       "summary": "提出模型无关的物理信息主动学习框架MAPLE-Drug，将分子对接与隐式溶剂自由能估计整合进外部精炼循环，用归一化复合物理评分筛选配体并迭代再训练。在CVAEGAN、NucleusDiff和3DSMILES-GPT三种生成范式上验证，精炼后的PDBBind v2019数据中配体结合亲和力分布整体向更负值偏移。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43222482/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e9e264c5b04",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e9e264c5b04.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Inf Model",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "药物发现与药理",
-       "type": "paper",
-       "score": 72.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "药物发现与药理",
-        "同行评议研究",
-        "Journal Article",
-        "生成式模型"
-       ]
-      }
-     ]
     }
    ],
    "events": [
@@ -512,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 9.5,
+     "heat": 9.4,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1054,11 +1054,13 @@
    "m00153d77113c",
    "m01ea60254984",
    "m0404b538c141",
+   "m048375d3f1d0",
    "m068582c81191",
    "m07973b131649",
    "m087ef0c73656",
    "m08be7a4f4e30",
    "m09420fa1ab24",
+   "m0a4515921a35",
    "m0a465ca71bcd",
    "m0ab08c9c581b",
    "m0acf6922cd33",
@@ -1091,9 +1093,11 @@
    "m1fd423aa5720",
    "m1ff3737b9a14",
    "m2117142c9083",
+   "m212ae6a09d83",
    "m225bad5dba39",
    "m22f74d9f80e3",
    "m231b57537ee6",
+   "m24558f885527",
    "m24d16b51455c",
    "m257343bc2166",
    "m273595351bec",
@@ -1106,13 +1110,17 @@
    "m2c4642dae43b",
    "m2c7e9b3414a0",
    "m2d35f6a477ed",
+   "m2f8ba0f322cb",
    "m2fca2567f25c",
    "m2feb97aa6413",
    "m30024e0deb85",
    "m3079b85d4c9d",
+   "m311aff2697a9",
    "m32360c6bd1a2",
    "m3273df84ca99",
    "m334db0bd070f",
+   "m34ba140028a2",
+   "m3532bb3571df",
    "m357af7ac64fa",
    "m3680c8d1e07e",
    "m36f76c817cb8",
@@ -1126,6 +1134,7 @@
    "m3f3c232b9e87",
    "m3f92875b3895",
    "m3faac46fad72",
+   "m40438eb6b44a",
    "m41396bc0fc29",
    "m4257bbe86f61",
    "m43523ba497c8",
@@ -1185,7 +1194,9 @@
    "m74f5c4f804b6",
    "m7582be5b26b1",
    "m76d0c5069667",
+   "m777d86c93487",
    "m7ae9de66501b",
+   "m7b099276f170",
    "m7bac8520d600",
    "m7cabded87e41",
    "m7ce992697130",
@@ -1211,11 +1222,15 @@
    "m9076919c9032",
    "m90a29b7b5fa1",
    "m90e7a64e3bef",
+   "m910d012c946b",
    "m9189ac7db159",
    "m924526463c37",
+   "m931a7af19683",
    "m9434c73c04e1",
    "m94872eec7454",
+   "m94e62a87c544",
    "m95039f3e9693",
+   "m9541c993a195",
    "m97da678c2306",
    "m97df8c2d2002",
    "m97e66c831ab1",
@@ -1230,6 +1245,7 @@
    "m9fcf44bac7e6",
    "m9fd56d08be91",
    "ma11f9c05db51",
+   "ma186e909fbf2",
    "ma3d64b7ba345",
    "ma4bd8a320eee",
    "ma4ff4c7d00aa",
@@ -1248,11 +1264,13 @@
    "mae3fb64c52b9",
    "mae93a83aea4b",
    "mb1301ca66529",
+   "mb1a543e54abe",
    "mb1f7fce58f53",
    "mb32b06cdb9ac",
    "mb453690e8550",
    "mb5185ba7e7a4",
    "mb7876bbb2354",
+   "mb98ad7652a58",
    "mba47180e087c",
    "mbb0c9d1dcb9b",
    "mbd04ea23423c",
@@ -1277,6 +1295,8 @@
    "mcaf74da39dd5",
    "mcb2f0d2e1bc0",
    "mcce3922fea13",
+   "mcef7b69ec89e",
+   "mcf2c24eae512",
    "mcf5bba83a19f",
    "md2016d8b2e6d",
    "md2aec93bae29",
@@ -1294,6 +1314,7 @@
    "mde808bc615aa",
    "mdebc823a9cfa",
    "me020c4ae1fa4",
+   "me072e16fb490",
    "me0a246c342d2",
    "me147da9a24c6",
    "me14b24bf712a",
@@ -1307,6 +1328,7 @@
    "me8f1e7af7c04",
    "meaba54144dbb",
    "mec6897a1358f",
+   "medc945b63012",
    "mef1ffc3ffd33",
    "mf07fb893a8e4",
    "mf19504701ee3",
@@ -1316,6 +1338,7 @@
    "mf467dcbd901e",
    "mf5257f2b55b0",
    "mf64a15a2cb23",
+   "mf73c52910453",
    "mf7dc4163d3f9",
    "mfa04d1195216",
    "mfa16d84e025c",
@@ -7164,6 +7187,512 @@
      "预印本（未经同行评议）",
      "生成式模型",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m34ba140028a2",
+    "title": "大语言模型增强的生存分析",
+    "original_title": "Large language models-enhanced survival analysis.",
+    "summary": "研究提出LLM-SA框架，将生成式人工智能整合到生存分析中，自动把结构化协变量转化为融入临床相关背景知识的文本表示。该框架让大语言模型结合患者协变量与人群层面临床预后知识，生成数值预后估计和自由文本临床叙述，并以堆叠集成融合异质信号。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223293/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m34ba140028a2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m34ba140028a2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Biomed Inform",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 86.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m931a7af19683",
+    "title": "面向候选药物分子性质自由形式与开放式预测的多模态大语言模型",
+    "original_title": "A multi-modal large language model for free-form and open-ended prediction of properties of candidate drug molecules.",
+    "summary": "研究提出多模态大语言模型DrugChat，将分子图与图像编码器同指令微调大语言模型结合，可自由文本预测适应证、药效学和作用机制等复杂性质。该模型经大规模分子-生物活性记录预训练，支持基于提示的多任务泛化与多轮交互，在自由形式和结构化任务（含留出FS-Mol任务）上表现良好。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223195/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m931a7af19683",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m931a7af19683.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Cell Rep Methods",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 86.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "ma186e909fbf2",
+    "title": "TearSense：基于元集成机器学习架构的2,369例肩袖再撕裂预测器",
+    "original_title": "TearSense: Rotator Cuff Retear Predictor Using a Meta-Ensemble Machine Learning Architecture on 2,369 Cases.",
+    "summary": "研究基于2369例原发性关节镜肩袖修复患者开发并验证机器学习工具TearSense，采用双层元集成架构，以CatBoost、XGBoost、随机森林和LightGBM为基学习器。模型利用折外预测训练以减少数据泄漏，并结合特征工程与特征扩展来估计再撕裂概率。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223341/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma186e909fbf2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma186e909fbf2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Shoulder Elbow Surg",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 78.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "前瞻性队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m311aff2697a9",
+    "title": "禁止还是拥抱？放射学学者对人工智能在教与学中的体验与回应：一项探索性研究",
+    "original_title": "To ban or embrace? Radiography academics' experiences and responses to artificial intelligence in teaching and learning: An exploratory study.",
+    "summary": "该探索性定性研究通过12次在线半结构化访谈和主题分析，考察国际放射学教育者对人工智能用于教与学的体验与回应。研究识别出三类主题：对AI的态度与担忧从不适到积极接纳，课程整合需要正式培训，以及在AI背景下维持真实学习与评估的复杂性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222977/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m311aff2697a9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m311aff2697a9.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Radiography (Lond)",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 76.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m3532bb3571df",
+    "title": "跨尺度稀疏典型对齐MRI生境与深度特征用于肝内肿块型胆管癌分级及与总生存的探索性关联",
+    "original_title": "Cross-scale sparse canonical alignment of MRI habitat and deep features for grading and exploratory association with overall survival in intrahepatic mass-forming cholangiocarcinoma.",
+    "summary": "该多中心回顾性研究纳入333例肝内肿块型胆管癌患者，构建并外部验证整合生境放射组学与ResNet-50深度特征的MRI框架，用稀疏典型相关分析对齐特征空间后以随机森林分类器进行术前分级。外部队列AUC为0.817，Holm校正后与六个比较模型的AUC差异均不显著，并用Kaplan-Meier和Cox回归探索模型分组与总生存的关联。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222880/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3532bb3571df",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3532bb3571df.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Transl Oncol",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 76.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m777d86c93487",
+    "title": "从被动存储库到推理基础设施：将神经符号AI与计算伦理嵌入下一代电子健康记录",
+    "original_title": "From Passive Repositories to Reasoning Infrastructure: Embedding Neuro-Symbolic AI and Computational Ethics into Next-Generation Electronic Health Records.",
+    "summary": "电子健康记录虽已普及，却仍是受文档和付费需求塑造的被动存储库，AI多以附加模型查询静态数据库的方式整合。研究提出可计算EHR参考架构，整合可执行知识对象、透明神经符号推理引擎与运行时治理层，并以合成心衰病例评估可行性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223619/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m777d86c93487",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m777d86c93487.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Methods Inf Med",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 75.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "模型验证研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m7b099276f170",
+    "title": "结合残差感知与自监督学习，基于脑电预测卒中患者tACS后上肢恢复",
+    "original_title": "Combining residual-aware and self-supervised learning to predict upper-limb recovery after tACS from EEG in stroke patients.",
+    "summary": "研究开发残差感知自监督卷积神经网络，利用治疗前静息态脑电同时编码功率谱密度和加权相位滞后指数，预测tACS后上肢恢复分组。在19例有完整FMA-UE评分的患者中，嵌套交叉验证平均准确率为0.879，平均ROC-AUC为0.918。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222740/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b099276f170",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b099276f170.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Neural Eng",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 74.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "队列研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mcf2c24eae512",
+    "title": "整形外科处于自主性的边缘：创新、身份与不可逆性",
+    "original_title": "Plastic Surgery at the Edge of Autonomy: Innovation, Identity, and Irreversibility.",
+    "summary": "本文综述AI与机器人技术在整形与重建外科的应用现状，借助自动驾驶和自主实验室类比，讨论从辅助到自主的转变速度与限度。文章指出知情同意和问责模式存在结构性缺口，强调手术不可逆性使患者理解自动化系统决策至关重要。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223610/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf2c24eae512",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf2c24eae512.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Reconstr Microsurg",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "paper",
+    "score": 67.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "智能实验与科研智能体",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m40438eb6b44a",
+    "title": "Bavachin重塑三阴性乳腺癌肿瘤微环境，并预测降低CAF_Sfrp2与髓系细胞间Ccl7-Ccr1信号",
+    "original_title": "Bavachin remodels the tumor microenvironment in triple-negative breast cancer with reduced predicted Ccl7-Ccr1 signaling between CAF_Sfrp2 and myeloid cells.",
+    "summary": "研究在体外和4T1原位三阴性乳腺癌模型中评估Bavachin的抗肿瘤作用，并用单细胞RNA测序刻画肿瘤微环境重塑。结果显示Bavachin抑制肿瘤生长，降低CAF_Sfrp2丰度，并预测减弱其与炎性巨噬细胞间的Ccl7-Ccr1相互作用。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223014/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m40438eb6b44a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m40438eb6b44a.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int Immunopharmacol",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 64.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m24558f885527",
+    "title": "双深度学习加速3D MPRAGE在1.5T和3T的可行性评估",
+    "original_title": "Feasibility evaluation of dual deep learning-accelerated 3D MPRAGE at 1.5T and 3T.",
+    "summary": "研究在1.5T和3T比较深度学习加速MPRAGE序列（DL Speed）与标准MPRAGE，评估扫描-重扫重复性和临床图像质量。DL Speed感知噪声评分更优、锐利度略低，诊断质量和灰白质分化相当，并在两场强显示更高表观对比噪声比。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223707/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24558f885527",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24558f885527.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "AJNR Am J Neuroradiol",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mf73c52910453",
+    "title": "两阶段可解释机器学习揭示美国湖泊中阿特拉津检出与浓度的不同预测因子",
+    "original_title": "Two-stage interpretable machine learning reveals distinct predictors of atrazine occurrence and concentration in lakes across the United States.",
+    "summary": "该研究基于2012和2017年美国国家湖泊评估的2090份样本，采用两阶段机器学习分别建模阿特拉津检出概率与检出后浓度，并用SHAP解释。结果显示检出主要与5公里内大豆和玉米覆盖及总氮相关，浓度主要与上游使用密度、年均气温和流域农田相关，污染集中在中部大平原和中西部玉米带。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223510/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf73c52910453",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf73c52910453.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Environ Res",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mb98ad7652a58",
+    "title": "慢性鼻窦炎伴鼻息肉中六基因线粒体损伤相关特征识别：一项探索性转录组研究",
+    "original_title": "Identification of a six-gene mitochondrial damage-associated signature in chronic rhinosinusitis with nasal polyps: An exploratory transcriptomic study.",
+    "summary": "该探索性研究整合公共转录组数据与线粒体损伤相关基因库，鉴定152个差异表达基因，经WGCNA和PPI筛选出29个枢纽基因，并构建含CP、G6PD、NDRG1、SHMT2、AKR1C3和ANXA5的六基因特征。该特征在公共数据集中区分病例与对照的AUC>0.9，免疫反卷积分析显示显著改变。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223094/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb98ad7652a58",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb98ad7652a58.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Braz J Otorhinolaryngol",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 62.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "前瞻性队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "medc945b63012",
+    "title": "MCC-GCN: An interpretable graph learning framework for multicomponent crystal classification and discovery.",
+    "original_title": "MCC-GCN: An interpretable graph learning framework for multicomponent crystal classification and discovery.",
+    "summary": "Multicomponent crystals (MCCs), including cocrystals, salts, and solvates, are utilized in pharmaceutical development to optimize the physicochemical properties of active pharmaceutical ingredients.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223483/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/medc945b63012",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/medc945b63012.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Control Release",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 62.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "模型验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mb1a543e54abe",
+    "title": "Immunopeptidome-wide thermostability profiling defines and predicts antiviral T cell epitopes.",
+    "original_title": "Immunopeptidome-wide thermostability profiling defines and predicts antiviral T cell epitopes.",
+    "summary": "Importantly, we found that the thermostability of VACV peptides correlated with their immunogenicity in VACV-infected mice.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223375/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1a543e54abe",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1a543e54abe.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Mol Cell Proteomics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 60.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m9541c993a195",
+    "title": "Dual-wavelength retinal oxygenation estimation method based on arteriovenous structure priors.",
+    "original_title": "Dual-wavelength retinal oxygenation estimation method based on arteriovenous structure priors.",
+    "summary": "The results showed that the within-subjects standard deviations of the estimated SO₂ values for arteries and veins were 0.89-1.15 and 2.22-2.29 percentage points, respectively; and the intra-group correlation coefficients (ICCs) based on daily averages were 0…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223261/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9541c993a195",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9541c993a195.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Photodiagnosis Photodyn Ther",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 60.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m048375d3f1d0",
+    "title": "Accelerated 2D fast spin echo FLAIR of the whole brain at 3T: evaluation of image quality and white matter lesion volume quantification.",
+    "original_title": "Accelerated 2D fast spin echo FLAIR of the whole brain at 3T: evaluation of image quality and white matter lesion volume quantification.",
+    "summary": "A typical high-resolution whole-brain 2D fast spin echo (FSE) FLAIR sequence requires more than 3 minutes at 3T.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223708/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m048375d3f1d0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m048375d3f1d0.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "AJNR Am J Neuroradiol",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 60.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "随机试验",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mcef7b69ec89e",
+    "title": "The light of life: Sunlight exposure, sleep duration and depressive symptoms among middle-aged and older adults in China.",
+    "original_title": "The light of life: Sunlight exposure, sleep duration and depressive symptoms among middle-aged and older adults in China.",
+    "summary": "Longer ambient sunlight duration was associated with fewer depressive symptoms among middle-aged and older adults.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222821/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcef7b69ec89e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcef7b69ec89e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Geriatr Nurs",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m910d012c946b",
+    "title": "HYDeepGen: A hybrid deep learning and genetic algorithm framework for multi-property optimization in de novo anticancer drug design.",
+    "original_title": "HYDeepGen: A hybrid deep learning and genetic algorithm framework for multi-property optimization in de novo anticancer drug design.",
+    "summary": "Chemical space, approximating 1060 compounds, remains a major barrier to anticancer drug discovery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222922/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m910d012c946b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m910d012c946b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Comput Biol Chem",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "me072e16fb490",
+    "title": "Association of AI visualization with perceived cognitive workload in single-port robotic surgery: A single-surgeon pilot observational study.",
+    "original_title": "Association of AI visualization with perceived cognitive workload in single-port robotic surgery: A single-surgeon pilot observational study.",
+    "summary": "In this single-surgeon pilot study, continuous AI visualization was associated with higher perceived workload.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222825/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me072e16fb490",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me072e16fb490.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Eur J Surg Oncol",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 73.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "回顾性研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m212ae6a09d83",
+    "title": "An Efficient Deep Transfer Learning Approach for Brain Tumor Classification Using Image-Level Leakage-Free Brain MRI.",
+    "original_title": "An Efficient Deep Transfer Learning Approach for Brain Tumor Classification Using Image-Level Leakage-Free Brain MRI.",
+    "summary": "Brain tumor is one of the most catastrophic illnesses worldwide, and its early-stage prognosis and treatment are highly crucial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223643/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m212ae6a09d83",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m212ae6a09d83.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int J Neural Syst",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 66.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "多中心研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m94e62a87c544",
+    "title": "Integrated LC-MS/MS-based metabolomics and machine learning to discover potential biomarkers for forensic identification of insulin overdose.",
+    "original_title": "Integrated LC-MS/MS-based metabolomics and machine learning to discover potential biomarkers for forensic identification of insulin overdose.",
+    "summary": "Forensic identification of insulin overdose is a significant toxicological challenge owing to the lack of definite and specific biomarkers.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222915/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m94e62a87c544",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m94e62a87c544.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Leg Med (Tokyo)",
+    "published_at": "2026-12-17T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 66.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m2f8ba0f322cb",
+    "title": "On the complementarity of quantum and classical features: Adaptive hybrid quantum-classical feature fusion for breast cancer classification.",
+    "original_title": "On the complementarity of quantum and classical features: Adaptive hybrid quantum-classical feature fusion for breast cancer classification.",
+    "summary": "The integration of quantum machine learning with classical deep learning offers promising avenues for medical image analysis by mapping data into high-dimensional Hilbert spaces.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222772/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2f8ba0f322cb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2f8ba0f322cb.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Artif Intell Med",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 72.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m0a4515921a35",
+    "title": "Chronic sodium nitrite exposure disrupts neurodevelopment in offspring mice.",
+    "original_title": "Chronic sodium nitrite exposure disrupts neurodevelopment in offspring mice.",
+    "summary": "Collectively, our findings suggest that chronic SN exposure adversely affects multiple stages of neurodevelopment and raises concerns about the neurodevelopmental risks of prolonged exposure to this environmental contaminant.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222766/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a4515921a35",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a4515921a35.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Hazard Mater",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 59.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "神经网络"
     ]
    }
   ]
