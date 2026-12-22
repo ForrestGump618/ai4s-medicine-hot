@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T19:50:17Z",
+ "updated_at": "2026-12-22T20:10:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T19:50:17Z",
+   "generated_at": "2026-12-22T20:10:17Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 528 条；从当前候选池保留的 528 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 528,
@@ -506,7 +506,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 9.8,
+     "heat": 9.7,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 6.1,
+     "heat": 6.0,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
