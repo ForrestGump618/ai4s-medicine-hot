@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T22:40:16Z",
+ "updated_at": "2026-12-22T22:45:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T22:40:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 537 条；从当前候选池保留的 537 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T22:45:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 538 条；从当前候选池保留的 538 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 537,
+    "new_items": 538,
     "total_items": 791,
     "selected_items": 20,
     "groups": 7,
@@ -1063,6 +1063,7 @@
    "m01ea60254984",
    "m01ebe6710a81",
    "m02fa16b443ee",
+   "m031d8f866587",
    "m038c63d25be9",
    "m0404b538c141",
    "m048375d3f1d0",
@@ -12989,6 +12990,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m031d8f866587",
+    "title": "智能体式与传统检索增强生成在癌症导航支持资源推荐中的比较",
+    "original_title": "Agentic vs Conventional Retrieval-Augmented Generation for Recommending Support Resources in Cancer Navigation",
+    "summary": "该横断面研究比较考虑癌症类型与照护阶段的智能体式RAG助手与传统RAG及设计组件，评估其推荐支持资源的准确性和一致性。研究使用100条BC癌症图书馆匿名咨询（对应888条人工整理资源），流程冻结后生成400条多阅读水平及搜索式改写问题测试稳健性；主要结局为Recall@3。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371203v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m031d8f866587",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m031d8f866587.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 67.4,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
