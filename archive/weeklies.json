@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T07:45:19Z",
+ "updated_at": "2026-12-22T08:10:48Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T07:45:19Z",
+   "generated_at": "2026-12-22T08:10:48Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 313 条；从当前候选池保留的 313 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 313,
-    "total_items": 784,
+    "total_items": 786,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 183
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 8.6,
+     "heat": 8.5,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -6484,9 +6484,9 @@
    },
    {
     "id": "m88c10fee18b1",
-    "title": "Claude 5.6 Sonnet与Opus：前提是Anthropic允许它们为你工作",
+    "title": "Claude 5.6 Sonnet 与 Opus，前提是 Anthropic 允许它们为你工作",
     "original_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "summary": "Anthropic发布Claude Sonnet 5.6和Opus 5.6，定价与前代相同但能力显著升级，并为订阅用户提供假日期间的2倍使用额度和免费重置。发布同时，Anthropic宣布将限制模型用途，联合创始人称从下一代Opus起将阻止用于LLM预训练的研究，以防能力被滥用。",
+    "summary": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，价格同前代但能力大幅升级，订阅者假期可享 2 倍用量限额和免费重置。此次发布因公司宣布新限制而蒙上阴影：从下一代 Opus 起阻止 LLM 预训练研究，以防范算力倍增器与危险模型风险。",
     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m88c10fee18b1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m88c10fee18b1.html",
