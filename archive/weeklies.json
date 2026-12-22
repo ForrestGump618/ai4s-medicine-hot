@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T19:25:18Z",
+ "updated_at": "2026-12-22T19:30:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T19:25:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 525 条；从当前候选池保留的 525 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T19:30:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 526 条；从当前候选池保留的 526 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 525,
+    "new_items": 526,
     "total_items": 810,
     "selected_items": 20,
     "groups": 7,
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 6.2,
+     "heat": 6.1,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1155,6 +1155,7 @@
    "m2c7e9b3414a0",
    "m2cb3d45f8026",
    "m2d35f6a477ed",
+   "m2f32601ac064",
    "m2f59bf35062c",
    "m2f8ba0f322cb",
    "m2fca2567f25c",
@@ -12728,6 +12729,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m2f32601ac064",
+    "title": "Anthropic称AI智能体如今承担其约一半的AI研究工作",
+    "original_title": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "summary": "Anthropic内部数据显示，AI智能体现已承担其约一半的AI研究工作，人均代码产出增长150倍。该公司预计最早明年夏季出现递归式自我改进，并因此放缓下一轮重大训练。",
+    "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2f32601ac064",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2f32601ac064.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-22T19:28:55Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
     ]
    }
   ]
