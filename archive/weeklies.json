@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T03:40:59Z",
+ "updated_at": "2026-12-22T03:45:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T03:40:59Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 274 条；从当前候选池保留的 274 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T03:45:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 275 条；从当前候选池保留的 275 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 274,
+    "new_items": 275,
     "total_items": 788,
     "selected_items": 20,
     "groups": 8,
@@ -1140,6 +1140,7 @@
    "m4bbdf502d5b3",
    "m4c34a2938df4",
    "m4c46e87e0b9d",
+   "m4c6ab37e2102",
    "m4dba5f751dc8",
    "m4e4f283c2d0d",
    "m4e725d7fb339",
@@ -7123,9 +7124,9 @@
    },
    {
     "id": "md473eede5487",
-    "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+    "title": "Claude Opus 5.6与Sonnet 5.6发布：实现SOTA，智能成本降10倍，伴随#DeClaude争议",
     "original_title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View post on X ↗ While Fable 5.2 was still the #1 LLM in the world, both Gemini Neo…",
+    "summary": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，维持原价并支持100万上下文，时值#DeClaude争议。Opus 5.6在Artificial Analysis智能指数以65分居首，匹配智能下成本大幅下降，且五项拼图演示均在13–17分钟完成。",
     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md473eede5487",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md473eede5487.html",
@@ -7141,6 +7142,28 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "m4c6ab37e2102",
+    "title": "折叠中的折叠：通过蛋白质隐写术保护敏感生物分子设计",
+    "original_title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+    "summary": "研究提出蛋白质隐写术，将结构或序列载荷嵌入类载体骨架，在保持载体整体外观和载荷生物功能的同时隐藏设计意图。ProHider通过检索—写入—读取机制实现该通道，在CAMEO和CASP基准上较最强基线分别降低载体—隐写体RMSD 59.4%和秘密—恢复RMSD 47.4%。",
+    "url": "https://arxiv.org/abs/2612.32021v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c6ab37e2102",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c6ab37e2102.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-19T06:52:12Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 63.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "蛋白质设计"
     ]
    }
   ]
