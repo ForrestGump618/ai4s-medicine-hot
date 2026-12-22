@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T16:00:26Z",
+ "updated_at": "2026-12-22T16:05:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T16:00:26Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 505 条；从当前候选池保留的 505 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T16:05:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 506 条；从当前候选池保留的 506 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 505,
+    "new_items": 506,
     "total_items": 797,
     "selected_items": 20,
     "groups": 7,
@@ -1350,6 +1350,7 @@
    "m9189ac7db159",
    "m91a56949a763",
    "m924526463c37",
+   "m925012c7e3c9",
    "m92880ecd5c06",
    "m931a7af19683",
    "m93eb4b816efe",
@@ -12281,6 +12282,26 @@
      "智能实验与科研智能体",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m925012c7e3c9",
+    "title": "Point32Health调整预先授权、推出新提供者门户并加强护理协调，持续减轻提供者行政负担",
+    "original_title": "Point32Health Continues Efforts to Reduce Administrative Burden for Providers Through Prior Authorization Changes, New Provider Portal, and Enhanced Care Coordination",
+    "summary": "哈佛朝圣者与塔夫茨健康计划母公司Point32Health宣布，2027年将在各产品线取消更多预先授权要求，延续既有改革。该公司还将推出新的提供者门户并加强护理协调，以减轻提供者行政负担。",
+    "url": "https://www.prnewswire.com/news-releases/point32health-continues-efforts-to-reduce-administrative-burden-for-providers-through-prior-authorization-changes-new-provider-portal-and-enhanced-care-coordination-302973076.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m925012c7e3c9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m925012c7e3c9.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T16:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
