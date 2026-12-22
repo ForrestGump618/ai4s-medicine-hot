@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T03:15:19Z",
+ "updated_at": "2026-12-22T03:40:59Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T03:15:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 273 条；从当前候选池保留的 273 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T03:40:59Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 274 条；从当前候选池保留的 274 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 273,
+    "new_items": 274,
     "total_items": 788,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 9.8,
+     "heat": 9.7,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1280,6 +1280,7 @@
    "md2016d8b2e6d",
    "md2aec93bae29",
    "md424a7ffc4b9",
+   "md473eede5487",
    "md612c0f297ae",
    "md66511b0e04f",
    "md85608d2f57c",
@@ -7118,6 +7119,28 @@
      "预印本（未经同行评议）",
      "基础模型",
      "深度学习"
+    ]
+   },
+   {
+    "id": "md473eede5487",
+    "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+    "original_title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View post on X ↗ While Fable 5.2 was still the #1 LLM in the world, both Gemini Neo…",
+    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md473eede5487",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md473eede5487.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-22T03:18:21Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 68.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
     ]
    }
   ]
