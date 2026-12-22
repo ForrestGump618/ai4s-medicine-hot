@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T12:55:21Z",
+ "updated_at": "2026-12-22T13:00:22Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T12:55:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 465 条；从当前候选池保留的 465 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:00:22Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 469 条；从当前候选池保留的 469 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 465,
-    "total_items": 798,
+    "new_items": 469,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1134,6 +1134,7 @@
    "m24e79e3ccfaa",
    "m25203c0ffc48",
    "m257343bc2166",
+   "m25e0cb227e3c",
    "m273595351bec",
    "m27512015a9e6",
    "m2763a038b9b4",
@@ -1195,6 +1196,7 @@
    "m4566b9569013",
    "m45b8b5008cf1",
    "m45da56cd7bce",
+   "m46eb030a8394",
    "m470f6d6b6123",
    "m47a620e13b03",
    "m48287e89b2d1",
@@ -1296,6 +1298,7 @@
    "m7cabded87e41",
    "m7ce992697130",
    "m7d6acb30c7ef",
+   "m7e2930aaecaf",
    "m7f8e09049f42",
    "m7faa8511888c",
    "m80043df10b09",
@@ -1487,6 +1490,7 @@
    "me14b24bf712a",
    "me1a9c0c2d798",
    "me1def64ac47c",
+   "me325c0837c66",
    "me4587919c155",
    "me55a3729fc5b",
    "me5843023abb5",
@@ -11421,6 +11425,86 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m25e0cb227e3c",
+    "title": "更新版新冠疫苗提升针对新兴变异株的抗体，但哥伦比亚大学研究仍未回答临床保护力问题",
+    "original_title": "Updated COVID-19 Vaccine Boosts Antibodies Against Emerging Variantsâbut Columbia Study Leaves Clinical Protection Unanswered",
+    "summary": "更新版新冠疫苗可增强针对新兴变异株的抗体反应。但哥伦比亚大学研究未明确其临床保护效果。",
+    "url": "https://trialsitenews.com/p/trialsitenews/updated-covid-19-vaccine-boosts-antibodies-against-emerging-variantsbut-columbia-study-leaves-clinical-protection-unanswered-704f6533",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m25e0cb227e3c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m25e0cb227e3c.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-22T13:00:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 45.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m7e2930aaecaf",
+    "title": "Actinium制药重新符合NYSE American持续上市标准",
+    "original_title": "Actinium Pharmaceuticals Regains Compliance with NYSE American Continued Listing Standards",
+    "summary": "Actinium Pharmaceuticals宣布已重新符合NYSE American持续上市标准，并称收到相关书面通知。摘要未披露通知更多内容或公司后续计划。",
+    "url": "https://www.prnewswire.com/news-releases/actinium-pharmaceuticals-regains-compliance-with-nyse-american-continued-listing-standards-302973212.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e2930aaecaf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e2930aaecaf.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m46eb030a8394",
+    "title": "赛诺菲CABLIVI®在美国获批用于成人aTTP/iTTP，可联合或不联合血浆置换",
+    "original_title": "Sanofi's CABLIVI® approved in the US for aTTP/iTTP with or without plasma exchange in adults",
+    "summary": "赛诺菲CABLIVI获美国批准用于成人aTTP/iTTP，可联合或不联合血浆置换。MAYARI研究显示，CABLIVI联合免疫抑制治疗可在不进行血浆置换的情况下实现aTTP缓解。",
+    "url": "https://www.prnewswire.com/news-releases/sanofis-cablivi-approved-in-the-us-for-attpittp-with-or-without-plasma-exchange-in-adults-302973110.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m46eb030a8394",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m46eb030a8394.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me325c0837c66",
+    "title": "SpliSense宣布与阿斯利康达成独家全球许可协议",
+    "original_title": "SpliSense Announces Exclusive Global Licensing Agreement with AstraZeneca",
+    "summary": "SpliSense与阿斯利康达成独家全球许可协议，交易总额最高达4.4亿美元。协议将支持一款呼吸系统疾病新型治疗项目的进一步开发。",
+    "url": "https://www.prnewswire.com/news-releases/splisense-announces-exclusive-global-licensing-agreement-with-astrazeneca-302973449.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me325c0837c66",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me325c0837c66.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
