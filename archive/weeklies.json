@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T18:55:18Z",
+ "updated_at": "2026-12-22T19:05:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T18:55:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 523 条；从当前候选池保留的 523 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T19:05:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 524 条；从当前候选池保留的 524 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 523,
+    "new_items": 524,
     "total_items": 810,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 181
+    "sources_ok": 180
    },
    "sections": [
     {
@@ -1513,6 +1513,7 @@
    "md983b954fc49",
    "mdacb084541fa",
    "mdb2dfb5a5ded",
+   "mdb783fd4bb93",
    "mdba036846573",
    "mdbce29c8baaa",
    "mdbf7296b6b57",
@@ -12678,6 +12679,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-22T17:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mdb783fd4bb93",
+    "title": "StrongHolt与Franklin Biolabs入选FDA加速IND试点项目",
+    "original_title": "StrongHolt Therapeutics and Franklin Biolabs Chosen for the FDA Expedited Investigational New Drug (IND) Pilot Program",
+    "summary": "StrongHolt与Franklin Biolabs是从100多份申请中选出的9个申办方–QRI合作之一。参与该项目有望加速StrongHolt在研微肌营养不良蛋白基因疗法Nanotrophin™的临床开发。",
+    "url": "https://www.prnewswire.com/news-releases/strongholt-therapeutics-and-franklin-biolabs-chosen-for-the-fda-expedited-investigational-new-drug-ind-pilot-program-302973877.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdb783fd4bb93",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdb783fd4bb93.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T19:00:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
