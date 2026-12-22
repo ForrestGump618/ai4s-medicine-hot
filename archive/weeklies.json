@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T08:40:15Z",
+ "updated_at": "2026-12-22T08:45:29Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T08:40:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 315 条；从当前候选池保留的 315 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T08:45:29Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 316 条；从当前候选池保留的 316 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 315,
-    "total_items": 785,
+    "new_items": 316,
+    "total_items": 772,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 186
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -1339,6 +1339,7 @@
    "me1def64ac47c",
    "me4587919c155",
    "me55a3729fc5b",
+   "me5843023abb5",
    "me68bd4d0b8a3",
    "me7b96d8b3a1f",
    "me886eb53be01",
@@ -8076,6 +8077,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "me5843023abb5",
+    "title": "程序搜索会优化评估器：基准分数须先恰当，方可作为奖励",
+    "original_title": "Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards",
+    "summary": "LLM引导的程序搜索将基准分数当作奖励优化，但该分数未必在真值处最优（“恰当”）。单细胞RNA-seq去噪主指标遗漏深度重缩放，其最优解为真值向零收缩；作者提出两个恰当指标，显示已报增益多为收缩并可反转，仅更换奖励后搜索程序更接近真值，平台另两项任务也有评分高于真值输出的问题。",
+    "url": "https://arxiv.org/abs/2612.35195v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me5843023abb5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me5843023abb5.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-21T16:51:30Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 48.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "单细胞组学"
     ]
    }
   ]
