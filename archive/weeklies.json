@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T16:45:19Z",
+ "updated_at": "2026-12-22T16:50:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T16:45:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 520 条；从当前候选池保留的 520 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T16:50:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 521 条；从当前候选池保留的 521 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 520,
-    "total_items": 799,
+    "new_items": 521,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1229,6 +1229,7 @@
    "m4e9e264c5b04",
    "m4f2a72b452c8",
    "m4f53cad9b4eb",
+   "m50435451b5ad",
    "m50a51310f549",
    "m50aa96a2039f",
    "m51e0548e97cc",
@@ -12622,6 +12623,26 @@
      "同行评议研究",
      "Journal Article",
      "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m50435451b5ad",
+    "title": "InventHelp 发明人开发改进型卧床洗浴用盆（CTK-5512）",
+    "original_title": "InventHelp Inventor Develops Improved Basin for Bed Baths (CTK-5512)",
+    "summary": "一名临终关怀注册护士在帮患者进行卧床洗浴时，萌生了改进洗浴用盆的想法，并通过 InventHelp 推出这一改良设计。新闻稿摘录未披露产品的具体结构和细节。",
+    "url": "https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-improved-basin-for-bed-baths-ctk-5512-302972441.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50435451b5ad",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50435451b5ad.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T16:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
