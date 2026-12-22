@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T19:35:37Z",
+ "updated_at": "2026-12-22T19:40:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T19:35:37Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 526 条；从当前候选池保留的 526 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T19:40:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 527 条；从当前候选池保留的 527 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 526,
-    "total_items": 793,
+    "new_items": 527,
+    "total_items": 795,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1419,6 +1419,7 @@
    "ma8ab4cfbe3eb",
    "ma8c96cf243ea",
    "ma8fa9e4045e5",
+   "ma9757e745e96",
    "maae74fbc2b5b",
    "mab611d1030b4",
    "mabf2b5357664",
@@ -12748,6 +12749,27 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "ma9757e745e96",
+    "title": "利用AWS Quick与Harvey为内部法务团队构建智能体工作流",
+    "original_title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+    "summary": "介绍Harvey Legal AI连接器接入AWS Quick，使法务团队能在统一工作区结合法律分析与业务数据。该连接器通过MCP连接，支持带引用的检索、文档分析和自动化回答。",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma9757e745e96",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma9757e745e96.html",
+    "source_name": "AWS Machine Learning Blog",
+    "venue": "AWS Machine Learning Blog",
+    "published_at": "2026-12-22T19:38:45Z",
+    "group": "智能实验与科研智能体",
+    "type": "news",
+    "score": 56.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "智能实验与科研智能体",
      "公开新闻 / 机构动态",
      "科研智能体"
     ]
