@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T21:40:20Z",
+ "updated_at": "2026-12-22T21:45:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T21:40:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 532 条；从当前候选池保留的 532 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T21:45:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 535 条；从当前候选池保留的 535 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 532,
-    "total_items": 812,
+    "new_items": 535,
+    "total_items": 811,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 182
+    "sources_ok": 181
    },
    "sections": [
     {
@@ -506,7 +506,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 9.3,
+     "heat": 9.2,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 5.8,
+     "heat": 5.7,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1089,6 +1089,7 @@
    "m0d95f7232b03",
    "m0db5e035ae2e",
    "m0f1eb93b7c50",
+   "m0f360a5be42e",
    "m0f6d12f0374e",
    "m0f83c5ecd40e",
    "m1011c231ff52",
@@ -1186,6 +1187,7 @@
    "m3bf794958288",
    "m3ccc853033d9",
    "m3ce7cf4d4004",
+   "m3ce8cb9c06e5",
    "m3ce973ec7895",
    "m3cfca45042ec",
    "m3d3e02e6dd70",
@@ -1554,6 +1556,7 @@
    "me7b96d8b3a1f",
    "me886eb53be01",
    "me8f1e7af7c04",
+   "mea3ef56c8497",
    "mea76f9fdbd6c",
    "meaba54144dbb",
    "mec6897a1358f",
@@ -12880,6 +12883,70 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mea3ef56c8497",
+    "title": "问答：社会因素如何影响心脏病的遗传风险预测",
+    "original_title": "Q&A: How social factors influence genetic risk predictions for heart disease",
+    "summary": "Mass General Brigham心脏与血管研究所的Carl Sadek与Akl Fahed是《Genome Medicine》论文“冠状动脉疾病多基因风险评分与社会健康决定因素的交互作用”的第一作者和资深作者。二人就这项最新研究回答提问。",
+    "url": "https://medicalxpress.com/news/2026-12-qa-social-factors-genetic-heart.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mea3ef56c8497",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mea3ef56c8497.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-22T21:40:09Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "news",
+    "score": 56.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m3ce8cb9c06e5",
+    "title": "基于ICU记录的纵向心脏进展预测：序列模型与时间特征梯度提升的比较",
+    "original_title": "Longitudinal Cardiac Progression Prediction From ICU Records: Comparing Sequence Models and Temporal Feature Gradient Boosting",
+    "summary": "研究利用MIMIC-IV按时间排序的ICU住院记录预测心脏进展恶化，并比较工程化时间特征的梯度提升与序列模型。原实验集成模型ROC-AUC达0.9462、优于序列模型的0.868–0.886，但代码审计发现因死亡替代终点、窗口拆分及测试集选模等协议缺陷，该结果无法回答原问题。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371207v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3ce8cb9c06e5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3ce8cb9c06e5.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 64.4,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m0f360a5be42e",
+    "title": "重校准、更新还是自建：接收预测模型的医院应如何决策——基于四个ICU数据库和两个预注册验证阶段的研究",
+    "original_title": "Recalibrate, update or build: how a hospital that receives a prediction model should decide. A study in four ICU databases with two pre-registered confirmatory phases",
+    "summary": "研究在韩国与美国四个ICU数据库中，比较医院对外部预测模型进行重校准采用、本地数据更新或自建模型的决策方法及收益。并评估数据集偏移诊断能否提示何时自建，以及结论在单中心、时间外推和输入协调不佳时是否成立。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26368452v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f360a5be42e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f360a5be42e.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 56.3,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
