@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:35:37Z",
+ "updated_at": "2026-12-22T13:40:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:35:37Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 481 条；从当前候选池保留的 481 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:40:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 482 条；从当前候选池保留的 482 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 481,
+    "new_items": 482,
     "total_items": 800,
     "selected_items": 20,
     "groups": 7,
@@ -1417,6 +1417,7 @@
    "mb98ad7652a58",
    "mb9eaf4e63509",
    "mba12b6d8ed99",
+   "mba12fa3b4eff",
    "mba47180e087c",
    "mbb0c9d1dcb9b",
    "mbbf27f389dd2",
@@ -11686,9 +11687,9 @@
    },
    {
     "id": "mac883cc9f2ad",
-    "title": "Consano Bio Granted U.S. Composition and Method of Treatment Patents for C-1101, a Platelet-Derived Biologic for Chronic Lumbosacral Radiculopathy (Chronic Sciatica)",
+    "title": "Consano Bio 获美国C-1101组合物及治疗方法专利，用于慢性腰骶神经根病（慢性坐骨神经痛）",
     "original_title": "Consano Bio Granted U.S. Composition and Method of Treatment Patents for C-1101, a Platelet-Derived Biologic for Chronic Lumbosacral Radiculopathy (Chronic Sciatica)",
-    "summary": "BURLINGTON, Mass., Dec. 22, 2026 /PRNewswire/ -- Consano Bio, Inc., a clinical-stage biotechnology company developing platelet-derived biologics to address serious, painful orthopedic conditions, today announced that the United States Patent and Trademark Off…",
+    "summary": "Consano Bio 是一家临床阶段生物技术公司，开发血小板源性生物制剂以治疗严重疼痛性骨科疾病。美国专利商标局已授予其 C-1101 的相关专利。",
     "url": "https://www.prnewswire.com/news-releases/consano-bio-granted-us-composition-and-method-of-treatment-patents-for-c-1101-a-platelet-derived-biologic-for-chronic-lumbosacral-radiculopathy-chronic-sciatica-302973167.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mac883cc9f2ad",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mac883cc9f2ad.html",
@@ -11708,7 +11709,7 @@
     "id": "me6ccb9df8ca3",
     "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent",
     "original_title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent",
-    "summary": "原创 腾讯程序员 2026-12-22 17:46 广东 WeClaw 的一年进化之路 作者： sarlmolchen 把大模型推理吞吐提升 100%，过去需要工程师盯盘几周；如今，用户在手机上发一句话，Agent 就能在云端自主完成调研、部署与压测。 从一年前只会调工具的\"聊天机器人\"，到如今全天候运行的生产级平台，WeClaw 踩过无数深 坑：为什么在 C++ 大本营逆势选用 Python？为何放弃海量 Tool Schema 注入，转向 MCP 统一执行工具？长任务中途崩溃，如何做到状态无损恢复？ 本文万字…",
+    "summary": "WeClaw 从单纯调用工具的聊天机器人演进为生产级云端 Agent 平台，强调 Harness 与 Runtime 的关键作用。文章复盘一年工程历程：先让模型会做事，再让其稳定做事，最后实现长期云端服务化运行。",
     "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6ccb9df8ca3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6ccb9df8ca3.html",
@@ -11729,7 +11730,7 @@
     "id": "m9a54c0b00566",
     "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
     "original_title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
-    "summary": "OpenViking 2026-12-22 11:00 北京 基于 OpenViking 搭建的 AI 同事都可以做什么？ 重度用 Coding Agent 的人大概都熟悉这画面：屏幕上挂着三四个终端，两个改不同分支，一个跑测试，一个查日志。同时私聊有人问上周定过的方案，oncall 群又来了一条追问。 人能同时盯住的活跃 Agent 会话，上限通常是 3 到 5 个。 今天一个人的生产力越来越取决于能同时驾驭多少个 Agent ，而真正卡住上限的，是在多个窗口间切换的心智带宽。 如果 Agent 能直接待在你平…",
+    "summary": "开源项目 OpenViking SuperAgent 将本机 Coding Agent 接入飞书、微信、Slack 等 IM，并以 OpenViking 作为长期记忆底座。Router 在前台接话派活、多个 Worker 在后台并行，缓解长任务占用对话与上下文稀释问题。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525864&idx=2&sn=6d4574eb49af997a5f8f1e8455def48d",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a54c0b00566",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a54c0b00566.html",
@@ -11751,7 +11752,7 @@
     "id": "m8fe916546389",
     "title": "ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地",
     "original_title": "ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地",
-    "summary": "原创 字节跳动数据库 2026-12-22 11:00 北京 字节跳动搜索服务团队的 UBASE 论文入选 ATC 2026，会上详解其 AI 搜索引擎如何支撑万亿级向量数据管理。 论文原文：UBASE: An AI Search Engine for Trillion-Scale Vector Data Management at ByteDance ，更多技术细节，欢迎点击文末「阅读原文」。 01 | 论文背景 ACM SIGOPS Annual Technical Conference（ATC）是中国计算机…",
+    "summary": "字节跳动搜索服务团队的 UBASE 论文入选 ATC 2026，介绍其从文本搜索基础设施演进为统一 AI 搜索引擎。系统协同优化向量索引、量化与多级存储，以在性能与成本间平衡地支撑万亿级向量数据管理。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525864&idx=1&sn=8aef15a7db53eac6a22715357d8ba32d",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8fe916546389",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8fe916546389.html",
@@ -11766,6 +11767,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mba12fa3b4eff",
+    "title": "韩国大学研究人员开发H₂O₂与光触发纳米开关，靶向高危动脉粥样硬化斑块",
+    "original_title": "Korea University Researchers Develop an H₂O₂- and Light-Triggered Nanoswitch to Target High-Risk Atherosclerotic Plaques",
+    "summary": "研究人员开发出一种纳米开关，可减轻斑块缺氧与炎症，并在小鼠中实现靶向光动力治疗。高危动脉粥样硬化斑块具有缺氧和炎症微环境特征。",
+    "url": "https://www.prnewswire.com/news-releases/korea-university-researchers-develop-an-ho--and-light-triggered-nanoswitch-to-target-high-risk-atherosclerotic-plaques-302972832.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba12fa3b4eff",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba12fa3b4eff.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:37:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
