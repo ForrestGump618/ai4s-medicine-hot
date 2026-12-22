@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T15:05:18Z",
+ "updated_at": "2026-12-22T15:10:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T15:05:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 497 条；从当前候选池保留的 497 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T15:10:15Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 503 条；从当前候选池保留的 503 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 497,
-    "total_items": 794,
+    "new_items": 503,
+    "total_items": 796,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 186
    },
    "sections": [
     {
@@ -1085,11 +1085,13 @@
    "m0b9cf6624894",
    "m0bc5f8dc465d",
    "m0c6f8e9d035a",
+   "m0c74164587d7",
    "m0d95f7232b03",
    "m0db5e035ae2e",
    "m0f1eb93b7c50",
    "m0f6d12f0374e",
    "m0f83c5ecd40e",
+   "m1011c231ff52",
    "m1016b05f27f2",
    "m108cf6bedf47",
    "m10d4bf6ccc87",
@@ -1117,6 +1119,7 @@
    "m1d531c4593c5",
    "m1db49df87d32",
    "m1ea6378b46d4",
+   "m1eba2e7daa71",
    "m1edfe627817b",
    "m1f1aea708d6c",
    "m1fc30f35d097",
@@ -1354,6 +1357,7 @@
    "m94e62a87c544",
    "m95039f3e9693",
    "m9541c993a195",
+   "m964c3b0e417b",
    "m96d157783064",
    "m97da678c2306",
    "m97df8c2d2002",
@@ -1529,6 +1533,7 @@
    "mef1ffc3ffd33",
    "mf07fb893a8e4",
    "mf19504701ee3",
+   "mf1f2545ce5db",
    "mf2237287adb3",
    "mf2daac4536d6",
    "mf3e3ee615470",
@@ -1544,6 +1549,7 @@
    "mfafa0129eda0",
    "mfb87c1ce290a",
    "mfbe647b76a38",
+   "mfd7d9d5db7d4",
    "mfd978a671126",
    "t31f8c935da57",
    "t373fb49e98b5",
@@ -12111,6 +12117,126 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m0c74164587d7",
+    "title": "国际合作旨在改善危地马拉的癌症诊疗",
+    "original_title": "Une collaboration internationale a pour l'objectif l'amélioration des soins contre le cancer au Guatemala",
+    "summary": "美国国家综合癌症网络（NCCN）与“妇女健康与发展倡议”组织签署合作协议，共同支持危地马拉新开展的国家抗癌行动。双方将携手推动该国癌症防治工作。",
+    "url": "https://www.prnewswire.com/news-releases/une-collaboration-internationale-a-pour-lobjectif-lamelioration-des-soins-contre-le-cancer-au-guatemala-302971102.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c74164587d7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c74164587d7.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T15:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1011c231ff52",
+    "title": "国际合作旨在改善危地马拉的癌症诊疗",
+    "original_title": "Medzinárodná spolupráca s cieľom zlepšiť onkologickú starostlivosť v Guatemale",
+    "summary": "美国国家综合癌症网络（NCCN）与“妇女健康与发展倡议”组织签署合作协议，共同支持危地马拉新开展的国家抗癌行动。双方将携手推动该国癌症防治工作。",
+    "url": "https://www.prnewswire.com/news-releases/medzinarodna-spolupraca-s-cieom-zlepi-onkologicku-starostlivos-v-guatemale-302970864.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1011c231ff52",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1011c231ff52.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T15:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m964c3b0e417b",
+    "title": "国际合作旨在改善危地马拉的癌症诊疗",
+    "original_title": "Internationale Zusammenarbeit soll die Krebsversorgung in Guatemala verbessern",
+    "summary": "美国国家综合癌症网络（NCCN）与“妇女健康与发展倡议”组织签署合作协议，共同支持危地马拉新开展的国家抗癌行动。双方将携手推动该国癌症防治工作。",
+    "url": "https://www.prnewswire.com/news-releases/internationale-zusammenarbeit-soll-die-krebsversorgung-in-guatemala-verbessern-302971412.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m964c3b0e417b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m964c3b0e417b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T15:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mfd7d9d5db7d4",
+    "title": "国际合作旨在改善危地马拉的癌症诊疗",
+    "original_title": "Międzynarodowa współpraca na rzecz poprawy opieki onkologicznej w Gwatemali",
+    "summary": "美国国家综合癌症网络（NCCN）与“妇女健康与发展倡议”组织签署合作协议，共同支持危地马拉新开展的国家抗癌行动。双方将携手推动该国癌症防治工作。",
+    "url": "https://www.prnewswire.com/news-releases/midzynarodowa-wspopraca-na-rzecz-poprawy-opieki-onkologicznej-w-gwatemali-302970814.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfd7d9d5db7d4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfd7d9d5db7d4.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T15:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1eba2e7daa71",
+    "title": "国际合作旨在改善危地马拉的癌症诊疗",
+    "original_title": "Una colaboración internacional busca mejorar la atención oncológica en Guatemala",
+    "summary": "美国国家综合癌症网络（NCCN）与“妇女健康与发展倡议”组织签署合作协议，共同支持危地马拉新开展的国家抗癌行动。双方将携手推动该国癌症防治工作。",
+    "url": "https://www.prnewswire.com/news-releases/una-colaboracion-internacional-busca-mejorar-la-atencion-oncologica-en-guatemala-302970806.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1eba2e7daa71",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1eba2e7daa71.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T15:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mf1f2545ce5db",
+    "title": "国际合作助力改善危地马拉癌症诊疗",
+    "original_title": "International Collaboration Aims to Improve Cancer Care in Guatemala",
+    "summary": "美国国家综合癌症网络与危地马拉妇女健康与发展组织签署协议，将携手支持该国新的国家癌症防控工作。双方合作旨在推动危地马拉癌症诊疗水平的提升。",
+    "url": "https://www.prnewswire.com/news-releases/international-collaboration-aims-to-improve-cancer-care-in-guatemala-302969898.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf1f2545ce5db",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf1f2545ce5db.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T15:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
