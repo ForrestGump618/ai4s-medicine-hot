@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T12:10:17Z",
+ "updated_at": "2026-12-22T12:15:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T12:10:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 462 条；从当前候选池保留的 462 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T12:15:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 463 条；从当前候选池保留的 463 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 462,
-    "total_items": 796,
+    "new_items": 463,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1432,6 +1432,7 @@
    "mc4c30f5bcce6",
    "mc4f35ec76e1e",
    "mc53eb43f9aff",
+   "mc5712208f0f7",
    "mc5f4b0765079",
    "mc7672054d3a1",
    "mc857271991e6",
@@ -11219,9 +11220,9 @@
    },
    {
     "id": "m01ebe6710a81",
-    "title": "HiRO Congratulates TRUESIMPLE BIO on China's CDE Acceptance of DB-727 IND Application",
+    "title": "HiRO祝贺TRUESIMPLE BIO的DB-727 IND申请获中国CDE受理",
     "original_title": "HiRO Congratulates TRUESIMPLE BIO on China's CDE Acceptance of DB-727 IND Application",
-    "summary": "SOMERSET, N.J., Dec. 22, 2026 /PRNewswire/ -- On December 21, 2026, the Investigational New Drug (IND) application for DB-727, a PD-1/IL-2Rα-biased bifunctional fusion protein independently developed by TRUESIMPLE BIO, was accepted for review by the Center fo…",
+    "summary": "HiRO祝贺TRUESIMPLE BIO自主开发的PD-1/IL-2Rα偏向性双功能融合蛋白DB-727的IND申请获中国药审中心受理。该申请于2026年12月21日获受理审评。",
     "url": "https://www.prnewswire.com/news-releases/hiro-congratulates-truesimple-bio-on-chinas-cde-acceptance-of-db-727-ind-application-302973314.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m01ebe6710a81",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m01ebe6710a81.html",
@@ -11259,9 +11260,9 @@
    },
    {
     "id": "m917b1a378b3b",
-    "title": "Antibiotic Resistance Market to Reach USD 12.72 Billion by 2031 as Drug-Resistant Infections Drive Antimicrobial Innovation | Mordor Intelligence",
+    "title": "抗生素耐药市场2031年将达127.2亿美元，耐药感染推动抗菌创新 | Mordor Intelligence",
     "original_title": "Antibiotic Resistance Market to Reach USD 12.72 Billion by 2031 as Drug-Resistant Infections Drive Antimicrobial Innovation | Mordor Intelligence",
-    "summary": "HYDERABAD, India, Dec. 22, 2026 /PRNewswire/ -- According to Mordor Intelligence, the antibiotic resistance market size is estimated at USD 9.28 billion in 2025 and is projected to increase from USD 9.78 billion in 2026 to USD 12.72 billion by 2031, registeri…",
+    "summary": "Mordor Intelligence报告称，全球抗生素耐药市场规模将从2025年的92.8亿美元增至2031年的127.2亿美元，复合年增长率5.4%。报告认为耐药感染正推动抗菌药物创新。",
     "url": "https://www.prnewswire.com/news-releases/antibiotic-resistance-market-to-reach-usd-12-72-billion-by-2031-as-drug-resistant-infections-drive-antimicrobial-innovation--mordor-intelligence-302973577.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m917b1a378b3b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m917b1a378b3b.html",
@@ -11279,9 +11280,9 @@
    },
    {
     "id": "m5ab1d1935d04",
-    "title": "Everest Medicines to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "title": "云顶新耀将出席第45届摩根大通医疗健康年会",
     "original_title": "Everest Medicines to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-    "summary": "SHANGHAI, Dec. 22, 2026 /PRNewswire/ -- Everest Medicines (HKEX 1952.HK, \"Everest\", or the \"Company\"), a biopharmaceutical company focused on the discovery, clinical development, manufacturing, and commercialization of innovative therapeutics, today announced…",
+    "summary": "云顶新耀宣布将参加第45届摩根大通医疗健康年会。公司称总裁Ian Woo将进行展示。",
     "url": "https://www.prnewswire.com/news-releases/everest-medicines-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302973595.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5ab1d1935d04",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5ab1d1935d04.html",
@@ -11322,7 +11323,7 @@
     "id": "m68c907187d7c",
     "title": "深夜，OpenAI 发布最强闭门模型 GPT-Ada，企业入场券被曝1个亿",
     "original_title": "深夜，OpenAI 发布最强闭门模型 GPT-Ada，企业入场券被曝1个亿",
-    "summary": "原创 阿雅 2026-12-22 08:06 北京 OpenAI 真是太疯狂了。 大半夜的，他们突然推出了一项名为 OpenAI Voyager（旅行者计划） 的闭门计划。 随之亮相的，还有这项计划中的第一款模型——GPT-Ada。 GPT-Ada 这个名字也挺有讲究。OpenAI 用它来致敬 19 世纪的数学家、被誉为世界上第一位程序员的 Ada Lovelace。 早在 180 多年前，她就曾设想，一台做算术的机器，或许有一天也能谱写音乐。 今天，以她名字命名的 AI，已经能操控机器人弹奏柴可夫斯基的《糖梅仙…",
+    "summary": "OpenAI深夜发布闭门计划OpenAI Voyager及首款模型GPT-Ada，仅面向少数经筛选的企业和科研机构开放。文章称该模型在芯片设计、代码优化和软件工程等测试中表现突出，并提及企业入场券被曝1亿元。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624556&idx=1&sn=e2fc48d99f08ece3417fadc9e6721763",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m68c907187d7c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m68c907187d7c.html",
@@ -11357,6 +11358,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mc5712208f0f7",
+    "title": "基于人工智能的儿科临床决策支持系统：系统综述",
+    "original_title": "Artificial intelligence-based clinical decision support systems in pediatric care: a systematic review",
+    "summary": "该文对儿科医疗中基于人工智能的临床决策支持系统进行系统综述。所给摘要仅重复标题，未报告具体结果或结论。",
+    "url": "https://www.nature.com/articles/s41746-026-03621-2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc5712208f0f7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc5712208f0f7.html",
+    "source_name": "npj Digital Medicine",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 75.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "系统综述",
      "人工智能"
     ]
    }
