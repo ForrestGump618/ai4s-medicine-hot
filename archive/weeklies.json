@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T01:05:20Z",
+ "updated_at": "2026-12-22T01:10:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T01:05:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 254 条；从当前候选池保留的 254 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T01:10:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 255 条；从当前候选池保留的 255 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 254,
-    "total_items": 787,
+    "new_items": 255,
+    "total_items": 788,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1177,6 +1177,7 @@
    "m73e69e1fce4d",
    "m74f5c4f804b6",
    "m76d0c5069667",
+   "m7ae9de66501b",
    "m7bac8520d600",
    "m7cabded87e41",
    "m7ce992697130",
@@ -6697,6 +6698,26 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m7ae9de66501b",
+    "title": "VT Cosmetics 携韩妆活性成分与免费皮肤分析进驻纽约药房",
+    "original_title": "VT Cosmetics Brings K-Beauty Actives and Free Skin Analysis to NYC Pharmacies",
+    "summary": "品牌选择药房作为其视黄醛、壬二酸和 Glucamune 系列在美国的首个实体店首发渠道；曼哈顿和史泰登岛的三家门店构成不断扩大的药房网络第一阶段，并于12月21日推出开业赠礼活动。",
+    "url": "https://www.prnewswire.com/news-releases/vt-cosmetics-brings-k-beauty-actives-and-free-skin-analysis-to-nyc-pharmacies-302972165.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ae9de66501b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ae9de66501b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T01:07:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
