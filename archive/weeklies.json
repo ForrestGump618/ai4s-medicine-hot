@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T11:30:19Z",
+ "updated_at": "2026-12-22T11:35:31Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T11:30:19Z",
+   "generated_at": "2026-12-22T11:35:31Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 456 条；从当前候选池保留的 456 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 456,
@@ -23,7 +23,7 @@
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 186
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -9627,9 +9627,9 @@
    },
    {
     "id": "mcaddd88c3f82",
-    "title": "Structured AI ideation yields physical strategies for epithelial barrier repair",
+    "title": "结构化AI构思产生上皮屏障修复的物理策略",
     "original_title": "Structured AI ideation yields physical strategies for epithelial barrier repair",
-    "summary": "arXiv:2611.22988v2 Announce Type: replace-cross Abstract: AI systems increasingly support literature analysis, candidate evaluation and hypothesis refinement, but enabling researchers to explore research directions beyond established disciplinary approaches r…",
+    "summary": "研究开发Abelio系统，通过重构研究目标、跨学科元素筛选与假设精炼生成新研究方向；其构思核心在科学合理性和假设多样性上优于四个前沿大语言模型。针对肠上皮屏障修复，系统提出膜锚定PEG和胆固醇锚定互补DNA两种物理干预，并在实验前归档后测试。",
     "url": "https://arxiv.org/abs/2611.22988",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcaddd88c3f82",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcaddd88c3f82.html",
@@ -9648,9 +9648,9 @@
    },
    {
     "id": "mfb87c1ce290a",
-    "title": "RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities",
+    "title": "RADEO：跨多种医学影像模态的统一自监督基础模型",
     "original_title": "RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities",
-    "summary": "These results demonstrate the potential of unified self-supervised learning to develop generalizable foundation models across heterogeneous medical imaging modalities.",
+    "summary": "RADEO以共享网络骨干和模态感知条件通路构建统一架构，在约6000万张、涵盖14类10大影像家族的无标注2D医学图像上自监督预训练。仅9800万参数，在20个公开和3个私有数据集的46项下游任务中评估，平均排名优于竞争的纯视觉和视觉-语言基础模型。",
     "url": "https://arxiv.org/abs/2612.32389",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfb87c1ce290a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfb87c1ce290a.html",
@@ -9670,9 +9670,9 @@
    },
    {
     "id": "m45da56cd7bce",
-    "title": "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference",
+    "title": "LinTree：面向恒定成本长上下文推理的分层树压缩与相位同步前缀",
     "original_title": "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference",
-    "summary": "arXiv:2612.34279v1 Announce Type: new Abstract: Deploying open-weight large language models on book-length documents, large codebases, and extended reasoning traces is central to modern AI workflows, yet standard Transformer attention scales quadratically in…",
+    "summary": "LinTree是即插即用线性化适配器，不改冻结开源模型参数，将首层后长输入经查询引导分层树压缩为固定256 token前缀，使下游骨干计算恒定并支持拆分部署。相位同步位置索引与本地复制指针保留词序和逐字召回，无需训练主干，并可在单张80GB GPU上约2.5小时适配冻结27B模型。",
     "url": "https://arxiv.org/abs/2612.34279",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m45da56cd7bce",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m45da56cd7bce.html",
@@ -9692,9 +9692,9 @@
    },
    {
     "id": "m6ea1c0950550",
-    "title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
+    "title": "受试者身份作为捷径：重新审视脑电基础模型的自监督预训练",
     "original_title": "Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models",
-    "summary": "arXiv:2612.32939v1 Announce Type: cross Abstract: Electroencephalography foundation models (EEG-FMs) promise to learn transferable neural representations from unlabeled corpora, yet whether self-supervised pretraining achieves this remains unclear.",
+    "summary": "研究用线性探测、方差分解、t-SNE和表征相似性分析审计五个已发布EEG基础模型的冻结表征，发现预训练增强受试者身份信息而任务相关信息无明显增益，即身份捷径是共同失效模式。机制上，MAE式掩码重建偏好受试者相关空间结构，MoCo式对比学习利用受试者差异构建正负样本；欧氏对齐目标未能抑制MAE捷径，同受试者负样本可降低MoCo捷径但任务收益不可靠。",
     "url": "https://arxiv.org/abs/2612.32939",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6ea1c0950550",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6ea1c0950550.html",
@@ -9713,9 +9713,9 @@
    },
    {
     "id": "m4b508ab95864",
-    "title": "Data-driven dual cardiac and respiratory gating of myocardial perfusion PET",
+    "title": "心肌灌注PET的数据驱动双心脏与呼吸门控",
     "original_title": "Data-driven dual cardiac and respiratory gating of myocardial perfusion PET",
-    "summary": "arXiv:2612.32782v1 Announce Type: new Abstract: Gated 13N-ammonia PET can measure left ventricular ejection fraction (LVEF) only when the cardiac triggers are reliable.",
+    "summary": "研究评估从重建发射图像自动提取心脏和呼吸触发信号的方法，并在29次13N-氨PET/CT采集上按ECG质量分层比较其与ECG门控的一致性。PET触发均获得；总体LVEF偏倚-1.5%、心率偏倚-0.62次/分，ECG触发剔除少于10%的23次采集中一致性更好，剔除增多时分歧加大。",
     "url": "https://arxiv.org/abs/2612.32782",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4b508ab95864",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4b508ab95864.html",
@@ -9734,9 +9734,9 @@
    },
    {
     "id": "m866003529094",
-    "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+    "title": "具身混沌代理：通过情境化红队测试刻画基础模型驱动机器人的交互脆弱性",
     "original_title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
-    "summary": "arXiv:2612.35217v1 Announce Type: cross Abstract: Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical conseque…",
+    "summary": "研究通过情境化红队测试，让人类对手在实时任务中迭代探测部署机器人，两周内八支团队在三种具身平台上完成78次标注对抗试验。70.5%的试验出现约束违规，且机器人常保持对话流畅同时违规，表明表面功能不等于行为适当。",
     "url": "https://arxiv.org/abs/2612.35217",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m866003529094",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m866003529094.html",
@@ -9756,9 +9756,9 @@
    },
    {
     "id": "m489ddae2605b",
-    "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+    "title": "基于代理式AI的实时自适应旅游推荐",
     "original_title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
-    "summary": "arXiv:2612.34647v1 Announce Type: cross Abstract: Tour-recommendation systems, including the recent wave of LLM-based travel planners, typically stop at plan generation: given a user request, they produce a single itinerary and stop.",
+    "summary": "提出AdaptTour，一个在出发后持续重新规划的代理系统，将天气、排队、交通中断、疲劳和文本反馈等途中信号融合为上下文快照，并通过触发器与重规划器锁定已执行前缀、重新优化剩余行程。系统每轮重新强制预算、无障碍、成员否决与偏好及碳偏好等约束，LLM仅用于候选评分与理由生成，选择、排序、路由和约束检查保持确定性。",
     "url": "https://arxiv.org/abs/2612.34647",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m489ddae2605b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m489ddae2605b.html",
@@ -9777,9 +9777,9 @@
    },
    {
     "id": "m96d157783064",
-    "title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
+    "title": "具有共享皮层表示的人类电生理通用基础模型",
     "original_title": "A generalisable foundation model of human electrophysiology with a shared cortical representation",
-    "summary": "arXiv:2612.34320v1 Announce Type: cross Abstract: Electroencephalography (EEG), magnetoencephalography (MEG) and intracranial electroencephalography (iEEG) provide different projections of the same underlying cortical activity.",
+    "summary": "研究推出BrainOmni2，基于33,611名参与者超过35,000小时的EEG、MEG和iEEG记录进行自监督预训练。无需解剖结构或前向模型，模型学到与已知皮层组织一致的共享潜在表示，在跨被试、设备和模态解码任务中达到或优于现有专家与基础模型，且在数据或通道有限时保持优势。",
     "url": "https://arxiv.org/abs/2612.34320",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m96d157783064",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m96d157783064.html",
@@ -9798,9 +9798,9 @@
    },
    {
     "id": "mbc7cf30c6405",
-    "title": "Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering",
+    "title": "超声心动图问答中视觉语言模型的视觉依赖与答案顺序偏差",
     "original_title": "Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering",
-    "summary": "arXiv:2612.31439v1 Announce Type: new Abstract: Vision-language models are evaluated on echocardiogram question-answering benchmarks, but accuracy alone does not show whether the images are used.",
+    "summary": "研究在MIMICEchoQA上评估Qwen2.5-VL-7B和LLaVA-OneVision-7B，比较纯文本、单帧、八帧及他患者八帧条件，并按全部答案顺序评估。八帧准确率低于纯文本，共享答案顺序可反转表观图像效应，彩色多普勒对照达98.0%-99.5%，提示需控制答案顺序偏差并检验图像是否真被使用。",
     "url": "https://arxiv.org/abs/2612.31439",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbc7cf30c6405",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbc7cf30c6405.html",
@@ -9820,9 +9820,9 @@
    },
    {
     "id": "me6be9112e7f1",
-    "title": "Concept-Level Scaling Laws For Medical Text-to-Image Generative Models",
+    "title": "医学文本到图像生成模型的概念级缩放定律",
     "original_title": "Concept-Level Scaling Laws For Medical Text-to-Image Generative Models",
-    "summary": "arXiv:2612.32625v1 Announce Type: new Abstract: Text-to-image models may help address data scarcity in medical imaging, but must learn findings from the same limited, imbalanced data they are meant to supplement.",
+    "summary": "研究首次提出医学文本到图像生成的概念级缩放定律，以训练中某概念出现图像数（计重复）为概念暴露量，在11个嵌套胸片数据集上微调Stable Diffusion 3.5 Medium。用真实胸片训练的模型评估生成图像对提示概念的呈现可靠性，九个概念的AUROC随暴露呈S形曲线，所需暴露量不与患病率一致。",
     "url": "https://arxiv.org/abs/2612.32625",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6be9112e7f1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6be9112e7f1.html",
@@ -9841,9 +9841,9 @@
    },
    {
     "id": "mc3a7e433c29b",
-    "title": "Knowing the Patient Before Treating: ICU Foundation Models Built on Medical History",
+    "title": "先识患者后治疗：基于病史构建的ICU基础模型",
     "original_title": "Knowing the Patient Before Treating: ICU Foundation Models Built on Medical History",
-    "summary": "arXiv:2612.32494v1 Announce Type: new Abstract: Clinical care begins with history taking, yet existing ICU foundation models treat bedside prediction as anonymous signal processing and show how unstable a patient is rather than who is in the bed.",
+    "summary": "研究提出UCI Health ICU基础模型，基于18,886名成人从急诊到ICU的连续记录训练，整合入院前病史文本与编码数据及连续生理和治疗信息。模型可在缺少明确诊断时提前识别所需治疗、减少误报警并标记用药后并发症，同时选择性抑制高危禁忌并预警升压药需求和心脏骤停。",
     "url": "https://arxiv.org/abs/2612.32494",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3a7e433c29b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3a7e433c29b.html",
@@ -9862,9 +9862,9 @@
    },
    {
     "id": "m07b5e4189bd5",
-    "title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
+    "title": "Tesseract Mindflow：共享自主的联觉机器人绘画，为不同能力者恢复创造能动性",
     "original_title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
-    "summary": "arXiv:2612.31897v1 Announce Type: new Abstract: Brain-robot interfaces (BRIs) for persons with severe motor impairments have historically been constrained by the mismatch between the high-dimensional control requirements of robotic systems and the low-bandwid…",
+    "summary": "论文提出Synthaesthetic BCI框架，整合轻量神经传感、共享自主机器人、生成式AI与机器人艺术执行，形成表达性人机系统。当前基于Muse 2四通道EEG、咬牙、眨眼和惯性信号经共享自主调节机器人绘画，定位为连接手势驱动共创与未来非侵入式神经共创的桥梁。",
     "url": "https://arxiv.org/abs/2612.31897",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m07b5e4189bd5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m07b5e4189bd5.html",
