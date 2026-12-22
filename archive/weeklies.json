@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T23:45:18Z",
+ "updated_at": "2026-12-22T23:50:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T23:45:18Z",
+   "generated_at": "2026-12-22T23:50:16Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 555 条；从当前候选池保留的 555 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 555,
@@ -13343,9 +13343,9 @@
    },
    {
     "id": "m49ed6db57ac0",
-    "title": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity.",
+    "title": "伯氏疏螺旋体bb0164编码Na+/Ca2+反向转运体同源物，在Mn2+稳态和感染性中具新作用",
     "original_title": "Borrelia burgdorferi bb0164 encodes a Na+/Ca2+ antiporter homolog with a novel role in Mn2+ homeostasis and infectivity.",
-    "summary": "Borrelia burgdorferi, the Lyme disease causative agent, relies on trace metals for motility, growth, and virulence in the absence of metal transport homologues encoded in the genome.",
+    "summary": "伯氏疏螺旋体bb0164被注释为Na+/Ca2+反向转运体，其突变体丧失Mn内化能力。bb0164缺失导致Mn摄取减少、氧化应激敏感性升高、BosR-RpoS毒力通路失调及小鼠感染性丧失，并在螯合培养基中重现类似表型。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43227235/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m49ed6db57ac0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m49ed6db57ac0.html",
@@ -13365,9 +13365,9 @@
    },
    {
     "id": "m56eb254e742c",
-    "title": "Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings",
+    "title": "ICU预测模型中患者检索的学习或固定距离度量：调和矛盾结果的预注册析因研究",
     "original_title": "Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings",
-    "summary": "Retrieving similar patients from a destination hospital is one way to adapt intensive care unit (ICU) prediction models.",
+    "summary": "这项预注册析因研究旨在识别导致PRAM与PERISIM关于患者检索距离结论相反的流程差异。在PERISIM流程下NCA的AUROC在六个单元均高于余弦，而在重建的PRAM场景中余弦对急性肾损伤的AUROC更高。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26368375v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m56eb254e742c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m56eb254e742c.html",
@@ -13386,9 +13386,9 @@
    },
    {
     "id": "m07de50d99572",
-    "title": "Protocol for single-cell RNA sequencing analysis of placental-fetal liver immune interactions in a maternal obesity mouse model.",
+    "title": "母体肥胖小鼠模型中胎盘-胎肝免疫互作单细胞RNA测序分析方案",
     "original_title": "Protocol for single-cell RNA sequencing analysis of placental-fetal liver immune interactions in a maternal obesity mouse model.",
-    "summary": "Here, we present a computational protocol to predict placental-fetal liver immune interactions in mouse maternal obesity using single-cell RNA sequencing.",
+    "summary": "该方案提供利用单细胞RNA测序预测母体肥胖小鼠胎盘-胎肝免疫互作的计算流程。内容涵盖数据预处理、质控、聚类和细胞类型注释，并用机器学习分类母胎胎盘巨噬细胞、整合跨组织数据及以CellChat建模细胞通讯。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43227087/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m07de50d99572",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m07de50d99572.html",
