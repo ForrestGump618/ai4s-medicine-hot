@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T19:10:15Z",
+ "updated_at": "2026-12-22T19:15:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T19:10:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 524 条；从当前候选池保留的 524 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T19:15:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 525 条；从当前候选池保留的 525 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 524,
-    "total_items": 811,
+    "new_items": 525,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -506,7 +506,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 10.0,
+     "heat": 9.9,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -1217,6 +1217,7 @@
    "m4b467d796252",
    "m4b508ab95864",
    "m4bbdf502d5b3",
+   "m4bc1c921833a",
    "m4c34a2938df4",
    "m4c46e87e0b9d",
    "m4c4a6540a29a",
@@ -12706,6 +12707,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4bc1c921833a",
+    "title": "新版ChatGPT金融服务版搭载GPT-6.3 Astra，更智能",
+    "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "summary": "文章介绍了新版ChatGPT金融服务版，其搭载GPT-6.3 Astra，具备更强的金融推理能力和更完善的金融搜索功能。该版本还提供公司筛选工具并扩展了金融数据范围。",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4bc1c921833a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4bc1c921833a.html",
+    "source_name": "OpenAI · 新闻",
+    "venue": "OpenAI · 新闻",
+    "published_at": "2026-12-22T19:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 63.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
