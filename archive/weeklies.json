@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:30:22Z",
+ "updated_at": "2026-12-22T13:35:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:30:22Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 477 条；从当前候选池保留的 477 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:35:37Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 481 条；从当前候选池保留的 481 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 477,
-    "total_items": 797,
+    "new_items": 481,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1327,6 +1327,7 @@
    "m8ee6ad18581a",
    "m8f5e454e9d3c",
    "m8fa26e06a38c",
+   "m8fe916546389",
    "m9035acbb944e",
    "m9043d63b1d82",
    "m9076919c9032",
@@ -1354,6 +1355,7 @@
    "m9a0ccc9ca5f9",
    "m9a380bdaa313",
    "m9a484b0ab458",
+   "m9a54c0b00566",
    "m9b1cdb229d1f",
    "m9b322ad8bc37",
    "m9c0a614790f5",
@@ -1394,6 +1396,7 @@
    "maae74fbc2b5b",
    "mab611d1030b4",
    "mabf2b5357664",
+   "mac883cc9f2ad",
    "mad479a754b63",
    "mad9b917ec565",
    "madaa8f3f0a8d",
@@ -1499,6 +1502,7 @@
    "me685e8868d02",
    "me68bd4d0b8a3",
    "me6be9112e7f1",
+   "me6ccb9df8ca3",
    "me7b96d8b3a1f",
    "me886eb53be01",
    "me8f1e7af7c04",
@@ -11677,6 +11681,90 @@
     "tags": [
      "临床研究与真实世界证据",
      "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mac883cc9f2ad",
+    "title": "Consano Bio Granted U.S. Composition and Method of Treatment Patents for C-1101, a Platelet-Derived Biologic for Chronic Lumbosacral Radiculopathy (Chronic Sciatica)",
+    "original_title": "Consano Bio Granted U.S. Composition and Method of Treatment Patents for C-1101, a Platelet-Derived Biologic for Chronic Lumbosacral Radiculopathy (Chronic Sciatica)",
+    "summary": "BURLINGTON, Mass., Dec. 22, 2026 /PRNewswire/ -- Consano Bio, Inc., a clinical-stage biotechnology company developing platelet-derived biologics to address serious, painful orthopedic conditions, today announced that the United States Patent and Trademark Off…",
+    "url": "https://www.prnewswire.com/news-releases/consano-bio-granted-us-composition-and-method-of-treatment-patents-for-c-1101-a-platelet-derived-biologic-for-chronic-lumbosacral-radiculopathy-chronic-sciatica-302973167.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mac883cc9f2ad",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mac883cc9f2ad.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me6ccb9df8ca3",
+    "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent",
+    "original_title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent",
+    "summary": "原创 腾讯程序员 2026-12-22 17:46 广东 WeClaw 的一年进化之路 作者： sarlmolchen 把大模型推理吞吐提升 100%，过去需要工程师盯盘几周；如今，用户在手机上发一句话，Agent 就能在云端自主完成调研、部署与压测。 从一年前只会调工具的\"聊天机器人\"，到如今全天候运行的生产级平台，WeClaw 踩过无数深 坑：为什么在 C++ 大本营逆势选用 Python？为何放弃海量 Tool Schema 注入，转向 MCP 统一执行工具？长任务中途崩溃，如何做到状态无损恢复？ 本文万字…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6ccb9df8ca3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6ccb9df8ca3.html",
+    "source_name": "微信公众号 · 腾讯技术工程",
+    "venue": "微信公众号 · 腾讯技术工程",
+    "published_at": "2026-12-22T09:46:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 55.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m9a54c0b00566",
+    "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
+    "original_title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
+    "summary": "OpenViking 2026-12-22 11:00 北京 基于 OpenViking 搭建的 AI 同事都可以做什么？ 重度用 Coding Agent 的人大概都熟悉这画面：屏幕上挂着三四个终端，两个改不同分支，一个跑测试，一个查日志。同时私聊有人问上周定过的方案，oncall 群又来了一条追问。 人能同时盯住的活跃 Agent 会话，上限通常是 3 到 5 个。 今天一个人的生产力越来越取决于能同时驾驭多少个 Agent ，而真正卡住上限的，是在多个窗口间切换的心智带宽。 如果 Agent 能直接待在你平…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525864&idx=2&sn=6d4574eb49af997a5f8f1e8455def48d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a54c0b00566",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a54c0b00566.html",
+    "source_name": "微信公众号 · 字节跳动技术团队",
+    "venue": "微信公众号 · 字节跳动技术团队",
+    "published_at": "2026-12-22T03:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m8fe916546389",
+    "title": "ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地",
+    "original_title": "ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地",
+    "summary": "原创 字节跳动数据库 2026-12-22 11:00 北京 字节跳动搜索服务团队的 UBASE 论文入选 ATC 2026，会上详解其 AI 搜索引擎如何支撑万亿级向量数据管理。 论文原文：UBASE: An AI Search Engine for Trillion-Scale Vector Data Management at ByteDance ，更多技术细节，欢迎点击文末「阅读原文」。 01 | 论文背景 ACM SIGOPS Annual Technical Conference（ATC）是中国计算机…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525864&idx=1&sn=8aef15a7db53eac6a22715357d8ba32d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8fe916546389",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8fe916546389.html",
+    "source_name": "微信公众号 · 字节跳动技术团队",
+    "venue": "微信公众号 · 字节跳动技术团队",
+    "published_at": "2026-12-22T03:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "人工智能"
     ]
    }
