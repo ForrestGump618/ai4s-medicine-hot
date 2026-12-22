@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T09:11:08Z",
+ "updated_at": "2026-12-22T09:35:54Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T09:11:08Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 318 条；从当前候选池保留的 318 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T09:35:54Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 323 条；从当前候选池保留的 323 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 318,
-    "total_items": 787,
+    "new_items": 323,
+    "total_items": 788,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -512,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 8.3,
+     "heat": 8.2,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1138,6 +1138,7 @@
    "m3ce7cf4d4004",
    "m3ce973ec7895",
    "m3d3e02e6dd70",
+   "m3db21eb3f956",
    "m3df28cf4c9b3",
    "m3eb0a8801f86",
    "m3f3c232b9e87",
@@ -1166,6 +1167,7 @@
    "m4f53cad9b4eb",
    "m51e0548e97cc",
    "m537de598f005",
+   "m5409a79eeb44",
    "m5480334a6405",
    "m563f0ab6f322",
    "m566f5a96cb91",
@@ -1189,6 +1191,7 @@
    "m69b412b8d2f3",
    "m6a7ae0022445",
    "m6b1bef014b57",
+   "m6bd7a6f09458",
    "m6c1f3c4162b2",
    "m6c21b585fabb",
    "m6caca0d1bd75",
@@ -1203,6 +1206,7 @@
    "m74f5c4f804b6",
    "m7582be5b26b1",
    "m76d0c5069667",
+   "m774d3815ed81",
    "m777d86c93487",
    "m79cab9ed4ec5",
    "m7ae9de66501b",
@@ -1284,6 +1288,7 @@
    "mb1f7fce58f53",
    "mb32b06cdb9ac",
    "mb34fbb8e36ea",
+   "mb446143bae0b",
    "mb453690e8550",
    "mb5185ba7e7a4",
    "mb7876bbb2354",
@@ -8141,6 +8146,109 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m3db21eb3f956",
+    "title": "观点：吸烟者几乎得不到肺癌筛查——这并非他们的错",
+    "original_title": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+    "summary": "2011年美国国家肺癌筛查试验（5.3万人随机试验）显示，低剂量胸部CT可降低55-74岁、吸烟至少30包年且当前吸烟或戒烟不足15年成人的肺癌死亡，并减少全因死亡。基于该结果，USPSTF给出B级推荐，平价医疗法案要求保险覆盖该人群筛查。",
+    "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3db21eb3f956",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3db21eb3f956.html",
+    "source_name": "STAT · First Opinion",
+    "venue": "STAT · First Opinion",
+    "published_at": "2026-12-22T09:30:00Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 46.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mb446143bae0b",
+    "title": "观点：网红向女性宣传睾酮，但科学证据大不相同",
+    "original_title": "Opinion: Influencers promote testosterone for women. The science says something very different",
+    "summary": "社交媒体上许多医生网红宣传睾酮能让女性重拾状态，一家远程医疗公司以“更多自信”等口号向低性欲、疲劳、脑雾或肌无力的女性推销睾酮。文章指出，这种趋势由轶事驱动，临床数据并不支持相关宣传。",
+    "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb446143bae0b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb446143bae0b.html",
+    "source_name": "STAT · First Opinion",
+    "venue": "STAT · First Opinion",
+    "published_at": "2026-12-22T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m774d3815ed81",
+    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+    "original_title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+    "summary": "360“蚁蛀”研究称，其AI安全攻防系统图龙锋将多个低危漏洞与软件正常功能、配置组合，串成未授权远程代码执行攻击链，潜在影响公网数百万台存活主机。该研究源于Web服务器专项审计，共发现41个确认有效漏洞（累计76项），并提示AI可能让互联网陈年旧漏洞产生新杀伤力。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972401&idx=2&sn=22062f307892c807bd6edd0ce45328df",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m774d3815ed81",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m774d3815ed81.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-22T04:24:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6bd7a6f09458",
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "original_title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "summary": "东阳光北京未来实验室构建400Hz多相机裸手采集系统，无需数据手套或手部传感器，以8台同步相机捕捉手物高速交互，并发布DexHOI数据集与SilHand三维重建算法。该工作针对现有示范数据空间精度不足（厘米级误差）和时间分辨率不足（如30Hz）两大瓶颈，旨在为机器人灵巧操作提供高精度、高时间分辨率的数据基础设施。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972401&idx=1&sn=be135ba46f274b4a734c7a427321d371",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6bd7a6f09458",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6bd7a6f09458.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-22T04:24:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5409a79eeb44",
+    "title": "AI圈爆火Coding Video，LibTV 100积分一条无限玩",
+    "original_title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "summary": "LibTV上线代码成片（Beta），支持网页端Coding Video，由AI自主完成联网搜集素材、脚本规划、代码编写、三维建模、音画同步与高清渲染。该功能降低无编程基础创作者的入场门槛，按任务复杂度和算力动态计费，常规30秒视频约消耗100-300积分。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971699&idx=1&sn=61bf33b16208637bd22338b146a38c35",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5409a79eeb44",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5409a79eeb44.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-21T09:24:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
