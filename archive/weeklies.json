@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T02:55:18Z",
+ "updated_at": "2026-12-22T03:00:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T02:55:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 271 条；从当前候选池保留的 271 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T03:00:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 273 条；从当前候选池保留的 273 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 271,
+    "new_items": 273,
     "total_items": 784,
     "selected_items": 20,
     "groups": 8,
@@ -1137,6 +1137,7 @@
    "m49ce147411b8",
    "m4a0c617db969",
    "m4b467d796252",
+   "m4bbdf502d5b3",
    "m4c34a2938df4",
    "m4c46e87e0b9d",
    "m4dba5f751dc8",
@@ -1191,6 +1192,7 @@
    "m7f8e09049f42",
    "m7faa8511888c",
    "m80043df10b09",
+   "m8009a9f12f5f",
    "m82e62a089f58",
    "m837e8b2eb71f",
    "m83d3b8b6796d",
@@ -7073,6 +7075,49 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m8009a9f12f5f",
+    "title": "Rosetta: Natural Language Readout of Vision Specialists",
+    "original_title": "Rosetta: Natural Language Readout of Vision Specialists",
+    "summary": "Specialist vision models are trained to discover robust patterns and decision rules, often surpassing both human experts and frontier models.",
+    "url": "https://arxiv.org/abs/2612.31730v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8009a9f12f5f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8009a9f12f5f.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T22:49:22Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 49.3,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "多模态模型"
+    ]
+   },
+   {
+    "id": "m4bbdf502d5b3",
+    "title": "When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification",
+    "original_title": "When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification",
+    "summary": "Two common breast cancers, invasive lobular carcinoma (ILC) and invasive ductal carcinoma (IDC), can be distinguished from tissue images.",
+    "url": "https://arxiv.org/abs/2612.31431v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4bbdf502d5b3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4bbdf502d5b3.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-18T12:42:51Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 59.8,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "深度学习"
     ]
    }
   ]
