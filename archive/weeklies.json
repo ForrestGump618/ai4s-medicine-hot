@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T14:00:21Z",
+ "updated_at": "2026-12-22T14:05:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T14:00:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 487 条；从当前候选池保留的 487 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T14:05:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 489 条；从当前候选池保留的 489 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 487,
-    "total_items": 802,
+    "new_items": 489,
+    "total_items": 801,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -506,7 +506,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 11.6,
+     "heat": 11.5,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -1322,6 +1322,7 @@
    "m8ad90ac40f48",
    "m8b2051933152",
    "m8c11f70a71b1",
+   "m8c2866a54622",
    "m8c8901220079",
    "m8cc37a8a5b20",
    "m8cc54748acef",
@@ -1503,6 +1504,7 @@
    "me325c0837c66",
    "me41741a570cd",
    "me4587919c155",
+   "me5425f2fafd4",
    "me55a3729fc5b",
    "me5843023abb5",
    "me685e8868d02",
@@ -11892,6 +11894,47 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8c2866a54622",
+    "title": "英矽智能发布用于环肽工程、设计与生产的自动化AI驱动基础设施",
+    "original_title": "Insilico Medicine Unveils the Automated AI-driven Infrastructure for Cyclic Peptide Engineering, Design and Production",
+    "summary": "英矽智能发布用于环肽工程、设计与生产的自动化AI驱动基础设施。该设施深度整合Peptide42与LifeStar3的干湿实验闭环，以推进针对代谢和免疫疾病未满足需求的创新疗法。",
+    "url": "https://www.prnewswire.com/news-releases/insilico-medicine-unveils-the-automated-ai-driven-infrastructure-for-cyclic-peptide-engineering-design-and-production-302973593.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8c2866a54622",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8c2866a54622.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T14:00:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 63.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "me5425f2fafd4",
+    "title": "DIFF Biotech鼻喷流感疫苗DIFF-flu一期临床试验完成首例受试者给药",
+    "original_title": "DIFF Biotech Doses First Participant in Phase 1 Clinical Trial of DIFF-flu, Its Investigational Nasal Spray Influenza Vaccine",
+    "summary": "DIFF Biotech宣布其研究性鼻喷流感疫苗DIFF-flu在一期临床试验中完成首例受试者给药。该中国研发的三价减毒活疫苗候选疫苗进入人体临床评价，标志着其专有病毒工程平台的重要里程碑。",
+    "url": "https://www.prnewswire.com/news-releases/diff-biotech-doses-first-participant-in-phase-1-clinical-trial-of-diff-flu-its-investigational-nasal-spray-influenza-vaccine-302973415.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me5425f2fafd4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me5425f2fafd4.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T14:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 46.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
      "公开新闻 / 机构动态"
     ]
    }
