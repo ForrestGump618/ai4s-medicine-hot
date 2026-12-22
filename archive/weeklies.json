@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T01:50:17Z",
+ "updated_at": "2026-12-22T02:12:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T01:50:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 257 条；从当前候选池保留的 257 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T02:12:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 267 条；从当前候选池保留的 267 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 257,
-    "total_items": 788,
+    "new_items": 267,
+    "total_items": 789,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 186
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -331,6 +331,28 @@
        ]
       },
       {
+       "id": "mb1301ca66529",
+       "title": "生成式AI模型在蛋白质序列中留下特征印记",
+       "original_title": "Generative AI models imprint signatures on protein sequences",
+       "summary": "研究利用蛋白质语言模型表征，在30个生成器中检测AI生成蛋白并进行来源溯源；对未参与训练的生成器检测平均AUROC为0.968，来源溯源平衡准确率78.96%。即使匹配序列长度和十项统计特性，AI来源信号仍持续存在，且不同生成器在相同天然骨架上仍产生可区分序列。",
+       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1301ca66529",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1301ca66529.html",
+       "source_name": "bioRxiv · Bioinformatics",
+       "venue": "bioRxiv · Bioinformatics",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "preprint",
+       "score": 77.2,
+       "score_label": "预印本",
+       "tags": [
+        "分子与药物设计",
+        "预印本（未经同行评议）",
+        "蛋白质语言模型",
+        "生成式模型"
+       ]
+      },
+      {
        "id": "m597030eb4fe1",
        "title": "基于AlphaFold优化靶向Aβ42的单域抗体",
        "original_title": "AlphaFold-Based Optimization of a Single-Domain Antibody Targeting Aβ42.",
@@ -427,27 +449,6 @@
         "Journal Article",
         "机器学习"
        ]
-      },
-      {
-       "id": "tea196f3007da",
-       "title": "经皮脊髓电刺激对脊髓损伤后神经病理性疼痛的神经调控效应：用可解释AI识别脑-痛调控生物标志物",
-       "original_title": "Neuromodulatory Effects of Transcutaneous Spinal Cord Stimulation on Neuropathic Pain After Spinal Cord Injury: Identification of Brain-Pain Modulation Biomarkers Using Explainable AI",
-       "summary": "研究分四阶段，先在健康人评估不同刺激参数，再在伴或不伴神经病理性疼痛的脊髓损伤者中评估静息和步态训练时tSCS的效果。采用EEG及疼痛量表、定量感觉测试和接触热诱发电位评估，并探索重复tSCS联合步态训练的持久效应及用可解释AI识别治疗反应生物标志物。",
-       "url": "https://clinicaltrials.gov/study/NCT08006037",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/tea196f3007da",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/tea196f3007da.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "Institut Guttmann",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "trial",
-       "score": 71.6,
-       "score_label": "临床试验",
-       "tags": [
-        "生理监测与数字健康",
-        "在研临床试验登记",
-        "人工智能"
-       ]
       }
      ]
     },
@@ -511,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 10.2,
+     "heat": 10.1,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1135,6 +1136,7 @@
    "m4a0c617db969",
    "m4b467d796252",
    "m4c34a2938df4",
+   "m4c46e87e0b9d",
    "m4dba5f751dc8",
    "m4e4f283c2d0d",
    "m4e725d7fb339",
@@ -1173,9 +1175,11 @@
    "m6ffaf8a6a2b1",
    "m70f3af9c4bba",
    "m71ac887176d2",
+   "m72f60d321c02",
    "m73bc43e4dc0c",
    "m73e69e1fce4d",
    "m74f5c4f804b6",
+   "m7582be5b26b1",
    "m76d0c5069667",
    "m7ae9de66501b",
    "m7bac8520d600",
@@ -1205,6 +1209,7 @@
    "m9189ac7db159",
    "m924526463c37",
    "m9434c73c04e1",
+   "m94872eec7454",
    "m95039f3e9693",
    "m97da678c2306",
    "m97df8c2d2002",
@@ -1218,12 +1223,14 @@
    "m9f6389725c93",
    "m9f6852e10446",
    "m9fcf44bac7e6",
+   "m9fd56d08be91",
    "ma11f9c05db51",
    "ma3d64b7ba345",
    "ma4bd8a320eee",
    "ma4ff4c7d00aa",
    "ma51a00767000",
    "ma55f37b442bf",
+   "ma5c408889a65",
    "ma607f902fdff",
    "ma69d68974b43",
    "ma891f588422d",
@@ -1235,6 +1242,7 @@
    "madaa8f3f0a8d",
    "mae3fb64c52b9",
    "mae93a83aea4b",
+   "mb1301ca66529",
    "mb1f7fce58f53",
    "mb32b06cdb9ac",
    "mb453690e8550",
@@ -1262,12 +1270,15 @@
    "mca2febeffdd5",
    "mcae7e8aee844",
    "mcaf74da39dd5",
+   "mcb2f0d2e1bc0",
    "mcce3922fea13",
    "mcf5bba83a19f",
    "md2016d8b2e6d",
    "md2aec93bae29",
    "md424a7ffc4b9",
    "md612c0f297ae",
+   "md66511b0e04f",
+   "md85608d2f57c",
    "md908e9f70d46",
    "mdacb084541fa",
    "mdbce29c8baaa",
@@ -6760,6 +6771,220 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mb1301ca66529",
+    "title": "生成式AI模型在蛋白质序列中留下特征印记",
+    "original_title": "Generative AI models imprint signatures on protein sequences",
+    "summary": "研究利用蛋白质语言模型表征，在30个生成器中检测AI生成蛋白并进行来源溯源；对未参与训练的生成器检测平均AUROC为0.968，来源溯源平衡准确率78.96%。即使匹配序列长度和十项统计特性，AI来源信号仍持续存在，且不同生成器在相同天然骨架上仍产生可区分序列。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1301ca66529",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1301ca66529.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 77.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m7582be5b26b1",
+    "title": "超越最终答案准确率：监督微调与强化学习如何塑造LLM的生物学推理",
+    "original_title": "Beyond final answer accuracy: how supervised fine-tuning and reinforcement learning shape biological reasoning in LLMs",
+    "summary": "研究构建逾920万可验证问答对，并在严格实体划分下用可验证奖励强化学习与监督微调后训练Qwen3-32B，以评估对未见药物和靶点的泛化。后训练在转录组扰动任务选择性提升10–15%，在组织组学任务优于Claude Sonnet 4.5（56.67%对49.33%），但整体基准提升有限，推理轨迹分析提示其重塑推理而非静态知识。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775421v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7582be5b26b1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7582be5b26b1.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 74.3,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "强化学习"
+    ]
+   },
+   {
+    "id": "m4c46e87e0b9d",
+    "title": "Sequora：通过智能体推理解码生物序列",
+    "original_title": "Sequora: Decoding biological sequences through agentic reasoning",
+    "summary": "Sequora是驱动75个生物信息学工具、跨6个模型上下文协议服务器的自动化可审计智能体系统，可返回关联证据的结构化结论及校准置信度，并在基因组问答和GO功能注释基准上达到最先进性能。在耳念珠菌案例中，它整合近3.9万证据来源产生5424条注释并纳入Candida Genome Database，专家评估111个蛋白中94.6%适合直接入库。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c46e87e0b9d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c46e87e0b9d.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 63.7,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "md66511b0e04f",
+    "title": "蛋白质语言模型蛋白质功能预测中的数据泄漏与评估偏差",
+    "original_title": "Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
+    "summary": "研究基于COG 2024单域蛋白，采用Hit@k并按与训练集和UniRef90预训练语料的序列一致性分层，重新评估蛋白质语言模型的功能预测。结果显示，简单余弦相似度模型在低一致性“暮光区”蛋白上逊于DIAMOND，两方法在低预训练集一致性蛋白上性能均下降，且PLM分类器在短蛋白上另有明显性能跌落。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775253v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md66511b0e04f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md66511b0e04f.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.3,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m94872eec7454",
+    "title": "用于单细胞推断与预测的池化高斯模型",
+    "original_title": "Pooled Gaussian Models for Single-Cell Inference and Prediction",
+    "summary": "研究提出PING，以基因程序概括表达并拟合池化高斯模型，按测量噪声将各扰动响应向零收缩，从而用统一模型预测药物、基因及其组合扰动，并对未测扰动进行外推。与16种方法比较，PING在PBMC药物筛选和K562两个CRISPR筛选中几乎所有任务最准确，训练速度最高快10万倍；预测药物对时余弦相似度0.86、RRMSE 0.49，优于scGen的0.80和0.56。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775337v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m94872eec7454",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m94872eec7454.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 59.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "mcb2f0d2e1bc0",
+    "title": "基于可解释CNN的ECBF-MCL：真实图像多作物叶片病害检测框架",
+    "original_title": "ECBF-MCL: Explainable CNN-based Framework For Multi-Crop Leaf Disease Detection from Real-World Images",
+    "summary": "提出结合迁移学习与真实数据增强的可解释CNN框架，用于多作物叶片物种和病害分类。ResNet50在真实图像上达99.31%准确率，Grad-CAM显示模型关注病害相关叶片区域。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774071v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb2f0d2e1bc0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb2f0d2e1bc0.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 57.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m72f60d321c02",
+    "title": "全原子生物分子基础模型学习生物手性而非三维手性",
+    "original_title": "All-atom biomolecular foundation models learn biological handedness, not 3D chirality",
+    "summary": "研究显示六种架构模型倾向将不利立体异构体改写为口袋偏好手性，可据此筛选活性对映体。提出MirrorBind无训练采样器恢复立体化学，提升生成有效性与对映体选择。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m72f60d321c02",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m72f60d321c02.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 56.8,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "ma5c408889a65",
+    "title": "封闭端基因预测在人肠道微生物组蛋白目录中产生反义阴影候选",
+    "original_title": "Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog",
+    "summary": "研究者用ESMC-6B稀疏自编码特征聚类预测孤儿蛋白，发现部分来自高度碎片化MAGs且匹配相反链翻译。允许部分基因重注释后，30.33%预测孤儿基因被反义链部分编码序列替代，称为反义阴影候选。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma5c408889a65",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma5c408889a65.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 54.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m9fd56d08be91",
+    "title": "Oktoberfest：在同一表格上提供重评分、定位与定量",
+    "original_title": "Serving Rescoring, Localization and Quantification on One Table with Oktoberfest",
+    "summary": "Oktoberfest 1.0将数据驱动重评分扩展至每谱多个候选肽，支持嵌合谱图、多搜索引擎合并及磷酸化位点定位。跨14物种合并MSFragger和Sage结果的中位PSM数比未重评分提高48%，并实现更优定位和定量。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775167v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9fd56d08be91",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9fd56d08be91.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 50.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "md85608d2f57c",
+    "title": "通过无参考坐标变换实现三维空间生物学",
+    "original_title": "3D Spatial Biology via Reference-Free Coordinate Transforms",
+    "summary": "提出无参考坐标变换RFCT，用数据驱动解剖先验解决z偏移问题并实现3D重建和跨模态对齐。在合成变形脑MRI上降低目标配准误差36%以上，并可应用于连续组织学与空间转录组。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774000v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md85608d2f57c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md85608d2f57c.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 46.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "空间组学"
     ]
    }
   ]
