@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T12:00:22Z",
+ "updated_at": "2026-12-22T12:05:33Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T12:00:22Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 459 条；从当前候选池保留的 459 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T12:05:33Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 461 条；从当前候选池保留的 461 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 459,
-    "total_items": 796,
+    "new_items": 461,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -507,7 +507,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 12.3,
+     "heat": 12.2,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -1253,6 +1253,7 @@
    "m66738359ffe4",
    "m66e11c58d8f2",
    "m673b54014555",
+   "m68c907187d7c",
    "m6921f474807f",
    "m69b412b8d2f3",
    "m6a7ae0022445",
@@ -1270,6 +1271,7 @@
    "m70c91e841995",
    "m70f3af9c4bba",
    "m71ac887176d2",
+   "m728921a73fbd",
    "m72f60d321c02",
    "m73bc43e4dc0c",
    "m73dc49957b1c",
@@ -10815,9 +10817,9 @@
    },
    {
     "id": "m314f65b58d3a",
-    "title": "COFAT: Correlation-Aware Query Design for Controllable Generation",
+    "title": "COFAT：面向可控生成的相关性感知查询设计",
     "original_title": "COFAT: Correlation-Aware Query Design for Controllable Generation",
-    "summary": "arXiv:2612.31560v1 Announce Type: new Abstract: Conditional generative models should not only produce realistic samples but also reliably follow the requests they are given.",
+    "summary": "提出相关性感知查询设计COFAT及联合评估框架，解决忽略属性依赖导致请求不可行的问题。在合成生成器上由OFAT-μ切换至COFAT使服从性从0.15升至0.99，表明查询设计可能成为瓶颈。",
     "url": "https://arxiv.org/abs/2612.31560",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m314f65b58d3a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m314f65b58d3a.html",
@@ -10836,9 +10838,9 @@
    },
    {
     "id": "m5f3d66664c55",
-    "title": "An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules",
+    "title": "基于频率与形态规则的土耳其语优化分词方法",
     "original_title": "An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules",
-    "summary": "These results suggest that morphology-aware pre-segmentation is a promising, lightweight option for Turkish tokenization, while the evaluation on a single task and dataset leaves the generality of the gains to be confirmed.",
+    "summary": "提出结合高频整词保留、形态规则分割与BPE子词学习的土耳其语分词器AFM。在TTC4900七分类任务上以16,000词表取得最高平均准确率89.52%和宏F1 89.51%，但相对TurkishTokenizer优势较小且序列更长。",
     "url": "https://arxiv.org/abs/2612.32311",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5f3d66664c55",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5f3d66664c55.html",
@@ -10858,9 +10860,9 @@
    },
    {
     "id": "m50a51310f549",
-    "title": "Runtime Intervention for Reliable Coding Agents",
+    "title": "面向可靠编码代理的运行时干预",
     "original_title": "Runtime Intervention for Reliable Coding Agents",
-    "summary": "arXiv:2612.32257v1 Announce Type: new Abstract: Large language model-based coding agents resolve repository-level software engineering tasks through long-horizon autonomous execution.",
+    "summary": "提出运行时过程干预框架ProcPilot，用可插拔干预子代理实现触发—诊断—修复。它通过直接轨迹编辑、代理可见动作注入和工作区恢复进行修复，以克服提示级干预约束弱及兼容性问题。",
     "url": "https://arxiv.org/abs/2612.32257",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50a51310f549",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50a51310f549.html",
@@ -10879,9 +10881,9 @@
    },
    {
     "id": "m9c0a614790f5",
-    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+    "title": "思想与世界相遇之处：具身代理运行框架剖析",
     "original_title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-    "summary": "arXiv:2612.33998v1 Announce Type: new Abstract: Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems.",
+    "summary": "将具身代理harness确立为一等架构研究对象，并建立连接审慎推理与低级控制的闭环分析框架。围绕grounding、连续性和经验三个缺口分解设计空间，考察意图到动作—感知契约、多时间尺度执行与记忆驱动适应。",
     "url": "https://arxiv.org/abs/2612.33998",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c0a614790f5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c0a614790f5.html",
@@ -10900,9 +10902,9 @@
    },
    {
     "id": "mb8f5eca5e04e",
-    "title": "Fractal learning resolves tumor microenvironments across spatial scales",
+    "title": "分形学习解析跨空间尺度的肿瘤微环境",
     "original_title": "Fractal learning resolves tumor microenvironments across spatial scales",
-    "summary": "arXiv:2612.32586v1 Announce Type: new Abstract: Multiplexed imaging captures the molecular heterogeneity of complex tissue structures across biological scales.",
+    "summary": "FractalTME是一种无分割自监督生成模型，通过分形学习递归重建嵌套图像区域，将亚细胞分布与局部组织架构关联。它在四个队列1247例患者中更准确恢复缺失蛋白标志物，并提升细胞、空间生态位和患者表型预测，识别出HER2富集微环境与乳腺癌较短总生存相关。",
     "url": "https://arxiv.org/abs/2612.32586",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8f5eca5e04e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8f5eca5e04e.html",
@@ -10922,9 +10924,9 @@
    },
    {
     "id": "m378c99593d3a",
-    "title": "QADA: Quality-Aware Data Augmentation for Verilog Code Generation",
+    "title": "QADA：面向Verilog代码生成的质量感知数据增强",
     "original_title": "QADA: Quality-Aware Data Augmentation for Verilog Code Generation",
-    "summary": "These results show that synthesis feedback provides a useful data-construction signal beyond functional correctness and corpus scale alone.",
+    "summary": "QADA以综合后质量作为显式信号，通过规则引导的e-graph重写生成结构多样的RTL实现并保留综合结果较优的变体。在RTLLM v2.0上将Functional Pass@10从25.93%提升至42.26%，超过最强基线35.50%。",
     "url": "https://arxiv.org/abs/2612.33301",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m378c99593d3a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m378c99593d3a.html",
@@ -10943,9 +10945,9 @@
    },
    {
     "id": "m2763a038b9b4",
-    "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+    "title": "迈向可扩展地发现与解释塑造模型行为的稀疏神经元",
     "original_title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
-    "summary": "arXiv:2612.31979v1 Announce Type: new Abstract: Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks.",
+    "summary": "DACE结合微调引起的激活偏移与行为影响估计，识别跨提示持续贡献目标行为的小群神经元。在12种行为、四个最多700亿参数模型上，编辑不超过0.03%的MLP神经元即可诱导或抑制目标行为。",
     "url": "https://arxiv.org/abs/2612.31979",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2763a038b9b4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2763a038b9b4.html",
@@ -10964,9 +10966,9 @@
    },
    {
     "id": "ma8ab4cfbe3eb",
-    "title": "Gentection: Generative Priors for Label-Free Multi-Sensor Detection",
+    "title": "Gentection：生成先验用于无标签多传感器检测",
     "original_title": "Gentection: Generative Priors for Label-Free Multi-Sensor Detection",
-    "summary": "arXiv:2612.32242v1 Announce Type: new Abstract: Degraded images are a pain point for many practical detection scenarios.",
+    "summary": "Gentection用少量干净与合成退化图像对训练轻量适配器以恢复多种退化，无需标签且训练量小，并可通过条件支持红外或深度等参考模态。多次恢复的一致检测提高精度并抑制幻觉，在合成雾、超分辨、真实雾和乳腺病灶检测中优于现有方法。",
     "url": "https://arxiv.org/abs/2612.32242",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma8ab4cfbe3eb",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma8ab4cfbe3eb.html",
@@ -10985,9 +10987,9 @@
    },
    {
     "id": "mdba036846573",
-    "title": "SlicerDSpace: A Diffusion MRI Framework for Brain Microstructure and Connectivity Analyses with T1w-Free Anatomical Priors in Diffusion Space",
+    "title": "SlicerDSpace：无需T1w、在扩散空间构建解剖先验的脑微结构与连接分析扩散MRI框架",
     "original_title": "SlicerDSpace: A Diffusion MRI Framework for Brain Microstructure and Connectivity Analyses with T1w-Free Anatomical Priors in Diffusion Space",
-    "summary": "arXiv:2612.32230v1 Announce Type: new Abstract: Diffusion MRI (dMRI) analyses often require anatomical priors, including tissue segmentations, brain parcellations, and cortical surfaces, that are typically derived from T1-weighted (T1w) images and registered…",
+    "summary": "SlicerDSpace利用DDSeg、DDParcel和DDSurfer直接在原生扩散空间生成组织分割、脑区划分及脑表面等解剖先验，无需配对T1w图像，避免跨模态配准误差。它支持区域微结构、解剖约束纤维追踪和结构连接组分析，并作为3D Slicer扩展提供图形界面与批量命令行。",
     "url": "https://arxiv.org/abs/2612.32230",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdba036846573",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdba036846573.html",
@@ -11006,9 +11008,9 @@
    },
    {
     "id": "m0bc5f8dc465d",
-    "title": "Autonomous Data Gathering with Radio Occupancy Planner",
+    "title": "基于无线电占用规划器的自主数据采集",
     "original_title": "Autonomous Data Gathering with Radio Occupancy Planner",
-    "summary": "arXiv:2612.34802v1 Announce Type: new Abstract: Autonomous data gathering (ADG) aims to navigate a robot to harvest data from remote sensors.",
+    "summary": "针对障碍密集环境下自主数据采集（ADG）难以联合优化无线与占用条件，作者提出无线电占用规划器ROP，用无线电和占用两层地图估计数据量与移动时间，并统一无线贡献和占用成本优化轨迹。其记忆增强图优化MGO借助大语言模型基于历史求解记忆演化锚点，将大问题分解为演化图上的序列路径规划，仿真优于多种基准。",
     "url": "https://arxiv.org/abs/2612.34802",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bc5f8dc465d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bc5f8dc465d.html",
@@ -11292,6 +11294,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m728921a73fbd",
+    "title": "AI can make health care more efficient. But should it?",
+    "original_title": "AI can make health care more efficient. But should it?",
+    "summary": "Artificial intelligence is often promoted as a way to make health care more efficient. But researchers from Texas A&M University and Henry Ford Health propose that efficiency may be the wrong goal. In a new article, they say health care faces a choice: use AI…",
+    "url": "https://medicalxpress.com/news/2026-12-ai-health-efficient.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m728921a73fbd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m728921a73fbd.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-22T12:00:03Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m68c907187d7c",
+    "title": "深夜，OpenAI 发布最强闭门模型 GPT-Ada，企业入场券被曝1个亿",
+    "original_title": "深夜，OpenAI 发布最强闭门模型 GPT-Ada，企业入场券被曝1个亿",
+    "summary": "原创 阿雅 2026-12-22 08:06 北京 OpenAI 真是太疯狂了。 大半夜的，他们突然推出了一项名为 OpenAI Voyager（旅行者计划） 的闭门计划。 随之亮相的，还有这项计划中的第一款模型——GPT-Ada。 GPT-Ada 这个名字也挺有讲究。OpenAI 用它来致敬 19 世纪的数学家、被誉为世界上第一位程序员的 Ada Lovelace。 早在 180 多年前，她就曾设想，一台做算术的机器，或许有一天也能谱写音乐。 今天，以她名字命名的 AI，已经能操控机器人弹奏柴可夫斯基的《糖梅仙…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624556&idx=1&sn=e2fc48d99f08ece3417fadc9e6721763",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m68c907187d7c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m68c907187d7c.html",
+    "source_name": "微信公众号 · 夕小瑶科技说",
+    "venue": "微信公众号 · 夕小瑶科技说",
+    "published_at": "2026-12-22T00:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
