@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T02:25:19Z",
+ "updated_at": "2026-12-22T02:50:53Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T02:25:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 268 条；从当前候选池保留的 268 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T02:50:53Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 271 条；从当前候选池保留的 271 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 268,
-    "total_items": 790,
+    "new_items": 271,
+    "total_items": 741,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 10.0,
+     "heat": 9.9,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1054,6 +1054,7 @@
    "m00153d77113c",
    "m01ea60254984",
    "m0404b538c141",
+   "m068582c81191",
    "m07973b131649",
    "m087ef0c73656",
    "m08be7a4f4e30",
@@ -1123,6 +1124,7 @@
    "m3df28cf4c9b3",
    "m3eb0a8801f86",
    "m3f3c232b9e87",
+   "m3f92875b3895",
    "m3faac46fad72",
    "m41396bc0fc29",
    "m4257bbe86f61",
@@ -1284,6 +1286,7 @@
    "mdacb084541fa",
    "mdbce29c8baaa",
    "mdbff2ede6da2",
+   "mde016ad5d957",
    "mde808bc615aa",
    "mdebc823a9cfa",
    "me020c4ae1fa4",
@@ -2860,8 +2863,8 @@
     "url": "https://arxiv.org/abs/2609.11310",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma8c96cf243ea",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma8c96cf243ea.html",
-    "source_name": "arXiv stat.ML",
-    "venue": "arXiv stat.ML",
+    "source_name": "arXiv eess.IV",
+    "venue": "arXiv eess.IV",
     "published_at": "2026-12-21T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -7007,6 +7010,69 @@
      "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m3f92875b3895",
+    "title": "AGO1与AGO2 CLASH数据集中核糖体RNA片段及其靶标的比较计算分析",
+    "original_title": "Comparative computational analysis of ribosomal RNA fragments and their targets from AGO1 and AGO2 CLASH datasets",
+    "summary": "研究比较AGO1与AGO2免疫沉淀HEK293细胞的CLASH数据，发现rRF主要来自45S前体相同区域，并鉴定出2542个与mRNA（多为3'UTR）配对的共有rRF。共有rRF偏好单链rRNA的嘧啶-腺苷边界，其靶区常呈低icSHAPE反应性，且靶基序位置在人鼠数据集间保守。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774024v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3f92875b3895",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3f92875b3895.html",
+    "source_name": "bioRxiv · Cell Biology",
+    "venue": "bioRxiv · Cell Biology",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 54.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mde016ad5d957",
+    "title": "Nanalogue-chat：用于基因组分析的可执行自然语言规范",
+    "original_title": "Nanalogue-chat: executable natural-language specifications for genomics analysis",
+    "summary": "Nanalogue-chat将自然语言规范转换为结合获批基因组与文件处理操作的程序，在本地受限沙箱运行并保留代码和对话。研究演示了剪接转录本覆盖度、染色质构架和DNA复制动态分析，并可用前沿模型及规模约小100倍的本地开放权重模型完成分析而无需专用软件。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775236v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mde016ad5d957",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mde016ad5d957.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 49.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m068582c81191",
+    "title": "全长转录本测序绘制原代人肝细胞RNA异构体多样性图谱",
+    "original_title": "Full-length transcript sequencing maps RNA isoform diversity in primary human hepatocytes",
+    "summary": "研究利用Nanopore长读长测序深度分析健康供者及MASLD/MASH患者原代人肝细胞的RNA异构体，从逾7万个基因中捕获超过40万个转录本并发现许多新基因和转录本。机器学习对转录本生物类型进行分类，差异表达与使用分析揭示疾病特异及受无义介导mRNA降解影响的异构体变化，形成基础数据集。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775329v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m068582c81191",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m068582c81191.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 49.9,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
