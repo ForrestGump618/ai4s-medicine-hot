@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T21:00:39Z",
+ "updated_at": "2026-12-22T21:16:47Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T21:00:39Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 531 条；从当前候选池保留的 531 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T21:16:47Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 532 条；从当前候选池保留的 532 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 531,
+    "new_items": 532,
     "total_items": 792,
     "selected_items": 20,
     "groups": 7,
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 5.9,
+     "heat": 5.8,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1559,6 +1559,7 @@
    "mec6897a1358f",
    "medc945b63012",
    "mef1ffc3ffd33",
+   "mef9ead02c996",
    "mf07fb893a8e4",
    "mf19504701ee3",
    "mf1f2545ce5db",
@@ -12822,10 +12823,30 @@
     ]
    },
    {
+    "id": "mef9ead02c996",
+    "title": "GRAIL宣布完成4.026亿美元普通股与预融资认股权证承销发行，含超额配售权全额行使",
+    "original_title": "GRAIL Announces Closing of $402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants, Including Full Exercise of Underwriters' Option to Purchase Additional Shares",
+    "summary": "GRAIL公司（Nasdaq: GRAL）宣布完成扩大规模的公开承销发行，发行3,325,149股普通股及预融资认股权证，总额约4.026亿美元。此次发行包含承销商全额行使额外股份购买选择权。",
+    "url": "https://www.prnewswire.com/news-releases/grail-announces-closing-of-402-6-million-underwritten-public-offering-of-common-stock-and-pre-funded-warrants-including-full-exercise-of-underwriters-option-to-purchase-additional-shares-302973863.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mef9ead02c996",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mef9ead02c996.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T21:02:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
     "id": "m25dee31e0f7b",
-    "title": "当心脏病学指南跑在证据前面：每个医生和患者都应警惕的三个病例",
+    "title": "当心脏病学指南超越证据：三个应引起每位医生和患者关注的病例",
     "original_title": "When Cardiology Guidelines Outrun the Evidence: Three Cases That Should Concern Every Doctor and Patient",
-    "summary": "文章讨论心脏病学指南可能超前于证据的问题，并以三个病例说明其影响。作者认为这些病例值得每位医生和患者警惕。",
+    "summary": "文章以三个病例为切入点，讨论心脏病学指南推荐超出证据支持的问题。这些案例被认为值得所有医生和患者关注。",
     "url": "https://trialsitenews.com/p/trialsitenews/when-cardiology-guidelines-outrun-the-evidence-three-cases-that-should-concern-every-doctor-and-patient-7b92bfe7",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m25dee31e0f7b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m25dee31e0f7b.html",
@@ -12843,9 +12864,9 @@
    },
    {
     "id": "m762a1902f795",
-    "title": "DaVita欢迎K-LEAD，呼吁在改善肾脏护理结局与可负担性方面持续取得进展",
+    "title": "DaVita欢迎K-LEAD模式，呼吁持续改善肾病护理结局与可负担性",
     "original_title": "DaVita Welcomes K-LEAD, Calls for Continued Progress in Improving Kidney Care Outcomes and Affordability",
-    "summary": "DaVita对CMMI宣布K-LEAD（长期强化ACO设计肾脏疾病轨道）模式表示欢迎。公司重申致力于推进综合肾脏护理。",
+    "summary": "DaVita对CMS创新中心宣布的长期强化型ACO设计（K-LEAD）肾病专项模式表示认可。公司重申致力于推进整合式肾病护理，以改善结局并提升可负担性。",
     "url": "https://www.prnewswire.com/news-releases/davita-welcomes-k-lead-calls-for-continued-progress-in-improving-kidney-care-outcomes-and-affordability-302973955.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m762a1902f795",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m762a1902f795.html",
