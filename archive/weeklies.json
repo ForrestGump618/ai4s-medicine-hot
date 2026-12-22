@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:50:33Z",
+ "updated_at": "2026-12-22T13:55:22Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:50:33Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 484 条；从当前候选池保留的 484 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:55:22Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 485 条；从当前候选池保留的 485 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 484,
-    "total_items": 800,
+    "new_items": 485,
+    "total_items": 801,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1320,6 +1320,7 @@
    "m8a9414a1701c",
    "m8ad90ac40f48",
    "m8b2051933152",
+   "m8c11f70a71b1",
    "m8c8901220079",
    "m8cc37a8a5b20",
    "m8cc54748acef",
@@ -11830,6 +11831,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m8c11f70a71b1",
+    "title": "全南国立大学研究人员探索运动联合miRNA疗法促进卒中康复",
+    "original_title": "Chonnam National University Researchers Explore Combined Exercise and miRNA Therapy for Stroke Recovery",
+    "summary": "全南国立大学研究人员探讨将运动与miR-495-3p抑制联合，能否减轻缺血性卒中后的神经元损伤并改善恢复。缺血性卒中发生于血流受阻导致脑细胞缺氧和营养缺乏时。",
+    "url": "https://www.prnewswire.com/news-releases/chonnam-national-university-researchers-explore-combined-exercise-and-mirna-therapy-for-stroke-recovery-302972872.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8c11f70a71b1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8c11f70a71b1.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:53:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
