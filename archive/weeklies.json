@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T16:05:20Z",
+ "updated_at": "2026-12-22T16:10:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T16:05:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 506 条；从当前候选池保留的 506 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T16:10:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 507 条；从当前候选池保留的 507 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 506,
+    "new_items": 507,
     "total_items": 797,
     "selected_items": 20,
     "groups": 7,
@@ -1466,6 +1466,7 @@
    "mc7b3f02213b6",
    "mc857271991e6",
    "mc9265b7f7403",
+   "mc9ac47120c57",
    "mc9f4ed8ce270",
    "mca0214f41a85",
    "mca2febeffdd5",
@@ -12295,6 +12296,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-22T16:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mc9ac47120c57",
+    "title": "耳鼻喉手术后，年轻患者重获嗓音与高音自信",
+    "original_title": "After ENT surgery, young patient finds her voice and the confidence to hit the high notes",
+    "summary": "12岁女孩阿德琳长期鼻塞，唱歌、表演甚至说话都受影响，她原以为经鼻呼吸费力是正常现象。一次正畸扫描促使家人带她到AdventHealth就诊并确诊，接受耳鼻喉手术后，她找回了声音和高音的自信。",
+    "url": "https://www.prnewswire.com/news-releases/after-ent-surgery-young-patient-finds-her-voice-and-the-confidence-to-hit-the-high-notes-302972930.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc9ac47120c57",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc9ac47120c57.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T16:05:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
