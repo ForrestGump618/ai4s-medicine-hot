@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T14:05:21Z",
+ "updated_at": "2026-12-22T14:10:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T14:05:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 489 条；从当前候选池保留的 489 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T14:10:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 490 条；从当前候选池保留的 490 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 489,
+    "new_items": 490,
     "total_items": 801,
     "selected_items": 20,
     "groups": 7,
@@ -1447,6 +1447,7 @@
    "mc4f35ec76e1e",
    "mc53eb43f9aff",
    "mc5712208f0f7",
+   "mc5e8beee8c05",
    "mc5f4b0765079",
    "mc7672054d3a1",
    "mc857271991e6",
@@ -11935,6 +11936,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mc5e8beee8c05",
+    "title": "Team Novo与格拉茨大学启动多年项目，研究患1型糖尿病的职业自行车队",
+    "original_title": "Team Novo and the University of Graz Launch Multi-Year Project On Professional Cycling Team Living with Type 1 Diabetes",
+    "summary": "全球首支全由糖尿病患者组成的职业自行车队Team Novo与格拉茨大学启动多年期项目，将每季度实验室检测结果与车手训练、比赛及恢复数据对照分析。项目旨在展示葡萄糖、胰岛素与运动表现在整个赛季中如何相互作用。",
+    "url": "https://www.prnewswire.com/news-releases/team-novo-and-the-university-of-graz-launch-multi-year-project-on-professional-cycling-team-living-with-type-1-diabetes-302973031.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc5e8beee8c05",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc5e8beee8c05.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T14:08:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
