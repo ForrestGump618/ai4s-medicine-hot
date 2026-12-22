@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T15:00:34Z",
+ "updated_at": "2026-12-22T15:05:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T15:00:34Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 491 条；从当前候选池保留的 491 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T15:05:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 497 条；从当前候选池保留的 497 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 491,
+    "new_items": 497,
     "total_items": 794,
     "selected_items": 20,
     "groups": 7,
@@ -1089,6 +1089,7 @@
    "m0db5e035ae2e",
    "m0f1eb93b7c50",
    "m0f6d12f0374e",
+   "m0f83c5ecd40e",
    "m1016b05f27f2",
    "m108cf6bedf47",
    "m10d4bf6ccc87",
@@ -1192,6 +1193,7 @@
    "m4257bbe86f61",
    "m43523ba497c8",
    "m43e2d733afbd",
+   "m4439b756fd49",
    "m447132e1c7b6",
    "m4566b9569013",
    "m45b8b5008cf1",
@@ -1254,6 +1256,7 @@
    "m646078d314a8",
    "m64f3a2887792",
    "m65ea937d021c",
+   "m665320563031",
    "m66738359ffe4",
    "m66e11c58d8f2",
    "m673b54014555",
@@ -1409,6 +1412,7 @@
    "mae3fb64c52b9",
    "mae69675c92ea",
    "mae93a83aea4b",
+   "mb0f5d25861a2",
    "mb1301ca66529",
    "mb1a543e54abe",
    "mb1f7fce58f53",
@@ -1417,6 +1421,7 @@
    "mb446143bae0b",
    "mb453690e8550",
    "mb5185ba7e7a4",
+   "mb6fe8e2f8792",
    "mb7876bbb2354",
    "mb87afcb9a75d",
    "mb8f5eca5e04e",
@@ -1451,6 +1456,7 @@
    "mc5e8beee8c05",
    "mc5f4b0765079",
    "mc7672054d3a1",
+   "mc7b3f02213b6",
    "mc857271991e6",
    "mc9265b7f7403",
    "mc9f4ed8ce270",
@@ -11977,6 +11983,132 @@
     "score_label": "机构/产业动态",
     "tags": [
      "医学影像与计算病理",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mc7b3f02213b6",
+    "title": "Advanced Intelligent Systems：智能系统领域高影响力论文精选",
+    "original_title": "Advanced Intelligent Systems：智能系统领域高影响力论文精选",
+    "summary": "《Advanced Intelligent Systems》本期编辑精选汇集智能系统领域高影响力论文，涵盖机器人与人工智能、机器学习、人机交互和智能传感等方向。内容包括可解释AI的SHAP与LIME、高等教育中的大模型聊天机器人、材料科学中的AI、软体机器人3D/4D打印与智能、自主行走机器人桌面制造、磁驱动医疗及远程磁内窥镜等。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724823&idx=3&sn=d0fe7bb47b2f9f3edcb335398ddf2b5f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc7b3f02213b6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc7b3f02213b6.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-22T10:47:00Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 70.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m4439b756fd49",
+    "title": "OpenAI新模型有多猛？不训练、不装PyTorch，手搓1亿参数模型",
+    "original_title": "OpenAI新模型有多猛？不训练、不装PyTorch，手搓1亿参数模型",
+    "summary": "Vals AI在73小时内组织200个GPT-Ada智能体，从零构建约1亿参数语言模型Loch Ericht，全程不训练、不用梯度，也未安装PyTorch。智能体直接在1024层Transformer权重中设计计算机制，并实现429步寄存器机程序，使模型可预测文本、解数学题和生成代码。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724823&idx=1&sn=a767d207b492bda2902dbb890206879f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4439b756fd49",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4439b756fd49.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-22T10:47:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 58.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "mb6fe8e2f8792",
+    "title": "北大×南大开源Spark-H3，免训练加速MiniMax-H3视频生成",
+    "original_title": "北大×南大开源Spark-H3，免训练加速MiniMax-H3视频生成",
+    "summary": "北大与南大团队开源Spark-H3，通过重新组织推理时的注意力计算，在不改预训练参数和去噪策略的情况下加速MiniMax-H3视频生成。其核心是按注意力偏好递归二分重分块的Spark-Reblock；在20步生成1344×768、14.4秒视频时，10%块密度去噪提速2.49倍，PSNR为24.81 dB。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724823&idx=2&sn=c3419d0284bcc816c3e61dfb7f7a55b6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6fe8e2f8792",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6fe8e2f8792.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-22T10:47:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m665320563031",
+    "title": "Claude Opus 5.6好不好用？它好像不太想让你用",
+    "original_title": "Claude Opus 5.6好不好用？它好像不太想让你用",
+    "summary": "社区测评显示，Claude Opus 5.6可生成3D飞行模拟器、体感滑雪游戏和蚂蚁模拟器，并被用于制作含6580个场景对象、779个NPC的开放世界游戏。在与GPT Ada用同一提示词生成36秒运动鞋广告的对比中，有用户认为GPT Ada的审美效果更胜一筹。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=2&sn=9a53ea67d5187abbe8eded16fea043b7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m665320563031",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m665320563031.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-22T09:02:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m0f83c5ecd40e",
+    "title": "让生图系统学会「用对参考」：LongBanana用4670项检查，拆解多图生成的错误",
+    "original_title": "让生图系统学会「用对参考」：LongBanana用4670项检查，拆解多图生成的错误",
+    "summary": "可灵AI联合华南师范大学、滑铁卢大学TIGER Lab提出LongBanana，构建90个专家设计任务和4670个原子检查项，用于诊断多参考图生成错误并改进智能体工作流。固定Nano Banana 2后端时，OpenClaw配合RPR工作流平均分78.4、任务通过率47.8%，较静态编排基线提高12.2个百分点。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=3&sn=a37c020b23069b97a9237a15ac8418b4",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f83c5ecd40e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f83c5ecd40e.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-22T09:02:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb0f5d25861a2",
+    "title": "OpenAI发布GPT-Ada，正式进军具身智能",
+    "original_title": "刚刚，OpenAI发布GPT-Ada，正式吞掉具身",
+    "summary": "OpenAI推出Voyager计划及首个前沿模型GPT-Ada，旨在让企业和科研人员率先使用新一代AI能力。该模型在具身任务、软件工程和芯片设计等领域表现突出，并已参与前沿科学研究，目前先向少数合作伙伴开放。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082050&idx=1&sn=aa401049881c13c73b09d6cf8aac6e64",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb0f5d25861a2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb0f5d25861a2.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-21T15:48:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
     ]
