@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T01:15:35Z",
+ "updated_at": "2026-12-22T01:20:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T01:15:35Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 255 条；从当前候选池保留的 255 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T01:20:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 257 条；从当前候选池保留的 257 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 255,
+    "new_items": 257,
     "total_items": 788,
     "selected_items": 20,
     "groups": 8,
@@ -1232,6 +1232,7 @@
    "mabf2b5357664",
    "mad479a754b63",
    "mad9b917ec565",
+   "madaa8f3f0a8d",
    "mae3fb64c52b9",
    "mae93a83aea4b",
    "mb1f7fce58f53",
@@ -1279,6 +1280,7 @@
    "me14b24bf712a",
    "me1a9c0c2d798",
    "me1def64ac47c",
+   "me4587919c155",
    "me55a3729fc5b",
    "me68bd4d0b8a3",
    "me7b96d8b3a1f",
@@ -6711,6 +6713,46 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-22T01:07:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "madaa8f3f0a8d",
+    "title": "一场跑了七十年的降脂长跑抵达了终点线",
+    "original_title": "一场跑了七十年的降脂长跑抵达了终点线",
+    "summary": "《Circulation》刊发Eugene Braunwald Legacy Series综述，回顾七十年降脂研究，提出“越低、越早、越久”的预防箴言。4S、CARE、PROVE IT–TIMI 22和IMPROVE-IT等试验逐步证实，强化降低LDL-C可带来更多心血管获益。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530946&idx=2&sn=ded11edd80cf78fe60dd6612ab675428",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/madaa8f3f0a8d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/madaa8f3f0a8d.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me4587919c155",
+    "title": "胡大一：回归本色——从称呼谈谈学风与教风",
+    "original_title": "胡大一：回归本色——从称呼谈谈学风与教风",
+    "summary": "胡大一呼吁学术界与医疗界摒弃头衔崇拜和论资排辈，回归平等、纯粹的学风与教风。他倡导以“大夫”“老师”相称，并强调医学人文教育、双心医学及心肺康复“五大处方”的推广。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530946&idx=1&sn=7b2ccf48114f853b5e724d3ce81e03a9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me4587919c155",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me4587919c155.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-22T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
