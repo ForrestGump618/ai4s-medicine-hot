@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T06:30:22Z",
+ "updated_at": "2026-12-22T06:35:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T06:30:22Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 303 条；从当前候选池保留的 303 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T06:35:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 306 条；从当前候选池保留的 306 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 303,
-    "total_items": 801,
+    "new_items": 306,
+    "total_items": 781,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 183
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -1069,6 +1069,7 @@
    "m0b9bdad5d540",
    "m0b9cf6624894",
    "m0c6f8e9d035a",
+   "m0d95f7232b03",
    "m0db5e035ae2e",
    "m1016b05f27f2",
    "m118aba8e594a",
@@ -1096,6 +1097,7 @@
    "m1ff3737b9a14",
    "m2117142c9083",
    "m212ae6a09d83",
+   "m2158ced7a1d2",
    "m225bad5dba39",
    "m22f74d9f80e3",
    "m231b57537ee6",
@@ -1274,6 +1276,7 @@
    "mb453690e8550",
    "mb5185ba7e7a4",
    "mb7876bbb2354",
+   "mb87afcb9a75d",
    "mb98ad7652a58",
    "mba47180e087c",
    "mbb0c9d1dcb9b",
@@ -7806,6 +7809,71 @@
      "前瞻性多中心研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m0d95f7232b03",
+    "title": "GeneStructor：应用蛋白质结构建模和机器学习优化基因结构",
+    "original_title": "GeneStructor: Application of protein structural modelling and machine learning for refining gene structures",
+    "summary": "研究提出GeneStructor框架，结合蛋白质结构合理性、进化保守性、序列指标和机器学习对基因位点产生的异构体排序。该框架基于人工整理验证的亚洲栽培稻基因，用AlphaFold衍生蛋白结构和序列指标训练分类器，并展示AlphaFold 2和Protenix两种实现。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773676v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0d95f7232b03",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0d95f7232b03.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 70.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m2158ced7a1d2",
+    "title": "教会大语言模型空间细胞间调控关系",
+    "original_title": "Teaching Large Language Models Spatial Intercellular Regulatory Relationships",
+    "summary": "研究提出空间后训练大语言模型CS2，将细胞微环境编码为句子集合，用于预测细胞间调控关系，即目标基因相对细胞类型基线的上调或下调。模型整合412张组织切片、1150万个细胞及三种成像技术数据，经大规模问答与成对比较后训练，并在留出数据集上零样本评估。",
+    "url": "https://arxiv.org/abs/2612.33516v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2158ced7a1d2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2158ced7a1d2.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-20T17:49:18Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 62.7,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "空间组学"
+    ]
+   },
+   {
+    "id": "mb87afcb9a75d",
+    "title": "可解释分类器教会小语言模型预测上下文依赖性扰动反应",
+    "original_title": "Interpretable classifiers teach a small language model to predict context-dependent perturbation response",
+    "summary": "研究构建26624个上下文依赖性反应、111种扰动及1385个癌细胞系/类器官的问答基准，用可解释分类器的预测基因作为特权信息进行大语言模型后训练。40亿参数模型平衡准确率由51%升至67%，相对准确率由60%升至86%，接近扰动特异性分类器并优于更大商业模型，但对未见扰动准确率仍有限。",
+    "url": "https://arxiv.org/abs/2612.33432v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb87afcb9a75d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb87afcb9a75d.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-20T16:10:09Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 64.4,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "机器学习"
     ]
    }
   ]
