@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T12:25:18Z",
+ "updated_at": "2026-12-22T12:30:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T12:25:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 463 条；从当前候选池保留的 463 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T12:30:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 464 条；从当前候选池保留的 464 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 463,
-    "total_items": 797,
+    "new_items": 464,
+    "total_items": 796,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1248,6 +1248,7 @@
    "m61f5e37fb130",
    "m632d862c0af6",
    "m63d174c98a3f",
+   "m646078d314a8",
    "m64f3a2887792",
    "m65ea937d021c",
    "m66738359ffe4",
@@ -11380,6 +11381,26 @@
      "临床推理与决策支持",
      "系统综述",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m646078d314a8",
+    "title": "InstaMed制药报告同比增长170%、覆盖全国、完成IRB批准的人体临床研究并成立七人科学顾问委员会",
+    "original_title": "InstaMed Pharmaceuticals Reports 170% Growth Over Last Year, Nationwide Reach, Completes IRB-Approved Human Clinical Study, and Forms Seven-Member Scientific Advisory Board",
+    "summary": "口腔溶解膜企业InstaMed报告同比增长170%并实现全国覆盖，完成其InstaRelease®递送技术经IRB批准的人体临床研究。公司还获得联邦商标注册，组建七人科学顾问委员会，并确定2027年临床研究议程。",
+    "url": "https://www.prnewswire.com/news-releases/instamed-pharmaceuticals-reports-170-growth-over-last-year-nationwide-reach-completes-irb-approved-human-clinical-study-and-forms-seven-member-scientific-advisory-board-302972154.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m646078d314a8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m646078d314a8.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T12:28:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
