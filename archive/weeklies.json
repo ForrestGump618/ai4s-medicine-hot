@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T15:25:20Z",
+ "updated_at": "2026-12-22T15:50:54Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T15:25:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 503 条；从当前候选池保留的 503 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T15:50:54Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 505 条；从当前候选池保留的 505 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 503,
-    "total_items": 796,
+    "new_items": 505,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -506,7 +506,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 11.1,
+     "heat": 11.0,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 6.9,
+     "heat": 6.8,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1125,6 +1125,7 @@
    "m1fc30f35d097",
    "m1fd423aa5720",
    "m1ff3737b9a14",
+   "m206520ceaeb3",
    "m2117142c9083",
    "m212ae6a09d83",
    "m2158ced7a1d2",
@@ -1373,6 +1374,7 @@
    "m9c0a614790f5",
    "m9cf0ad10dbce",
    "m9e1db971ae7c",
+   "m9e2ebcd8bf7b",
    "m9e540e26911a",
    "m9ea96fb537be",
    "m9f018a4ba28f",
@@ -12237,6 +12239,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m206520ceaeb3",
+    "title": "Mistral Discovery：科学家手中的前沿AI",
+    "original_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "Mistral Discovery 是该公司面向科学领域的新研究团队，与物理学、化学和数学领域的科学家共同构建开放模型、数据集和工具。",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m206520ceaeb3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m206520ceaeb3.html",
+    "source_name": "Mistral AI · News",
+    "venue": "Mistral AI · News",
+    "published_at": "2026-12-22T12:00:42Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9e2ebcd8bf7b",
+    "title": "以AI可开发性工作单元突破生物制品筛选瓶颈",
+    "original_title": "Bust the Biologics Screening Bottleneck with the AI Developability Workcell",
+    "summary": "探讨整合生物物理表征、实验室自动化与AI驱动工作流程，如何支持节省样品的生物制品可开发性筛选与候选分子选择。",
+    "url": "https://www.the-scientist.com/bust-the-biologics-screening-bottleneck-with-the-ai-developability-workcell-75428",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9e2ebcd8bf7b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9e2ebcd8bf7b.html",
+    "source_name": "The Scientist",
+    "venue": "The Scientist",
+    "published_at": "2026-12-18T14:05:34Z",
+    "group": "智能实验与科研智能体",
+    "type": "news",
+    "score": 62.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "智能实验与科研智能体",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
