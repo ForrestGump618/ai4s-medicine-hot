@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T16:40:18Z",
+ "updated_at": "2026-12-22T16:45:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T16:40:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 519 条；从当前候选池保留的 519 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T16:45:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 520 条；从当前候选池保留的 520 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 519,
-    "total_items": 754,
+    "new_items": 520,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 6.7,
+     "heat": 6.6,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1267,6 +1267,7 @@
    "m66738359ffe4",
    "m66e11c58d8f2",
    "m673b54014555",
+   "m6776b5cd0a25",
    "m68c907187d7c",
    "m6921f474807f",
    "m69b412b8d2f3",
@@ -12599,6 +12600,28 @@
      "同行评议研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m6776b5cd0a25",
+    "title": "噬菌体介导的人类肠道微生物组多药耐药岛水平转移",
+    "original_title": "Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome.",
+    "summary": "研究开发ARG-DPLM双蛋白语言模型，分析1722份跨HDI梯度人类肠道宏基因组，构建噬菌体相关耐药决定因子图谱；温和噬菌体尤其原噬菌体是主要携带背景，高HDI人群中原噬菌体相关病毒基因组增多。ARGs与可移动遗传元件耦合成模块化耐药岛并具功能分工，沿线HDI梯度组成谱各异，多药耐药占主导，但噬菌体相关MGE模块、糖肽耐药和部分低丰度基因显著变化。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223973/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6776b5cd0a25",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6776b5cd0a25.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nat Commun",
+    "published_at": "2026-12-15T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 71.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "蛋白质语言模型"
     ]
    }
   ]
