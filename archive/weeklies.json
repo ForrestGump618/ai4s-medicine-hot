@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:15:17Z",
+ "updated_at": "2026-12-22T13:20:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:15:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 471 条；从当前候选池保留的 471 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:20:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 477 条；从当前候选池保留的 477 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 471,
+    "new_items": 477,
     "total_items": 797,
     "selected_items": 20,
     "groups": 7,
@@ -115,99 +115,6 @@
         "队列研究",
         "Journal Article",
         "大语言模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "ma04d9f498d96",
-       "title": "基于肽序列预测T细胞表位相关HLA I类等位基因群：微调蛋白语言模型的多标签分类方法",
-       "original_title": "Predicting HLA Class I Allele Groups Associated with T-Cell Epitopes from Peptide Sequence: A Multi-Label Classification Approach with a Fine-Tuned Protein Language Model.",
-       "summary": "研究开发仅需肽序列输入的深度学习框架，预测I类T细胞表位及其相关HLA I类等位基因群。该方法先微调预训练蛋白语言模型提取表位分类特征，再用嵌入构建多标签分类模型，以应对数据有限和类别不平衡。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43225023/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma04d9f498d96",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma04d9f498d96.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Microbiol Biotechnol",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 86.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "蛋白质语言模型"
-       ]
-      },
-      {
-       "id": "m27512015a9e6",
-       "title": "异质深度学习整合几何与统计能量用于RNA-小分子结合模式评分",
-       "original_title": "Heterogeneous Deep Learning Integrates Geometry and Statistical Energies for RNA-Small-Molecule Binding Mode Scoring.",
-       "summary": "研究提出ZHMolRLIS，在核苷酸层面编码几何与构象信息、原子层面保留配体理化性质，并利用知识统计能量评分候选RNA-小分子结合模式。在rDock和XDock诱饵集上，局部对接Top1成功率为44.83%和46.55%，全局为12.93%和31.03%，并较Atomic/Residue EGNN偏差更小、相互作用恢复更准确。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219127/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m27512015a9e6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m27512015a9e6.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Inf Model",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 81.7,
-       "score_label": "编辑精选",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "m153ed35ed75d",
-       "title": "盲测代码竞赛推动基于模板的RNA结构预测",
-       "original_title": "Template-based RNA structure prediction advanced through a blind code competition.",
-       "summary": "Kaggle竞赛吸引1700余队并使用43个未公开结构，前三算法成绩与CASP16优胜者无统计差异。意外的是最优策略采用模板发现流程而非深度学习；整合后RNAPro回顾性优于单个模型，提示模板建模日益重要。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43224073/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m153ed35ed75d",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m153ed35ed75d.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Nat Methods",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 77.8,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "回顾性研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "mb1301ca66529",
-       "title": "生成式AI模型在蛋白质序列中留下特征印记",
-       "original_title": "Generative AI models imprint signatures on protein sequences",
-       "summary": "研究利用蛋白质语言模型表征，在30个生成器中检测AI生成蛋白并进行来源溯源；对未参与训练的生成器检测平均AUROC为0.968，来源溯源平衡准确率78.96%。即使匹配序列长度和十项统计特性，AI来源信号仍持续存在，且不同生成器在相同天然骨架上仍产生可区分序列。",
-       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1301ca66529",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1301ca66529.html",
-       "source_name": "bioRxiv · Bioinformatics",
-       "venue": "bioRxiv · Bioinformatics",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "preprint",
-       "score": 77.2,
-       "score_label": "预印本",
-       "tags": [
-        "分子与药物设计",
-        "预印本（未经同行评议）",
-        "蛋白质语言模型",
-        "生成式模型"
        ]
       }
      ]
@@ -353,6 +260,27 @@
        ]
       },
       {
+       "id": "t373fb49e98b5",
+       "title": "人工智能辅助肝细胞癌医生治疗决策",
+       "original_title": "Artificial Intelligence Assistance for Physician Treatment Decision-Making in Hepatocellular Carcinoma",
+       "summary": "该研究为前瞻性医师评估，使用去标识回顾性病例队列和全交叉多读者多病例设计，招募肝胆外科或肿瘤科执业医师。医师分别在常规实践条件和审阅HCC治疗决策支持代理输出后重新评估治疗建议。",
+       "url": "https://clinicaltrials.gov/study/NCT08007649",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t373fb49e98b5",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t373fb49e98b5.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Sun Yat-sen University",
+       "published_at": "2026-12-22T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "trial",
+       "score": 80.0,
+       "score_label": "临床试验",
+       "tags": [
+        "疾病管理与治疗决策",
+        "在研临床试验登记",
+        "大语言模型"
+       ]
+      },
+      {
        "id": "md2aec93bae29",
        "title": "迈向AI辅助风险评估与早期诊断决策支持系统的实施",
        "original_title": "Towards the Implementation of an AI‐assisted Decision Support System for Risk Assessment and Early Diagnosis.",
@@ -372,6 +300,77 @@
         "队列研究",
         "Journal Article",
         "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "ma04d9f498d96",
+       "title": "基于肽序列预测T细胞表位相关HLA I类等位基因群：微调蛋白语言模型的多标签分类方法",
+       "original_title": "Predicting HLA Class I Allele Groups Associated with T-Cell Epitopes from Peptide Sequence: A Multi-Label Classification Approach with a Fine-Tuned Protein Language Model.",
+       "summary": "研究开发仅需肽序列输入的深度学习框架，预测I类T细胞表位及其相关HLA I类等位基因群。该方法先微调预训练蛋白语言模型提取表位分类特征，再用嵌入构建多标签分类模型，以应对数据有限和类别不平衡。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43225023/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma04d9f498d96",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma04d9f498d96.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Microbiol Biotechnol",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 86.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "蛋白质语言模型"
+       ]
+      },
+      {
+       "id": "m27512015a9e6",
+       "title": "异质深度学习整合几何与统计能量用于RNA-小分子结合模式评分",
+       "original_title": "Heterogeneous Deep Learning Integrates Geometry and Statistical Energies for RNA-Small-Molecule Binding Mode Scoring.",
+       "summary": "研究提出ZHMolRLIS，在核苷酸层面编码几何与构象信息、原子层面保留配体理化性质，并利用知识统计能量评分候选RNA-小分子结合模式。在rDock和XDock诱饵集上，局部对接Top1成功率为44.83%和46.55%，全局为12.93%和31.03%，并较Atomic/Residue EGNN偏差更小、相互作用恢复更准确。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43219127/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m27512015a9e6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m27512015a9e6.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 81.7,
+       "score_label": "编辑精选",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "m153ed35ed75d",
+       "title": "盲测代码竞赛推动基于模板的RNA结构预测",
+       "original_title": "Template-based RNA structure prediction advanced through a blind code competition.",
+       "summary": "Kaggle竞赛吸引1700余队并使用43个未公开结构，前三算法成绩与CASP16优胜者无统计差异。意外的是最优策略采用模板发现流程而非深度学习；整合后RNAPro回顾性优于单个模型，提示模板建模日益重要。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43224073/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m153ed35ed75d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m153ed35ed75d.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Nat Methods",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 77.8,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "回顾性研究",
+        "Journal Article",
+        "深度学习"
        ]
       }
      ]
@@ -1493,6 +1492,7 @@
    "me1a9c0c2d798",
    "me1def64ac47c",
    "me325c0837c66",
+   "me41741a570cd",
    "me4587919c155",
    "me55a3729fc5b",
    "me5843023abb5",
@@ -1526,7 +1526,12 @@
    "mfbe647b76a38",
    "mfd978a671126",
    "t31f8c935da57",
+   "t373fb49e98b5",
+   "t532bf9569068",
+   "t92f999a6db36",
    "t93b8e0cf50f7",
+   "tbe9b6202d161",
+   "tdaacc07e76b8",
    "tdff6373bfc04",
    "tea196f3007da"
   ],
@@ -11548,6 +11553,131 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me41741a570cd",
+    "title": "VolitionRx发布集团CEO Cameron Reynolds致利益相关者2026年信函",
+    "original_title": "VolitionRx Issues 2026 Letter to Stakeholders from Group CEO Cameron Reynolds",
+    "summary": "VolitionRx发布集团首席执行官Cameron Reynolds致利益相关者的2026年信函。信函称过去一年聚焦独立临床验证、成本控制和减债，2027年唯一重点是授权其Nu.Q®平台。",
+    "url": "https://www.prnewswire.com/news-releases/volitionrx-issues-2026-letter-to-stakeholders-from-group-ceo-cameron-reynolds-302973599.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me41741a570cd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me41741a570cd.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:17:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "t373fb49e98b5",
+    "title": "人工智能辅助肝细胞癌医生治疗决策",
+    "original_title": "Artificial Intelligence Assistance for Physician Treatment Decision-Making in Hepatocellular Carcinoma",
+    "summary": "该研究为前瞻性医师评估，使用去标识回顾性病例队列和全交叉多读者多病例设计，招募肝胆外科或肿瘤科执业医师。医师分别在常规实践条件和审阅HCC治疗决策支持代理输出后重新评估治疗建议。",
+    "url": "https://clinicaltrials.gov/study/NCT08007649",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t373fb49e98b5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t373fb49e98b5.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Sun Yat-sen University",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "trial",
+    "score": 80.0,
+    "score_label": "临床试验",
+    "tags": [
+     "疾病管理与治疗决策",
+     "在研临床试验登记",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "t92f999a6db36",
+    "title": "生成式AI引导的麻醉科住院医师里程碑自评与工作负荷",
+    "original_title": "Generative AI-Guided Milestone Self-Assessment and Workload Among Anesthesiology Residents",
+    "summary": "小样本试点研究比较麻醉科住院医师完成同一里程碑自评表的两种方式：使用生成式AI聊天机器人或不用AI。每名住院医师按随机顺序、至少间隔14天各试一次，比较负担、耗时和可接受性；AI仅提供草稿，最终决定和结果不纳入正式培训评价。",
+    "url": "https://clinicaltrials.gov/study/NCT08009040",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t92f999a6db36",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t92f999a6db36.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Chang Gung Memorial Hospital",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "trial",
+    "score": 80.0,
+    "score_label": "临床试验",
+    "tags": [
+     "临床推理与决策支持",
+     "在研临床试验登记",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "tbe9b6202d161",
+    "title": "AI辅助引导式叙事写作用于青少年心理健康（AI-GNW）",
+    "original_title": "AI-Assisted Guided Narrative Writing for Adolescent Mental Health (AI-GNW)",
+    "summary": "研究嵌入学校心理健康促进活动，学生先完成基线心理评估，再按预设规则分流至写作主题。每个主题内按1:1:1随机分配至AI辅助GNW、无反馈GNW或自由写作，以评估AI反馈的增量效果。",
+    "url": "https://clinicaltrials.gov/study/NCT08007805",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/tbe9b6202d161",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/tbe9b6202d161.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Peking University",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "trial",
+    "score": 75.3,
+    "score_label": "临床试验",
+    "tags": [
+     "临床研究与真实世界证据",
+     "在研临床试验登记",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "tdaacc07e76b8",
+    "title": "机器学习识别的高危孕妇采用DASH饮食预防子痫前期",
+    "original_title": "DASH Diet for Preeclampsia Prevention in High-Risk Pregnant Women Identified by Machine Learning",
+    "summary": "单中心前瞻性随机对照试验，计划纳入440名由机器学习预测模型识别的高危孕妇，1:1随机分DASH饮食组或观察组。两组均常规产检，DASH组额外接受结构化DASH饮食指导，随访至分娩，主要结局为子痫前期发生率。",
+    "url": "https://clinicaltrials.gov/study/NCT08008104",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/tdaacc07e76b8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/tdaacc07e76b8.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "trial",
+    "score": 71.7,
+    "score_label": "临床试验",
+    "tags": [
+     "临床研究与真实世界证据",
+     "在研临床试验登记",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "t532bf9569068",
+    "title": "LaCardio高管体检服务中AI记录员的可行性",
+    "original_title": "Feasibility of an AI Scribe in the LaCardio Executive Check-up Service",
+    "summary": "本临床试验在哥伦比亚波哥大LaCardio医院高管体检服务中测试AI记录员的安全可行性：该工具听取问诊并用西班牙语生成病历草稿，由医生审核修改并签署。研究比较AI记录员两周与常规书写两周的情况，评估实施安全性、医生与受检者参与度以及记录时长、质量与安全性的测量可行性。",
+    "url": "https://clinicaltrials.gov/study/NCT08007779",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t532bf9569068",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t532bf9569068.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Nebula Medical S.A.S",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "trial",
+    "score": 69.2,
+    "score_label": "临床试验",
+    "tags": [
+     "临床研究与真实世界证据",
+     "在研临床试验登记",
+     "人工智能"
     ]
    }
   ]
