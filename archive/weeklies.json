@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T15:15:19Z",
+ "updated_at": "2026-12-22T15:20:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T15:15:19Z",
+   "generated_at": "2026-12-22T15:20:15Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 503 条；从当前候选池保留的 503 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 503,
@@ -506,7 +506,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 11.2,
+     "heat": 11.1,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
