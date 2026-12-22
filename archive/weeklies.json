@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T10:15:18Z",
+ "updated_at": "2026-12-22T10:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T10:15:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 323 条；从当前候选池保留的 323 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T10:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 324 条；从当前候选池保留的 324 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 323,
-    "total_items": 788,
+    "new_items": 324,
+    "total_items": 787,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 9,
     "events": 1,
     "sources_total": 187,
     "sources_ok": 186
@@ -213,99 +213,6 @@
      ]
     },
     {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "mcae7e8aee844",
-       "title": "人工智能与数字孪生模拟预测EVAR近端密封：Endoleak风险指数的单中心经验",
-       "original_title": "Artificial intelligence and digital twin simulations for proximal sealing prediction in EVAR: a single-center experience with the Endoleak Risk Index.",
-       "summary": "单中心研究评估基于数字孪生的PrediSurge PlanOp主动脉内漏风险指数对EVAR术后Ia型内漏的预测准确性及决策影响。20例患者完成38次模拟，6/18例不同情景ERI不同，5例选择较低风险方案，2例（10.0%）治疗指征改变；17例EVAR中4例（23.5%）术中出现Ia型内漏，均经辅助操作解决。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219338/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcae7e8aee844",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcae7e8aee844.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Cardiovasc Surg (Torino)",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 87.8,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "前瞻性队列研究",
-        "Journal Article",
-        "数字孪生"
-       ]
-      },
-      {
-       "id": "m3d3e02e6dd70",
-       "title": "机器学习构建铁死亡和铜死亡相关基因特征用于胶质母细胞瘤预后风险评估",
-       "original_title": "Machine Learning-based Construction of Ferroptosis- and Cuproptosis-related Gene Signature for Prognostic Risk Assessment of Glioblastoma.",
-       "summary": "研究基于铁死亡和铜死亡相关基因，经共识聚类和Lasso-Cox回归构建13基因预后风险特征；公共数据验证显示高危患者预后更差，免疫通路及免疫细胞浸润更高。药物分析提示伊立替康、托泊替康和顺铂与风险评分正相关且低危患者更敏感，AZD8186和uprosertib与风险评分负相关且高危患者更敏感，仍需实验验证。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219181/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d3e02e6dd70",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d3e02e6dd70.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Curr Med Chem",
-       "published_at": "2026-12-17T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 81.3,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "模型验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "md2aec93bae29",
-       "title": "迈向AI辅助风险评估与早期诊断决策支持系统的实施",
-       "original_title": "Towards the Implementation of an AI‐assisted Decision Support System for Risk Assessment and Early Diagnosis.",
-       "summary": "PREDICTOM开发分阶段AI辅助框架，整合数字、生物和多模态标志物用于阿尔茨海默病风险评估。模型覆盖家庭自评、初级保健和记忆门诊三阶段，示例模型显示多模态数据分阶段风险预测的可行性。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43215778/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md2aec93bae29",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md2aec93bae29.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Alzheimers Dement",
-       "published_at": "2026-12-19T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 79.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "队列研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "m7ce992697130",
-       "title": "协同心肌灌注异质性与临床动态预测PCI术后风险：17节段解剖对齐多模态深度学习",
-       "original_title": "Synergizing Myocardial Perfusion Heterogeneity and Clinical Dynamics for Post-Percutaneous Coronary Intervention Risk Stratification: A 17-Slot Anatomically Aligned Multimodal Deep Learning Approach.",
-       "summary": "该研究开发多模态深度学习框架，融合心肌灌注极图空间特征与临床动态轨迹，并按AHA 17节段对齐，预测STEMI患者直接PCI后1年MACE。447例中91例发生MACE，测试AUC 0.925（95%CI 0.871–0.979），优于对照模型。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43218247/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ce992697130",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ce992697130.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Am Heart Assoc",
-       "published_at": "2026-12-20T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 75.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "外部验证研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      }
-     ]
-    },
-    {
      "name": "分子与药物设计",
      "items": [
       {
@@ -370,6 +277,77 @@
        "tags": [
         "分子与药物设计",
         "同行评议研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "mcae7e8aee844",
+       "title": "人工智能与数字孪生模拟预测EVAR近端密封：Endoleak风险指数的单中心经验",
+       "original_title": "Artificial intelligence and digital twin simulations for proximal sealing prediction in EVAR: a single-center experience with the Endoleak Risk Index.",
+       "summary": "单中心研究评估基于数字孪生的PrediSurge PlanOp主动脉内漏风险指数对EVAR术后Ia型内漏的预测准确性及决策影响。20例患者完成38次模拟，6/18例不同情景ERI不同，5例选择较低风险方案，2例（10.0%）治疗指征改变；17例EVAR中4例（23.5%）术中出现Ia型内漏，均经辅助操作解决。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43219338/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcae7e8aee844",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcae7e8aee844.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Cardiovasc Surg (Torino)",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 87.8,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "前瞻性队列研究",
+        "Journal Article",
+        "数字孪生"
+       ]
+      },
+      {
+       "id": "m3d3e02e6dd70",
+       "title": "机器学习构建铁死亡和铜死亡相关基因特征用于胶质母细胞瘤预后风险评估",
+       "original_title": "Machine Learning-based Construction of Ferroptosis- and Cuproptosis-related Gene Signature for Prognostic Risk Assessment of Glioblastoma.",
+       "summary": "研究基于铁死亡和铜死亡相关基因，经共识聚类和Lasso-Cox回归构建13基因预后风险特征；公共数据验证显示高危患者预后更差，免疫通路及免疫细胞浸润更高。药物分析提示伊立替康、托泊替康和顺铂与风险评分正相关且低危患者更敏感，AZD8186和uprosertib与风险评分负相关且高危患者更敏感，仍需实验验证。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43219181/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d3e02e6dd70",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d3e02e6dd70.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Curr Med Chem",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 81.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "模型验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "md2aec93bae29",
+       "title": "迈向AI辅助风险评估与早期诊断决策支持系统的实施",
+       "original_title": "Towards the Implementation of an AI‐assisted Decision Support System for Risk Assessment and Early Diagnosis.",
+       "summary": "PREDICTOM开发分阶段AI辅助框架，整合数字、生物和多模态标志物用于阿尔茨海默病风险评估。模型覆盖家庭自评、初级保健和记忆门诊三阶段，示例模型显示多模态数据分阶段风险预测的可行性。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43215778/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md2aec93bae29",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md2aec93bae29.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Alzheimers Dement",
+       "published_at": "2026-12-19T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 79.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "队列研究",
         "Journal Article",
         "人工智能"
        ]
@@ -475,6 +453,33 @@
         "同行评议研究",
         "Journal Article",
         "图神经网络"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "智能实验与科研智能体",
+     "items": [
+      {
+       "id": "m73dc49957b1c",
+       "title": "科学中的AI：五个存在性问题的解答",
+       "original_title": "AI in science: 5 existential questions, answered",
+       "summary": "文章回顾首个自主科研机器人Adam曾生成并验证19个假说，其中12个为全新；如今AI已席卷科学界，引发研究者对其抢走想法的担忧。社会学家与哲学家提出“科学之后”时代，剑桥学者King认为AI尚未真正理解大局，并预测诺贝尔图灵挑战将在2040年前实现。",
+       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73dc49957b1c",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73dc49957b1c.html",
+       "source_name": "MIT Technology Review · AI",
+       "venue": "MIT Technology Review · AI",
+       "published_at": "2026-12-22T10:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "news",
+       "score": 78.9,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "智能实验与科研智能体",
+        "公开新闻 / 机构动态",
+        "大语言模型",
+        "科研智能体"
        ]
       }
      ]
@@ -1202,6 +1207,7 @@
    "m71ac887176d2",
    "m72f60d321c02",
    "m73bc43e4dc0c",
+   "m73dc49957b1c",
    "m73e69e1fce4d",
    "m74f5c4f804b6",
    "m7582be5b26b1",
@@ -8249,6 +8255,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m73dc49957b1c",
+    "title": "科学中的AI：五个存在性问题的解答",
+    "original_title": "AI in science: 5 existential questions, answered",
+    "summary": "文章回顾首个自主科研机器人Adam曾生成并验证19个假说，其中12个为全新；如今AI已席卷科学界，引发研究者对其抢走想法的担忧。社会学家与哲学家提出“科学之后”时代，剑桥学者King认为AI尚未真正理解大局，并预测诺贝尔图灵挑战将在2040年前实现。",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73dc49957b1c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73dc49957b1c.html",
+    "source_name": "MIT Technology Review · AI",
+    "venue": "MIT Technology Review · AI",
+    "published_at": "2026-12-22T10:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "news",
+    "score": 78.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "智能实验与科研智能体",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
     ]
    }
   ]
