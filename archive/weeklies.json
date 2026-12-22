@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:45:18Z",
+ "updated_at": "2026-12-22T13:50:33Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:45:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 483 条；从当前候选池保留的 483 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:50:33Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 484 条；从当前候选池保留的 484 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 483,
-    "total_items": 801,
+    "new_items": 484,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -1117,6 +1117,7 @@
    "m1db49df87d32",
    "m1ea6378b46d4",
    "m1edfe627817b",
+   "m1f1aea708d6c",
    "m1fc30f35d097",
    "m1fd423aa5720",
    "m1ff3737b9a14",
@@ -11808,6 +11809,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1f1aea708d6c",
+    "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及AI取数的基石",
+    "original_title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及AI取数的基石",
+    "summary": "本文聚焦语义契约，介绍语义层如何向上服务消费者与AI理解语义含义和用法、向下承接执行与加速模块，并成为生成正确语义查询的元数据来源。文章还阐述了语义层的使命与价值、三条建设路线，以及独立语义服务的核心能力矩阵。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513155&idx=1&sn=b9a792b64a6be7b050ba9a27ddd2b518",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f1aea708d6c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f1aea708d6c.html",
+    "source_name": "微信公众号 · 阿里技术",
+    "venue": "微信公众号 · 阿里技术",
+    "published_at": "2026-12-22T10:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
