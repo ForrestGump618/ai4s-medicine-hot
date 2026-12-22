@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T08:20:20Z",
+ "updated_at": "2026-12-22T08:22:10Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T08:20:20Z",
+   "generated_at": "2026-12-22T08:22:10Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 315 条；从当前候选池保留的 315 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 315,
-    "total_items": 784,
+    "total_items": 785,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -8037,9 +8037,9 @@
    },
    {
     "id": "m21d7b0464b86",
-    "title": "集智谷线下签售会｜AI时代认知升维：非线性思维重构人生算法｜复杂系统管理学读书会第四季加餐",
+    "title": "集智谷线下签售会：AI时代认知升维与非线性思维重构人生算法",
     "original_title": "集智谷线下场签售会｜AI时代的认知升维：非线性思维重构人生算法｜复杂系统管理学读书会第四季·加餐",
-    "summary": "本期加餐分享邀请《非线性思维》作者丁建英，从其投资经历讲起，结合人工智能的能力涌现与反馈效应，探讨线性推断在复杂系统中的适用边界。讲座介绍系统、复利、概率、逆向与跨界五种思维方式，并于2026年12月26日下午线上同步举行。",
+    "summary": "本场分享邀请《非线性思维》作者丁建英，从投资经历与AI能力涌现等出发，探讨线性推断在复杂系统中的适用边界。讲座介绍系统、复利、概率、逆向与跨界五种思维方式，并讨论其在组织管理与个人成长中的应用。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739188&idx=2&sn=8cd9bc37bf1660cd02627e7379f97599",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m21d7b0464b86",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m21d7b0464b86.html",
@@ -8061,7 +8061,7 @@
     "id": "mb34fbb8e36ea",
     "title": "从恒星轨道到离散动力系统：埃农和他的混沌映射丨陈关荣",
     "original_title": "从恒星轨道到离散动力系统：埃农和他的混沌映射丨陈关荣",
-    "summary": "文章回顾法国数学家、天体力学家米歇尔·埃农的科学生涯与代表性成果，介绍他从限制性三体问题与恒星轨道研究出发，提出仅用两个迭代方程生成奇异吸引子的埃农映射。埃农揭示了简单确定性规则背后的混沌动力学行为，并推动数值实验成为复杂系统研究的重要范式。",
+    "summary": "文章回顾法国数学家和天体力学家米歇尔·埃农的科学生涯，介绍他从恒星轨道研究走向埃农–海勒斯系统与埃农映射等混沌理论成果。文中强调其借助数值实验与几何可视化，推动数值实验成为探索复杂系统的重要范式。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739188&idx=1&sn=c286be678fdc84f9801d42e0ce58bc6e",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb34fbb8e36ea",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb34fbb8e36ea.html",
