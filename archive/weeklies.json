@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T10:45:15Z",
+ "updated_at": "2026-12-22T10:50:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T10:45:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 454 条；从当前候选池保留的 454 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T10:50:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 455 条；从当前候选池保留的 455 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 454,
-    "total_items": 755,
+    "new_items": 455,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1433,6 +1433,7 @@
    "mca0214f41a85",
    "mca2febeffdd5",
    "mcaddd88c3f82",
+   "mcaddff7213fe",
    "mcae7e8aee844",
    "mcaf74da39dd5",
    "mcb2f0d2e1bc0",
@@ -8655,9 +8656,9 @@
    },
    {
     "id": "m9f0c1dc40667",
-    "title": "Variability in Simultaneous ChatGPT Responses to HIV Pharmacotherapy Questions: Implications for Medication Safety.",
+    "title": "ChatGPT对HIV药物治疗问题的同步回答变异性：对用药安全的启示",
     "original_title": "Variability in Simultaneous ChatGPT Responses to HIV Pharmacotherapy Questions: Implications for Medication Safety.",
-    "summary": "In this exploratory evaluation, ChatGPT-4o generally produced accurate and useful responses to HIV pharmacotherapy questions.",
+    "summary": "该研究让ChatGPT-4o同步回答5个HIV药物治疗与咨询问题，并由3名临床药师评估准确性、有用性和影响变异性。初始评分者间一致性准确性差、有用性一般、影响变异性接近完美，经匿名反馈和共识会议后全部达成共识。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225143/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f0c1dc40667",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f0c1dc40667.html",
@@ -8677,9 +8678,9 @@
    },
    {
     "id": "m8ed62a337320",
-    "title": "Total metabolic tumour volume in lymphoma measured on FDG PET/CT using Siemens VB80 software - an external validation study.",
+    "title": "使用西门子VB80软件在FDG PET/CT上测量淋巴瘤总代谢肿瘤体积：一项外部验证研究",
     "original_title": "Total metabolic tumour volume in lymphoma measured on FDG PET/CT using Siemens VB80 software - an external validation study.",
-    "summary": "Increasing evidence suggests that total metabolic tumour volume (tMTV) measured on baseline [^18F]fluorodeoxyglucose (FDG) PET/CT has prognostic value in lymphoma.",
+    "summary": "该外部验证研究评估西门子AI工具VB80自动分割淋巴瘤基线FDG PET/CT总代谢肿瘤体积的性能，纳入117例未治疗HL和DLBCL患者。AI中位tMTV为96 cm³，手动分割为204 cm³；65%患者AI结果与至少一次手动分割相比落在预设可接受范围内。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43224118/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8ed62a337320",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8ed62a337320.html",
@@ -8699,9 +8700,9 @@
    },
    {
     "id": "m536ba3b87023",
-    "title": "Biop-C: a low-input chromatin conformation capture assay enables genome-wide detection of balanced and unbalanced rearrangements in preimplantation human embryos.",
+    "title": "Biop-C：一种低起始量染色质构象捕获技术可实现植入前人类胚胎平衡与不平衡重排的全基因组检测",
     "original_title": "Biop-C: a low-input chromatin conformation capture assay enables genome-wide detection of balanced and unbalanced rearrangements in preimplantation human embryos.",
-    "summary": "STUDY QUESTION: Can chromatin conformation capture (Hi-C) assays improve current preimplantation genetic testing?",
+    "summary": "Biop-C是一种适配人类胚胎样本的低起始量Hi-C方法，可整合检测胚胎来源材料中的平衡和不平衡易位及拷贝数异常。研究基于100余份胚胎样本生成文库，并在88份样本中评估结构变异检测，提示其可发现常规细胞遗传学及PGT-A流程漏检的临床相关重排。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225576/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m536ba3b87023",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m536ba3b87023.html",
@@ -8721,9 +8722,9 @@
    },
    {
     "id": "md0f574ff5714",
-    "title": "Psychosocial Predictors of Fear of Cancer Recurrence in Chinese Adolescent and Young Adult Cancer Survivors: An Interpretable Machine Learning Study.",
+    "title": "中国青少年和年轻成人癌症幸存者癌症复发恐惧的社会心理预测因素：一项可解释机器学习研究",
     "original_title": "Psychosocial Predictors of Fear of Cancer Recurrence in Chinese Adolescent and Young Adult Cancer Survivors: An Interpretable Machine Learning Study.",
-    "summary": "This study developed and internally validated an interpretable machine learning model for predicting fear of cancer recurrence among adolescent and young adult cancer survivors and identified key psychosocial predictors that may serve as potential targets for…",
+    "summary": "该多中心横断面研究纳入615名中国青少年和年轻成人癌症幸存者，采用可解释机器学习模型识别临床显著癌症复发恐惧的社会心理预测因素。54.0%幸存者存在临床显著复发恐惧，特征选择后保留7个预测因素，并比较六种模型性能与临床效用。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225623/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0f574ff5714",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0f574ff5714.html",
@@ -8743,9 +8744,9 @@
    },
    {
     "id": "mea76f9fdbd6c",
-    "title": "Discriminating Pulmonary Tuberculosis from Sarcoidosis with Routine Serological and Imaging Markers: A Temporal-Validation Study from the Shihezi Granulomatous Lung Disease Cohort.",
+    "title": "利用常规血清学和影像学标志物鉴别肺结核与结节病：石河子肉芽肿性肺病队列的时间验证研究",
     "original_title": "Discriminating Pulmonary Tuberculosis from Sarcoidosis with Routine Serological and Imaging Markers: A Temporal-Validation Study from the Shihezi Granulomatous Lung Disease Cohort.",
-    "summary": "Routine blood indices and HRCT report findings provided similar discrimination in two same-center holdouts, although temporal calibration was imperfect and specificity was limited.",
+    "summary": "该研究纳入4856例肺结核或结节病患者，用12种机器学习算法评估常规血液指标与HRCT报告对二者的鉴别能力。八预测因素XGBoost模型在随机拆分和时间验证中的AUC分别为0.811和0.810。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225620/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mea76f9fdbd6c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mea76f9fdbd6c.html",
@@ -11186,6 +11187,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "mcaddff7213fe",
+    "title": "A structural atlas of catalytic-site organisation across the human papain fold",
+    "original_title": "A structural atlas of catalytic-site organisation across the human papain fold",
+    "summary": "Together, our findings show that histidine placement and gatekeeper configuration can vary separately and that predicted geometry alone cannot establish catalytic inactivity.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773859v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcaddff7213fe",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcaddff7213fe.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
