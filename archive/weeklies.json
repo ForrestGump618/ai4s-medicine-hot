@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T07:35:20Z",
+ "updated_at": "2026-12-22T07:40:34Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T07:35:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 310 条；从当前候选池保留的 310 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T07:40:34Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 313 条；从当前候选池保留的 313 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 310,
+    "new_items": 313,
     "total_items": 784,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 8.7,
+     "heat": 8.6,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1090,6 +1090,7 @@
    "m1c552db8dd5f",
    "m1d09ff5b8343",
    "m1d531c4593c5",
+   "m1db49df87d32",
    "m1ea6378b46d4",
    "m1edfe627817b",
    "m1fc30f35d097",
@@ -1111,6 +1112,7 @@
    "m29bd3b39e52b",
    "m2a076cb6ec19",
    "m2a9642afeb20",
+   "m2af7c7c3dc54",
    "m2c4642dae43b",
    "m2c7e9b3414a0",
    "m2d35f6a477ed",
@@ -1261,6 +1263,7 @@
    "ma55f37b442bf",
    "ma5c408889a65",
    "ma607f902fdff",
+   "ma6867165e80d",
    "ma69d68974b43",
    "ma891f588422d",
    "ma8a68b962b5a",
@@ -7962,6 +7965,72 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m2af7c7c3dc54",
+    "title": "LiveGeneBench：评估自主AI代理在前瞻性人类遗传发现与机制转化中的表现",
+    "original_title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "summary": "研究推出LiveGeneBench基准，将2022-2026年新发表实验与临床发现转化为时间锁定的前瞻性智能体任务，涵盖全基因组新疾病基因提名和变异功能优先级排序。16个前沿智能体系统中最佳仅53.8%端到端通过，显示自主AI在人类遗传学端到端科学发现上仍有明显局限。",
+    "url": "https://arxiv.org/abs/2612.34691v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2af7c7c3dc54",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2af7c7c3dc54.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-21T12:47:46Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 69.3,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "ma6867165e80d",
+    "title": "支架跃迁下异质分子集成中的双重盲区与简约性",
+    "original_title": "Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffold Shift",
+    "summary": "研究分析药物发现ADMET测定中异质模型集成在Bemis-Murcko支架跃迁下的可靠性，提出双重盲区概念及基于总方差定律的三向方差分解，可无参数区分一致性盲区与折外抵消盲区。同时提出双重简约原则：单参数局部探针表明动态路由受局部信号稀缺限制，线性残差融合优于非线性学习器，并在22个TDC-ADMET和45个外部MoleculeNet测定中验证。",
+    "url": "https://arxiv.org/abs/2612.34657v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma6867165e80d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma6867165e80d.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-21T12:26:57Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 60.4,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m1db49df87d32",
+    "title": "通用脑模型：将单一架构扩展至多种记录设备",
+    "original_title": "Universal Brain Model: scaling a single architecture across recording devices",
+    "summary": "研究提出Universal Brain Model，首个统一EEG、MEG、iEEG、fMRI和fNIRS五种人脑记录模态的基础模型，在逾3.5万人的10万小时数据上训练。在扩展至五种设备的NeuralBench上，其在所有设备总体得分最高，73%任务-设备组合进入前三，且性能随模型规模和预训练算力稳定提升。",
+    "url": "https://arxiv.org/abs/2612.34411v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1db49df87d32",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1db49df87d32.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-21T09:48:46Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 52.4,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "机器学习"
     ]
    }
   ]
