@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T15:55:20Z",
+ "updated_at": "2026-12-22T16:00:26Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T15:55:20Z",
+   "generated_at": "2026-12-22T16:00:26Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 505 条；从当前候选池保留的 505 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 505,
@@ -12226,7 +12226,7 @@
     "title": "国际合作助力改善危地马拉癌症诊疗",
     "original_title": "International Collaboration Aims to Improve Cancer Care in Guatemala",
     "summary": "美国国家综合癌症网络与危地马拉妇女健康与发展组织签署协议，将携手支持该国新的国家癌症防控工作。双方合作旨在推动危地马拉癌症诊疗水平的提升。",
-    "url": "https://www.prnewswire.com/news-releases/international-collaboration-aims-to-improve-cancer-care-in-guatemala-302969898.html",
+    "url": "https://www.prnewswire.com/news-releases/international-collaboration-aims-to-improve-cancer-care-in-guatemala-302969956.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf1f2545ce5db",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf1f2545ce5db.html",
     "source_name": "PR Newswire · Health",
