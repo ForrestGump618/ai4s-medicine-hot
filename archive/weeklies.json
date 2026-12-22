@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T02:20:15Z",
+ "updated_at": "2026-12-22T02:25:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T02:20:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 267 条；从当前候选池保留的 267 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T02:25:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 268 条；从当前候选池保留的 268 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 267,
+    "new_items": 268,
     "total_items": 790,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 10.1,
+     "heat": 10.0,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1279,6 +1279,7 @@
    "md612c0f297ae",
    "md66511b0e04f",
    "md85608d2f57c",
+   "md8887fc0dba5",
    "md908e9f70d46",
    "mdacb084541fa",
    "mdbce29c8baaa",
@@ -6985,6 +6986,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "空间组学"
+    ]
+   },
+   {
+    "id": "md8887fc0dba5",
+    "title": "分子内型定义炎症性肠病中不同的细胞和组织状态",
+    "original_title": "Molecular Endotypes Define Distinct Cellular and Tissue States in Inflammatory Bowel Disease",
+    "summary": "分析多队列肠道转录组数据，在溃疡性结肠炎和克罗恩病中识别出三种可重复内型：上皮完整型、炎症型和高纤维炎症型，呈现严重程度递增的谱系。单细胞RNA测序和AI数字病理验证了细胞组成与黏膜结构变化；内型与抗TNF、抗4β7整合素及抗IL-12/IL-23治疗反应相关，上皮完整型反应率最高。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773872v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md8887fc0dba5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md8887fc0dba5.html",
+    "source_name": "bioRxiv · Immunology",
+    "venue": "bioRxiv · Immunology",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 47.0,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
