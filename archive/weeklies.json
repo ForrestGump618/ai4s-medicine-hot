@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T07:30:19Z",
+ "updated_at": "2026-12-22T07:35:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T07:30:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 306 条；从当前候选池保留的 306 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T07:35:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 310 条；从当前候选池保留的 310 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 306,
-    "total_items": 782,
+    "new_items": 310,
+    "total_items": 784,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -1200,6 +1200,7 @@
    "m7582be5b26b1",
    "m76d0c5069667",
    "m777d86c93487",
+   "m79cab9ed4ec5",
    "m7ae9de66501b",
    "m7b099276f170",
    "m7bac8520d600",
@@ -1244,6 +1245,7 @@
    "m9a0ccc9ca5f9",
    "m9a484b0ab458",
    "m9b1cdb229d1f",
+   "m9cf0ad10dbce",
    "m9f018a4ba28f",
    "m9f6389725c93",
    "m9f6852e10446",
@@ -1251,6 +1253,7 @@
    "m9fd56d08be91",
    "ma11f9c05db51",
    "ma186e909fbf2",
+   "ma1a010214277",
    "ma3d64b7ba345",
    "ma4bd8a320eee",
    "ma4ff4c7d00aa",
@@ -1262,6 +1265,7 @@
    "ma891f588422d",
    "ma8a68b962b5a",
    "ma8c96cf243ea",
+   "maae74fbc2b5b",
    "mabf2b5357664",
    "mad479a754b63",
    "mad9b917ec565",
@@ -7874,6 +7878,90 @@
      "预印本（未经同行评议）",
      "大语言模型",
      "机器学习"
+    ]
+   },
+   {
+    "id": "ma1a010214277",
+    "title": "Claude 5.6首批全网实测炸了！把物理定律按在地上摩擦",
+    "original_title": "Claude 5.6首批全网实测炸了！把物理定律按在地上摩擦",
+    "summary": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，实测显示其能以纯代码构建3D场景并手写物理流体求解。模型还可直接操作Blender等3D软件，并在多刚体碰撞与游戏原型测试中展示能力。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=3&sn=2a4c70265b9b8a8c7bf2b7abbac271b0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma1a010214277",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma1a010214277.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-22T04:31:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m79cab9ed4ec5",
+    "title": "OpenAI官方加入中国「角斗场」RoboColiseum！GPT-Ada登顶，排名第一",
+    "original_title": "OpenAI官方加入中国「角斗场」RoboColiseum！GPT-Ada登顶，排名第一",
+    "summary": "OpenAI发布Voyager计划，并以具身智能平台RoboColiseum第二赛季评测GPT-Ada，其得分58.4位列五套方案第一。该平台由近20家机构联合发起，仿真评测与实机部署相关性达96.86%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=2&sn=854adffe08219a5eaae85b12fa4146e7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m79cab9ed4ec5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m79cab9ed4ec5.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-22T04:31:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "maae74fbc2b5b",
+    "title": "OpenAI刚引爆全网，中国队就杀来了！超硬核4B开源反超巨头",
+    "original_title": "OpenAI刚引爆全网，中国队就杀来了！超硬核4B开源反超巨头",
+    "summary": "紫东太初开源4B级多模态具身大脑ZDTaichu5.1-4B，在14项通用视觉与空间理解评测中平均71.06分，整体超过前代9B模型。其在RoboDojo仿真中记忆任务和长程任务成绩领先，并演示真机七巧板操作。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750935&idx=1&sn=3bfb99613b719ca19b5fac2248a76dbc",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maae74fbc2b5b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maae74fbc2b5b.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-22T04:31:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9cf0ad10dbce",
+    "title": "Claude创始人兄妹当选《金融时报》年度人物",
+    "original_title": "Claude创始人兄妹当选《金融时报》年度人物",
+    "summary": "Anthropic七位创始人平分股权，公司11月19日登陆纳斯达克，交易总规模约1195亿美元。《金融时报》将Dario和Daniela兄妹评为2026年度人物，报道称两人分别负责前瞻研究与高管团队管理。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750669&idx=1&sn=f4f182f1436f482d9b6cdacbc563cc83",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9cf0ad10dbce",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9cf0ad10dbce.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-21T12:58:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
