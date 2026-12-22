@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:00:22Z",
+ "updated_at": "2026-12-22T13:05:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:00:22Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 469 条；从当前候选池保留的 469 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:05:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 471 条；从当前候选池保留的 471 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 469,
+    "new_items": 471,
     "total_items": 797,
     "selected_items": 20,
     "groups": 7,
@@ -1287,6 +1287,7 @@
    "m774d3815ed81",
    "m777d86c93487",
    "m7805f00244b5",
+   "m780b0bfad6ea",
    "m798f2c82c74e",
    "m79cab9ed4ec5",
    "m7ada27a34c1b",
@@ -1467,6 +1468,7 @@
    "md66511b0e04f",
    "md6b1dd889f25",
    "md6d6437a2f5c",
+   "md6f879bb1cde",
    "md7ffb0d13ee4",
    "md85608d2f57c",
    "md8887fc0dba5",
@@ -11496,6 +11498,46 @@
     "url": "https://www.prnewswire.com/news-releases/splisense-announces-exclusive-global-licensing-agreement-with-astrazeneca-302973449.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me325c0837c66",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me325c0837c66.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m780b0bfad6ea",
+    "title": "Nektar宣布启动3期ZENITH AA研究，评估Rezpegaldesleukin治疗重度至极重度斑秃",
+    "original_title": "Nektar Therapeutics Announces Start of Phase 3 ZENITH AA Study Evaluating Rezpegaldesleukin in Severe-to-Very-Severe Alopecia Areata",
+    "summary": "Nektar宣布启动评估Rezpegaldesleukin治疗重度至极重度斑秃的3期ZENITH AA研究。该单一项全球注册研究计划入组约850名12岁及以上成人和青少年，包括未接受过及接受过生物制剂/JAK抑制剂治疗的患者。",
+    "url": "https://www.prnewswire.com/news-releases/nektar-therapeutics-announces-start-of-phase-3-zenith-aa-study-evaluating-rezpegaldesleukin-in-severe-to-very-severe-alopecia-areata-302973631.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m780b0bfad6ea",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m780b0bfad6ea.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:04:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md6f879bb1cde",
+    "title": "AbbVie宣布向美国FDA重新提交TrenibotulinumtoxinE（trenibotE）生物制品许可申请",
+    "original_title": "AbbVie Announces Resubmission of TrenibotulinumtoxinE (trenibotE) Biologics License Application to U.S. Food and Drug Administration",
+    "summary": "AbbVie宣布已向美国FDA重新提交TrenibotulinumtoxinE（trenibotE）的生物制品许可申请。TrenibotE是研究性、同类首创的E型肉毒神经毒素，起效快且作用持续时间短；已在美以外33个国家以Boey®获批，全球其他监管审查仍在进行。",
+    "url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md6f879bb1cde",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md6f879bb1cde.html",
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-22T13:00:00Z",
