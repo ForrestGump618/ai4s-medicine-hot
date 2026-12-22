@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T05:20:17Z",
+ "updated_at": "2026-12-22T05:35:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T05:20:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 302 条；从当前候选池保留的 302 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T05:35:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 303 条；从当前候选池保留的 303 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 302,
-    "total_items": 780,
+    "new_items": 303,
+    "total_items": 801,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 185
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -1265,6 +1265,7 @@
    "mad9b917ec565",
    "madaa8f3f0a8d",
    "mae3fb64c52b9",
+   "mae69675c92ea",
    "mae93a83aea4b",
    "mb1301ca66529",
    "mb1a543e54abe",
@@ -7783,6 +7784,28 @@
      "预印本（未经同行评议）",
      "基础模型",
      "虚拟细胞"
+    ]
+   },
+   {
+    "id": "mae69675c92ea",
+    "title": "职业暴露组与前瞻性队列中20年肺功能下降",
+    "original_title": "Occupational exposome and lung function decline over 20 years in a prospective cohort.",
+    "summary": "研究基于ECRHS I-III前瞻性队列5306人、随访20余年，将49种职业暴露分为12组，用Super Learner、可解释机器学习和G-computation评估多暴露关联及假设共同暴露下的平均因果效应。结果显示工效学、物理、气体烟雾及颗粒纤维粉尘暴露是FEV1纵向过度下降的首要预测因素，而非FVC或FEV1/FVC比值下降。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222972/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mae69675c92ea",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mae69675c92ea.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Environ Int",
+    "published_at": "2026-12-14T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 60.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "前瞻性多中心研究",
+     "Journal Article",
+     "人工智能"
     ]
    }
   ]
