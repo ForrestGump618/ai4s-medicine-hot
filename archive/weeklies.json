@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:40:21Z",
+ "updated_at": "2026-12-22T13:45:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:40:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 482 条；从当前候选池保留的 482 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T13:45:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 483 条；从当前候选池保留的 483 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 482,
-    "total_items": 800,
+    "new_items": 483,
+    "total_items": 801,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -506,7 +506,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 11.7,
+     "heat": 11.6,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 7.3,
+     "heat": 7.2,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1493,6 +1493,7 @@
    "me0a246c342d2",
    "me147da9a24c6",
    "me14b24bf712a",
+   "me14b40210d16",
    "me1a9c0c2d798",
    "me1def64ac47c",
    "me325c0837c66",
@@ -11780,6 +11781,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-22T13:37:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me14b40210d16",
+    "title": "Inner Method在芝加哥River North开业，提供TMS疗法和神经反馈治疗抑郁、焦虑与倦怠",
+    "original_title": "Inner Method Opens in Chicago's River North, Offering TMS Therapy and Neurofeedback for Depression, Anxiety and Burnout",
+    "summary": "由精神科医生主导的Inner Method诊所在芝加哥River North开业，提供经颅磁刺激（TMS）疗法与神经反馈。该诊所在治疗前测量大脑，并在治疗后复测，以显示治疗是否有效。",
+    "url": "https://www.prnewswire.com/news-releases/inner-method-opens-in-chicagos-river-north-offering-tms-therapy-and-neurofeedback-for-depression-anxiety-and-burnout-302973170.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me14b40210d16",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me14b40210d16.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:40:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
