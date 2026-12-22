@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T04:40:39Z",
+ "updated_at": "2026-12-22T04:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T04:40:39Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 298 条；从当前候选池保留的 298 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T04:50:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 302 条；从当前候选池保留的 302 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 298,
-    "total_items": 788,
+    "new_items": 302,
+    "total_items": 731,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1071,8 +1071,10 @@
    "m0c6f8e9d035a",
    "m0db5e035ae2e",
    "m1016b05f27f2",
+   "m118aba8e594a",
    "m11ad0fc64d82",
    "m11c4bd6ecd29",
+   "m11d312864dc0",
    "m12937b406650",
    "m13ad3b2b47bd",
    "m145808fecaba",
@@ -1118,6 +1120,7 @@
    "m311aff2697a9",
    "m32360c6bd1a2",
    "m3273df84ca99",
+   "m33027367e315",
    "m334db0bd070f",
    "m34ba140028a2",
    "m3532bb3571df",
@@ -1274,6 +1277,7 @@
    "mba47180e087c",
    "mbb0c9d1dcb9b",
    "mbd04ea23423c",
+   "mbe0270a72d2d",
    "mbe327ebbd401",
    "mc069a2e7ef4b",
    "mc0d574a7047e",
@@ -7693,6 +7697,92 @@
      "同行评议研究",
      "Journal Article",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mbe0270a72d2d",
+    "title": "MedCOBE：在临床部署前诊断大语言模型的协作失败",
+    "original_title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+    "summary": "研究指出，大语言模型在临床交互部署中的表现常低于独立基准评估，即使能独立解决的问题也可能在交互中显著下降。为此提出MedCOBE模拟沙箱，评估交互行为并分离知识限制，其评分与协作结果相关性更强，可揭示导致协作失败的交互倾向。",
+    "url": "https://arxiv.org/abs/2612.30989",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbe0270a72d2d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbe0270a72d2d.html",
+    "source_name": "arXiv cs.AI",
+    "venue": "arXiv cs.AI",
+    "published_at": "2026-12-21T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 68.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m11d312864dc0",
+    "title": "通过部分信息分解诊断视觉语言模型的医学领域适应",
+    "original_title": "Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition",
+    "summary": "研究提出MedAdapt-PID信息论框架，将决策信息分解为冗余、视觉独有、文本独有和协同成分，用于分析医学领域适应如何改变多模态信息使用。结果显示医学适应改变了信息组成但未持续增加总决策信息，文本独有信息平均减少而视觉-文本协同增加，且在深层和适应纠正的预测中更一致。",
+    "url": "https://arxiv.org/abs/2612.31046",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m11d312864dc0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m11d312864dc0.html",
+    "source_name": "arXiv cs.CV",
+    "venue": "arXiv cs.CV",
+    "published_at": "2026-12-21T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 62.6,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "多模态模型",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m118aba8e594a",
+    "title": "当医学属性不一致时：测试视觉语言模型的查询特定视觉判断",
+    "original_title": "When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models",
+    "summary": "研究测试五个开源视觉语言模型在344对肺部CT、皮肤镜和乳腺超声图像上对两项医学属性的比较判断，发现当参考标注对同一图像选择一致时，模型双题均正确的频率高于选择不一致时。两组间每问题平均准确率相差4.0–15.4个百分点、联合准确率相差25.6–37.5点，且多数投票可在参考选择不同的图像对上解决多数双题。",
+    "url": "https://arxiv.org/abs/2612.30638",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m118aba8e594a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m118aba8e594a.html",
+    "source_name": "arXiv cs.CV",
+    "venue": "arXiv cs.CV",
+    "published_at": "2026-12-21T05:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 56.4,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "多模态模型"
+    ]
+   },
+   {
+    "id": "m33027367e315",
+    "title": "CLAMP利用基因属性和既往测量预测跨细胞类型的敲低反应",
+    "original_title": "CLAMP predicts knockdown responses across cell types from gene attributes and prior measurements",
+    "summary": "研究提出CLAMP多模态框架，整合分子先验与受体基础转录组，实现跨细胞类型敲低反应的零样本预测并随实验数据积累逐步校准。在3,627个匹配靶标-细胞对中，三次跨细胞测量弥合了仅序列与完整输入间69%的精度差距；在39,697个外部候选靶标中，最高十分位有符号精度富集2.7倍。",
+    "url": "https://arxiv.org/abs/2612.32901v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m33027367e315",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m33027367e315.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-20T05:54:30Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 51.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "虚拟细胞"
     ]
    }
   ]
