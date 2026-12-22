@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T03:00:18Z",
+ "updated_at": "2026-12-22T03:05:38Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T03:00:18Z",
+   "generated_at": "2026-12-22T03:05:38Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 273 条；从当前候选池保留的 273 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 273,
-    "total_items": 784,
+    "total_items": 788,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 179
    },
    "sections": [
     {
@@ -7079,9 +7079,9 @@
    },
    {
     "id": "m8009a9f12f5f",
-    "title": "Rosetta: Natural Language Readout of Vision Specialists",
+    "title": "Rosetta：视觉专家的自然语言读出",
     "original_title": "Rosetta: Natural Language Readout of Vision Specialists",
-    "summary": "Specialist vision models are trained to discover robust patterns and decision rules, often surpassing both human experts and frontier models.",
+    "summary": "该文定义“自然语言读出”（NLR）任务，即将冻结的视觉-语言模型适配为冻结视觉专家的跨模态接口，并将专家激活视为罗塞塔石碑，用图像编辑提示构造所需的平行文本。Rosetta 训练的适配器可将专家激活映射为 VLM 视觉 token；在自然、合成与临床基准上，其决策读出效果优于 DeViL，iNaturalist 上最高提升 15 个百分点；在 NIH ChestX-ray14 上，特征-诊断准确率较 TEXTER 最高提升 2.13 倍。",
     "url": "https://arxiv.org/abs/2612.31730v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8009a9f12f5f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8009a9f12f5f.html",
@@ -7100,9 +7100,9 @@
    },
    {
     "id": "m4bbdf502d5b3",
-    "title": "When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification",
+    "title": "当分类好还不够：队列偏移下冻结病理基础模型特征区分ILC与IDC的校准与可靠性评估",
     "original_title": "When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification",
-    "summary": "Two common breast cancers, invasive lobular carcinoma (ILC) and invasive ductal carcinoma (IDC), can be distinguished from tissue images.",
+    "summary": "研究用 TCGA-BRCA 训练分类器区分浸润性小叶癌（ILC）与浸润性导管癌（IDC），并在独立 CPTAC-BRCA 队列上无重训练评估。两基础模型保持强区分度（AUROC 0.88–0.92），但 UNI2-h 校准明显退化，Virchow2 更稳定；按新队列患病率调整先验几率可改善校准，图像块选取方式也影响可靠性。",
     "url": "https://arxiv.org/abs/2612.31431v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4bbdf502d5b3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4bbdf502d5b3.html",
