@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T12:05:33Z",
+ "updated_at": "2026-12-22T12:10:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T12:05:33Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 461 条；从当前候选池保留的 461 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T12:10:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 462 条；从当前候选池保留的 462 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 461,
-    "total_items": 797,
+    "new_items": 462,
+    "total_items": 796,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1387,6 +1387,7 @@
    "ma8c96cf243ea",
    "ma8fa9e4045e5",
    "maae74fbc2b5b",
+   "mab611d1030b4",
    "mabf2b5357664",
    "mad479a754b63",
    "mad9b917ec565",
@@ -11029,9 +11030,9 @@
    },
    {
     "id": "m7044d6eb751c",
-    "title": "Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load",
+    "title": "指令容量：语言模型在受控负载下的行为与退化",
     "original_title": "Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load",
-    "summary": "arXiv:2610.36095v1 Announce Type: cross Abstract: The quality with which language models follow instructions falls as the load grows, yet there is still no quantity that expresses the limit of a model in units of load with an uncertainty.",
+    "summary": "研究提出一种测量工具：负载由替换文本中无语义单词的规则构成，每次替换都是位置和规则编号已知的伯努利试验。统计模型刻画正确替换概率随文本长度、词位置、替换密度和规则数等变化，给出带不确定性的指令容量；GPT-4o mini 实验显示在95%正确率下约为37–38条规则。",
     "url": "https://arxiv.org/abs/2610.36095",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7044d6eb751c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7044d6eb751c.html",
@@ -11050,9 +11051,9 @@
    },
    {
     "id": "ma3c8096b91f4",
-    "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
+    "title": "结合行为向量的PPlug：超越静态人设的时间感知个体模拟",
     "original_title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
-    "summary": "arXiv:2612.32516v1 Announce Type: new Abstract: Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview twins, fine-tuned LLMs, ensembles, and persona embeddings suc…",
+    "summary": "论文按模拟器在请求时掌握的个人信息统一多种模拟范式，并给出四项信息论限制。提出PPlug-BV，将PPlug的冻结语言模型和模块化分离与多尺度时间感知行为向量结合，在优惠券活动、短信和短视频三个真实日志上优于冻结、人设、PPlug变体和上下文模拟器。",
     "url": "https://arxiv.org/abs/2612.32516",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma3c8096b91f4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma3c8096b91f4.html",
@@ -11071,9 +11072,9 @@
    },
    {
     "id": "m36ed303426aa",
-    "title": "Snapshot 3D Fluorescence Microscopy by PSF Engineering",
+    "title": "PSF工程实现快照式三维荧光显微成像",
     "original_title": "Snapshot 3D Fluorescence Microscopy by PSF Engineering",
-    "summary": "arXiv:2612.32532v1 Announce Type: cross Abstract: Three-dimensional fluorescence microscopy trades acquisition speed and phototoxicity against axial coverage, which limits volumetric imaging of live, dynamic samples.",
+    "summary": "genZ结合点扩散函数工程与深度学习，从一到两帧二维图像单次前向重建16层z栈。它使用迄今最大的PSF编码与常规扫描配对实验数据集训练，联合学习采集平面并引入物理一致性约束，还端到端学习相位掩模。",
     "url": "https://arxiv.org/abs/2612.32532",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m36ed303426aa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m36ed303426aa.html",
@@ -11092,9 +11093,9 @@
    },
    {
     "id": "me685e8868d02",
-    "title": "Statistical Inference for Differentially Private Decentralized Stochastic Gradient Descent with Random Walk Communication",
+    "title": "随机游走通信下差分隐私去中心化随机梯度下降的统计推断",
     "original_title": "Statistical Inference for Differentially Private Decentralized Stochastic Gradient Descent with Random Walk Communication",
-    "summary": "arXiv:2612.31823v1 Announce Type: new Abstract: In this paper, we study federated estimation and inference under decentralization and privacy constraints.",
+    "summary": "研究完全去中心化且差分隐私下、各客户端本地数据量不等的联邦估计与推断，采用随机游走通信的去中心化差分隐私随机梯度下降。建立渐近正态性并分解极限协方差，给出置信区间及结合重叠批均值和隐私插件校正的在线协方差估计，并用模拟和纽约州医院出院数据验证。",
     "url": "https://arxiv.org/abs/2612.31823",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me685e8868d02",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me685e8868d02.html",
@@ -11113,9 +11114,9 @@
    },
    {
     "id": "m7b42090c10a0",
-    "title": "On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies",
+    "title": "多滞后依赖下机制切换模型的可识别性",
     "original_title": "On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies",
-    "summary": "arXiv:2601.03325v2 Announce Type: replace Abstract: Identifiability is central to the interpretability of deep latent variable models, ensuring parameterisations are uniquely determined by the data-generating distribution.",
+    "summary": "论文为多滞后机制切换模型建立通用可识别性框架，涵盖马尔可夫切换模型和切换动力系统。在非线性高斯设定下证明机制数与多滞后转移可识别，并在无监督设定下通过神经网络可执行的架构与噪声假设证明潜变量及机制相关潜因果图可识别，辅以变分估计和合成基准验证。",
     "url": "https://arxiv.org/abs/2601.03325",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b42090c10a0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b42090c10a0.html",
@@ -11134,9 +11135,9 @@
    },
    {
     "id": "m1b43474099d1",
-    "title": "Task-evoked eye movements as candidate digital biomarkers of depression severity in adolescents and young adults",
+    "title": "任务诱发眼动作为青少年和年轻成人抑郁严重程度的候选数字生物标志物",
     "original_title": "Task-evoked eye movements as candidate digital biomarkers of depression severity in adolescents and young adults",
-    "summary": "Greater depression severity was associated with lower gaze-allocation entropy (standardized $\\beta = -0.599$), fewer inter-area gaze shifts ($\\beta = -0.526$), longer target-entry latency ($\\beta = 0.572$), and lower target dwell proportion ($\\beta = -0.678$;…",
+    "summary": "研究纳入155名12—20岁参与者，完成情绪—空间自由观看与记忆引导回忆任务，并按HAMD-17分层；抑郁越重，注视分配熵和跨区域注视转移越少、目标进入潜伏期越长、目标驻留比例越低，调整焦虑后仍存在关联。整合眼动与人口学特征的探索性机器学习分类器四分类准确率为0.658，宏F1为0.664。",
     "url": "https://arxiv.org/abs/2610.18494",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1b43474099d1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1b43474099d1.html",
@@ -11155,9 +11156,9 @@
    },
    {
     "id": "m9ea96fb537be",
-    "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+    "title": "LiveRUA：迈向实时、物理交互的机器人使用智能体",
     "original_title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
-    "summary": "arXiv:2612.34811v1 Announce Type: new Abstract: Robot-use agents (RUAs) use vision-language models (VLMs) to write manipulation code, but run open-loop once motion starts, leaving robots blind to disturbances and deaf to speech.",
+    "summary": "LiveRUA提出异步三环框架，将冻结规划器与LoRA遥测监控器及软稳定机制结合，使机器人使用智能体可实时响应干扰与语音。在LIBERO-Live保持0.0%假阳性率，零重训练扩展至27B模型；仿真训练后零样本迁移，真实机器人任务达100%中断成功、0.0%误停和156.8—229毫秒抢占触发。",
     "url": "https://arxiv.org/abs/2612.34811",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9ea96fb537be",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9ea96fb537be.html",
@@ -11176,9 +11177,9 @@
    },
    {
     "id": "ma8fa9e4045e5",
-    "title": "UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry",
+    "title": "UNRIO：面向雷达惯性里程计的不确定性感知速度学习",
     "original_title": "UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry",
-    "summary": "arXiv:2604.13584v3 Announce Type: replace Abstract: Millimeter-wave radars are robust to darkness and occlusions such as dust and smoke, and can directly constrain ego-velocity from a single frame via Doppler measurements, making them attractive sensors for o…",
+    "summary": "UNRIO直接从原始毫米波I/Q信号估计自身速度，利用4D雷达频谱基础模型生成不确定性感知速度预测，并通过不确定性加权滑动窗口位姿图融合IMU。公开基准上多数留出序列取得最低相对位姿误差，在点云表现最差的IQ1M横向运动和ColoRadar强混叠多普勒场景增益最大。",
     "url": "https://arxiv.org/abs/2604.13584",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma8fa9e4045e5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma8fa9e4045e5.html",
@@ -11197,9 +11198,9 @@
    },
    {
     "id": "mcaddff7213fe",
-    "title": "A structural atlas of catalytic-site organisation across the human papain fold",
+    "title": "人类木瓜蛋白酶折叠催化位点组织的结构图谱",
     "original_title": "A structural atlas of catalytic-site organisation across the human papain fold",
-    "summary": "Together, our findings show that histidine placement and gatekeeper configuration can vary separately and that predicted geometry alone cannot establish catalytic inactivity.",
+    "summary": "研究用AlphaFold模型和全对全结构比对比较170个人类木瓜蛋白酶折叠结构域，将164个归入20个家族，发现亲核残基位置保守，而组氨酸有115个与6个ATG4/UFSP采用两种主链位置。两组叠加后组氨酸Cα中位间距9.2埃、咪唑环中心仅2.45埃；多数结构域组氨酸后一残基位于门控位且常为芳香族，ATG4/UFSP在第二位点带色氨酸。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773859v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcaddff7213fe",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcaddff7213fe.html",
@@ -11238,9 +11239,9 @@
    },
    {
     "id": "m7805f00244b5",
-    "title": "FDA Approval Is Only the Beginning: New Review Exposes the Blind Spots of Drug and Vaccine Safety",
+    "title": "FDA批准只是开始：新综述揭示药物与疫苗安全的盲区",
     "original_title": "FDA Approval Is Only the Beginning: New Review Exposes the Blind Spots of Drug and Vaccine Safety",
-    "summary": "FDA Approval Is Only the Beginning: New Review Exposes the Blind Spots of Drug and Vaccine Safety",
+    "summary": "一篇新综述指出，FDA批准只是开始，并非药物与疫苗安全性评价的终点。文章揭示了药物和疫苗安全领域存在的盲区。",
     "url": "https://trialsitenews.com/p/trialsitenews/fda-approval-is-only-the-beginning-new-review-exposes-the-blind-spots-of-drug-and-vaccine-safety-019d4e74",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7805f00244b5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7805f00244b5.html",
@@ -11298,9 +11299,9 @@
    },
    {
     "id": "m728921a73fbd",
-    "title": "AI can make health care more efficient. But should it?",
+    "title": "AI能让医疗更高效，但应该这样做吗？",
     "original_title": "AI can make health care more efficient. But should it?",
-    "summary": "Artificial intelligence is often promoted as a way to make health care more efficient. But researchers from Texas A&M University and Henry Ford Health propose that efficiency may be the wrong goal. In a new article, they say health care faces a choice: use AI…",
+    "summary": "得克萨斯农工大学与亨利·福特健康中心的研究人员提出，效率或许并非医疗的正确目标。他们认为医疗面临抉择：用AI提高吞吐量（更快接诊更多患者），还是用AI强化医疗照护。",
     "url": "https://medicalxpress.com/news/2026-12-ai-health-efficient.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m728921a73fbd",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m728921a73fbd.html",
@@ -11336,6 +11337,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mab611d1030b4",
+    "title": "Formation Bio以最高3.975亿美元交易获得Medivir的MIV-711全球独家权益",
+    "original_title": "Formation Bio In-Licenses Exclusive Worldwide Rights to Medivir's MIV-711 in Deal Worth Up to $397.5 Million",
+    "summary": "Formation Bio通过新成立的Greenpoint Bio获得Medivir的MIV-711全球独家权益，该组织蛋白酶K抑制剂将加入其管线。交易总价值最高可达3.975亿美元，Greenpoint Bio将利用Formation Bio的AI原生平台推进该项目的临床开发。",
+    "url": "https://www.prnewswire.com/news-releases/formation-bio-in-licenses-exclusive-worldwide-rights-to-medivirs-miv-711-in-deal-worth-up-to-397-5-million-302973605.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mab611d1030b4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mab611d1030b4.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T12:07:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
