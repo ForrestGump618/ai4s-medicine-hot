@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T11:00:23Z",
+ "updated_at": "2026-12-22T11:05:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T11:00:23Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 455 条；从当前候选池保留的 455 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T11:05:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 456 条；从当前候选池保留的 456 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 455,
-    "total_items": 796,
+    "new_items": 456,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1062,6 +1062,7 @@
    "m0104ad66cb45",
    "m01e52d371500",
    "m01ea60254984",
+   "m01ebe6710a81",
    "m02fa16b443ee",
    "m038c63d25be9",
    "m0404b538c141",
@@ -9260,9 +9261,9 @@
    },
    {
     "id": "m9b322ad8bc37",
-    "title": "Spatial Context Sensitivity after RLVR in Small Vision-Language Models",
+    "title": "小型视觉语言模型经RLVR后的空间上下文敏感性",
     "original_title": "Spatial Context Sensitivity after RLVR in Small Vision-Language Models",
-    "summary": "arXiv:2612.32788v1 Announce Type: new Abstract: Auxiliary spatial relations can help vision-language models (VLMs) interpret scenes but may also conflict with visual evidence.",
+    "summary": "研究比较Qwen3-VL-2B与SmolVLM2-500M在深度和相对距离问题上经RLVR前后，对支持或矛盾辅助空间关系的敏感性及回答顺序效应。RLVR提高无上下文准确率并扩大支持与矛盾关系的准确率差距，但答案位置效应会影响表观学习增益。",
     "url": "https://arxiv.org/abs/2612.32788",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9b322ad8bc37",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9b322ad8bc37.html",
@@ -9282,9 +9283,9 @@
    },
    {
     "id": "m4b15c0f668ab",
-    "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
+    "title": "前、后与四年后：ChatGPT如何改变全球与斯里兰卡IT职业（2022-2026）",
     "original_title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
-    "summary": "arXiv:2612.33093v1 Announce Type: new Abstract: Four years after ChatGPT launched in November 2022, debate over IT careers still swings between mass job-loss warnings and claims of effortless speedups.",
+    "summary": "综述称AI可提升编码速度，但收益在成熟环境中衰减，且每日AI使用与交付稳定性下降相关；裁员高峰早于ChatGPT。斯里兰卡AI岗位占比高但互补性低，并存在移民流失。",
     "url": "https://arxiv.org/abs/2612.33093",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4b15c0f668ab",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4b15c0f668ab.html",
@@ -9303,9 +9304,9 @@
    },
    {
     "id": "m24e79e3ccfaa",
-    "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+    "title": "知道何时询问：多LLM分歧用于生物医学映射审查",
     "original_title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-    "summary": "arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mapp…",
+    "summary": "在220个专家评分映射基准上，最强单模型Claude准确率80.9%，不劣于四模型陪审团77.3%，且多数投票未提升准确率。模型分歧比语言化置信度更能指示选择性弃权，但该样本内优势未在留出阈值选择中保持。",
     "url": "https://arxiv.org/abs/2612.31608",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24e79e3ccfaa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24e79e3ccfaa.html",
@@ -9324,9 +9325,9 @@
    },
    {
     "id": "ma2ca216b849b",
-    "title": "Super-Resolution of Range-Doppler Maps: A Case Study with Chirp-Sequence Radar and Transformer",
+    "title": "距离-多普勒图超分辨率：基于线性调频序列雷达与Transformer的案例研究",
     "original_title": "Super-Resolution of Range-Doppler Maps: A Case Study with Chirp-Sequence Radar and Transformer",
-    "summary": "arXiv:2608.27354v2 Announce Type: replace Abstract: Range-Doppler maps produced by chirp-sequence radar systems are fundamentally limited in resolution by bandwidth, carrier frequency, and coherent processing interval constraints.",
+    "summary": "研究用深度学习对真实毫米波线性调频序列雷达行人场景的距离-多普勒图进行距离与多普勒超分辨率，提出双路径移位窗口注意力Transformer，并与插值、基带外推、U-Net和残差网络比较。模型优先重建保真度，并在训练中加入CFAR目标检测损失。",
     "url": "https://arxiv.org/abs/2608.27354",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma2ca216b849b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma2ca216b849b.html",
@@ -9346,9 +9347,9 @@
    },
    {
     "id": "m0f6d12f0374e",
-    "title": "Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response",
+    "title": "用实测行为、负荷与动态定价需求响应验证LLM住户代理",
     "original_title": "Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response",
-    "summary": "These results show that population-grounded LLM agents can supply realistic, price-responsive occupant behavior to building energy and demand-response studies.",
+    "summary": "研究将ATUS日常作息与LLM推理分离构建住户代理，并用30个智能家居活动标注、19户烹饪负荷及动态电价试验验证。带日间变化的ATUS日记重放比固定日程更贴近实测活动，烹饪负荷时间吻合（r=0.91），所有对高价响应的代理均削减负荷。",
     "url": "https://arxiv.org/abs/2612.33173",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f6d12f0374e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f6d12f0374e.html",
@@ -11208,6 +11209,26 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m01ebe6710a81",
+    "title": "HiRO Congratulates TRUESIMPLE BIO on China's CDE Acceptance of DB-727 IND Application",
+    "original_title": "HiRO Congratulates TRUESIMPLE BIO on China's CDE Acceptance of DB-727 IND Application",
+    "summary": "SOMERSET, N.J., Dec. 22, 2026 /PRNewswire/ -- On December 21, 2026, the Investigational New Drug (IND) application for DB-727, a PD-1/IL-2Rα-biased bifunctional fusion protein independently developed by TRUESIMPLE BIO, was accepted for review by the Center fo…",
+    "url": "https://www.prnewswire.com/news-releases/hiro-congratulates-truesimple-bio-on-chinas-cde-acceptance-of-db-727-ind-application-302973314.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m01ebe6710a81",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m01ebe6710a81.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T11:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
