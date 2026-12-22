@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T22:55:14Z",
+ "updated_at": "2026-12-22T23:00:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T22:55:14Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 538 条；从当前候选池保留的 538 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T23:00:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 539 条；从当前候选池保留的 539 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 538,
-    "total_items": 792,
+    "new_items": 539,
+    "total_items": 791,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 183
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -518,7 +518,7 @@
      "event_id": "evt-4c6beed2164e",
      "title": "基于归因诊断的单细胞基础模型",
      "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 5.6,
+     "heat": 5.5,
      "importance": 71,
      "participant_count": 2,
      "update_count": 1,
@@ -1220,6 +1220,7 @@
    "m489ddae2605b",
    "m49ce147411b8",
    "m4a0c617db969",
+   "m4ada51a2d048",
    "m4b15c0f668ab",
    "m4b467d796252",
    "m4b508ab95864",
@@ -13011,6 +13012,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m4ada51a2d048",
+    "title": "研究人员开发AI工具帮助医生制定个性化治疗方案",
+    "original_title": "Researchers develop AI tool to help doctors personalize treatment plans",
+    "summary": "一位50岁出头的患者血压和胆固醇偏高，心脏病发作或中风风险较高。医生可将该患者信息输入AI工具，检索数千份病历，找出病史相似但心血管病预测风险更低的患者，并借助其健康指标和用药情况，判断哪些治疗目标对该患者切实可行。",
+    "url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4ada51a2d048",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4ada51a2d048.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-22T22:00:08Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
