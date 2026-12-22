@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T21:45:20Z",
+ "updated_at": "2026-12-22T21:55:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T21:45:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 535 条；从当前候选池保留的 535 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T21:55:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 536 条；从当前候选池保留的 536 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 535,
-    "total_items": 811,
+    "new_items": 536,
+    "total_items": 812,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
@@ -1181,6 +1181,7 @@
    "m36f76c817cb8",
    "m3767474aef13",
    "m378c99593d3a",
+   "m3a3bc6e9d09c",
    "m3a91a59110e3",
    "m3aee335e7ef7",
    "m3b6954973713",
@@ -12947,6 +12948,26 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3a3bc6e9d09c",
+    "title": "首个 SMA 疗法问世10年后，SMA 已不再是导致婴儿死亡的首要遗传病因",
+    "original_title": "10 Years After the First SMA Treatment, SMA Is No Longer the Leading Genetic Cause of Infant Death",
+    "summary": "Cure SMA 纪念首个脊髓性肌萎缩症（SMA）治疗药物、渤健的 SPINRAZA（诺西那生）获美国 FDA 批准10周年。该组织指出，SMA 如今已不再是导致婴儿死亡的首要遗传病因。",
+    "url": "https://www.prnewswire.com/news-releases/10-years-after-the-first-sma-treatment-sma-is-no-longer-the-leading-genetic-cause-of-infant-death-302973994.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3a3bc6e9d09c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3a3bc6e9d09c.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T21:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
