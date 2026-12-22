@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T21:55:19Z",
+ "updated_at": "2026-12-22T22:05:33Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T21:55:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 536 条；从当前候选池保留的 536 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-22T22:05:33Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 537 条；从当前候选池保留的 537 条中精选 20 条，覆盖 7 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 536,
+    "new_items": 537,
     "total_items": 812,
     "selected_items": 20,
     "groups": 7,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 181
+    "sources_ok": 180
    },
    "sections": [
     {
@@ -1387,6 +1387,7 @@
    "m9a54c0b00566",
    "m9b1cdb229d1f",
    "m9b322ad8bc37",
+   "m9b5de6042bfc",
    "m9c0a614790f5",
    "m9cf0ad10dbce",
    "m9e1db971ae7c",
@@ -12961,6 +12962,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-22T21:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m9b5de6042bfc",
+    "title": "Viatris旗下KLADGLO获FDA批准用于成人中重度急性疼痛，巩固其非阿片类镇痛领域领导地位",
+    "original_title": "Viatris Receives FDA Approval of KLADGLO™ for Adults with Moderate-to-Severe Acute Pain, Strengthening Its Leadership Position in Non-Opioid Pain Management",
+    "summary": "Viatris宣布，美国FDA已批准KLADGLO™用于成人中重度急性疼痛。该药提供新的非阿片类治疗选择，其标签体现稳健疗效、早期镇痛及减少阿片类药物使用。",
+    "url": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9b5de6042bfc",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9b5de6042bfc.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T22:00:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
