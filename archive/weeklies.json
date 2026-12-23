@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T14:00:18Z",
+ "updated_at": "2026-12-23T14:05:39Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T14:00:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 709 条；从当前候选池保留的 709 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T14:05:39Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 710 条；从当前候选池保留的 710 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 709,
+    "new_items": 710,
     "total_items": 799,
     "selected_items": 20,
     "groups": 8,
@@ -1360,6 +1360,7 @@
    "m6b50e41ddc7f",
    "m6bc15bb23090",
    "m6bd7a6f09458",
+   "m6bde268d56e6",
    "m6c1f3c4162b2",
    "m6c21b585fabb",
    "m6caca0d1bd75",
@@ -16850,6 +16851,26 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m6bde268d56e6",
+    "title": "Apiject宣布获FDA批准，推进吹灌封技术在药品包装与给药中的更广泛应用",
+    "original_title": "Apiject Announces FDA Approval Advancing its Plan for Broader Use of Blow-Fill-Seal in Drug Packaging and Delivery",
+    "summary": "Apiject正为多种无菌液体药物开发新型吹灌封（BFS）包装与给药技术，其子公司Vanguard负责建设生产与商业化业务以推动药物上市。公司宣布获FDA批准，推进扩大BFS在药品包装与给药中应用的计划。",
+    "url": "https://www.prnewswire.com/news-releases/apiject-announces-fda-approval-advancing-its-plan-for-broader-use-of-blow-fill-seal-in-drug-packaging-and-delivery-302973853.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6bde268d56e6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6bde268d56e6.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
