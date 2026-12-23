@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T01:15:18Z",
+ "updated_at": "2026-12-23T01:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T01:15:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 557 条；从当前候选池保留的 557 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T01:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 559 条；从当前候选池保留的 559 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 557,
-    "total_items": 787,
+    "new_items": 559,
+    "total_items": 786,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 180
+    "sources_ok": 182
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 8.4,
+     "heat": 8.3,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -1163,6 +1163,7 @@
    "m2f681a8d7599",
    "m2f8ba0f322cb",
    "m2fca2567f25c",
+   "m2fccae8f3c72",
    "m2feb97aa6413",
    "m30024e0deb85",
    "m3020f5201276",
@@ -1183,6 +1184,7 @@
    "m36f76c817cb8",
    "m3767474aef13",
    "m378c99593d3a",
+   "m37becdbf5d76",
    "m3a3bc6e9d09c",
    "m3a91a59110e3",
    "m3aee335e7ef7",
@@ -13437,6 +13439,46 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m2fccae8f3c72",
+    "title": "赵水平：年轻人的血管早已悄悄长了“定时斑块”",
+    "original_title": "赵水平：年轻人的血管早已悄悄长了“定时斑块”",
+    "summary": "REACT跨国研究对16808名18至70岁人群行三维血管超声、冠脉CT等无创影像检查，发现57.1%存在血管斑块；18-29岁男性8.7%、女性6.7%已有斑块，30-39岁升至34.6%和21.3%，约三分之一存在常规体检查不出的“隐形斑块”。作者提醒年轻人重视血管专项筛查，高危人群应在医生指导下规范降脂干预。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530952&idx=2&sn=8ed1136c5c18bf50dd0a026a3c45e1cc",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2fccae8f3c72",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2fccae8f3c72.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m37becdbf5d76",
+    "title": "胡大一：为何治疗冠心病劳力型心绞痛和收缩功能不良慢性心力衰竭的药物都有减慢心率或（和）降低收缩压作用？",
+    "original_title": "胡大一：为什么治疗冠心病劳力型心绞痛和收缩功能不良的慢性心力衰竭用的药物都有减慢心率或（和）降低收缩压的作用？",
+    "summary": "胡大一解释，β受体阻滞剂等通过降低心率或（和）收缩压，即降低率压积来减轻心脏负荷；硝酸酯类扩张静脉减少回心血量，伊伐布雷定仅减慢心率，目标静息心率50-60次/分。文中提示硝酸酯类可致头痛和血压下降、需防体位性低血压，无症状的多年心率偏慢不必植入起搏器，沙库巴曲/缬沙坦、螺内酯应从小剂量起始。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530952&idx=1&sn=b8789d8a26ad2eb5657db3d029d8d3c1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37becdbf5d76",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37becdbf5d76.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
