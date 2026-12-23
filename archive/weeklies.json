@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T17:30:18Z",
+ "updated_at": "2026-12-23T17:35:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T17:30:18Z",
+   "generated_at": "2026-12-23T17:35:15Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 731 条；从当前候选池保留的 731 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 731,
@@ -17327,9 +17327,9 @@
    },
    {
     "id": "m85da3ca6bb8e",
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "title": "联邦监控视频或可揭示边境死亡真相，但地方调查人员看不到",
     "original_title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in…",
+    "summary": "阿曼多之子埃德森2022年9月越境后死亡，尸检结论为高热症，地方调查未告知其遗体发现地处于联邦监控摄像头视野内。记者调查发现边境监控塔覆盖许多移民死亡区域，但地方调查人员未查看相关联邦监控视频。",
     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85da3ca6bb8e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85da3ca6bb8e.html",
