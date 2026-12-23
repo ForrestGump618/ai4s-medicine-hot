@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T01:35:20Z",
+ "updated_at": "2026-12-23T01:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T01:35:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 560 条；从当前候选池保留的 560 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T01:50:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 561 条；从当前候选池保留的 561 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 560,
-    "total_items": 786,
+    "new_items": 561,
+    "total_items": 787,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -511,7 +511,7 @@
      "event_id": "evt-979717b1efbb",
      "title": "融合音频-文本模型与大语言模型的多模态抑郁筛查",
      "summary": "研究探讨将音频-文本模型Mental-Perceiver与Qwen结合用于青少年抑郁筛查，在MMPsy抑郁子集上做参与者层面评估并融合预测。在425名留出参与者中，音频-文本模型、微调大语言模型及融合模型的平均精度分别为0.57、0.63和0.69，结果支持融合互补预测用于问卷筛查而非临床诊断。",
-     "heat": 8.3,
+     "heat": 8.2,
      "importance": 69,
      "participant_count": 2,
      "update_count": 1,
@@ -1370,6 +1370,7 @@
    "m9043d63b1d82",
    "m9076919c9032",
    "m90a29b7b5fa1",
+   "m90c522e40aa2",
    "m90e7a64e3bef",
    "m910d012c946b",
    "m917b1a378b3b",
@@ -13500,6 +13501,27 @@
     "tags": [
      "临床研究与真实世界证据",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m90c522e40aa2",
+    "title": "比Opus 5.6还狠！Anthropic刚刚解禁Model 8",
+    "original_title": "比Opus5.6 还狠！刚刚，A\\解禁Model 8",
+    "summary": "Anthropic在Opus 5.6发布后自曝内部已训完更强的Model 8，因其擅长AI研发与芯片代码，对其下达14天安全禁足令，并将核心研发算力从12%砍至0.3%。禁足期发现安全与能力提升难以切割、AI作业链难以追踪，期满后Model 8解禁并开始训练下一代Claude，内部AI智能体开销与产出暴涨。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751037&idx=1&sn=8088c305c327dead29dbfd90df263c44",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m90c522e40aa2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m90c522e40aa2.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-22T09:12:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
