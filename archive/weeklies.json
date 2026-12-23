@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T10:06:02Z",
+ "updated_at": "2026-12-23T10:14:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T10:06:02Z",
+   "generated_at": "2026-12-23T10:14:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 681 条；从当前候选池保留的 681 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 681,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 182
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 17.3,
+     "heat": 17.2,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -16196,9 +16196,9 @@
    },
    {
     "id": "m6423d6bd03de",
-    "title": "NEJM Evidence发表临床病例报告：Cellenkos的CXCR4富集脐带血Tregs（CK0804）成功挽救治疗多线难治性急性胃肠道GVHD",
+    "title": "NEJM Evidence病例报告：CXCR4富集脐带血Tregs（CK0804）成功挽救多线难治性急性胃肠道GVHD",
     "original_title": "NEJM Evidence Publishes Clinical Case Report Highlighting Successful Salvage Treatment of Multi-Line Refractory Acute GI-GVHD with Cellenkos' CXCR4-Enriched Cord Blood Tregs (CK0804)",
-    "summary": "NEJM Evidence发表病例报告，显示研究性细胞疗法CK0804使一名对既往10线治疗均难治的儿童患者系统性激素用量减少超过78%，严重胃肠道症状缓解并出院。该疗法为Cellenkos公司CXCR4富集的脐带血调节性T细胞。",
+    "summary": "研究性细胞疗法CK0804使一名既往10线治疗失败的难治性患儿全身激素用量减少逾78%，严重胃肠道症状缓解并出院。该临床病例报告发表于NEJM Evidence。",
     "url": "https://www.prnewswire.com/news-releases/nejm-evidence-publishes-clinical-case-report-highlighting-successful-salvage-treatment-of-multi-line-refractory-acute-gi-gvhd-with-cellenkos-cxcr4-enriched-cord-blood-tregs-ck0804-302974169.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6423d6bd03de",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6423d6bd03de.html",
