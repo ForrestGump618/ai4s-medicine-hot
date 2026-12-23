@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T22:15:18Z",
+ "updated_at": "2026-12-23T22:20:26Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T22:15:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 749 条；从当前候选池保留的 749 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T22:20:26Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 750 条；从当前候选池保留的 750 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 749,
-    "total_items": 756,
+    "new_items": 750,
+    "total_items": 795,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -517,7 +517,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 12.2,
+     "heat": 12.1,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1330,6 +1330,7 @@
    "m59686280555d",
    "m597030eb4fe1",
    "m5a1ae53d8cd4",
+   "m5a6c9dd03b16",
    "m5a7c062afa2f",
    "m5ab1d1935d04",
    "m5af7a0b20e91",
@@ -17742,6 +17743,26 @@
      "医学影像与计算病理",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m5a6c9dd03b16",
+    "title": "Citius Oncology公布2026财年财务业绩并提供业务更新",
+    "original_title": "Citius Oncology, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update",
+    "summary": "公司公布2026财年财务业绩与业务进展：LYMPHIR于2025年12月在美国上市后，2026财年收入达920万美元。2026年10月和11月经销商采购量已超过截至9月30日的整个第四财季，同期机构月均瓶装订单增长22%。",
+    "url": "https://www.prnewswire.com/news-releases/citius-oncology-inc-reports-fiscal-year-2026-financial-results-and-provides-business-update-302974550.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5a6c9dd03b16",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5a6c9dd03b16.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T22:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
