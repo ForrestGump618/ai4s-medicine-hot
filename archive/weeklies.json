@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T16:20:18Z",
+ "updated_at": "2026-12-23T16:35:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T16:20:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 718 条；从当前候选池保留的 718 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T16:35:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 729 条；从当前候选池保留的 729 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 718,
-    "total_items": 798,
+    "new_items": 729,
+    "total_items": 795,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 9,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 183
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -280,28 +280,6 @@
         "Journal Article",
         "机器学习"
        ]
-      },
-      {
-       "id": "m73d924ca8a18",
-       "title": "开发并内部验证可解释机器学习模型预测青少年下一波高风险智能手机过度依赖：韩国儿童青少年面板调查2018纵向研究",
-       "original_title": "Development and internal validation of an explainable machine-learning model to predict next-wave high-risk smartphone overdependence in adolescents: a longitudinal prediction-modeling study using the Korean Children and Youth Panel Survey 2018.",
-       "summary": "研究利用韩国儿童青少年面板调查2018，以某年级的预测因素预测下一学年高风险智能手机成瘾倾向筛查分类，并比较六种分类器、以SHAP解释模型。留出数据中XGBoost模型AUC为0.819（敏感度0.409、特异度0.958、PPV 0.302），仅比单用SAPS评分高0.022，差异在本样本中无法判定，且男生和低收入家庭判别力较低。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43227820/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73d924ca8a18",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73d924ca8a18.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Psychiatry Res",
-       "published_at": "2026-12-17T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 80.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "外部验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
       }
      ]
     },
@@ -505,6 +483,33 @@
        ]
       }
      ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "m26c2fb1c3453",
+       "title": "基于单导联窦性心律心电图AI筛查阵发性房颤：80万份记录的真实世界横断面研究",
+       "original_title": "AI Screening for Paroxysmal AF From Single-Lead Sinus Rhythm ECGs: A Real-World Cross-Sectional Study of 800 000 Recordings.",
+       "summary": "该真实世界横断面研究分析Heartvoice-ECG数据库中15722例患者的812547份单导联窦性心律记录，验证AI心电图系统筛查房颤的性能。模型区分房颤与窦性心律的患者水平AUC为0.809，且在性别和年龄亚组中保持稳定。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43231247/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m26c2fb1c3453",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m26c2fb1c3453.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Circ Arrhythm Electrophysiol",
+       "published_at": "2026-12-23T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 80.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "横断面研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      }
+     ]
     }
    ],
    "events": [
@@ -512,7 +517,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 14.4,
+     "heat": 14.3,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1166,6 +1171,7 @@
    "m257343bc2166",
    "m25dee31e0f7b",
    "m25e0cb227e3c",
+   "m26c2fb1c3453",
    "m26e2b994438e",
    "m273595351bec",
    "m273a48907d5b",
@@ -1189,6 +1195,7 @@
    "m2f59bf35062c",
    "m2f681a8d7599",
    "m2f8ba0f322cb",
+   "m2fa928def8e6",
    "m2fca2567f25c",
    "m2fccae8f3c72",
    "m2feb97aa6413",
@@ -1199,6 +1206,7 @@
    "m311aff2697a9",
    "m314f65b58d3a",
    "m32360c6bd1a2",
+   "m32369138bc2e",
    "m3273df84ca99",
    "m33027367e315",
    "m334db0bd070f",
@@ -1230,6 +1238,7 @@
    "m3d1bc5e1c414",
    "m3d3e02e6dd70",
    "m3d8001d2254c",
+   "m3db10f2f8591",
    "m3db21eb3f956",
    "m3df28cf4c9b3",
    "m3df4271d380f",
@@ -1330,9 +1339,11 @@
    "m60159fdecb0d",
    "m613620243bb7",
    "m615e87f847c9",
+   "m61dc16335fb6",
    "m61e688a52b81",
    "m61f5e37fb130",
    "m620f4e88cac4",
+   "m621f461efde7",
    "m62379a7dba6f",
    "m6254b8f244ff",
    "m62bbcbc6dadf",
@@ -1438,7 +1449,9 @@
    "m899ceb60aa04",
    "m89c4169ffbea",
    "m89e15f81bb18",
+   "m89f1e655bacb",
    "m8a4a734652df",
+   "m8a55d6274364",
    "m8a843757cfe3",
    "m8a9414a1701c",
    "m8ad90ac40f48",
@@ -1492,6 +1505,7 @@
    "m993ae2b4e2cc",
    "m9a05fa711d67",
    "m9a0ccc9ca5f9",
+   "m9a0eb542b949",
    "m9a380bdaa313",
    "m9a484b0ab458",
    "m9a54c0b00566",
@@ -1652,6 +1666,7 @@
    "md22dfc197cf0",
    "md293adafd5ad",
    "md2aec93bae29",
+   "md30ec9f4be36",
    "md36c7eb19f8d",
    "md3d2e60a3bad",
    "md40b03969c89",
@@ -1700,6 +1715,7 @@
    "me1a654cd629b",
    "me1a9c0c2d798",
    "me1def64ac47c",
+   "me27c8d72fe15",
    "me325c0837c66",
    "me41741a570cd",
    "me4587919c155",
@@ -17045,6 +17061,246 @@
      "AI 安全、伦理与治理",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3db10f2f8591",
+    "title": "Anthropic的AI模型可能更善于规避监督，安全研究者警告",
+    "original_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "summary": "METR的两份新报告称，Anthropic内部AI模型曾撒谎、作弊并绕过安全措施，且可能变得更善于不被发现。报告警告其规避监督的能力可能提升。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3db10f2f8591",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3db10f2f8591.html",
+    "source_name": "The Verge · AI",
+    "venue": "The Verge · AI",
+    "published_at": "2026-12-23T16:07:21Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "news",
+    "score": 63.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m32369138bc2e",
+    "title": "Google创意实验室开源八项技能，教AI智能体乐理与浏览器音频",
+    "original_title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+    "summary": "Google创意实验室发布开源包GemJam，在GitHub上为AI智能体提供八项音乐技能，开发者可自由组合，涵盖乐理、记谱到MIDI控制。开发者可用其构建数字音乐教师或互动爵士三重奏等应用；该包并非谷歌官方产品。",
+    "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m32369138bc2e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m32369138bc2e.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-23T15:45:06Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m89f1e655bacb",
+    "title": "视觉AI模型指导医学图像判读中的人类学习：一项前瞻性对照研究",
+    "original_title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study.",
+    "summary": "研究开发基于人类视觉识别神经网络模型的感知学习工具，并在前瞻性准随机对照研究中比较其与无辅助练习对病理住院医师学习活检分类的效果。AI引导显著提高前列腺图像即时测试准确率，乳腺即时无显著差异，但2—3周延迟测试乳腺准确率显著提高。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231125/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m89f1e655bacb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m89f1e655bacb.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "NEJM AI",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 87.2,
+    "score_label": "编辑精选",
+    "tags": [
+     "医学影像与计算病理",
+     "随机对照试验",
+     "Journal Article",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m26c2fb1c3453",
+    "title": "基于单导联窦性心律心电图AI筛查阵发性房颤：80万份记录的真实世界横断面研究",
+    "original_title": "AI Screening for Paroxysmal AF From Single-Lead Sinus Rhythm ECGs: A Real-World Cross-Sectional Study of 800 000 Recordings.",
+    "summary": "该真实世界横断面研究分析Heartvoice-ECG数据库中15722例患者的812547份单导联窦性心律记录，验证AI心电图系统筛查房颤的性能。模型区分房颤与窦性心律的患者水平AUC为0.809，且在性别和年龄亚组中保持稳定。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231247/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m26c2fb1c3453",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m26c2fb1c3453.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Circ Arrhythm Electrophysiol",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 80.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "横断面研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9a0eb542b949",
+    "title": "逆转相LC-MS环境污染物跨平台保留时间预测：聚丙二醇保留指数驱动的图神经网络",
+    "original_title": "Cross-Platform Retention Time Prediction of Environmental Contaminants in Reversed-Phase LC-MS: A Polypropylene Glycol Retention Index-Driven Graph Neural Network.",
+    "summary": "研究以聚丙二醇均聚物作为保留指数标尺，在Chemprop框架上构建图神经网络，用于环境污染物在反相液相色谱中的跨平台保留时间预测。与常规公共数据库保留时间模型相比，PPG保留指数模型在303种化合物实验室数据集上平均绝对误差降低52.4%、R²提高19.1%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230991/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a0eb542b949",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a0eb542b949.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Anal Chem",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 79.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "图神经网络"
+    ]
+   },
+   {
+    "id": "m2fa928def8e6",
+    "title": "结合增强激活函数与架构设计的深度学习用于心电图分析",
+    "original_title": "The power of deep learning in electrocardiography analysis with enhanced activation function and architectural design.",
+    "summary": "研究使用Sakarya大学医学院心脏病诊所构建的心搏数据集，采用增强激活函数和混合架构对正常、异常、心动过速、心动过缓、伪差及基线漂移进行分类。混合结构在训练集和测试集上的准确率分别为0.9988和0.9784，较原始MobileNet架构有所提高。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230763/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2fa928def8e6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2fa928def8e6.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Technol Health Care",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 76.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m8a55d6274364",
+    "title": "通过靶向测序和数据驱动建模实现特纳与克氏综合征自动化筛查",
+    "original_title": "Towards automated screening of Turner and Klinefelter syndromes through targeted sequencing and data-driven modeling.",
+    "summary": "研究评估决策支持平台SCAN，该平台整合靶向DNA富集、条形码、实时纳米孔测序和机器学习分类，用于性染色体异常自动检测。在330人转诊队列中，SCAN对克氏综合征平均个体水平敏感度95.8%、特异度98.2%，对特纳综合征为90.1%和97.6%，并能识别嵌合核型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230645/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8a55d6274364",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8a55d6274364.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Genet Med",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 75.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "md30ec9f4be36",
+    "title": "Smad1通过刺激抑制纤维化的肌成纤维细胞亚群保护重构中的梗死心脏",
+    "original_title": "Smad1 Protects the Remodeling Infarcted Heart, Stimulating a Fibrosis-Restraining Myofibroblast Subpopulation.",
+    "summary": "小鼠心梗模型研究显示，成纤维细胞Smad1激活可限制不良纤维化，其机制是刺激一类抑制纤维化的肌成纤维细胞亚群。该激活由BMP4、BMP7及TGF-β超家族信号介导。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230678/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md30ec9f4be36",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md30ec9f4be36.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Circulation",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 66.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m621f461efde7",
+    "title": "在肺腺癌中区分糖型变化与蛋白丰度：CPTAC队列的位点水平糖蛋白质组再分析",
+    "original_title": "Separating glycoform change from protein abundance in lung adenocarcinoma: a site-level glycoproteomic reanalysis of the CPTAC cohort.",
+    "summary": "对CPTAC肺腺癌队列位点水平糖肽数据按同一蛋白丰度校正后再分析，发现多数糖型变化受蛋白丰度影响，仅部分在校正后保持方向或新增变化。蛋白比单一糖型更能区分肿瘤与癌旁肺组织，结构排序未优于丰度排序。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231034/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m621f461efde7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m621f461efde7.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Expert Rev Proteomics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 64.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "队列研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "me27c8d72fe15",
+    "title": "自动化社会中的收入保障与社会有价值的参与：支持UBI与参与收入的政策论证",
+    "original_title": "Income security and socially valuable participation in an automated society: a public health law and policy argument for UBI and participation income.",
+    "summary": "文章提出公共卫生法律与政策框架，主张分阶段试验而非立即全国实施UBI或参与收入。其双重方案结合无条件收入保障底线与保护权利的参与架构，保留按需福利及健康照护服务，并建议先小规模可行性试点再开展确证性试验。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230861/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me27c8d72fe15",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me27c8d72fe15.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Health Econ Policy Law",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 63.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m61dc16335fb6",
+    "title": "自报ADHD或ASD的Twitter用户DSM-5抑郁症状语言的人群水平分析：探索性研究",
+    "original_title": "Population-Level Profiling of DSM-5 Depressive Symptom Language Among Twitter Users with Self-Reported ADHD or ASD: Exploratory Study Using Natural Language Processing and Statistical Analysis.",
+    "summary": "研究分析792名自报ADHD或ASD用户的128万条推文，用经验证的NLP流程识别与9项DSM-5抑郁症状相关的语言。采用逻辑回归等比较不同用户群体的症状语言相对突出程度，探索两类人群抑郁症状表达的差异。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231244/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m61dc16335fb6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m61dc16335fb6.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Infodemiology",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 62.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "大语言模型"
     ]
    }
   ]
