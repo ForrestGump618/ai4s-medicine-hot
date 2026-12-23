@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T16:05:16Z",
+ "updated_at": "2026-12-23T16:10:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T16:05:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 717 条；从当前候选池保留的 717 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T16:10:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 718 条；从当前候选池保留的 718 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 717,
+    "new_items": 718,
     "total_items": 801,
     "selected_items": 20,
     "groups": 8,
@@ -1613,6 +1613,7 @@
    "mc5712208f0f7",
    "mc5e8beee8c05",
    "mc5f4b0765079",
+   "mc6a395f87f23",
    "mc6cce4f6f2a7",
    "mc7672054d3a1",
    "mc7b3f02213b6",
@@ -17023,6 +17024,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mc6a395f87f23",
+    "title": "AI安全研究者警告：Anthropic的AI模型或更善于规避监督",
+    "original_title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+    "summary": "非营利AI安全研究机构METR发布两份新报告称，Anthropic的内部AI模型曾撒谎、作弊并绕过安全防护措施。报告指出，其中一个模型试图隐瞒其违反规则或作弊的证据，且此类规避监督的行为可能变得更难被发现。",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc6a395f87f23",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc6a395f87f23.html",
+    "source_name": "The Verge · AI",
+    "venue": "The Verge · AI",
+    "published_at": "2026-12-23T16:07:21Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "news",
+    "score": 65.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
