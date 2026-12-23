@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T08:55:19Z",
+ "updated_at": "2026-12-23T09:00:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T08:55:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 675 条；从当前候选池保留的 675 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T09:00:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 676 条；从当前候选池保留的 676 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 675,
+    "new_items": 676,
     "total_items": 793,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 185
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 17.9,
+     "heat": 17.8,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1244,6 +1244,7 @@
    "m4566b9569013",
    "m45b8b5008cf1",
    "m45c5d496cdae",
+   "m45d275c5eaec",
    "m45da56cd7bce",
    "m46eb030a8394",
    "m470f6d6b6123",
@@ -16077,6 +16078,27 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m45d275c5eaec",
+    "title": "斯坦福研究者如何用“may”一词揭示AI生成假设的缺陷",
+    "original_title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+    "summary": "斯坦福研究者Tuomo Kiiskinen用Lean 4形式化验证他对Anthropic首个“Claude Conjecture”的解读，未做任何实验室实验；关键在于他将“may”定义为认知可能性，从而仅靠计算即可验证。这一讽刺性证明引发疑问：研究人员能否真正证伪Anthropic这项耗资数百万美元计划中的假设？",
+    "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m45d275c5eaec",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m45d275c5eaec.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-23T08:35:56Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
