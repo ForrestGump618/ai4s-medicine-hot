@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T09:30:21Z",
+ "updated_at": "2026-12-23T09:37:59Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T09:30:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 678 条；从当前候选池保留的 678 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T09:37:59Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 680 条；从当前候选池保留的 680 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 678,
-    "total_items": 794,
+    "new_items": 680,
+    "total_items": 795,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -511,7 +511,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 17.6,
+     "heat": 17.5,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1098,6 +1098,7 @@
    "m1011c231ff52",
    "m1016b05f27f2",
    "m101f7149b4de",
+   "m1029c875acab",
    "m108cf6bedf47",
    "m10d4bf6ccc87",
    "m118aba8e594a",
@@ -1605,6 +1606,7 @@
    "mce894a9bfebc",
    "mcec928b1cd76",
    "mcef7b69ec89e",
+   "mcf2355026937",
    "mcf2c24eae512",
    "mcf5bba83a19f",
    "md04008886a67",
@@ -16028,13 +16030,13 @@
     "id": "m7b591c99a1e6",
     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
     "original_title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-    "summary": "WAIC香港大会聚焦人工智能下一阶段发展，科研、算力与产业落地成为关注焦点。相关议题覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-    "url": "https://www.qbitai.com/2026/12/519046.html",
+    "summary": "WAIC香港大会围绕AI for Science、算力基础设施、具身智能与产业落地展开，与会者认为AI竞争已从模型能力延伸至发现问题、系统效率和真实场景价值。李家超以“Open to More”提出更多建设、成长出海和负责任发展空间，全球治理与合规亦受关注。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=2&sn=336f515b06d8128615f3261eb55c7e54",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b591c99a1e6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b591c99a1e6.html",
-    "source_name": "量子位 · QbitAI",
-    "venue": "量子位 · QbitAI",
-    "published_at": "2026-12-23T06:35:16Z",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-23T04:50:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 59.0,
@@ -16110,9 +16112,9 @@
    },
    {
     "id": "m9a05fa711d67",
-    "title": "观点：你的AI记得你的健康史，你能带走它吗？",
+    "title": "观点：AI记住你的健康史，你能带走吗？",
     "original_title": "Opinion: Your AI remembers your health history. Can you take it with you?",
-    "summary": "自1961年以来的研究显示，多数有症状者未就诊，而如今预约就医愈加困难。约三分之一美国成年人过去一年用AI聊天机器人获取健康信息，部分是因为缺乏固定医生或约不到门诊。",
+    "summary": "文章指出，多数有症状者难以及时就医，而近三分之一美国成年人过去一年用AI聊天机器人获取健康信息，OpenAI称全球每天4000万人向ChatGPT问健康问题。44%的使用者部分因缺少固定医生或约不到号而用AI，18%称这是主要原因。",
     "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a05fa711d67",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a05fa711d67.html",
@@ -16131,9 +16133,9 @@
    },
    {
     "id": "m1be35b5da8cc",
-    "title": "观点：日本再生医学监管的冒险实验并非美国范本",
+    "title": "观点：STAT+：日本再生医学监管的危险实验不是美国榜样",
     "original_title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
-    "summary": "日本十余年前启动再生医学监管实验，允许推销并收费使用未经证实的干细胞等疗法，部分甚至在数据极少时获政府批准。该体系影响全球并波及FDA，不应成为美国范本。",
+    "summary": "日本十多年前启动再生医学监管实验，允许未证实的干细胞等疗法收费使用，部分疗法在数据极少时获政府批准。其两条路径中，医生发起的行医路径依赖较宽松的委员会审查，影响波及全球及FDA。",
     "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1be35b5da8cc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1be35b5da8cc.html",
@@ -16147,6 +16149,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1029c875acab",
+    "title": "黄仁勋复出后首次访谈回应一切",
+    "original_title": "黄仁勋复出后首次访谈回应一切",
+    "summary": "黄仁勋在No Priors访谈中承认个人风波并称已“100%回来”，谈到接班人安排、部分芯片由卖转租以打造经常性收入，以及用开放免费AI模型承担企业安全。他还看好超级专用智能，并透露Mistral 5基于英伟达Nemotron 4。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=3&sn=c021c938251e715e5f31b88b313b58a2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1029c875acab",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1029c875acab.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-23T04:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mcf2355026937",
+    "title": "英伟达物理仿真引擎的底层，塞进了一位中国「冠军」",
+    "original_title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+    "summary": "凌迪科技自研的形变体物理仿真引擎SolverStyle3D，是英伟达Newton引擎形变体仿真方向目前唯一公开的合作引擎方。其刚柔双向耦合求解器升级后全面支持机器人仿真，效率较Isaac Sim快5–10倍、静动力学误差比PhysX低近20%，并拿下智能物流分拣赛道冠军。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf2355026937",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf2355026937.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-23T04:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
