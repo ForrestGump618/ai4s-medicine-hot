@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T15:34:09Z",
+ "updated_at": "2026-12-23T15:40:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T15:34:09Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 714 条；从当前候选池保留的 714 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T15:40:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 715 条；从当前候选池保留的 715 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 714,
-    "total_items": 798,
+    "new_items": 715,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1725,6 +1725,7 @@
    "med4efec81955",
    "medc945b63012",
    "meeee793ce9a6",
+   "meef01d90f136",
    "mef1ffc3ffd33",
    "mef9ead02c996",
    "mf07fb893a8e4",
@@ -16959,6 +16960,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "meef01d90f136",
+    "title": "Ribo就抗FXI siRNA药物RBD1119用于卒中二级预防向欧盟提交2期临床试验申请（ORBIT-XI-Stroke）",
+    "original_title": "Ribo dépose une demande d'essai clinique de phase 2 dans l'UE pour le siRNA anti-FXI RBD1119 en prévention secondaire de l'AVC (ORBIT-XI-Stroke)",
+    "summary": "苏州瑞博生命科学及其子公司Ribocure宣布已向欧洲药品管理局提交临床试验申请。该申请拟开展抗FXI siRNA药物RBD1119用于卒中二级预防的2期临床研究，代号ORBIT-XI-Stroke。",
+    "url": "https://www.prnewswire.com/news-releases/ribo-depose-une-demande-dessai-clinique-de-phase-2-dans-lue-pour-le-sirna-anti-fxi-rbd1119-en-prevention-secondaire-de-lavc-orbit-xi-stroke-302974427.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meef01d90f136",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meef01d90f136.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T15:35:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
