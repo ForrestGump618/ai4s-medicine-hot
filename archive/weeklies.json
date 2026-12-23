@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T17:35:15Z",
+ "updated_at": "2026-12-23T17:45:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T17:35:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 731 条；从当前候选池保留的 731 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T17:45:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 732 条；从当前候选池保留的 732 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 731,
+    "new_items": 732,
     "total_items": 798,
     "selected_items": 20,
     "groups": 9,
@@ -517,7 +517,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 13.9,
+     "heat": 13.8,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1573,6 +1573,7 @@
    "mae69675c92ea",
    "mae93a83aea4b",
    "mb0f5d25861a2",
+   "mb10f1f33614e",
    "mb1264341070f",
    "mb1301ca66529",
    "mb1a543e54abe",
@@ -17343,6 +17344,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb10f1f33614e",
+    "title": "将症状前阿尔茨海默病试验数据标准化至OMOP以支持可扩展、可复现的临床试验数据集研究",
+    "original_title": "Standardizing Pre-Symptomatic Alzheimers Trial Data to OMOP for Scalable and Reproducible Research with Clinical Trial Datasets",
+    "summary": "研究开发并验证开源ETL框架，将A4与LEARN试验的纵向多模态症状前阿尔茨海默病数据映射至OMOP CDM v5.4，并纳入MI-CDM影像扩展。共转换6,945名参与者约830万条记录，2000余项数据质量检查中94.1%通过，源到目标记录保留率>99.99%。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371139v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb10f1f33614e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb10f1f33614e.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 53.4,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
      "人工智能"
     ]
    }
