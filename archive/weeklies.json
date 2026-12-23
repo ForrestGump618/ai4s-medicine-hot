@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T09:45:23Z",
+ "updated_at": "2026-12-23T09:54:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T09:45:23Z",
+   "generated_at": "2026-12-23T09:54:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 680 条；从当前候选池保留的 680 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 680,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 182
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -16030,7 +16030,7 @@
     "id": "m7b591c99a1e6",
     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
     "original_title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-    "summary": "2027 WAIC香港大会闭幕，嘉宾围绕AI for Science、算力基础设施、具身智能、医疗制造与全球生态展开讨论。会议认为AI竞争力正从模型本身延伸至问题发现、算力支撑、真实场景落地、组织价值创造与全球市场连接。",
+    "summary": "2027 WAIC香港大会围绕AI for Science、算力基础设施、具身智能、医疗、制造与全球生态等议题展开讨论。与会嘉宾认为，AI竞争力正由模型本身延伸至发现问题、支撑计算、进入真实场景、创造组织价值和连接全球市场的综合能力。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=2&sn=336f515b06d8128615f3261eb55c7e54",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b591c99a1e6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b591c99a1e6.html",
@@ -16155,7 +16155,7 @@
     "id": "m1029c875acab",
     "title": "黄仁勋复出后首次访谈回应一切",
     "original_title": "黄仁勋复出后首次访谈回应一切",
-    "summary": "黄仁勋重掌英伟达29天后接受No Priors播客采访，回应个人风波、接班人、芯片只租不卖商业模式等。他称已100%回归，并看好超级专用智能，提出企业网络安全应交给开放免费AI模型等观点。",
+    "summary": "黄仁勋在复出后首次播客访谈中回应个人风波，称自己已百分之百回来，并谈及接班人安排及英伟达部分芯片只租不卖的商业模式变化。他还表示企业网络安全工作可交给开放免费AI模型，并看好超级专用智能。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=3&sn=c021c938251e715e5f31b88b313b58a2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1029c875acab",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1029c875acab.html",
@@ -16176,7 +16176,7 @@
     "id": "mcf2355026937",
     "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
     "original_title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-    "summary": "凌迪科技为Newton引擎提供形变体求解器SolverStyle3D，近期升级刚体-柔体双向耦合方案并支持机器人仿真。其自研引擎在效率、精度和稳定性上具优势，定位为物理AI高质量数据基座。",
+    "summary": "英伟达、Google DeepMind与Disney Research共同开发的开源物理仿真引擎Newton，其形变体求解器SolverStyle3D由中国公司凌迪科技提供。该公司以服装3D工业软件起家，升级后的求解器支持机器人仿真中的刚体-柔体双向耦合，并称在效率、精度和稳定性上具优势。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf2355026937",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf2355026937.html",
