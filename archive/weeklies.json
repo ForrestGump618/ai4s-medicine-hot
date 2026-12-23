@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T21:45:15Z",
+ "updated_at": "2026-12-23T21:55:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T21:45:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 740 条；从当前候选池保留的 740 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T21:55:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 741 条；从当前候选池保留的 741 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 740,
+    "new_items": 741,
     "total_items": 793,
     "selected_items": 20,
     "groups": 9,
@@ -1334,6 +1334,7 @@
    "m5c4794f7e6d9",
    "m5c64ccfa0c0c",
    "m5d26c76bff70",
+   "m5d4e46c9f6b8",
    "m5dc2148d590c",
    "m5e60dae92478",
    "m5eefa3c4461b",
@@ -17542,6 +17543,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m5d4e46c9f6b8",
+    "title": "西雅图首届 AWS Quick 用户组：用智能体 AI 让工作日更高效",
+    "original_title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+    "summary": "西雅图首届 AWS Quick 用户组活动吸引了 120 多名客户、合作伙伴与亚马逊员工参加，共同学习如何用 AWS Quick 构建智能体 AI 应用。与会者现场搭建了运行在自有日历和邮箱上的个人“第二大脑”，并在一次活动中完成并发布了一个 AWS Quick 应用。",
+    "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5d4e46c9f6b8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5d4e46c9f6b8.html",
+    "source_name": "AWS Machine Learning Blog",
+    "venue": "AWS Machine Learning Blog",
+    "published_at": "2026-12-23T21:52:19Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
     ]
    }
   ]
