@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T01:20:19Z",
+ "updated_at": "2026-12-23T01:25:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T01:20:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 559 条；从当前候选池保留的 559 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T01:25:15Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 560 条；从当前候选池保留的 560 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 559,
+    "new_items": 560,
     "total_items": 786,
     "selected_items": 20,
     "groups": 8,
@@ -1349,6 +1349,7 @@
    "m881f1db770ea",
    "m88c10fee18b1",
    "m88c2305728ae",
+   "m89e15f81bb18",
    "m8a4a734652df",
    "m8a843757cfe3",
    "m8a9414a1701c",
@@ -13478,6 +13479,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m89e15f81bb18",
+    "title": "瑞博就FXI siRNA RBD1119二级卒中预防向欧盟提交2期临床试验申请（ORBIT-XI-Stroke）",
+    "original_title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
+    "summary": "苏州瑞博生物及其子公司Ribocure宣布，已向欧洲药品管理局提交FXI siRNA候选药RBD1119的2期临床试验申请。该试验名为ORBIT-XI-Stroke，用于二级卒中预防。",
+    "url": "https://www.prnewswire.com/news-releases/ribo-submits-eu-phase-2-cta-for-fxi-sirna-rbd1119-in-secondary-stroke-prevention-orbit-xi-stroke-302974092.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m89e15f81bb18",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m89e15f81bb18.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T01:19:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
      "公开新闻 / 机构动态"
     ]
    }
