@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T23:50:16Z",
+ "updated_at": "2026-12-23T00:00:24Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T23:50:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 555 条；从当前候选池保留的 555 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-23T00:00:24Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 556 条；从当前候选池保留的 556 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 555,
-    "total_items": 787,
+    "new_items": 556,
+    "total_items": 790,
     "selected_items": 20,
     "groups": 8,
-    "events": 2,
+    "events": 1,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -518,18 +518,6 @@
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e4780c65ba1",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e4780c65ba1.html",
      "url": "https://arxiv.org/abs/2612.33290"
-    },
-    {
-     "event_id": "evt-4c6beed2164e",
-     "title": "基于归因诊断的单细胞基础模型",
-     "summary": "研究对Cell2Sentence、scGPT细胞类型注释及scGPT+STATE扰动预测进行事后归因，评估预测是否依赖标志基因等生物学信号。归因揭示特征使用、上下文交互、输入通路贡献和学习进展，也显示结论依赖生物学参考与基线选择。",
-     "heat": 5.4,
-     "importance": 71,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m470f6d6b6123",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m470f6d6b6123.html",
-     "url": "https://arxiv.org/abs/2611.02335"
     }
    ],
    "config": {
@@ -1354,6 +1342,7 @@
    "m8628a5cbbe01",
    "m866003529094",
    "m866605af77a9",
+   "m866af2236c5b",
    "m881f1db770ea",
    "m88c10fee18b1",
    "m88c2305728ae",
@@ -13404,6 +13393,28 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m866af2236c5b",
+    "title": "将PA-100整合至急诊科人工智能支持的尿路感染诊断路径",
+    "original_title": "Integration of PA-100 into an AI-supported diagnostic pathway for urinary tract infection in the emergency department.",
+    "summary": "该单中心研究评估PA-100在AI/CDSS辅助的急诊尿路感染诊断路径中的表现；139份样本中其菌尿检测灵敏度93.2%、特异度90.9%、准确率92.8%，目标菌亚组灵敏度94.8%。临床队列显示PA-100实时结果与脓毒症或脓毒休克进展降低相关（6.5% vs 14.8%，RR 0.44），住院结局未完整报告。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226007/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m866af2236c5b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m866af2236c5b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Clin Chem Lab Med",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 81.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "前瞻性队列研究",
+     "Journal Article",
+     "人工智能"
     ]
    }
   ]
