@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T06:50:17Z",
+ "updated_at": "2026-12-23T06:55:28Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T06:50:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 671 条；从当前候选池保留的 671 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-23T06:55:28Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 672 条；从当前候选池保留的 672 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 671,
+    "new_items": 672,
     "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 19.0,
+     "heat": 18.9,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1255,6 +1255,7 @@
    "m44f42f789a5f",
    "m4566b9569013",
    "m45b8b5008cf1",
+   "m45c5d496cdae",
    "m45da56cd7bce",
    "m46eb030a8394",
    "m470f6d6b6123",
@@ -15481,9 +15482,9 @@
    },
    {
     "id": "mebb2df080667",
-    "title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
+    "title": "人工智能正成为专家型推理者吗？推理效率的演进",
     "original_title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
-    "summary": "arXiv:2612.35831v1 Announce Type: cross Abstract: Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ a more circ…",
+    "summary": "研究以人类最短公开解法为专家长度基准，在2026 AIME/HMMT 40题及竞赛物理上评估15个前沿模型，发现OpenAI与Anthropic模型每正确解平均token数降至原来的1/8.5和1/4.8，准确率均上升。超出专家解法的长度每季度下降，开放权重模型实验提示更大模型搜索更少，并考察后训练的作用。",
     "url": "https://arxiv.org/abs/2612.35831",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mebb2df080667",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mebb2df080667.html",
@@ -15502,9 +15503,9 @@
    },
    {
     "id": "mc9194d91ca71",
-    "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+    "title": "射流几何与棘轮流：神经网络的本征尺度分析",
     "original_title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
-    "summary": "arXiv:2612.37603v1 Announce Type: new Abstract: What geometry do neural networks natively inhabit?",
+    "summary": "该书提出不依赖连续极限的有限尺度理论，直接在有限宽度、深度、步长和样本量下分析神经网络。离散射流几何将激活拐点与冗余神经元视为局部小波，棘轮流说明有限步更新可不可逆锁定信号子空间并自淬灭，二者耦合证明随机初始化训练能提取共享结构并给出未见测试误差界。",
     "url": "https://arxiv.org/abs/2612.37603",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc9194d91ca71",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc9194d91ca71.html",
@@ -15523,9 +15524,9 @@
    },
    {
     "id": "m20879b1a99e1",
-    "title": "Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization",
+    "title": "通过仿真到现实强化学习与在线优化的社区行走通用髋外骨骼控制",
     "original_title": "Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization",
-    "summary": "arXiv:2612.36710v1 Announce Type: new Abstract: Providing effective exoskeleton assistance during community ambulation remains challenging due to diverse mechanical energy demands across locomotion modes and frequent mode transitions.",
+    "summary": "提出结合仿真到现实强化学习和在线优化的框架，首先用能量感知奖励在肌骨仿真中学习五种步态控制策略，再以有限真实步行数据和局部二次评论家配对扰动优化。随后用门控网络混合专家策略并以混合地形数据优化，实验显示复合策略降低转换时力矩变化率，五人实验平均降低净代谢率5.25%。",
     "url": "https://arxiv.org/abs/2612.36710",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m20879b1a99e1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m20879b1a99e1.html",
@@ -15565,9 +15566,9 @@
    },
    {
     "id": "m09d615f56cf5",
-    "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+    "title": "DReg：未知时间起点的动态风险预测分布配准",
     "original_title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-    "summary": "arXiv:2612.37718v1 Announce Type: new Abstract: Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors.",
+    "summary": "提出分布配准（DReg）模块化方法，在建模残余事件风险前利用标志前生物标志物历史构建校准年龄，通过核均值嵌入间的加权最大均值差异对齐年龄索引人群模板。建立识别与一致性结果并刻画未知起点导致的信息缺口，模拟中多数情形优于混合模型标志法、联合模型和机器学习方法，在MACS队列中改善判别。",
     "url": "https://arxiv.org/abs/2612.37718",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09d615f56cf5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09d615f56cf5.html",
@@ -16006,6 +16007,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "多模态模型"
+    ]
+   },
+   {
+    "id": "m45c5d496cdae",
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "original_title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m45c5d496cdae",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m45c5d496cdae.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-23T04:53:46Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
