@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T22:35:21Z",
+ "updated_at": "2026-12-23T22:40:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T22:35:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 772 条；从当前候选池保留的 772 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T22:40:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 773 条；从当前候选池保留的 773 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 772,
-    "total_items": 801,
+    "new_items": 773,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1307,6 +1307,7 @@
    "m50435451b5ad",
    "m50a51310f549",
    "m50aa96a2039f",
+   "m51764936b49d",
    "m51e0548e97cc",
    "m51e09c1c969f",
    "m5248d441f1f9",
@@ -18048,9 +18049,9 @@
    },
    {
     "id": "mc156a7d8b83e",
-    "title": "Prognostic Significance of Gleason Pattern 4 Tumor Volume Quantified by Deep Learning-Based Image Analysis Following Radical Prostatectomy.",
+    "title": "基于深度学习图像分析量化根治性前列腺切除术后Gleason 4级肿瘤体积的预后意义",
     "original_title": "Prognostic Significance of Gleason Pattern 4 Tumor Volume Quantified by Deep Learning-Based Image Analysis Following Radical Prostatectomy.",
-    "summary": "DLIA-quantified absolute GP4 TV provides superior prognostic stratification for BCR compared with ratio-based ISUP grading and GP3-based metrics.",
+    "summary": "该单中心回顾性研究用深度学习图像分析对980例根治性前列腺切除标本进行像素级模式特异性肿瘤体积量化。结果显示Gleason 4级体积可显著分层生化复发风险，而Gleason 3级体积无预测价值。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43231538/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc156a7d8b83e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc156a7d8b83e.html",
@@ -18070,9 +18071,9 @@
    },
    {
     "id": "m6cde05ba782a",
-    "title": "Fluorescein-Based Validation of an AI-Enabled Eye Drop Sensor for Medication Dose Delivery Verification and Adherence Monitoring: Cross-Sectional Validation Study.",
+    "title": "荧光素验证AI眼药水滴瓶传感器用于给药剂量验证与依从性监测：横断面验证研究",
     "original_title": "Fluorescein-Based Validation of an AI-Enabled Eye Drop Sensor for Medication Dose Delivery Verification and Adherence Monitoring: Cross-Sectional Validation Study.",
-    "summary": "Under supervised clinic conditions, a sensor-positive event from this smart eye drop bottle corresponded to fluorescein-confirmed ocular-surface delivery in 98 of 99 cases.",
+    "summary": "该前瞻性横断面验证研究纳入100例眼科门诊患者，比较智能滴眼瓶AI/传感器判定的滴眼动作与荧光素眼表递送参考标准的一致性。主要评估传感器阳性事件中实际递送的比例（阳性预测值）及相应的虚假保证率。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233492/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6cde05ba782a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6cde05ba782a.html",
@@ -18092,9 +18093,9 @@
    },
    {
     "id": "m3230aa981b20",
-    "title": "Modeling Time to Gastrostomy Intervention in Amyotrophic Lateral Sclerosis: Multicohort Longitudinal Trajectory and Survival Analysis.",
+    "title": "肌萎缩侧索硬化症胃造瘘干预时间的建模：多队列纵向轨迹与生存分析",
     "original_title": "Modeling Time to Gastrostomy Intervention in Amyotrophic Lateral Sclerosis: Multicohort Longitudinal Trajectory and Survival Analysis.",
-    "summary": "Our framework addresses clinical data heterogeneity through principled feature extraction and unsupervised trajectory mapping, translating individual predictions into interpretable clinical narratives that support timely gastrostomy decisions and, more genera…",
+    "summary": "该研究分析8586例ALS患者，采用联合潜类别增长-离散时间生存分析识别功能衰退参考轨迹，并用Fréchet距离映射新患者。结果显示延髓和吞咽功能快速恶化是胃造瘘干预最关键指标。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233480/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3230aa981b20",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3230aa981b20.html",
@@ -18114,9 +18115,9 @@
    },
    {
     "id": "m3467c9843d15",
-    "title": "A No-Fine-Tuning Open-Weight Language Model Framework for Anatomy-Based Classification of Prenatal Ultrasound Anomaly Reports: 5-fold Internal and External Validation.",
+    "title": "无需微调的开放权重语言模型框架用于产前超声异常报告的解剖学分类：5折内部与外部验证",
     "original_title": "A No-Fine-Tuning Open-Weight Language Model Framework for Anatomy-Based Classification of Prenatal Ultrasound Anomaly Reports: 5-fold Internal and External Validation.",
-    "summary": "Open-weight models achieved high anatomical classification accuracy without fine-tuning on clinician-prepared prenatal ultrasound abnormality excerpts.",
+    "summary": "该两中心方法学研究纳入504条产前超声异常中文摘录，标注12个解剖类别和3种确定性标签。比较零样本、邻近标签迁移及检索增强生成等框架下开放权重语言模型的分类表现，并进行5折内部和外部验证。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233368/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3467c9843d15",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3467c9843d15.html",
@@ -18136,9 +18137,9 @@
    },
    {
     "id": "md672bfc12b6a",
-    "title": "Predicting unmet mental health treatment need in adolescents with anxiety or depression: Cross-year temporal validation of interpretable machine learning models.",
+    "title": "预测焦虑或抑郁青少年未满足心理健康治疗需求：可解释机器学习模型的跨年度时间验证",
     "original_title": "Predicting unmet mental health treatment need in adolescents with anxiety or depression: Cross-year temporal validation of interpretable machine learning models.",
-    "summary": "Caregiver-reported unmet mental health treatment need is a service-gap outcome conditional on recognition of need or treatment receipt.",
+    "summary": "该研究在2023年美国儿童健康调查中开发可解释模型，并在2024年独立调查中作时间验证，预测焦虑或抑郁青少年未满足心理健康治疗需求。弹性网和可解释提升机的加权AUROC略高于逻辑回归，差异较小。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233247/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md672bfc12b6a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md672bfc12b6a.html",
@@ -18158,9 +18159,9 @@
    },
    {
     "id": "me09a781b21bd",
-    "title": "Computer-Vision-Based Continuous Prediction of Joint Torque Signals.",
+    "title": "基于计算机视觉的关节力矩信号连续预测",
     "original_title": "Computer-Vision-Based Continuous Prediction of Joint Torque Signals.",
-    "summary": "The results showed that the convolutional neural network model using depth image features achieved the best numerical performance across different arm configurations, with average root mean square error values ranging from 12.09% to 13.00% of maximum voluntar…",
+    "summary": "研究开发基于深度相机的计算机视觉方法，在不同手臂姿态的肘部力矩任务中提取特征并训练深度神经网络预测关节力矩。结果表明，基于深度图像特征的卷积神经网络表现最佳，平均RMSE为最大自主收缩的12.09%–13.00%，R²为0.66–0.72，显示非接触预测的可行性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43232875/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me09a781b21bd",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me09a781b21bd.html",
@@ -18180,9 +18181,9 @@
    },
    {
     "id": "mbb85d8ae8227",
-    "title": "Leakage-aware secondary reanalysis defines reliability limits and treatment trade-offs in oxytetracycline adsorption data.",
+    "title": "泄漏感知二次再分析界定土霉素吸附数据的可靠性限度和处理权衡",
     "original_title": "Leakage-aware secondary reanalysis defines reliability limits and treatment trade-offs in oxytetracycline adsorption data.",
-    "summary": "Machine learning can extract decision-support value from adsorption experiments, but algorithmic data leakage from repeated time points and duplicated reference conditions can inflate accuracy.",
+    "summary": "对土霉素吸附的350条平均记录进行泄漏感知二次再分析，合并重复对照后得290条观测、29种分析条件；嵌套按条件分组选模的合并折外R²为0.817（RMSE 4.90 mg/L）。忽略t=0和120 min时R²分别降至0.794和0.706，留一模块测试均出现负终点R²，且共形区间较宽。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233252/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbb85d8ae8227",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbb85d8ae8227.html",
@@ -18202,9 +18203,9 @@
    },
    {
     "id": "md0366d2f97a1",
-    "title": "makeshift: A Lightweight Software for Accessing and Analyzing NMR Data and Protein Dynamics.",
+    "title": "makeshift：用于访问和分析核磁共振数据与蛋白质动力学的轻量软件",
     "original_title": "makeshift: A Lightweight Software for Accessing and Analyzing NMR Data and Protein Dynamics.",
-    "summary": "Nuclear magnetic resonance (NMR) spectroscopy yields rich residue-level information on biomolecular dynamics and chemical environments, two frontiers for quantitative predictive methods in biochemistry.",
+    "summary": "研究发布开源Python包makeshift，可检索和解析BMRB条目，并进行化学位移重参考、二级结构倾向预测及弛豫数据动力学分析。作者重实现并验证了若干此前无开源或Python版本的NMR计算，将数据获取、处理和分析整合到统一接口，降低可重复与可扩展分析及机器学习应用的门槛。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43231623/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0366d2f97a1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0366d2f97a1.html",
@@ -18224,9 +18225,9 @@
    },
    {
     "id": "mbdcaf8bc9578",
-    "title": "Tumor stage, not MELD, defines latent clinical phenotypes in liver transplant candidates: An unsupervised learning analysis.",
+    "title": "肝移植候选者潜在临床表型由肿瘤分期而非MELD定义：无监督学习分析",
     "original_title": "Tumor stage, not MELD, defines latent clinical phenotypes in liver transplant candidates: An unsupervised learning analysis.",
-    "summary": "Tumor stage, not MELD score or albumin, is the primary driver of phenotypic heterogeneity in this cohort.",
+    "summary": "回顾性纳入351例肝移植候选者，对年龄、性别、白蛋白、MELD和肿瘤分期进行PCA与层次聚类，以识别潜在临床表型。聚类得到3个簇，其中两个簇MELD和白蛋白无显著差异且肿瘤分期均为T1，第三簇由进展期肿瘤分期（T2-T3）独特界定。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233263/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbdcaf8bc9578",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbdcaf8bc9578.html",
@@ -18246,9 +18247,9 @@
    },
    {
     "id": "mb42bb035fb7c",
-    "title": "Mapping soil organic carbon in arid zones: A Random forest approach integrating remote sensing and topographic attributes across different land uses.",
+    "title": "干旱区不同土地利用下整合遥感与地形属性的土壤有机碳随机森林制图",
     "original_title": "Mapping soil organic carbon in arid zones: A Random forest approach integrating remote sensing and topographic attributes across different land uses.",
-    "summary": "Soil organic carbon (SOC) is crucial for maintaining soil and environmental health.",
+    "summary": "研究在伊朗霍尔木兹甘省干旱区采集170个表层土壤样本，比较遥感、地形及二者结合加土地利用三类变量情景，用随机森林预测土壤有机碳空间变异。随机森林表现优异，结合情景S3降低预测不确定性，并用于评估影响SOC的环境变量。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233239/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb42bb035fb7c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb42bb035fb7c.html",
@@ -18264,6 +18265,28 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m51764936b49d",
+    "title": "在公共测序档案中组装规范化且经读段验证的队列",
+    "original_title": "Assembling harmonised and read-verified cohorts across public sequencing archives",
+    "summary": "Seqout整合分散的公共测序档案，提供嵌入搜索并用大语言模型按生物本体标准化元数据；其pentimento层从测序读段推断样本属性，弥补缺失或错误注释。该框架已组装脂肪性肝炎人鼠队列、比较模型与人类疾病，刻画年龄相关、细胞类型特异性Y染色体嵌合丢失，并在过继细胞治疗数据中发现未申报的病毒再激活和微生物污染。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775314v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m51764936b49d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m51764936b49d.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 60.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "单细胞组学"
     ]
    }
   ]
