@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T15:45:20Z",
+ "updated_at": "2026-12-23T15:50:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T15:45:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 715 条；从当前候选池保留的 715 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T15:50:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 716 条；从当前候选池保留的 716 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 715,
-    "total_items": 799,
+    "new_items": 716,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -512,7 +512,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 14.7,
+     "heat": 14.6,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1113,6 +1113,7 @@
    "m1443e706a6a1",
    "m144fa21d9be3",
    "m145808fecaba",
+   "m1488ed5fb88d",
    "m14c6228897b9",
    "m153ed35ed75d",
    "m1610777bdcd9",
@@ -16973,6 +16974,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-23T15:35:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1488ed5fb88d",
+    "title": "Impruvon举办首届马萨诸塞州MAP服务提供者年会“明确航向”",
+    "original_title": "Impruvon Hosts First Annual Conference for Massachusetts MAP Providers, \"Charting the Course\"",
+    "summary": "首届马萨诸塞州会议汇聚多家机构与服务提供者，举行为期三小时的线上会议，聚焦eMAR（电子用药记录）的采用与合规。Impruvon是旨在提升用药管理安全性的互联照护平台。",
+    "url": "https://www.prnewswire.com/news-releases/impruvon-hosts-first-annual-conference-for-massachusetts-map-providers-charting-the-course-302974432.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1488ed5fb88d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1488ed5fb88d.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T15:43:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
