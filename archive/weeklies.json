@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T13:35:15Z",
+ "updated_at": "2026-12-23T13:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T13:35:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 708 条；从当前候选池保留的 708 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T13:50:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 709 条；从当前候选池保留的 709 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 708,
+    "new_items": 709,
     "total_items": 799,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 184
+    "sources_ok": 183
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 15.6,
+     "heat": 15.5,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1065,6 +1065,7 @@
    "m04a288d309a8",
    "m067d7afd1eb1",
    "m068582c81191",
+   "m0696007f8fcb",
    "m071d25db996f",
    "m0789706645c0",
    "m07973b131649",
@@ -16827,6 +16828,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m0696007f8fcb",
+    "title": "LOGOS v1.5：让科学语言与自然语言在同一基座中共存",
+    "original_title": "LOGOS v1.5：让科学语言与自然语言在同一基座中共存",
+    "summary": "阿里巴巴 ATH-Token Foundry 的 AI for Science 团队推出 LOGOS v1.5，基于 Qwen3.5-35B-A3B，让科学语言与自然语言共享词表和模型参数，并将统一科学语法扩展至 DNA 和 RNA。该模型在多项科学语言与自然语言科学任务上评估，旨在兼顾科学序列建模与通用语言能力，并检验科学知识能否跨语言迁移，相关权重与技术报告已开源。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513174&idx=1&sn=fef9c00431e244f8e0f7f9930747f974",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0696007f8fcb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0696007f8fcb.html",
+    "source_name": "微信公众号 · 阿里技术",
+    "venue": "微信公众号 · 阿里技术",
+    "published_at": "2026-12-23T10:11:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "news",
+    "score": 66.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "智能实验与科研智能体",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "基础模型"
     ]
    }
   ]
