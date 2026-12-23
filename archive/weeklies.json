@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T09:40:59Z",
+ "updated_at": "2026-12-23T09:45:23Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T09:40:59Z",
+   "generated_at": "2026-12-23T09:45:23Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 680 条；从当前候选池保留的 680 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 680,
@@ -511,7 +511,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 17.5,
+     "heat": 17.4,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -16030,7 +16030,7 @@
     "id": "m7b591c99a1e6",
     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
     "original_title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-    "summary": "关注前沿科技 2026-12-23 12:50 北京 2027，AI产业的五个新命题 允中 发自 凹非寺 量子位 | 公众号QbitAI AI产业的竞争焦点正在发生变化。 模型能生成什么，已不足以构成长期竞争优势。 科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。 与此同时，全球市场对技术治理、合规与本地化能力提出了更高要求。 12月11日， 2027 WAIC HONG KONG全球…",
+    "summary": "2027 WAIC香港大会闭幕，嘉宾围绕AI for Science、算力基础设施、具身智能、医疗制造与全球生态展开讨论。会议认为AI竞争力正从模型本身延伸至问题发现、算力支撑、真实场景落地、组织价值创造与全球市场连接。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=2&sn=336f515b06d8128615f3261eb55c7e54",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b591c99a1e6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b591c99a1e6.html",
@@ -16155,7 +16155,7 @@
     "id": "m1029c875acab",
     "title": "黄仁勋复出后首次访谈回应一切",
     "original_title": "黄仁勋复出后首次访谈回应一切",
-    "summary": "关注前沿科技 2026-12-23 12:50 北京 接班人、个人风波、芯片只租不卖全聊了 一水 发自 凹非寺 量子位 | 公众号 QbitAI 万一哪天我被公交车撞了怎么办？ 说实话，最近我还真有种被撞了一回的感觉。 距离重掌英伟达帅印刚好29天，老黄做客知名科技播客《No Priors》， 首次回应一切 。 从个人风波、英伟达接班人，到芯片商业模式大变革，整场近40分钟的采访，信息量相当之大。 量子位先给大家划几个重点： 为什么迟迟不指定接班人？ 在老黄看来，提拔一个人，相当于给另外59个人降了级。不过，英伟…",
+    "summary": "黄仁勋重掌英伟达29天后接受No Priors播客采访，回应个人风波、接班人、芯片只租不卖商业模式等。他称已100%回归，并看好超级专用智能，提出企业网络安全应交给开放免费AI模型等观点。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=3&sn=c021c938251e715e5f31b88b313b58a2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1029c875acab",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1029c875acab.html",
@@ -16176,7 +16176,7 @@
     "id": "mcf2355026937",
     "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
     "original_title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-    "summary": "原创 关注前沿科技 2026-12-23 12:50 北京 攀登物理仿真领域的“珠穆朗玛峰”。 林方舟 发自 凹非寺 量子位 | 公众号 QbitAI 物理AI领域的人都能感觉到，最近仿真又火了。 提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎 Newton 。 大家都知道， 模拟柔性物体，一直是仿真领域最难啃的骨头之一 。柔性物体会随着外力不断改变形状，且很难预测接下来的变化。 Newton上专门负责模拟布料、软体等形变物体运动的物理求解器，名…",
+    "summary": "凌迪科技为Newton引擎提供形变体求解器SolverStyle3D，近期升级刚体-柔体双向耦合方案并支持机器人仿真。其自研引擎在效率、精度和稳定性上具优势，定位为物理AI高质量数据基座。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf2355026937",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf2355026937.html",
