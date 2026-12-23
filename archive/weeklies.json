@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T09:37:59Z",
+ "updated_at": "2026-12-23T09:40:59Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T09:37:59Z",
+   "generated_at": "2026-12-23T09:40:59Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 680 条；从当前候选池保留的 680 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 680,
@@ -16030,7 +16030,7 @@
     "id": "m7b591c99a1e6",
     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
     "original_title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-    "summary": "WAIC香港大会围绕AI for Science、算力基础设施、具身智能与产业落地展开，与会者认为AI竞争已从模型能力延伸至发现问题、系统效率和真实场景价值。李家超以“Open to More”提出更多建设、成长出海和负责任发展空间，全球治理与合规亦受关注。",
+    "summary": "关注前沿科技 2026-12-23 12:50 北京 2027，AI产业的五个新命题 允中 发自 凹非寺 量子位 | 公众号QbitAI AI产业的竞争焦点正在发生变化。 模型能生成什么，已不足以构成长期竞争优势。 科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。 与此同时，全球市场对技术治理、合规与本地化能力提出了更高要求。 12月11日， 2027 WAIC HONG KONG全球…",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=2&sn=336f515b06d8128615f3261eb55c7e54",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b591c99a1e6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b591c99a1e6.html",
@@ -16112,9 +16112,9 @@
    },
    {
     "id": "m9a05fa711d67",
-    "title": "观点：AI记住你的健康史，你能带走吗？",
+    "title": "观点：你的AI记得你的健康史，你能带走它吗？",
     "original_title": "Opinion: Your AI remembers your health history. Can you take it with you?",
-    "summary": "文章指出，多数有症状者难以及时就医，而近三分之一美国成年人过去一年用AI聊天机器人获取健康信息，OpenAI称全球每天4000万人向ChatGPT问健康问题。44%的使用者部分因缺少固定医生或约不到号而用AI，18%称这是主要原因。",
+    "summary": "自1961年以来的研究显示，多数有症状者未就诊，而如今预约就医愈加困难。约三分之一美国成年人过去一年用AI聊天机器人获取健康信息，部分是因为缺乏固定医生或约不到门诊。",
     "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a05fa711d67",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a05fa711d67.html",
@@ -16133,9 +16133,9 @@
    },
    {
     "id": "m1be35b5da8cc",
-    "title": "观点：STAT+：日本再生医学监管的危险实验不是美国榜样",
+    "title": "观点：日本再生医学监管的冒险实验并非美国范本",
     "original_title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
-    "summary": "日本十多年前启动再生医学监管实验，允许未证实的干细胞等疗法收费使用，部分疗法在数据极少时获政府批准。其两条路径中，医生发起的行医路径依赖较宽松的委员会审查，影响波及全球及FDA。",
+    "summary": "日本十余年前启动再生医学监管实验，允许推销并收费使用未经证实的干细胞等疗法，部分甚至在数据极少时获政府批准。该体系影响全球并波及FDA，不应成为美国范本。",
     "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1be35b5da8cc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1be35b5da8cc.html",
@@ -16155,7 +16155,7 @@
     "id": "m1029c875acab",
     "title": "黄仁勋复出后首次访谈回应一切",
     "original_title": "黄仁勋复出后首次访谈回应一切",
-    "summary": "黄仁勋在No Priors访谈中承认个人风波并称已“100%回来”，谈到接班人安排、部分芯片由卖转租以打造经常性收入，以及用开放免费AI模型承担企业安全。他还看好超级专用智能，并透露Mistral 5基于英伟达Nemotron 4。",
+    "summary": "关注前沿科技 2026-12-23 12:50 北京 接班人、个人风波、芯片只租不卖全聊了 一水 发自 凹非寺 量子位 | 公众号 QbitAI 万一哪天我被公交车撞了怎么办？ 说实话，最近我还真有种被撞了一回的感觉。 距离重掌英伟达帅印刚好29天，老黄做客知名科技播客《No Priors》， 首次回应一切 。 从个人风波、英伟达接班人，到芯片商业模式大变革，整场近40分钟的采访，信息量相当之大。 量子位先给大家划几个重点： 为什么迟迟不指定接班人？ 在老黄看来，提拔一个人，相当于给另外59个人降了级。不过，英伟…",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=3&sn=c021c938251e715e5f31b88b313b58a2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1029c875acab",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1029c875acab.html",
@@ -16174,9 +16174,9 @@
    },
    {
     "id": "mcf2355026937",
-    "title": "英伟达物理仿真引擎的底层，塞进了一位中国「冠军」",
+    "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
     "original_title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-    "summary": "凌迪科技自研的形变体物理仿真引擎SolverStyle3D，是英伟达Newton引擎形变体仿真方向目前唯一公开的合作引擎方。其刚柔双向耦合求解器升级后全面支持机器人仿真，效率较Isaac Sim快5–10倍、静动力学误差比PhysX低近20%，并拿下智能物流分拣赛道冠军。",
+    "summary": "原创 关注前沿科技 2026-12-23 12:50 北京 攀登物理仿真领域的“珠穆朗玛峰”。 林方舟 发自 凹非寺 量子位 | 公众号 QbitAI 物理AI领域的人都能感觉到，最近仿真又火了。 提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎 Newton 。 大家都知道， 模拟柔性物体，一直是仿真领域最难啃的骨头之一 。柔性物体会随着外力不断改变形状，且很难预测接下来的变化。 Newton上专门负责模拟布料、软体等形变物体运动的物理求解器，名…",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf2355026937",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf2355026937.html",
