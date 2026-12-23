@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T22:05:18Z",
+ "updated_at": "2026-12-23T22:15:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T22:05:18Z",
+   "generated_at": "2026-12-23T22:15:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 749 条；从当前候选池保留的 749 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 749,
-    "total_items": 796,
+    "total_items": 756,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
@@ -14771,8 +14771,8 @@
     "url": "https://arxiv.org/abs/2612.35815",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb2ce727d7639",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb2ce727d7639.html",
-    "source_name": "arXiv cs.LG",
-    "venue": "arXiv cs.LG",
+    "source_name": "arXiv cs.AI",
+    "venue": "arXiv cs.AI",
     "published_at": "2026-12-23T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -15410,8 +15410,8 @@
     "url": "https://arxiv.org/abs/2612.35918",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8479e2501e2f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8479e2501e2f.html",
-    "source_name": "arXiv cs.LG",
-    "venue": "arXiv cs.LG",
+    "source_name": "arXiv cs.AI",
+    "venue": "arXiv cs.AI",
     "published_at": "2026-12-23T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
