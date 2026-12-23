@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T18:30:21Z",
+ "updated_at": "2026-12-23T18:41:14Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T18:30:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 733 条；从当前候选池保留的 733 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T18:41:14Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 734 条；从当前候选池保留的 734 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 733,
+    "new_items": 734,
     "total_items": 793,
     "selected_items": 20,
     "groups": 9,
@@ -1231,6 +1231,7 @@
    "m3bc02fec9bf6",
    "m3bc629db3268",
    "m3bf794958288",
+   "m3bfbd2ab7cd8",
    "m3ccc853033d9",
    "m3ce7cf4d4004",
    "m3ce8cb9c06e5",
@@ -17389,6 +17390,27 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "强化学习"
+    ]
+   },
+   {
+    "id": "m3bfbd2ab7cd8",
+    "title": "新冠后遗症的可预测性是否一致？一项跨身体系统与随访期的机器学习研究",
+    "original_title": "Are Post-COVID Conditions Equally Predictable? A Machine Learning Study Across Body Systems and Follow-up Periods",
+    "summary": "该研究基于78,010例电子健康记录患者，用机器学习评估13个身体系统、4个随访期（感染后31至365天）内特定新冠后遗症的可预测性，并比较复合“任何新冠后遗症”结局。结果显示复合结局、充血性心力衰竭、肾病、2型糖尿病和认知障碍的可预测性更稳定，年龄、既往疾病负担及急性期临床特征与保险相关特征的重要性随结局和随访期变化。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371143v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3bfbd2ab7cd8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3bfbd2ab7cd8.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 56.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
