@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T00:40:20Z",
+ "updated_at": "2026-12-23T00:45:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T00:40:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 556 条；从当前候选池保留的 556 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T00:45:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 557 条；从当前候选池保留的 557 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 556,
+    "new_items": 557,
     "total_items": 787,
     "selected_items": 20,
     "groups": 8,
@@ -1152,6 +1152,7 @@
    "m29bd3b39e52b",
    "m2a076cb6ec19",
    "m2a9642afeb20",
+   "m2af1abbadf8c",
    "m2af7c7c3dc54",
    "m2c4642dae43b",
    "m2c7e9b3414a0",
@@ -13415,6 +13416,27 @@
      "前瞻性队列研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m2af1abbadf8c",
+    "title": "全国性术后并发症与死亡风险估算平台",
+    "original_title": "A national platform for postoperative morbidity and mortality risk estimation",
+    "summary": "研究基于新西兰国家最小数据集（2010—2024年）手术患者，用11项常规术前预测因子训练梯度提升模型，构建全国性术后风险估算平台ASSURE。模型区分度和校准良好，时间外部验证对死亡和特定并发症保持较强区分度，再入院为中等。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371151v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2af1abbadf8c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2af1abbadf8c.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 51.1,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
