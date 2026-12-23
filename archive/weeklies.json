@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T21:55:18Z",
+ "updated_at": "2026-12-23T22:00:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T21:55:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 741 条；从当前候选池保留的 741 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T22:00:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 744 条；从当前候选池保留的 744 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 741,
-    "total_items": 793,
+    "new_items": 744,
+    "total_items": 795,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
@@ -517,7 +517,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 12.3,
+     "heat": 12.2,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1093,6 +1093,7 @@
    "m0b9bdad5d540",
    "m0b9cf6624894",
    "m0bc5f8dc465d",
+   "m0c497e653230",
    "m0c6f8e9d035a",
    "m0c74164587d7",
    "m0d660a5c9a24",
@@ -1428,6 +1429,7 @@
    "m7ce992697130",
    "m7d6acb30c7ef",
    "m7d7f5a0289fc",
+   "m7d9a7e58edfe",
    "m7e2930aaecaf",
    "m7ea449ad7024",
    "m7f59bf86abbd",
@@ -1788,6 +1790,7 @@
    "mfd7d9d5db7d4",
    "mfd978a671126",
    "mfdf001301a3e",
+   "mff454a2b3852",
    "t31f8c935da57",
    "t373fb49e98b5",
    "t532bf9569068",
@@ -17422,9 +17425,9 @@
    },
    {
     "id": "m58f2dc1f4880",
-    "title": "在Anthropic内部，AI智能体主导运作，人类奋力追赶",
+    "title": "Anthropic内部：AI智能体主导运行，人类努力追赶",
     "original_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "summary": "据员工和两名嵌入该前沿实验室的独立研究者的新报告，Anthropic由数万个智能体运营，人类难以跟上。Anthropic是首家公开上市的AI公司。",
+    "summary": "据报道，首家公开上市的AI公司Anthropic由数万个AI智能体运营，而人类员工努力跟上。这一说法来自公司员工及两名嵌入该前沿实验室的独立研究者的新报告。",
     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58f2dc1f4880",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58f2dc1f4880.html",
@@ -17564,6 +17567,71 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "m7d9a7e58edfe",
+    "title": "BLAIP：用于图谱解读与预测的可迁移脑语言模型",
+    "original_title": "BLAIP: A transferable brain language model for atlas interpretation and prediction",
+    "summary": "研究构建含约1.26亿细胞、覆盖7种灵长类的MAPbrain-126M知识库及128万条指令语料，并开发领域适配大语言模型BLAIP。BLAIP统一指令预测与细胞表示学习，展现跨物种迁移、空间域与细胞簇注释优势，并可整合转录组技术、预测扰动组合及谱系变化。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775946v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7d9a7e58edfe",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7d9a7e58edfe.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 68.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "强化学习"
+    ]
+   },
+   {
+    "id": "m0c497e653230",
+    "title": "SCOPE：通过薛定谔桥从非配对单细胞转录组快照解码细胞演化的生成模型",
+    "original_title": "SCOPE: A generative model for decoding cellular evolution from unpaired single-cell transcriptomic snapshots via Schrödinger Bridge",
+    "summary": "SCOPE是一种生成模型，将细胞分化建模为广义多阶段薛定谔桥问题，从非配对单细胞转录组快照学习连续、可解释且物理一致的演化动力学。该模型可生成高分辨率轨迹、插值缺失时间点、预测基因扰动下的细胞命运变化并捕获时空结构。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775627v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c497e653230",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c497e653230.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 60.8,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "mff454a2b3852",
+    "title": "基于生物信息学设计靶向MAGE家族、DMRT1、TAF7L和MAEL癌睾抗原的三阴性乳腺癌多表位肽疫苗",
+    "original_title": "A bioinformatics-based design of a multi-epitope peptide vaccine against triple-negative breast cancer by targeting MAGE family, DMRT1, TAF7L, and MAEL cancer-testis antigens",
+    "summary": "研究基于GDC数据库三阴性乳腺癌RNA-Seq数据，选择MAGE-A3/A4/C2、MAEL、DMRT1和TAF7L等癌睾抗原作为靶点。设计含CTL、HTL表位及GM-CSF佐剂的多表位肽疫苗，并评估其免疫学、理化、结构特性及与GM-CSF受体相互作用。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775066v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mff454a2b3852",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mff454a2b3852.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 62.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
