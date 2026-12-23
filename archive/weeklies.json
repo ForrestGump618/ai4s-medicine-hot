@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T06:30:19Z",
+ "updated_at": "2026-12-23T06:35:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T06:30:19Z",
+   "generated_at": "2026-12-23T06:35:20Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 671 条；从当前候选池保留的 671 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 671,
-    "total_items": 810,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 183
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -509,8 +509,8 @@
    "events": [
     {
      "event_id": "evt-b533bdfdf83d",
-     "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
-     "summary": "arXiv:2612.35823v1 Announce Type: new Abstract: Brain graph learning provides a powerful framework for studying psychiatric disorders by modeling interactions among brain regions.",
+     "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
+     "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
      "heat": 19.1,
      "importance": 63,
      "participant_count": 2,
@@ -523,7 +523,7 @@
      "event_id": "evt-797b76817b95",
      "title": "BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering",
      "summary": "arXiv:2612.37439v1 Announce Type: new Abstract: Foundation models pretrained without labels on large EEG corpora promise representations that transfer to clinical tasks, where labeled recordings are scarce.",
-     "heat": 14.4,
+     "heat": 14.3,
      "importance": 59,
      "participant_count": 2,
      "update_count": 1,
@@ -14629,9 +14629,9 @@
    },
    {
     "id": "m3df4271d380f",
-    "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
+    "title": "将图神经赌博机扩展至百万分子虚拟筛选",
     "original_title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
-    "summary": "arXiv:2612.37496v1 Announce Type: new Abstract: Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening.",
+    "summary": "提出ScaleGNN-PE，通过参数空间压缩（热启动微调与可选参数高效适配）和图域压缩（免矩阵枢轴Cholesky选取代表）降低冗余计算，保留阶段探索—消除结构。在QM9、ZINC及SARS-CoV-2 3CLPro与两个癌症靶点的百万分子库上，较高斯过程基线，全微调峰值筛选GPU内存约降2倍，末层调优降330倍。",
     "url": "https://arxiv.org/abs/2612.37496",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3df4271d380f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3df4271d380f.html",
@@ -14651,9 +14651,9 @@
    },
    {
     "id": "mdfffcad7df21",
-    "title": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
+    "title": "面向多跳问答的递归标签驱动检索",
     "original_title": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
-    "summary": "arXiv:2612.37322v1 Announce Type: new Abstract: Multi-hop question answering requires retrieving and combining evidence that is distributed across multiple documents.",
+    "summary": "提出REGLAR检索框架：先抽取查询相关实体并检索标签匹配文档，再从证据中重抽实体，递归扩展检索空间。在2WikiMultiHopQA、HotpotQA和MuSiQue上用GPT-4.1-mini评估，递归标签驱动检索优于非递归标签检索，最大增益来自首次递归扩展。",
     "url": "https://arxiv.org/abs/2612.37322",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdfffcad7df21",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdfffcad7df21.html",
@@ -14672,9 +14672,9 @@
    },
    {
     "id": "m9defadccbb4a",
-    "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+    "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
     "original_title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
-    "summary": "arXiv:2612.35823v1 Announce Type: new Abstract: Brain graph learning provides a powerful framework for studying psychiatric disorders by modeling interactions among brain regions.",
+    "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
     "url": "https://arxiv.org/abs/2612.35823",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9defadccbb4a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9defadccbb4a.html",
@@ -14693,9 +14693,9 @@
    },
    {
     "id": "mb2ce727d7639",
-    "title": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
+    "title": "评估大语言模型作为合成参与者的贝叶斯框架",
     "original_title": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
-    "summary": "arXiv:2612.35815v1 Announce Type: cross Abstract: A central challenge in using large language models (LLMs) as synthetic participants is determining which inferences their responses can support.",
+    "summary": "提出结合生成式认知模型、摊销贝叶斯推断与自适应实验设计的框架，评估LLM合成参与者的可靠性、偏好人类相似性及跨任务一致性。对924人和五个LLM的比较显示，合成回答更可预测但风险态度方差更低、时间折扣更浅；剖面提示和跨任务历史改善有限，自适应查询以少50%–75%试次达到低估计误差。",
     "url": "https://arxiv.org/abs/2612.35815",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb2ce727d7639",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb2ce727d7639.html",
@@ -14714,9 +14714,9 @@
    },
    {
     "id": "mda3e678d777d",
-    "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
+    "title": "DepthGate：面向LLM指令—数据分离的深度感知门控引导",
     "original_title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
-    "summary": "arXiv:2612.36208v1 Announce Type: cross Abstract: Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context.",
+    "summary": "提出DepthGate，将指令—数据分离从输入格式扩展到隐藏状态计算；角色条件引导门控控制数据表示重定向，深度感知路径在层间组织门控，调度发现则用留出数据选择模型特定调度。该框架保持指令表示不变并保留数据内在几何，使角色边界贯穿前向计算。",
     "url": "https://arxiv.org/abs/2612.36208",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda3e678d777d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda3e678d777d.html",
