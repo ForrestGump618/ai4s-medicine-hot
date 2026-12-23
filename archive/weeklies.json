@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T18:00:23Z",
+ "updated_at": "2026-12-23T18:05:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T18:00:23Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 732 条；从当前候选池保留的 732 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T18:05:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 733 条；从当前候选池保留的 733 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 732,
-    "total_items": 797,
+    "new_items": 733,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
@@ -1215,6 +1215,7 @@
    "m357af7ac64fa",
    "m35d2691582c7",
    "m362ed7beae8f",
+   "m367fed11555b",
    "m3680c8d1e07e",
    "m368dfc21e7ff",
    "m36ed303426aa",
@@ -17366,6 +17367,28 @@
      "医学影像与计算病理",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m367fed11555b",
+    "title": "AAAI 2027：面向长文档理解的自监督可验证奖励强化学习",
+    "original_title": "AAAI 2027：面向长文档理解的自监督可验证奖励强化学习",
+    "summary": "华中科技大学与华为的DocRLVR被AAAI 2027录用，提出面向OCR-free多页文档理解的自监督强化学习框架，从无标注文档结构构造任务并用规则验证器提供奖励。实验显示仅用2k未标注PDF即可在五种视觉语言模型骨干和五个多页文档问答基准上稳定提升，并具跨域迁移能力。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668632&idx=1&sn=f0942824258885e6ebee5ba8d151f16d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m367fed11555b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m367fed11555b.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-23T04:35:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "强化学习"
     ]
    }
   ]
