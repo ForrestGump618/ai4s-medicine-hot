@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T08:10:17Z",
+ "updated_at": "2026-12-23T08:20:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T08:10:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 674 条；从当前候选池保留的 674 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-23T08:20:15Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 675 条；从当前候选池保留的 675 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 674,
-    "total_items": 813,
+    "new_items": 675,
+    "total_items": 775,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -523,7 +523,7 @@
      "event_id": "evt-797b76817b95",
      "title": "BioSerenity-H1：基于熵深度聚类的脑电基础模型预训练",
      "summary": "提出BioSerenity-H1脑电基础模型，在掩码重建外加入基于熵的嵌入聚类正则，通过降低样本分配熵并提高批次均值熵来约束嵌入空间。预训练四种规模模型（7.1M至109.2M参数），13项下游任务中正则化骨干在各规模均最佳，最大模型较仅重建最高提升0.024 AUPRC。",
-     "heat": 13.7,
+     "heat": 13.6,
      "importance": 59,
      "participant_count": 2,
      "update_count": 1,
@@ -1346,6 +1346,7 @@
    "m6776b5cd0a25",
    "m68c907187d7c",
    "m6921f474807f",
+   "m6938913ddeaf",
    "m69b412b8d2f3",
    "m6a3308ddcb84",
    "m6a7ae0022445",
@@ -16072,6 +16073,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m6938913ddeaf",
+    "title": "攻克黎曼猜想的征途：算术张量几何、统计物理与自指如何联系起来？",
+    "original_title": "攻克黎曼猜想的征途，如何将算术张量几何、统计物理和自指联系了起来？",
+    "summary": "OpenAI公布由内部模型提出的算术张量几何理论，并称借此给出扩展黎曼猜想与abc猜想的证明；相关手稿宣称Dedekind zeta函数临界带零点实部为1/2。文章追溯玻色统计、Kleene递归自指与数论在该理论地基中的交汇，并厘清数学证明、机器验证与跨学科类比边界。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739205&idx=1&sn=baec3f0a71c1ab3dc7d42472464d863f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6938913ddeaf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6938913ddeaf.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-23T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
