@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T13:10:20Z",
+ "updated_at": "2026-12-23T13:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T13:10:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 705 条；从当前候选池保留的 705 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T13:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 706 条；从当前候选池保留的 706 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 705,
-    "total_items": 800,
+    "new_items": 706,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -512,7 +512,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 15.8,
+     "heat": 15.7,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1388,6 +1388,7 @@
    "m777d86c93487",
    "m7805f00244b5",
    "m780b0bfad6ea",
+   "m792d74fb0c74",
    "m798f2c82c74e",
    "m79cab9ed4ec5",
    "m79d2db35f706",
@@ -16761,6 +16762,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m792d74fb0c74",
+    "title": "不同药物靶点，共同反应：抗炎机制的系统药理学分析",
+    "original_title": "Different Drug Targets, Shared Responses: A Systems Pharmacology Analysis of Anti-Inflammatory Mechanisms",
+    "summary": "研究利用带符号人类蛋白网络和100个独立训练的xModel，比较代表9种不同药物-靶点组合的抗炎治疗方案，完成未知边符号并学习治疗方向限制。随后进行三轮空间传播，在效应器、介质、靶点敏感性和虚拟患者层面分析；九种方案虽入口不同，均呈现有利方向。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775726v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m792d74fb0c74",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m792d74fb0c74.html",
+    "source_name": "bioRxiv · Systems Biology",
+    "venue": "bioRxiv · Systems Biology",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 51.4,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
