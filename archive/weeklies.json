@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T09:57:09Z",
+ "updated_at": "2026-12-23T10:06:02Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T09:57:09Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 680 条；从当前候选池保留的 680 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T10:06:02Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 681 条；从当前候选池保留的 681 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 680,
+    "new_items": 681,
     "total_items": 795,
     "selected_items": 20,
     "groups": 8,
@@ -1327,6 +1327,7 @@
    "m63a89f5ac857",
    "m63bf0e23c548",
    "m63d174c98a3f",
+   "m6423d6bd03de",
    "m646078d314a8",
    "m64f3a2887792",
    "m65ea937d021c",
@@ -16191,6 +16192,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m6423d6bd03de",
+    "title": "NEJM Evidence发表临床病例报告：Cellenkos的CXCR4富集脐带血Tregs（CK0804）成功挽救治疗多线难治性急性胃肠道GVHD",
+    "original_title": "NEJM Evidence Publishes Clinical Case Report Highlighting Successful Salvage Treatment of Multi-Line Refractory Acute GI-GVHD with Cellenkos' CXCR4-Enriched Cord Blood Tregs (CK0804)",
+    "summary": "NEJM Evidence发表病例报告，显示研究性细胞疗法CK0804使一名对既往10线治疗均难治的儿童患者系统性激素用量减少超过78%，严重胃肠道症状缓解并出院。该疗法为Cellenkos公司CXCR4富集的脐带血调节性T细胞。",
+    "url": "https://www.prnewswire.com/news-releases/nejm-evidence-publishes-clinical-case-report-highlighting-successful-salvage-treatment-of-multi-line-refractory-acute-gi-gvhd-with-cellenkos-cxcr4-enriched-cord-blood-tregs-ck0804-302974169.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6423d6bd03de",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6423d6bd03de.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T10:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
