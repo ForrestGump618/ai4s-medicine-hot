@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T22:00:17Z",
+ "updated_at": "2026-12-23T22:05:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T22:00:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 744 条；从当前候选池保留的 744 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T22:05:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 749 条；从当前候选池保留的 749 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 744,
-    "total_items": 795,
+    "new_items": 749,
+    "total_items": 796,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
@@ -1263,6 +1263,7 @@
    "m447132e1c7b6",
    "m44f42f789a5f",
    "m4566b9569013",
+   "m45ae2569bcb9",
    "m45b8b5008cf1",
    "m45c5d496cdae",
    "m45d275c5eaec",
@@ -1311,6 +1312,7 @@
    "m532613031123",
    "m534988212f58",
    "m534cbd7fc9f7",
+   "m536a0ea1c6d9",
    "m536ba3b87023",
    "m537de598f005",
    "m5409a79eeb44",
@@ -1569,6 +1571,7 @@
    "ma8c96cf243ea",
    "ma8fa9e4045e5",
    "ma9757e745e96",
+   "maa269acc74d3",
    "maae74fbc2b5b",
    "mab611d1030b4",
    "mabf2b5357664",
@@ -1747,6 +1750,7 @@
    "me8f1e7af7c04",
    "me928e484fb7e",
    "me9e628857987",
+   "me9fa57fcc83c",
    "mea3ef56c8497",
    "mea76f9fdbd6c",
    "meaba54144dbb",
@@ -1769,6 +1773,7 @@
    "mf32d60b2f24a",
    "mf3e3ee615470",
    "mf467dcbd901e",
+   "mf49adb1e16a3",
    "mf5257f2b55b0",
    "mf5f73d84d196",
    "mf64a15a2cb23",
@@ -17632,6 +17637,111 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mf49adb1e16a3",
+    "title": "Concord Medical提交2025财年20-F年度报告第1号修正案",
+    "original_title": "Concord Medical Files Amendment No. 1 to Annual Report on Form 20-F for the Fiscal Year 2025",
+    "summary": "肿瘤医疗公司Concord Medical（NYSE: CCM）宣布已向美国证券交易委员会提交2025财年20-F年度报告的第1号修正案。公告称该修正案于2026年12月23日（北京）发布，具体修正内容在摘要中未完整给出。",
+    "url": "https://www.prnewswire.com/news-releases/concord-medical-files-amendment-no-1-to-annual-report-on-form-20-f-for-the-fiscal-year-2025-302974464.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf49adb1e16a3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf49adb1e16a3.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T22:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "maa269acc74d3",
+    "title": "基于Transformer自编码器、谱聚类与集成分类的高维转录组可解释混合策略：显著遗传特征挖掘与癌症分类",
+    "original_title": "A Hybrid Explainable Strategy for Significant Genetic Feature Mining and Cancer Classification via Transformer Autoencoder, Spectral Clustering, and Ensemble Classification for a High-Dimensional Transcriptomic Profile",
+    "summary": "研究提出结合RLWMD、遗传算法、粒子群与灰狼优化的混合特征选择，以共识投票和SHAP排序筛选生物标志物；再用Transformer自编码器学习潜在表示、集成谱聚类揭示数据结构，并以随机森林与XGBoost集成分类。在20,531个基因、801个样本的高维表达数据上，该框架的聚类与分类性能优于现有机器学习方法，并用SHAP和LIME实现全局与局部可解释。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775433v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maa269acc74d3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maa269acc74d3.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 71.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "me9fa57fcc83c",
+    "title": "肽基础模型跨MHC I类通路迁移并提升新抗原优先级排序",
+    "original_title": "A peptide foundation model transfers across the MHC class I pathway and improves neoantigen prioritization",
+    "summary": "研究提出iPepFound肽基础模型，基于2.33亿条人源和外源8–14肽自监督预训练，并迁移到MHC I类抗原呈递与T细胞识别的六项预测任务。该模型在13个基准上达到或优于专用模型；在96例癌症患者中，无需患者特异性训练的新抗原排序较NetMHCpan-4.0使更多患者的前20名单包含至少一个验证新抗原。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775894v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me9fa57fcc83c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me9fa57fcc83c.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 56.6,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m45ae2569bcb9",
+    "title": "3D-SC-EG Profiler：整合3D染色质与单细胞表观基因组图谱以定义亚群特异性增强子-基因调控互作",
+    "original_title": "3D-SC-EG Profiler: integration of 3D chromatin and single-cell epigenomic profiles to define sub-population specific enhancer-gene regulatory interactions",
+    "summary": "提出3D-SC-EG Profiler计算框架，整合3D染色质架构与单细胞染色质可及性，用监督机器学习结合分层染色质接触、基因组距离和增强子-启动子共可及性预测功能性增强子-基因配对。群体分辨的可及性模式进一步识别在特定细胞亚群中优先活跃的调控关系，基准测试显示配对性能提升并恢复生物学一致模式。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775735v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m45ae2569bcb9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m45ae2569bcb9.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 53.8,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m536a0ea1c6d9",
+    "title": "基于泊松和泊松-高斯噪声模型的自监督贝叶斯去噪",
+    "original_title": "Self-supervised Bayesian denoising using Poisson and Poisson-Gaussian noise models",
+    "summary": "针对荧光显微成像中低光子导致的泊松或泊松-高斯噪声，提出基于盲点模型的自监督贝叶斯去噪方法，采用无近似的泊松噪声损失函数，并用贝叶斯推断融合网络输出与被掩蔽像素的实际值。在MNIST和模拟低光子单分子荧光显微数据上，与采用高斯近似泊松噪声的现有方法相比，所提精确模型去噪性能更优，尤其对小斑点图像。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775105v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m536a0ea1c6d9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m536a0ea1c6d9.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 52.8,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
