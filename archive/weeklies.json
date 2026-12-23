@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T14:25:37Z",
+ "updated_at": "2026-12-23T14:30:22Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T14:25:37Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 711 条；从当前候选池保留的 711 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T14:30:22Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 712 条；从当前候选池保留的 712 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 711,
-    "total_items": 796,
+    "new_items": 712,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1614,6 +1614,7 @@
    "mc7672054d3a1",
    "mc7b3f02213b6",
    "mc857271991e6",
+   "mc8a4b630f406",
    "mc9194d91ca71",
    "mc9265b7f7403",
    "mc9ac47120c57",
@@ -16893,6 +16894,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mc8a4b630f406",
+    "title": "STAT+：Pharmalittle：我们正在阅读罗氏在德国再投资、辉瑞和艾伯维在中国的交易等",
+    "original_title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+    "summary": "罗氏将在德国巴伐利亚州彭茨贝格投资2.13亿美元，此前德国政府逆转了提高部分药企强制折扣的计划。该豁免适用于在德国开展研发、生产并受集体谈判协议覆盖的企业。",
+    "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc8a4b630f406",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc8a4b630f406.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-23T14:27:50Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 54.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
