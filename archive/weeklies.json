@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T12:35:18Z",
+ "updated_at": "2026-12-23T13:00:53Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T12:35:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 703 条；从当前候选池保留的 703 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T13:00:53Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 705 条；从当前候选池保留的 705 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 703,
+    "new_items": 705,
     "total_items": 801,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 16.1,
+     "heat": 15.9,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1427,6 +1427,7 @@
    "m881f1db770ea",
    "m88c10fee18b1",
    "m88c2305728ae",
+   "m8976937eaf29",
    "m899ceb60aa04",
    "m89c4169ffbea",
    "m89e15f81bb18",
@@ -1620,6 +1621,7 @@
    "mcae7e8aee844",
    "mcaf74da39dd5",
    "mcb2f0d2e1bc0",
+   "mcc58475d261d",
    "mcce3922fea13",
    "mcd14a5eb896b",
    "mcd6e6bef645d",
@@ -16718,6 +16720,47 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mcc58475d261d",
+    "title": "AI已融入你的医疗保健，而你常常并不知情",
+    "original_title": "AI is already part of your health care, often without you knowing",
+    "summary": "文章以癌症筛查视频问诊为假设场景，说明AI很可能已参与其中却不为人知。它指出AI已在世界各地的医疗保健中得到应用。",
+    "url": "https://medicalxpress.com/news/2026-12-ai-health.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcc58475d261d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcc58475d261d.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-23T12:40:05Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 64.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m8976937eaf29",
+    "title": "基石药业舒格利单抗（CEJEMLY®）全球商业化迎来里程碑之年",
+    "original_title": "CStone Delivers Landmark Year of Global Commercialization for Sugemalimab (CEJEMLY®)",
+    "summary": "基石药业宣布，舒格利单抗已在40多个国家获批、在8个国家获得报销，并于上半年实现首张处方。公司还将商业合作伙伴扩至5家，覆盖60多个市场。",
+    "url": "https://www.prnewswire.com/news-releases/cstone-delivers-landmark-year-of-global-commercialization-for-sugemalimab-cejemly-302974346.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8976937eaf29",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8976937eaf29.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T12:36:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
