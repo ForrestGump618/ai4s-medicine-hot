@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T14:40:16Z",
+ "updated_at": "2026-12-23T14:50:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T14:40:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 712 条；从当前候选池保留的 712 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T14:50:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 714 条；从当前候选池保留的 714 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 712,
+    "new_items": 714,
     "total_items": 798,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 183
+    "sources_ok": 184
    },
    "sections": [
     {
@@ -1334,6 +1334,7 @@
    "m62379a7dba6f",
    "m6254b8f244ff",
    "m62bbcbc6dadf",
+   "m62db1a570724",
    "m632d862c0af6",
    "m63635974ae6b",
    "m63a89f5ac857",
@@ -1638,6 +1639,7 @@
    "mcf2355026937",
    "mcf2c24eae512",
    "mcf5bba83a19f",
+   "mcfbb0c9c0110",
    "md04008886a67",
    "md0f574ff5714",
    "md1393f07f999",
@@ -16913,6 +16915,48 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m62db1a570724",
+    "title": "当语音助手走进多人对话场景：开源全双工交互评测标准 Duplex-MPE",
+    "original_title": "当语音助手走进多人对话场景：开源全双工交互评测标准Duplex-MPE",
+    "summary": "北京大学与厦门大学团队提出面向共享多人对话场景的全双工语音交互评测基准 Duplex-MPE，关注受话对象动态切换且缺乏显式寻址边界等挑战。其数据集、评测代码与在线主页已开源，并已集成至 vLLM-Omni 与 SGLang-Omni。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724844&idx=2&sn=596c5b52c691ec6d4b0fbc8caf63cd0a",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m62db1a570724",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m62db1a570724.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-23T12:34:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mcfbb0c9c0110",
+    "title": "ICLR掀起全民打假潮，有人把「耿同学」做成了开源技能",
+    "original_title": "ICLR掀起全民打假潮，有人把「耿同学」做成了skill",
+    "summary": "ETH Zürich 团队扫描 42,705 篇 ICLR 2027 投稿，发现 65 篇存在显著数值异常，其中 35 篇将随机数用作实验结果，12 篇获得录用。网友据此将论文核查流程做成开源 AI 技能，可自动复算实验数据、检测随机数曲线，并比对 baseline 与代码。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724844&idx=1&sn=08492554a31a324192b5658334e6ed2e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcfbb0c9c0110",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcfbb0c9c0110.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-23T12:34:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
     ]
