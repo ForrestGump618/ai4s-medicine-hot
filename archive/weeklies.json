@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T22:10:16Z",
+ "updated_at": "2026-12-24T22:15:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T22:10:16Z",
+   "generated_at": "2026-12-24T22:15:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 948 条；从当前候选池保留的 948 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 948,
-    "total_items": 832,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 9,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 149
+    "sources_ok": 147
    },
    "sections": [
     {
@@ -517,7 +517,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 18.3,
+     "heat": 18.2,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
