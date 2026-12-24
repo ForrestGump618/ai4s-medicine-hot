@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T05:40:17Z",
+ "updated_at": "2026-12-24T05:50:33Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T05:40:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 806 条；从当前候选池保留的 806 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-24T05:50:33Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 809 条；从当前候选池保留的 809 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 806,
-    "total_items": 822,
+    "new_items": 809,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1136,6 +1136,7 @@
    "m17db0be93374",
    "m18b841bf4817",
    "m18c379215511",
+   "m1924a2fe4422",
    "m196ce93037e0",
    "m196ff28ced79",
    "m19f994acc52b",
@@ -1363,6 +1364,7 @@
    "m60159fdecb0d",
    "m613620243bb7",
    "m615e87f847c9",
+   "m6184f94d6ff4",
    "m61dc16335fb6",
    "m61e688a52b81",
    "m61f5e37fb130",
@@ -1753,6 +1755,7 @@
    "mdbce29c8baaa",
    "mdbf7296b6b57",
    "mdbff2ede6da2",
+   "mdc2e1bbdf95f",
    "mdc48e99947e4",
    "mdc99e2d8461b",
    "mdd715f83eaf5",
@@ -8462,10 +8465,10 @@
    },
    {
     "id": "m2af7c7c3dc54",
-    "title": "LiveGeneBench：评估自主AI代理在前瞻性人类遗传发现与机制转化中的表现",
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
     "original_title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-    "summary": "研究推出LiveGeneBench基准，将2022-2026年新发表实验与临床发现转化为时间锁定的前瞻性智能体任务，涵盖全基因组新疾病基因提名和变异功能优先级排序。16个前沿智能体系统中最佳仅53.8%端到端通过，显示自主AI在人类遗传学端到端科学发现上仍有明显局限。",
-    "url": "https://arxiv.org/abs/2612.34691v1",
+    "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery.",
+    "url": "https://arxiv.org/abs/2612.34691v2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2af7c7c3dc54",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2af7c7c3dc54.html",
     "source_name": "arXiv 预印本",
@@ -19034,6 +19037,70 @@
      "队列研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m1924a2fe4422",
+    "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+    "original_title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+    "summary": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt.",
+    "url": "https://arxiv.org/abs/2612.39698v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1924a2fe4422",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1924a2fe4422.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-23T18:34:03Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 58.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m6184f94d6ff4",
+    "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+    "original_title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+    "summary": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization.",
+    "url": "https://arxiv.org/abs/2612.39413v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6184f94d6ff4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6184f94d6ff4.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-23T16:06:04Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 52.3,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mdc2e1bbdf95f",
+    "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+    "original_title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+    "summary": "AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available.",
+    "url": "https://arxiv.org/abs/2612.39205v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdc2e1bbdf95f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdc2e1bbdf95f.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-23T14:31:18Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 57.1,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "科研智能体"
     ]
    }
   ]
