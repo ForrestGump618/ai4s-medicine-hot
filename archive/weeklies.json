@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T11:30:16Z",
+ "updated_at": "2026-12-24T11:35:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T11:30:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 923 条；从当前候选池保留的 923 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T11:35:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 924 条；从当前候选池保留的 924 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 923,
-    "total_items": 833,
+    "new_items": 924,
+    "total_items": 837,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 156
+    "sources_ok": 153
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "大语言模型用于调优进化策略",
      "summary": "提出离线闭环反馈机制，本地开放权重LLM迭代检查执行日志，改进(1+1)-ES步长自适应代码并在连续最小化基准上评估，获胜规则冻结后部署无需LLM调用。在八个未见BBOB函数上显著优于指数Rechenberg自适应，但与窗口1/5规则及Optuna-TPE基线相当。",
-     "heat": 24.9,
+     "heat": 24.8,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
@@ -1419,6 +1419,7 @@
    "m5f6eb2defe90",
    "m5fef1451715c",
    "m60159fdecb0d",
+   "m60b9abcf2115",
    "m613620243bb7",
    "m615e87f847c9",
    "m6184f94d6ff4",
@@ -21658,6 +21659,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m60b9abcf2115",
+    "title": "锥形束CT上单侧牙槽突裂的深度学习分割：重叠一致性并不保证体积一致性",
+    "original_title": "Deep Learning Segmentation of the Unilateral Alveolar Cleft on Cone-Beam Computed Tomography: Overlap Agreement Does Not Guarantee Volumetric Agreement.",
+    "summary": "该回顾性单中心研究在43例单侧牙槽突裂术前锥形束CT上，比较nnU-Net自动分割与观察者间一致性。模型Dice重叠与人工相近，但体积一致性明显更差（ICC 0.289/0.532，观察者间0.835），提示重叠指标不足以评价小目标自动分割。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236421/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m60b9abcf2115",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m60b9abcf2115.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Multidiscip Healthc",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 79.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "前瞻性多中心研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
