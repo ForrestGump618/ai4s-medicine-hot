@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T07:00:15Z",
+ "updated_at": "2026-12-24T07:05:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T07:00:15Z",
+   "generated_at": "2026-12-24T07:05:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 883 条；从当前候选池保留的 883 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 883,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 163
+    "sources_ok": 162
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 28.3,
+     "heat": 28.2,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
@@ -20744,9 +20744,9 @@
    },
    {
     "id": "m7a4fff602bf7",
-    "title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
+    "title": "HumanoidVLN：面向多种人形机器人本体的物理仿真器与视觉语言导航基准",
     "original_title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
-    "summary": "arXiv:2608.12860v1 Announce Type: cross Abstract: Vision-Language Navigation (VLN) for humanoid robots poses challenges existing benchmarks fail to address: bipedal locomotion imposes physical constraints absent from wheeled agents, humanoid morphologies vary…",
+    "summary": "该平台基于 NVIDIA Isaac Sim，支持四种身高 1.17–1.80 米、下肢 10–12 自由度的人形机器人，采用强化学习行走策略与 PD/MPC 路径跟踪的分层控制，构建碰撞感知的视觉语言导航基准。包含 933 个参考回合，每回合配一条细粒度指令和三个粗粒度风格变体，由多智能体生成审查流程并经人工校验。",
     "url": "https://arxiv.org/abs/2608.12860",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7a4fff602bf7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7a4fff602bf7.html",
