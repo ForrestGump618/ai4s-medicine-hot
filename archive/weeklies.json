@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T09:30:17Z",
+ "updated_at": "2026-12-24T09:35:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T09:30:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 890 条；从当前候选池保留的 890 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T09:35:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 892 条；从当前候选池保留的 892 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 890,
-    "total_items": 808,
+    "new_items": 892,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "推理使大语言模型更倾向功利主义判断",
      "summary": "对136个开放权重LLM施测40项自我牺牲和他人牺牲道德困境，比较生成中间思考token与直接回答，并用过程分离评分。推理提高自我牺牲和他人牺牲功利主义参数，但未可靠改变利他或义务论参数；模型规模影响后两者，推理轨迹类别与参数相关。",
-     "heat": 17.6,
+     "heat": 17.5,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -1224,6 +1224,7 @@
    "m2af1abbadf8c",
    "m2af7c7c3dc54",
    "m2b2990b41010",
+   "m2b9a25adcac0",
    "m2bc5fe129476",
    "m2bed058e335e",
    "m2c4642dae43b",
@@ -1642,6 +1643,7 @@
    "ma4ff4c7d00aa",
    "ma51303eb9d45",
    "ma51a00767000",
+   "ma523bd02e201",
    "ma55f37b442bf",
    "ma5c408889a65",
    "ma5ebd5767aa9",
@@ -20875,23 +20877,23 @@
    },
    {
     "id": "m9f933746a270",
-    "title": "AI4S激发主观能动性！北大系团队推出科研Personal Agent Fili，从论文追踪一路做到实验台",
+    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
     "original_title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-    "summary": "北大系团队推出科研个人智能体Fili，覆盖从论文追踪到实验台操作的全流程。团队同时开源RSI4S-Bench，用于实测科研智能体的递归自我改进能力。",
-    "url": "https://www.qbitai.com/2026/12/519301.html",
+    "summary": "北大团队元空AI推出主动式个人科研智能体Fili，可追踪论文并接入E2Sci平台调用专业软件、科学计算乃至实验设备，串联科研干湿闭环。团队还开源RSI4S-Bench评测AI递归自我改进，Gemini-4-Argon综合第一但48项任务中仅1项修改复盘程序。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=1&sn=51ca299ba20ce8d12fbf3704293f52fd",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f933746a270",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f933746a270.html",
-    "source_name": "量子位 · QbitAI",
-    "venue": "量子位 · QbitAI",
-    "published_at": "2026-12-24T09:07:01Z",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-24T04:23:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
-    "score": 59.0,
+    "score": 59.4,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
-     "人工智能"
+     "大语言模型"
     ]
    },
    {
@@ -20912,6 +20914,47 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "ma523bd02e201",
+    "title": "科伦博泰宣布富马酸仑博替尼胶囊获NMPA批准，用于治疗RET融合阳性非小细胞肺癌",
+    "original_title": "Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules for the Treatment of RET Fusion-Positive NSCLC",
+    "summary": "仑博替尼是首个国产高选择性RET抑制剂，获NMPA批准用于RET融合阳性晚期非小细胞肺癌。关键注册研究显示初治患者的确认客观缓解率（cORR）为……。",
+    "url": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc-302974744.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma523bd02e201",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma523bd02e201.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-24T09:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m2b9a25adcac0",
+    "title": "接盘你的年终汇报！WPS养出的这个AI“狠角色”，替打工人扛下所有",
+    "original_title": "接盘你的年终汇报！WPS养出的这个AI“狠角色”，替打工人扛下所有",
+    "summary": "WPS灵犀2.0升级，打通WPS原生办公组件CLI，让Agent调用Office专业能力，并新增个人记忆空间与实时人机协同。它可学习旧PPT模板并结合今年资料生成年终汇报，QuestMobile数据显示其多端月活破千万、跻身AI办公四强。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973089&idx=2&sn=112741b187ed3193b9fc2792a96a33ad",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b9a25adcac0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b9a25adcac0.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-24T04:23:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
