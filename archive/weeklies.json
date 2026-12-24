@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T15:35:18Z",
+ "updated_at": "2026-12-24T15:40:36Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T15:35:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 926 条；从当前候选池保留的 926 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T15:40:36Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 927 条；从当前候选池保留的 927 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 926,
-    "total_items": 833,
+    "new_items": 927,
+    "total_items": 823,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 137
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 22.1,
+     "heat": 22.0,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
@@ -524,7 +524,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 7.4,
+     "heat": 7.3,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1149,6 +1149,7 @@
    "m1488ed5fb88d",
    "m14c6228897b9",
    "m153ed35ed75d",
+   "m15424b16d2f0",
    "m1610777bdcd9",
    "m1656fb9317a6",
    "m172a96245266",
@@ -21723,6 +21724,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m15424b16d2f0",
+    "title": "Epiflow：用于观察性研究设计与分析的人机协作",
+    "original_title": "Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis",
+    "summary": "研究开发并评估人机协作框架Epiflow，通过四个模块和人工审核支持观察性队列研究的设计、变量检索、清单生成与R代码编写。结果显示其效应估计与已发表UK Biobank研究高度相关，混合检索优于纯向量检索，误差与人类研究者相当，标准化人工反馈可将STROBE条目完成度从73.6%提升至85.5%。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371120v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m15424b16d2f0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m15424b16d2f0.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 66.7,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
