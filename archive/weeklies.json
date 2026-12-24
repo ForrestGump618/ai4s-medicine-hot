@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T03:40:15Z",
+ "updated_at": "2026-12-24T03:45:23Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T03:40:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 785 条；从当前候选池保留的 785 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-24T03:45:23Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 788 条；从当前候选池保留的 788 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 785,
-    "total_items": 831,
+    "new_items": 788,
+    "total_items": 829,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 172
+    "sources_ok": 177
    },
    "sections": [
     {
@@ -1221,6 +1221,7 @@
    "m357af7ac64fa",
    "m35d2691582c7",
    "m362ed7beae8f",
+   "m364b22b713c2",
    "m367fed11555b",
    "m3680c8d1e07e",
    "m368dfc21e7ff",
@@ -1558,6 +1559,7 @@
    "ma11f9c05db51",
    "ma186e909fbf2",
    "ma1a010214277",
+   "ma2432f2c9215",
    "ma25a4cf238ad",
    "ma27554aa526c",
    "ma2ca216b849b",
@@ -1647,6 +1649,7 @@
    "mc069a2e7ef4b",
    "mc074b8832847",
    "mc0d574a7047e",
+   "mc0fcc2ed0f07",
    "mc156a7d8b83e",
    "mc1ccc3891e17",
    "mc1f1b048fc2f",
@@ -18552,6 +18555,71 @@
      "疾病管理与治疗决策",
      "同行评议研究",
      "人工智能"
+    ]
+   },
+   {
+    "id": "ma2432f2c9215",
+    "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+    "original_title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+    "summary": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databases and custom repair loops.",
+    "url": "https://arxiv.org/abs/2612.38860v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma2432f2c9215",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma2432f2c9215.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-23T11:18:34Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 54.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mc0fcc2ed0f07",
+    "title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+    "original_title": "An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center",
+    "summary": "Electroencephalography (EEG) is central to diagnosing epilepsy and other neurological diseases, yet laborious to read and only moderately reproducible between experts.",
+    "url": "https://arxiv.org/abs/2612.38557v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc0fcc2ed0f07",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc0fcc2ed0f07.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-23T08:22:58Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 63.7,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m364b22b713c2",
+    "title": "Post-hoc detection of AI-generated proteins from sequence alone",
+    "original_title": "Post-hoc detection of AI-generated proteins from sequence alone",
+    "summary": "Artificial intelligence tools for de novo protein design are revolutionizing biology.",
+    "url": "https://arxiv.org/abs/2612.38435v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m364b22b713c2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m364b22b713c2.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-23T06:46:41Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 69.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "蛋白质设计"
     ]
    }
   ]
