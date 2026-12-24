@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T09:45:18Z",
+ "updated_at": "2026-12-24T09:50:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T09:45:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 893 条；从当前候选池保留的 893 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T09:50:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 896 条；从当前候选池保留的 896 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 893,
-    "total_items": 808,
+    "new_items": 896,
+    "total_items": 810,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -1137,6 +1137,7 @@
    "m12937b406650",
    "m12975568aa6b",
    "m129cccdcfc5f",
+   "m1346bbad87eb",
    "m13a1268affa7",
    "m13ad3b2b47bd",
    "m13bad53980dc",
@@ -1437,6 +1438,7 @@
    "m66738359ffe4",
    "m66e11c58d8f2",
    "m673b54014555",
+   "m6756d8f10a95",
    "m6776b5cd0a25",
    "m68a922f2dd0e",
    "m68c907187d7c",
@@ -1921,6 +1923,7 @@
    "mf3e3ee615470",
    "mf467dcbd901e",
    "mf49adb1e16a3",
+   "mf5033d8d2c83",
    "mf5257f2b55b0",
    "mf5f73d84d196",
    "mf64a15a2cb23",
@@ -20978,6 +20981,69 @@
      "公开新闻 / 机构动态",
      "基础模型",
      "虚拟细胞"
+    ]
+   },
+   {
+    "id": "mf5033d8d2c83",
+    "title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
+    "original_title": "AAAI'27 | 7B性能反超32B！首次统一，建模4D占用预测与场景推理",
+    "summary": "香港理工大学团队提出纯视觉统一框架UniCORN，在共享7B VLM中联合建模4D占用预测与4D场景推理，并开源DriveReason-4D基准。在测试集上，7B模型4D感知问答准确率达67.16%，超过Qwen2.5-VL-32B 8.76个百分点，并在多项4D占用预测任务中领先。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=3&sn=600b26932d0441bd0529cc7cafad77aa",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf5033d8d2c83",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf5033d8d2c83.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-24T03:37:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m6756d8f10a95",
+    "title": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜",
+    "original_title": "Anthropic砸1亿刀悬赏，意外截胡！中国黑马已抢先揭榜",
+    "summary": "Anthropic用数千个Claude智能体扫描超150亿条蛋白数据，凝练出270条公开生物学猜想，并设最高1亿美元验证资助。报道称其中与慢性肾脏病相关的三大核心机制均指向中国药企礼邦医药现有管线，而Anthropic亲自初步验证的旗舰发现仅4条。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=2&sn=6fb6979f25c9d8e3da7312224ab477e9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6756d8f10a95",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6756d8f10a95.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-24T03:37:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m1346bbad87eb",
+    "title": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分",
+    "original_title": "全球Agent大战，中国队打出一张新牌！效率飙升75%，80%拿满分",
+    "summary": "上汽大众智驾团队与浪潮信息合作，将AI Agent引入智驾测试用例编写，效率提升至少75%，再由工程师逐一审核。该方案针对汽车研发对严谨性和业务理解的要求，解决通用大模型生成用例偏离工程意图的问题。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751527&idx=1&sn=44f6282533ed1d21cbbb25c92433cb33",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1346bbad87eb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1346bbad87eb.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-24T03:37:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
