@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T17:35:25Z",
+ "updated_at": "2026-12-24T17:45:13Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T17:35:25Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 931 条；从当前候选池保留的 931 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T17:45:13Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 932 条；从当前候选池保留的 932 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 931,
-    "total_items": 828,
+    "new_items": 932,
+    "total_items": 832,
     "selected_items": 20,
     "groups": 9,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 150
+    "sources_ok": 147
    },
    "sections": [
     {
@@ -517,7 +517,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 13.9,
+     "heat": 13.8,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -529,7 +529,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 7.0,
+     "heat": 6.9,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1480,6 +1480,7 @@
    "m6ffaf8a6a2b1",
    "m7044d6eb751c",
    "m70c91e841995",
+   "m70e270a81b9c",
    "m70f3af9c4bba",
    "m71ac887176d2",
    "m71aece147f9d",
@@ -21839,6 +21840,26 @@
      "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m70e270a81b9c",
+    "title": "Vector Science and Therapeutics欢迎美国最终多肽政策，月产能预计超80万瓶",
+    "original_title": "Vector Science and Therapeutics Welcomes Final U.S. Peptide Policy as Manufacturing Capacity Is Expected to Exceed 800,000 Vials per Month",
+    "summary": "最终HHS政策涵盖的六种多肽均属于Vector初期商业化重点。公司正准备生产其他计划于2027年2月接受FDA咨询委员会审查的多肽。",
+    "url": "https://www.prnewswire.com/news-releases/vector-science-and-therapeutics-welcomes-final-us-peptide-policy-as-manufacturing-capacity-is-expected-to-exceed-800-000-vials-per-month-302974899.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m70e270a81b9c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m70e270a81b9c.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-24T17:39:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
