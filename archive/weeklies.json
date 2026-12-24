@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T11:20:37Z",
+ "updated_at": "2026-12-24T11:25:32Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T11:20:37Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 922 条；从当前候选池保留的 922 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T11:25:32Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 923 条；从当前候选池保留的 923 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 922,
-    "total_items": 832,
+    "new_items": 923,
+    "total_items": 831,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "大语言模型用于调优进化策略",
      "summary": "提出离线闭环反馈机制，本地开放权重LLM迭代检查执行日志，改进(1+1)-ES步长自适应代码并在连续最小化基准上评估，获胜规则冻结后部署无需LLM调用。在八个未见BBOB函数上显著优于指数Rechenberg自适应，但与窗口1/5规则及Optuna-TPE基线相当。",
-     "heat": 25.0,
+     "heat": 24.9,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
@@ -1226,6 +1226,7 @@
    "m2a076cb6ec19",
    "m2a106dbcac7c",
    "m2a9642afeb20",
+   "m2ad8f9c79224",
    "m2af1abbadf8c",
    "m2af7c7c3dc54",
    "m2b2990b41010",
@@ -21636,6 +21637,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m2ad8f9c79224",
+    "title": "Anthropic要求Claude资助申请者放弃就相似独立研究提出索赔的权利",
+    "original_title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+    "summary": "Anthropic的探索资助计划要求申请者放弃因与公司独立开展的研究相似而产生的任何索赔，条款也未要求公司回避任何领域的独立研究。此事加剧了围绕信任的讨论，此前OpenAI的AI生成证明曾引发争议。",
+    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2ad8f9c79224",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2ad8f9c79224.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-24T11:23:16Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 55.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
