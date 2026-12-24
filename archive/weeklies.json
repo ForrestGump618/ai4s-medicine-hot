@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T02:35:17Z",
+ "updated_at": "2026-12-24T02:40:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T02:35:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 780 条；从当前候选池保留的 780 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-24T02:40:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 784 条；从当前候选池保留的 784 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 780,
-    "total_items": 798,
+    "new_items": 784,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 175
+    "sources_ok": 179
    },
    "sections": [
     {
@@ -1412,6 +1412,7 @@
    "m73dc49957b1c",
    "m73e69e1fce4d",
    "m74f5c4f804b6",
+   "m74fe77a8cc34",
    "m7582be5b26b1",
    "m75964966680e",
    "m762a1902f795",
@@ -1471,6 +1472,7 @@
    "m89c4169ffbea",
    "m89e15f81bb18",
    "m89f1e655bacb",
+   "m8a0ddaefea15",
    "m8a4a734652df",
    "m8a55d6274364",
    "m8a843757cfe3",
@@ -1574,6 +1576,7 @@
    "ma6867165e80d",
    "ma69d68974b43",
    "ma6e3a9ee4710",
+   "ma6fd8229ec1c",
    "ma73447d798e5",
    "ma7cfa2dc6acd",
    "ma825bcc573d0",
@@ -1796,6 +1799,7 @@
    "mf2237287adb3",
    "mf2760bbeb03c",
    "mf2daac4536d6",
+   "mf3173f7872e5",
    "mf32d60b2f24a",
    "mf3e3ee615470",
    "mf467dcbd901e",
@@ -18440,6 +18444,92 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "mf3173f7872e5",
+    "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+    "original_title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+    "summary": "In target and drug discovery, the vast combinatorial space of genetic and compound perturbations makes exhaustive screening intractable, positioning candidate retrieval -- the in silico prioritization of promising conditions for physical validation -- as a ce…",
+    "url": "https://arxiv.org/abs/2612.38195v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf3173f7872e5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf3173f7872e5.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-23T02:38:59Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 46.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学",
+     "扰动预测"
+    ]
+   },
+   {
+    "id": "ma6fd8229ec1c",
+    "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+    "original_title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+    "summary": "Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats.",
+    "url": "https://arxiv.org/abs/2612.38052v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma6fd8229ec1c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma6fd8229ec1c.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-22T23:27:03Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 57.0,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m8a0ddaefea15",
+    "title": "Higher-order Lie group solvers for protein backbone generative models",
+    "original_title": "Higher-order Lie group solvers for protein backbone generative models",
+    "summary": "Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group.",
+    "url": "https://arxiv.org/abs/2612.37989v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8a0ddaefea15",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8a0ddaefea15.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-22T22:11:58Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 52.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m74fe77a8cc34",
+    "title": "A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics",
+    "original_title": "A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics",
+    "summary": "Predicting unmeasured genes from measured ones is common in spatial transcriptomics, and neighbor-conditioned models are reported to benefit from spatial context.",
+    "url": "https://arxiv.org/abs/2612.37767v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m74fe77a8cc34",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m74fe77a8cc34.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-22T16:26:26Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 56.7,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "图神经网络",
+     "神经网络"
     ]
    }
   ]
