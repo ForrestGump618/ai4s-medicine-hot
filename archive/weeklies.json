@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T18:25:17Z",
+ "updated_at": "2026-12-24T18:50:39Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T18:25:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 932 条；从当前候选池保留的 932 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T18:50:39Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 933 条；从当前候选池保留的 933 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 932,
-    "total_items": 833,
+    "new_items": 933,
+    "total_items": 829,
     "selected_items": 20,
     "groups": 9,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 150
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -517,7 +517,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 13.6,
+     "heat": 13.4,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -529,7 +529,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 6.8,
+     "heat": 6.7,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1324,6 +1324,7 @@
    "m41d52cfe1fe6",
    "m4257bbe86f61",
    "m42a389c7c74d",
+   "m430aa29fc204",
    "m43523ba497c8",
    "m43e2d733afbd",
    "m43e45ddc5075",
@@ -21860,6 +21861,27 @@
     "tags": [
      "分子与药物设计",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m430aa29fc204",
+    "title": "牛津、NUS、NTU、斯坦福、MIT等19家机构39位学者发布662页「空间智能」手册",
+    "original_title": "662页「空间智能」手册来了！牛津、NUS、NTU、斯坦福、MIT等19家机构、39位学者联合发布",
+    "summary": "来自牛津、NUS、NTU、斯坦福、MIT等19家机构的39位学者联合发布662页《空间智能》手册，含5部分17章、163图78表并引用3000多篇文献。手册旨在将分散于三维视觉、机器人、空间语言、地理信息和认知科学等方向的空间智能研究纳入统一框架。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668699&idx=1&sn=cce14077a0dfdd947625e2393f947550",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m430aa29fc204",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m430aa29fc204.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-24T14:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 58.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
