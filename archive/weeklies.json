@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T12:00:35Z",
+ "updated_at": "2026-12-24T12:25:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T12:00:35Z",
+   "generated_at": "2026-12-24T12:25:37Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 924 条；从当前候选池保留的 924 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 924,
-    "total_items": 850,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 149
+    "sources_ok": 135
    },
    "sections": [
     {
@@ -510,21 +510,21 @@
    "events": [
     {
      "event_id": "evt-b60a81a057a1",
-     "title": "大语言模型用于调优进化策略",
-     "summary": "提出离线闭环反馈机制，本地开放权重LLM迭代检查执行日志，改进(1+1)-ES步长自适应代码并在连续最小化基准上评估，获胜规则冻结后部署无需LLM调用。在八个未见BBOB函数上显著优于指数Rechenberg自适应，但与窗口1/5规则及Optuna-TPE基线相当。",
-     "heat": 24.5,
+     "title": "基于大语言模型的假名化实体解析",
+     "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
+     "heat": 24.2,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf268c1f2a49b",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf268c1f2a49b.html",
-     "url": "https://arxiv.org/abs/2405.10999"
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4d18c795b88",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4d18c795b88.html",
+     "url": "https://arxiv.org/abs/2612.38044"
     },
     {
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 8.2,
+     "heat": 8.1,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
