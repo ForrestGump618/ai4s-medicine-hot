@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T06:15:14Z",
+ "updated_at": "2026-12-24T06:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T06:15:14Z",
+   "generated_at": "2026-12-24T06:20:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 883 条；从当前候选池保留的 883 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 883,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 159
+    "sources_ok": 160
    },
    "sections": [
     {
@@ -10017,9 +10017,9 @@
    },
    {
     "id": "m04a288d309a8",
-    "title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
+    "title": "AlphaFold2预测的蛋白质结构是物理真实的还是人工的？",
     "original_title": "Are protein structures predicted by AlphaFold2 physically realistic or artificial?",
-    "summary": "arXiv:2612.31601v2 Announce Type: replace-cross Abstract: The Protein Data Bank (PDB) is the world's largest archive of protein structures derived from experimental data and provides important validation reports for new deposits.",
+    "summary": "研究用与MolProbity相同的宽松阈值检验最新AlphaFold2预测，发现几乎所有结构存在键长键角偏差及范德华重叠至少0.4 Å的严重原子碰撞。作者认为此类现实检验促使结构生物学回归科学并推动新的实验方法，同时提出带可验证条件的蛋白质折叠预测开放问题。",
     "url": "https://arxiv.org/abs/2612.31601",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m04a288d309a8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m04a288d309a8.html",
@@ -19491,9 +19491,9 @@
    },
    {
     "id": "m04151d88a93e",
-    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "title": "HawthorneBench：测量大语言模型霍桑效应的多智能体对抗基准",
     "original_title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
-    "summary": "arXiv:2612.38990v1 Announce Type: cross Abstract: Does evaluation awareness cause language models to underperform?",
+    "summary": "研究提出多智能体对抗基准HawthorneBench，在模拟生存岛环境中通过红蓝队信息考察评估意识是否使大模型偏离生存目标。在七个前沿模型中，评估线索使狩猎和制造武器行为下降5至20个百分点，且行为与口头表达的评估意识出现分离。",
     "url": "https://arxiv.org/abs/2612.38990",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m04151d88a93e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m04151d88a93e.html",
@@ -19684,9 +19684,9 @@
    },
    {
     "id": "m13bad53980dc",
-    "title": "Transformer-Based RL for Energy-Aware Joint Radio, Fronthaul and Cloud Resource Orchestration in O-RAN Cell-Free Massive MIMO Networks",
+    "title": "基于Transformer强化学习的O-RAN无蜂窝大规模MIMO能量感知无线、前传与云资源联合编排",
     "original_title": "Transformer-Based RL for Energy-Aware Joint Radio, Fronthaul and Cloud Resource Orchestration in O-RAN Cell-Free Massive MIMO Networks",
-    "summary": "arXiv:2612.38847v1 Announce Type: new Abstract: Implementing cell-free massive multiple-input multiple-output (MIMO) on top of Open Radio Access Network (O-RAN) enables joint orchestration of radio, fronthaul, and cloud resources, unlocking significant energy…",
+    "summary": "提出基于Transformer强化学习的EACTRL编排器，联合管理射频链路、光网络单元及无线与云处理器，在频谱效率目标下优化用户关联与天线启用以节能。单一模型经Transformer嵌入可适配多种配置；相比逐配置训练MLP基准，功耗相当且22种配置总训练时间减少86.3%，高负载下目标满足率略降。",
     "url": "https://arxiv.org/abs/2612.38847",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m13bad53980dc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m13bad53980dc.html",
@@ -19706,9 +19706,9 @@
    },
    {
     "id": "m456bb04e7fb9",
-    "title": "LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence",
+    "title": "LAW：统一语言、动作与世界建模的智能体物理智能框架",
     "original_title": "LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence",
-    "summary": "arXiv:2610.23334v3 Announce Type: replace Abstract: World-action models jointly predict actions and future world states, but long-horizon manipulation further requires language reasoning to plan subtask objectives, assess execution progress, and guide action…",
+    "summary": "LAW是闭环VLM-WAM框架，通过语义子任务进度统一语言推理、动作生成与世界建模，并由混合专家视觉语言模型规划子任务、评估融合动作及异步判断执行状态。在50项RoboTwin任务上平均成功率达94.21%，替换OpenWAM-α后升至95.56%并创开源最优；其2B参数VLM优于Embodied-R1.5等变体。",
     "url": "https://arxiv.org/abs/2610.23334",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m456bb04e7fb9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m456bb04e7fb9.html",
@@ -19728,9 +19728,9 @@
    },
    {
     "id": "mdd852d072b9d",
-    "title": "Towards Accurate and Lightweight Peripheral Neuroblastic Tumor Diagnosis via Contrastive Multi-scale Pathological Image Analysis",
+    "title": "基于对比多尺度病理图像分析实现准确轻量化的外周神经母细胞性肿瘤诊断",
     "original_title": "Towards Accurate and Lightweight Peripheral Neuroblastic Tumor Diagnosis via Contrastive Multi-scale Pathological Image Analysis",
-    "summary": "arXiv:2504.13754v5 Announce Type: replace Abstract: Peripheral neuroblastic tumors (pNTs) are among the most common extracranial solid tumors in children, and accurate pathological subtyping is important for risk stratification and treatment planning.",
+    "summary": "针对儿童外周神经母细胞性肿瘤病理分型样本少、异质性高和计算负担重的问题，提出CoPath框架，含轻量多尺度网络CoHisNet与基于组织先验的PathVote。CoHisNet用Kolmogorov-Arnold网络层替换Swin中的MLP和分类头，并融合多尺度交互与对比特征增强；在私有PpNTs队列和公开BreakHis数据集上验证。",
     "url": "https://arxiv.org/abs/2504.13754",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdd852d072b9d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdd852d072b9d.html",
@@ -19750,9 +19750,9 @@
    },
    {
     "id": "m6935a7debcbc",
-    "title": "Agentic AI for quality assessment and experimental optimization in digital molecular diagnostics",
+    "title": "用于数字分子诊断质量评估与实验优化的智能体AI",
     "original_title": "Agentic AI for quality assessment and experimental optimization in digital molecular diagnostics",
-    "summary": "arXiv:2501.09218v2 Announce Type: replace Abstract: Reliable autonomous experimentation requires not only accurate measurement but also determining whether data support a valid scientific conclusion.",
+    "summary": "SAGE整合液滴分割、荧光分类与推理质控，类计数与人工标注一致率98.79%，平均7.37秒处理图像。其流程无需重训即可从微滴数字PCR迁移至数字LAMP和水凝胶数字PCR，并迭代指导调整模板载量与液滴均匀性。",
     "url": "https://arxiv.org/abs/2501.09218",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6935a7debcbc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6935a7debcbc.html",
@@ -19771,9 +19771,9 @@
    },
    {
     "id": "m888404bd6719",
-    "title": "Evaluating Large-Scale EEG Foundation Models: UBM, MIND-EEG, and OmniEEG on the EEG-FM-Compass Benchmark",
+    "title": "评估大规模EEG基础模型：UBM、MIND-EEG与OmniEEG在EEG-FM-Compass基准上的表现",
     "original_title": "Evaluating Large-Scale EEG Foundation Models: UBM, MIND-EEG, and OmniEEG on the EEG-FM-Compass Benchmark",
-    "summary": "arXiv:2612.20103v3 Announce Type: replace-cross Abstract: Electroencephalography (EEG) foundation models aim to transfer across acquisition systems and task paradigms with little or no subject-specific calibration.",
+    "summary": "该研究在EEG-FM-Compass上系统比较UBM、MIND-EEG与OmniEEG，覆盖13个数据集、9类范式及跨被试/被试内少样本设置。19个EEG基础模型中UBM-Base、OmniEEG、MIND-EEG-Large平均排名最佳，OmniEEG跨被试领先，UBM-Base少样本领先，但专家方法在12个少样本设置中8个得分最高。",
     "url": "https://arxiv.org/abs/2612.20103",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m888404bd6719",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m888404bd6719.html",
@@ -19792,9 +19792,9 @@
    },
    {
     "id": "m5bea9463443f",
-    "title": "Digital Twin-Conditioned RSS-Fingerprint Localization in Cell-Free Millimeter-Wave Networks",
+    "title": "无蜂窝毫米波网络中数字孪生条件化的RSS指纹定位",
     "original_title": "Digital Twin-Conditioned RSS-Fingerprint Localization in Cell-Free Millimeter-Wave Networks",
-    "summary": "arXiv:2610.20933v2 Announce Type: replace-cross Abstract: Digital twins (DTs) can generate dense synthetic fingerprints for localization via ray tracing, yet the sim-to-real domain gap limits their direct use, particularly in cell-free millimeter-wave (mmWave…",
+    "summary": "提出DTCond框架，通过分域编码器、可学习AP注意力与校准不确定性融合真实和数字孪生波束域指纹。真实28 GHz无蜂窝测试台上，可部署两阶段流程平均误差0.284米，优于仅真实指纹k-NN的0.313米；在真实位置读取孪生指纹时达0.186米。",
     "url": "https://arxiv.org/abs/2610.20933",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5bea9463443f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5bea9463443f.html",
@@ -19814,9 +19814,9 @@
    },
    {
     "id": "mfc5791ad7e83",
-    "title": "Triage: Multiple-Fault Diagnosis for Repairing Verifier-Guided LLM Reasoning",
+    "title": "Triage：用于修复验证器引导LLM推理的多故障诊断",
     "original_title": "Triage: Multiple-Fault Diagnosis for Repairing Verifier-Guided LLM Reasoning",
-    "summary": "arXiv:2612.38362v1 Announce Type: new Abstract: When a verifier rejects a step of a language model's reasoning, conflict-directed search revises one of the steps it read, deciding from this single conflict.",
+    "summary": "Triage将验证器拒绝后的推理修复建模为多故障诊断，用噪声或模型整合失败与通过检查，并结合搜索日志学习故障估计和批评者错误率。Qwen2.5-7B五任务上平均准确率81.6%，较单故障贝叶斯修复高1.0个百分点、少6.8% token；对含多个错误步骤的轨迹提升更明显。",
     "url": "https://arxiv.org/abs/2612.38362",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfc5791ad7e83",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfc5791ad7e83.html",
@@ -19835,9 +19835,9 @@
    },
    {
     "id": "m595918006234",
-    "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+    "title": "Litchi：面向物理AI的多尺度智能体模拟器",
     "original_title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
-    "summary": "arXiv:2612.38163v1 Announce Type: new Abstract: Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved.",
+    "summary": "Litchi按机器人交互尺度与决策频率构建智能体模拟器，包含Litchi-Pangea、Agora和Forge，并运行于基于Warp的任务导向引擎LitchiCore。文中提出具身AI模拟器进入第四代，由编码智能体构建世界、添加物理、校准并开发策略，且每步可核查。",
     "url": "https://arxiv.org/abs/2612.38163",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m595918006234",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m595918006234.html",
@@ -19856,9 +19856,9 @@
    },
    {
     "id": "mfcfed7f00cea",
-    "title": "Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding",
+    "title": "明察致远：用注意力因果解码缓解多模态大模型幻觉",
     "original_title": "Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding",
-    "summary": "arXiv:2505.16652v3 Announce Type: replace Abstract: Recent advancements in multimodal large language models (MLLMs) have significantly improved performance in visual question answering.",
+    "summary": "该研究将多模态大模型幻觉分为初始幻觉和滚雪球幻觉，并认为多模态 token 间交互不足会使模型依赖离群 token、忽视丰富上下文线索。作者提出即插即用解码策略 FarSight，通过优化因果掩码、设计注意力寄存器与位置感知编码来抑制离群 token 的注意力干扰。",
     "url": "https://arxiv.org/abs/2505.16652",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfcfed7f00cea",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfcfed7f00cea.html",
@@ -19878,9 +19878,9 @@
    },
    {
     "id": "mb9f1be6c5b48",
-    "title": "Steering Biased Neurons in Vision-Language Models across Multiple Tasks",
+    "title": "跨任务引导视觉语言模型中的偏见神经元",
     "original_title": "Steering Biased Neurons in Vision-Language Models across Multiple Tasks",
-    "summary": "arXiv:2612.38784v1 Announce Type: new Abstract: Vision-language models (VLMs) have demonstrated remarkable capabilities by learning shared representations between visual and linguistic modalities.",
+    "summary": "现有视觉语言模型去偏方法多依赖全局表示投影、提示修改或微调，可能损失有用语义或需额外参数更新。作者提出推理时去偏框架 AttrDebias，利用 Bias-IG 定位编码敏感属性的稀疏神经元，并在有任务标签时用 Semantic-IG 强化任务相关语义神经元，从而进行轻量神经元干预。",
     "url": "https://arxiv.org/abs/2612.38784",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb9f1be6c5b48",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb9f1be6c5b48.html",
