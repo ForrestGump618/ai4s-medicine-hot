@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T09:10:27Z",
+ "updated_at": "2026-12-24T09:20:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T09:10:27Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 888 条；从当前候选池保留的 888 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T09:20:37Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 889 条；从当前候选池保留的 889 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 888,
+    "new_items": 889,
     "total_items": 807,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "推理使大语言模型更倾向功利主义判断",
      "summary": "对136个开放权重LLM施测40项自我牺牲和他人牺牲道德困境，比较生成中间思考token与直接回答，并用过程分离评分。推理提高自我牺牲和他人牺牲功利主义参数，但未可靠改变利他或义务论参数；模型规模影响后两者，推理轨迹类别与参数相关。",
-     "heat": 17.7,
+     "heat": 17.6,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -524,7 +524,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 8.9,
+     "heat": 8.8,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1618,6 +1618,7 @@
    "m9f0c1dc40667",
    "m9f6389725c93",
    "m9f6852e10446",
+   "m9f933746a270",
    "m9fcf44bac7e6",
    "m9fd56d08be91",
    "ma04d9f498d96",
@@ -20864,6 +20865,27 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9f933746a270",
+    "title": "AI4S激发主观能动性！北大系团队推出科研Personal Agent Fili，从论文追踪一路做到实验台",
+    "original_title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+    "summary": "北大系团队推出科研个人智能体Fili，覆盖从论文追踪到实验台操作的全流程。团队同时开源RSI4S-Bench，用于实测科研智能体的递归自我改进能力。",
+    "url": "https://www.qbitai.com/2026/12/519301.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f933746a270",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f933746a270.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-24T09:07:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
