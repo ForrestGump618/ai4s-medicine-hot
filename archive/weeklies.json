@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T05:50:33Z",
+ "updated_at": "2026-12-24T05:55:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T05:50:33Z",
+   "generated_at": "2026-12-24T05:55:19Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 809 条；从当前候选池保留的 809 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 809,
@@ -512,7 +512,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 9.8,
+     "heat": 9.7,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -8465,9 +8465,9 @@
    },
    {
     "id": "m2af7c7c3dc54",
-    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "title": "LiveGeneBench：评估自主AI智能体在前瞻性人类遗传发现与机制转化中的表现",
     "original_title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-    "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery.",
+    "summary": "研究推出LiveGeneBench可扩展基准，包含2022—2026年71项实验与临床发现任务和40 GB研究环境，在限制2022年前知识及文献检索的沙箱中评估智能体进行人类遗传发现与机制转化。基准设Open-Discovery和Perturbation-V2F两条轨道，16个智能体系统中最强模型仅通过65项任务中的53.8%。",
     "url": "https://arxiv.org/abs/2612.34691v2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2af7c7c3dc54",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2af7c7c3dc54.html",
@@ -19041,9 +19041,9 @@
    },
    {
     "id": "m1924a2fe4422",
-    "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+    "title": "领域知识能为小型蛋白质语言模型带来什么？",
     "original_title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
-    "summary": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt.",
+    "summary": "研究形式化区分序列计算知识、独立证据知识与标签同源知识，并在ESM-2和小型k-mer编码器上检验GO、UniProt特征及生物物理描述符对四类任务的影响。ESM-2上无知识源增益超过随机种子波动，GO未改善定位；UniProt特征显著提升定位，但移除子细胞定位字段后ESM-2低于纯序列模型。",
     "url": "https://arxiv.org/abs/2612.39698v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1924a2fe4422",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1924a2fe4422.html",
@@ -19062,9 +19062,9 @@
    },
    {
     "id": "m6184f94d6ff4",
-    "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+    "title": "用于药物发现的多参数持久拓扑拉普拉斯方法",
     "original_title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
-    "summary": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization.",
+    "summary": "研究提出多参数持久拓扑拉普拉斯（MPTL）框架，通过多参数过滤融合互补分子属性构建指纹，结合调和与非调和谱摘要并接入常规机器学习模型。MPTL在三个CASF基准的结合亲和力预测Pearson相关系数为0.826、0.788和0.834，在六个OGB分类数据集中三个取得最高平均ROC-AUC，且消融支持多参数过滤的裨益。",
     "url": "https://arxiv.org/abs/2612.39413v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6184f94d6ff4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6184f94d6ff4.html",
@@ -19083,9 +19083,9 @@
    },
    {
     "id": "mdc2e1bbdf95f",
-    "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+    "title": "批准不等于发现：科学家模型何时能引导发现智能体？",
     "original_title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
-    "summary": "AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available.",
+    "summary": "研究指出，以与科学家一致率相当于两次独立评审来认证模型，可能认可较差决策规则却拒绝完全准确者；当细致评审不足半数且合理性判断有时与结果相悖时，批准预测器可通过而完美预测器失败。四组全基因组CRISPR筛选的回顾性模拟中，按批准训练的智能体总命中率更高，但在预设合理基因集之外的命中比例下降79%至83%。",
     "url": "https://arxiv.org/abs/2612.39205v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdc2e1bbdf95f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdc2e1bbdf95f.html",
