@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T02:40:20Z",
+ "updated_at": "2026-12-24T02:45:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T02:40:20Z",
+   "generated_at": "2026-12-24T02:45:19Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 784 条；从当前候选池保留的 784 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 784,
-    "total_items": 797,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 179
+    "sources_ok": 175
    },
    "sections": [
     {
@@ -18448,9 +18448,9 @@
    },
    {
     "id": "mf3173f7872e5",
-    "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+    "title": "CREST：用于扰动建模与检索的对比度量学习",
     "original_title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
-    "summary": "In target and drug discovery, the vast combinatorial space of genetic and compound perturbations makes exhaustive screening intractable, positioning candidate retrieval -- the in silico prioritization of promising conditions for physical validation -- as a ce…",
+    "summary": "针对扰动组合空间巨大且逐点重建损失易致模式崩溃，CREST以对比对齐共嵌入扰动查询与转录响应，学习可分几何以检索候选。在LINCS L1000细胞系留出实验中，其检索显著优于基线并随上下文多样性近线性提升，还可扩展至转录响应预测。",
     "url": "https://arxiv.org/abs/2612.38195v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf3173f7872e5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf3173f7872e5.html",
@@ -18470,9 +18470,9 @@
    },
    {
     "id": "ma6fd8229ec1c",
-    "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+    "title": "BG-AGT：自然语言驱动的细菌比较基因组学端到端智能调度",
     "original_title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
-    "summary": "Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats.",
+    "summary": "BG-AGT通过自然语言理解用户意图，从预设流程中选择组装、注释及比较基因组学等分析，固定命令与参数并拒绝无效请求。在四工具版本的15个LLM、50个案例测试中，84.1%的案例-模型组合三次均正确执行，中小模型选择流程的可靠性与旗舰模型相当。",
     "url": "https://arxiv.org/abs/2612.38052v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma6fd8229ec1c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma6fd8229ec1c.html",
@@ -18491,9 +18491,9 @@
    },
    {
     "id": "m8a0ddaefea15",
-    "title": "Higher-order Lie group solvers for protein backbone generative models",
+    "title": "蛋白质骨架生成模型的高阶李群求解器",
     "original_title": "Higher-order Lie group solvers for protein backbone generative models",
-    "summary": "Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group.",
+    "summary": "研究Runge-Kutta-Munthe-Kaas、两种新指数版本及李群Adams-Bashforth等高阶李群求解器，在五个预训练蛋白质骨架模型上测量收敛与分布匹配。在原始ODE上，最佳Adams-Bashforth与指数方法通常以数倍少于Lie-Euler的评估次数达到收敛样本分布；推理退火下积分更难且多数模型优势缩小。",
     "url": "https://arxiv.org/abs/2612.37989v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8a0ddaefea15",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8a0ddaefea15.html",
@@ -18512,9 +18512,9 @@
    },
    {
     "id": "m74fe77a8cc34",
-    "title": "A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics",
+    "title": "简单邻域基线难以超越：空间转录组掩蔽基因预测的防泄漏、患者留出评估",
     "original_title": "A simple neighborhood baseline is hard to beat: leakage-safe, patient-held-out evaluation of masked-gene prediction in spatial transcriptomics",
-    "summary": "Predicting unmeasured genes from measured ones is common in spatial transcriptomics, and neighbor-conditioned models are reported to benefit from spatial context.",
+    "summary": "在肾癌和前列腺癌Visium数据中，隐藏每个spot目标基因、整患者留出并预设规则，评估掩蔽基因预测。按spot划分等捷径可数倍改变结果；无泄漏时邻域平均岭回归较仅spot模型平均降低RMSE约1.5%和1.1%，肾癌中优于图神经网络及三种现有模型。",
     "url": "https://arxiv.org/abs/2612.37767v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m74fe77a8cc34",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m74fe77a8cc34.html",
