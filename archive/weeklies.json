@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T13:45:30Z",
+ "updated_at": "2026-12-24T13:50:23Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T13:45:30Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 925 条；从当前候选池保留的 925 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T13:50:23Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 926 条；从当前候选池保留的 926 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 925,
-    "total_items": 832,
+    "new_items": 926,
+    "total_items": 834,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 140
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 23.3,
+     "heat": 23.2,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
@@ -524,7 +524,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 7.8,
+     "heat": 7.7,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1924,6 +1924,7 @@
    "meaba54144dbb",
    "meb19558fdb73",
    "mebb2df080667",
+   "mec041c30f1f1",
    "mec6897a1358f",
    "mec7a2154d7a6",
    "med4efec81955",
@@ -21695,6 +21696,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-24T13:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mec041c30f1f1",
+    "title": "妊娠与mRNA新冠疫苗：六年后，谁来回应缺失的安全性证据？",
+    "original_title": "Pregnancy and mRNA COVID-19 Vaccines: Six Years Later, Who Answers for the Missing Safety Evidence?",
+    "summary": "该文指出，妊娠期使用mRNA新冠疫苗六年后，相关安全性证据仍然缺失。文章追问谁应对这一证据空白负责。",
+    "url": "https://trialsitenews.com/p/trialsitenews/pregnancy-and-mrna-covid-19-vaccines-six-years-later-who-answers-for-the-missing-safety-evidence-4169c127",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mec041c30f1f1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mec041c30f1f1.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-24T13:48:02Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
