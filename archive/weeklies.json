@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T17:10:17Z",
+ "updated_at": "2026-12-24T17:25:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T17:10:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 930 条；从当前候选池保留的 930 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T17:25:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 931 条；从当前候选池保留的 931 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 930,
+    "new_items": 931,
     "total_items": 833,
     "selected_items": 20,
     "groups": 9,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 146
    },
    "sections": [
     {
@@ -517,7 +517,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 14.1,
+     "heat": 14.0,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -1225,6 +1225,7 @@
    "m27af2a8ae19f",
    "m2817175c9cb3",
    "m284c9f7cfd1b",
+   "m286cae2e0ef1",
    "m293fe526b9bb",
    "m29a8cf4d1273",
    "m29bd3b39e52b",
@@ -21817,6 +21818,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m286cae2e0ef1",
+    "title": "预期性注视控制作为主动信息采样原则",
+    "original_title": "Anticipatory gaze control as a principle of active information sampling",
+    "summary": "研究通过分离任务驱动的预期性影响与刺激驱动的反应性影响，检验人是否会调整注视行为以优化视觉编码。15名观察者在宽视角下检测不同对比度的低或高空间频率光栅，结果扫视幅度随任务需求变化：检测低空间频率时更大，高空间频率时更小。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776070v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m286cae2e0ef1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m286cae2e0ef1.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 55.0,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
