@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T09:25:18Z",
+ "updated_at": "2026-12-24T09:30:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T09:25:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 889 条；从当前候选池保留的 889 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T09:30:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 890 条；从当前候选池保留的 890 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 889,
+    "new_items": 890,
     "total_items": 808,
     "selected_items": 20,
     "groups": 8,
@@ -1310,6 +1310,7 @@
    "m42a389c7c74d",
    "m43523ba497c8",
    "m43e2d733afbd",
+   "m43e45ddc5075",
    "m4408d691b06b",
    "m4439b756fd49",
    "m447132e1c7b6",
@@ -20891,6 +20892,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m43e45ddc5075",
+    "title": "观点：女性健康需要的不仅是重视，更需要科学",
+    "original_title": "Opinion: Women’s health needs more than recognition. It needs science",
+    "summary": "新一届国会即将召开，议员迎来改善女性健康的两党历史性契机。2026年10月19日行政令要求美国国立卫生研究院设立女性健康部，承认美国医学长期存在的短板；作者欢迎对此持续缺口的关注，但指出挑战远不止于承认重视不足，仅靠意识并不能保证进展。",
+    "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43e45ddc5075",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43e45ddc5075.html",
+    "source_name": "STAT · First Opinion",
+    "venue": "STAT · First Opinion",
+    "published_at": "2026-12-24T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
