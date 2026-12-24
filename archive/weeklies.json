@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T09:35:19Z",
+ "updated_at": "2026-12-24T09:45:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T09:35:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 892 条；从当前候选池保留的 892 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T09:45:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 893 条；从当前候选池保留的 893 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 892,
-    "total_items": 809,
+    "new_items": 893,
+    "total_items": 808,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "推理使大语言模型更倾向功利主义判断",
      "summary": "对136个开放权重LLM施测40项自我牺牲和他人牺牲道德困境，比较生成中间思考token与直接回答，并用过程分离评分。推理提高自我牺牲和他人牺牲功利主义参数，但未可靠改变利他或义务论参数；模型规模影响后两者，推理轨迹类别与参数相关。",
-     "heat": 17.5,
+     "heat": 17.4,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -524,7 +524,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 8.8,
+     "heat": 8.7,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1224,6 +1224,7 @@
    "m2af1abbadf8c",
    "m2af7c7c3dc54",
    "m2b2990b41010",
+   "m2b40c16de42c",
    "m2b9a25adcac0",
    "m2bc5fe129476",
    "m2bed058e335e",
@@ -20955,6 +20956,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m2b40c16de42c",
+    "title": "BioMap提出“虚拟化全部生物学”战略，重点介绍用于AI药物安全性评估的虚拟猴",
+    "original_title": "BioMap Outlines \"Virtualizing All of Biology\" Strategy, Highlighting Virtual Monkey for AI-Powered Drug Safety Assessment",
+    "summary": "中国生命科学AI基础模型BioMap提出从虚拟细胞迈向各尺度虚拟生命的战略，将AI预测与实验验证相结合，以拓展生命科学研发边界。该公司重点展示了用于AI驱动药物安全性评估的虚拟猴。",
+    "url": "https://www.prnewswire.com/news-releases/biomap-outlines-virtualizing-all-of-biology-strategy-highlighting-virtual-monkey-for-ai-powered-drug-safety-assessment-302974748.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b40c16de42c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b40c16de42c.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-24T09:43:00Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 67.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态",
+     "基础模型",
+     "虚拟细胞"
     ]
    }
   ]
