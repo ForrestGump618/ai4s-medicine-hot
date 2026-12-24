@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T22:05:19Z",
+ "updated_at": "2026-12-24T22:10:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T22:05:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 945 条；从当前候选池保留的 945 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T22:10:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 948 条；从当前候选池保留的 948 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 945,
+    "new_items": 948,
     "total_items": 832,
     "selected_items": 20,
     "groups": 9,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 147
+    "sources_ok": 149
    },
    "sections": [
     {
@@ -1546,6 +1546,7 @@
    "m819439f99a6b",
    "m81bb4a1254be",
    "m82e62a089f58",
+   "m8337ad25a009",
    "m837e8b2eb71f",
    "m83d3b8b6796d",
    "m8479e2501e2f",
@@ -1688,6 +1689,7 @@
    "ma523bd02e201",
    "ma55f37b442bf",
    "ma5c408889a65",
+   "ma5e68aeda9ea",
    "ma5ebd5767aa9",
    "ma607f902fdff",
    "ma6867165e80d",
@@ -1776,6 +1778,7 @@
    "mbe0f03079f91",
    "mbe327ebbd401",
    "mbefeb7175336",
+   "mbf1aa411e0a7",
    "mbfaae0d85719",
    "mc004ea6904f4",
    "mc0206c425bd5",
@@ -22149,6 +22152,70 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m8337ad25a009",
+    "title": "BulkBridge：基于上下文基因表征从批量转录组解码蛋白质组的统一框架",
+    "original_title": "BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations",
+    "summary": "BulkBridge 利用 BulkFormer 的上下文基因表征和蛋白质特异性回归器，从批量 RNA 预测相对蛋白丰度，在留出细胞系中平均 Pearson 相关达 0.561 和 0.592，优于最佳对照 15.7% 和 16.7%。它还能追踪同源 RNA-蛋白相关性较弱的蛋白，并在肝内胆管癌中复现部分蛋白丰度与生存的关联。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774781v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8337ad25a009",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8337ad25a009.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 55.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mbf1aa411e0a7",
+    "title": "ICARUS2：通用蛋白质组尺度蛋白质结构比对",
+    "original_title": "Universal proteome-scale protein structure alignment with ICARUS2",
+    "summary": "ICARUS2 将蛋白质拆分为紧凑刚性单元并按任意顺序组装，可处理构象变化、环状排列和结构域交换，在多类任务中匹配或显著优于专用工具。其在配对、索引搜索、多比对和复合物搜索中均提升灵敏度与效率，例如 Swiss-Prot 索引搜索灵敏度达 72%，树重排后未见折叠达 91%。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776190v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbf1aa411e0a7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbf1aa411e0a7.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 55.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "ma5e68aeda9ea",
+    "title": "ASAHI：从低深度全基因组亚硫酸氢盐测序数据恢复高保真 DNA 甲基化谱",
+    "original_title": "Recovering high-fidelity DNA methylation profiles from low-depth whole-genome bisulfite sequencing data with ASAHI",
+    "summary": "ASAHI 是一种基于切片的自我监督 Transformer 模型，可联合去噪和填补低深度 WGBS 数据的全基因组甲基化谱，在未见供体和细胞类型上优于现有基线并无需重训练即可泛化。它还能恢复甲基化方差并更好保留细胞类型特异性 DMR 的甲基化模式。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776055v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma5e68aeda9ea",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma5e68aeda9ea.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "preprint",
+    "score": 52.7,
+    "score_label": "预印本",
+    "tags": [
+     "精准诊断与生物标志物",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
