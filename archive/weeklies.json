@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T09:05:36Z",
+ "updated_at": "2026-12-24T09:10:27Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T09:05:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 886 条；从当前候选池保留的 886 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T09:10:27Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 888 条；从当前候选池保留的 888 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 886,
-    "total_items": 804,
+    "new_items": 888,
+    "total_items": 807,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 160
+    "sources_ok": 161
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "推理使大语言模型更倾向功利主义判断",
      "summary": "对136个开放权重LLM施测40项自我牺牲和他人牺牲道德困境，比较生成中间思考token与直接回答，并用过程分离评分。推理提高自我牺牲和他人牺牲功利主义参数，但未可靠改变利他或义务论参数；模型规模影响后两者，推理轨迹类别与参数相关。",
-     "heat": 17.8,
+     "heat": 17.7,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -1266,6 +1266,7 @@
    "m368dfc21e7ff",
    "m36ed303426aa",
    "m36f76c817cb8",
+   "m375a91d43985",
    "m3767474aef13",
    "m378c99593d3a",
    "m37bea098f1ab",
@@ -1796,6 +1797,7 @@
    "md252ecf253e9",
    "md293adafd5ad",
    "md2aec93bae29",
+   "md2f5a8d52869",
    "md30ec9f4be36",
    "md36c7eb19f8d",
    "md3d2e60a3bad",
@@ -20821,6 +20823,47 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "md2f5a8d52869",
+    "title": "跨越山海探寻中医药",
+    "original_title": "Seeking Traditional Chinese Medicine Across Mountains and Seas",
+    "summary": "江西国际传播中心发布报道，指出五千年中医药智慧并未尘封于古籍，而是以艾烟等形式融入中国人的日常生活，并跨越山海走向世界。",
+    "url": "https://www.prnewswire.com/news-releases/seeking-traditional-chinese-medicine-across-mountains-and-seas-302974734.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md2f5a8d52869",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md2f5a8d52869.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-24T09:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m375a91d43985",
+    "title": "美国AI监管：从原则到（缺乏）行动",
+    "original_title": "US AI regulations, from principles to (a lack of) actions",
+    "summary": "文章探讨美国是否以及如何监管人工智能：特朗普政府的去监管取向与新一届国会的问责要求相冲突，各州试图填补联邦空白；并回顾拜登政府的AI权利法案蓝图及其后续影响。",
+    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m375a91d43985",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m375a91d43985.html",
+    "source_name": "Ars Technica · AI",
+    "venue": "Ars Technica · AI",
+    "published_at": "2026-12-23T16:01:07Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
