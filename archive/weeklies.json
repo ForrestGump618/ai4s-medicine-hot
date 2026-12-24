@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T01:15:14Z",
+ "updated_at": "2026-12-24T01:20:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T01:15:14Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 777 条；从当前候选池保留的 777 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-24T01:20:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 779 条；从当前候选池保留的 779 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 777,
+    "new_items": 779,
     "total_items": 801,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 173
+    "sources_ok": 174
    },
    "sections": [
     {
@@ -1081,6 +1081,7 @@
    "m09d615f56cf5",
    "m0a4515921a35",
    "m0a465ca71bcd",
+   "m0a83e838980e",
    "m0ab08c9c581b",
    "m0acf6922cd33",
    "m0b0a8386adc6",
@@ -1112,6 +1113,7 @@
    "m11c4bd6ecd29",
    "m11d312864dc0",
    "m12937b406650",
+   "m12975568aa6b",
    "m129cccdcfc5f",
    "m13ad3b2b47bd",
    "m1439fe629563",
@@ -18376,6 +18378,46 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m12975568aa6b",
+    "title": "AHA《2026年心血管疾病一级预防指南》十大核心要点！",
+    "original_title": "AHA《2026年心血管疾病一级预防指南》十大核心要点！",
+    "summary": "AHA发布《2026年心血管疾病一级预防指南》，提出促进全生命周期心血管健康、定期监测、健康饮食、规律运动及采用PREVENT方程评估ASCVD风险等核心要点。指南强调从孕前或儿童早期开始生活方式干预，并纳入风险增强因素和CAC扫描指导30至79岁成人预防决策。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530958&idx=2&sn=96cca074c45d99fd262d55c1f4465bb9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m12975568aa6b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m12975568aa6b.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0a83e838980e",
+    "title": "胡大一：没时间运动怎么办？",
+    "original_title": "胡大一：没时间运动怎么办？",
+    "summary": "胡大一文回应“没时间运动”的常见借口，指出关键在于正视健康态度并提高时间管理能力，善于把运动化整为零融入日常。他结合自身坚持每日万步的经历，强调运动应成为生活习惯，以预防慢病并促进病后康复。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530958&idx=1&sn=f4dabcb9bd0fa9ecc1cd59f6ad9fde40",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a83e838980e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a83e838980e.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
