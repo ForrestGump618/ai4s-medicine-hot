@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T04:40:17Z",
+ "updated_at": "2026-12-24T04:45:35Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T04:40:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 805 条；从当前候选池保留的 805 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-24T04:45:35Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 806 条；从当前候选池保留的 806 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 805,
-    "total_items": 803,
+    "new_items": 806,
+    "total_items": 817,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1612,6 +1612,7 @@
    "mae59ecc063f0",
    "mae69675c92ea",
    "mae93a83aea4b",
+   "mafd8ccebf3e1",
    "mb0f5d25861a2",
    "mb10f1f33614e",
    "mb1264341070f",
@@ -19009,6 +19010,28 @@
     "tags": [
      "药物发现与药理",
      "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mafd8ccebf3e1",
+    "title": "全生命周期共病模式与产后抑郁、多重共病及症状进展的整合预测：All of Us研究计划的观察性队列研究",
+    "original_title": "Life-course comorbidity patterns and integrated prediction of postpartum depression, multimorbidity, and symptom progression: an observational cohort study in the All of Us Research Program.",
+    "summary": "该队列纳入8804名分娩女性（438例临床诊断PPD），发现PPD与多种精神、自身免疫及代谢疾病风险升高相关，且产后共病累积更多，尤其在既往健康女性中。潜类别分析识别出三种反映风险梯度的共病特征，并整合多基因风险、产科、临床及社会经济变量构建PPD与产后共病类别的预测模型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233887/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mafd8ccebf3e1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mafd8ccebf3e1.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Psychiatry Res",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 68.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "队列研究",
      "Journal Article",
      "机器学习"
     ]
