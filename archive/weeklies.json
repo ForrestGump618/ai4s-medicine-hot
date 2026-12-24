@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T23:55:18Z",
+ "updated_at": "2026-12-24T00:00:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T23:55:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 774 条；从当前候选池保留的 774 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-24T00:00:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 777 条；从当前候选池保留的 777 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 774,
-    "total_items": 799,
+    "new_items": 777,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1148,6 +1148,7 @@
    "m1ea6378b46d4",
    "m1eba2e7daa71",
    "m1edfe627817b",
+   "m1f0bb2c303e9",
    "m1f1aea708d6c",
    "m1fc30f35d097",
    "m1fd423aa5720",
@@ -1634,6 +1635,7 @@
    "mbe0270a72d2d",
    "mbe0f03079f91",
    "mbe327ebbd401",
+   "mbefeb7175336",
    "mbfaae0d85719",
    "mc0206c425bd5",
    "mc069a2e7ef4b",
@@ -1789,6 +1791,7 @@
    "mf19504701ee3",
    "mf1f2545ce5db",
    "mf2237287adb3",
+   "mf2760bbeb03c",
    "mf2daac4536d6",
    "mf32d60b2f24a",
    "mf3e3ee615470",
@@ -18308,6 +18311,71 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mbefeb7175336",
+    "title": "用 Claude 加速开源生物分子模型",
+    "original_title": "Accelerating open-source biomolecular models with Claude",
+    "summary": "Claude 在两位生物分子建模科学家监督下，不到四周为36个模型实现（覆盖30多个开源模型）生成优化包，提供 Exact、Fast、Big 三模式。Exact 模式在 H100 上使14个结构预测模型前向平均加速1.6倍，Fast 使13个模型平均加速4.1倍；各模式预测界面可接受比例变化均小于1个百分点。",
+    "url": "https://doi.org/10.64898/2026.11.29.770035",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbefeb7175336",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbefeb7175336.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 70.7,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m1f0bb2c303e9",
+    "title": "通过条件肽生成缩减T细胞受体的抗原空间",
+    "original_title": "Trimming antigen space for T cell receptors through conditional peptide generation",
+    "summary": "TRIM 是两阶段 TCR 条件生成模型，整合自回归解码器、蛋白语言模型和双向互作桥，并纳入 HLA 结合预测。26个候选经 HLA-A*02:01 抗原呈递细胞和 NY-ESO-1 特异性 CD8+ Jurkat 细胞验证，15个肽确认 CD69 激活，含11个新发现三/四替换激动剂；TRIM-L1 评分区分激活肽 AUROC 0.745。",
+    "url": "https://doi.org/10.64898/2026.12.07.771801",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f0bb2c303e9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f0bb2c303e9.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "mf2760bbeb03c",
+    "title": "构建负样本影响基于序列的蛋白质相互作用模型评估",
+    "original_title": "Constructed Negatives Shape the Evaluation of Sequence-Based Protein--Protein Interaction Models",
+    "summary": "研究固定正样本、蛋白不重叠划分、类别平衡和模型选择，独立改变6种训练与评估负样本构建，比较4个基于序列的PPI模型（3个用蛋白语言模型表征）。仅更换测试负样本可使 AUPRC 变化达0.26并改变最优架构；匹配真实伙伴的负样本使 pLM 模型接近随机，均匀训练负样本平均表现最佳。",
+    "url": "https://doi.org/10.64898/2026.10.08.757593",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf2760bbeb03c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf2760bbeb03c.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
     ]
    }
   ]
