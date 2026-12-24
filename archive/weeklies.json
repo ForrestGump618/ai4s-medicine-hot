@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T08:40:21Z",
+ "updated_at": "2026-12-24T08:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T08:40:21Z",
+   "generated_at": "2026-12-24T08:50:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 886 条；从当前候选池保留的 886 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 886,
-    "total_items": 805,
+    "total_items": 806,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "推理使大语言模型更倾向功利主义判断",
      "summary": "对136个开放权重LLM施测40项自我牺牲和他人牺牲道德困境，比较生成中间思考token与直接回答，并用过程分离评分。推理提高自我牺牲和他人牺牲功利主义参数，但未可靠改变利他或义务论参数；模型规模影响后两者，推理轨迹类别与参数相关。",
-     "heat": 18.0,
+     "heat": 17.9,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
