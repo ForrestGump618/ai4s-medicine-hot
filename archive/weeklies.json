@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T10:00:21Z",
+ "updated_at": "2026-12-24T10:25:38Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T10:00:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 896 条；从当前候选池保留的 896 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T10:25:38Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 897 条；从当前候选池保留的 897 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 896,
-    "total_items": 809,
+    "new_items": 897,
+    "total_items": 775,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 161
+    "sources_ok": 162
    },
    "sections": [
     {
@@ -510,21 +510,21 @@
    "events": [
     {
      "event_id": "evt-b60a81a057a1",
-     "title": "推理使大语言模型更倾向功利主义判断",
-     "summary": "对136个开放权重LLM施测40项自我牺牲和他人牺牲道德困境，比较生成中间思考token与直接回答，并用过程分离评分。推理提高自我牺牲和他人牺牲功利主义参数，但未可靠改变利他或义务论参数；模型规模影响后两者，推理轨迹类别与参数相关。",
-     "heat": 17.3,
+     "title": "大语言模型用于调优进化策略",
+     "summary": "提出离线闭环反馈机制，本地开放权重LLM迭代检查执行日志，改进(1+1)-ES步长自适应代码并在连续最小化基准上评估，获胜规则冻结后部署无需LLM调用。在八个未见BBOB函数上显著优于指数Rechenberg自适应，但与窗口1/5规则及Optuna-TPE基线相当。",
+     "heat": 25.6,
      "importance": 69,
-     "participant_count": 2,
+     "participant_count": 3,
      "update_count": 3,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m08457d0bd2a2",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m08457d0bd2a2.html",
-     "url": "https://arxiv.org/abs/2612.38009"
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf268c1f2a49b",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf268c1f2a49b.html",
+     "url": "https://arxiv.org/abs/2405.10999"
     },
     {
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 8.7,
+     "heat": 8.5,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1939,6 +1939,7 @@
    "mfa04d1195216",
    "mfa0b8784da5a",
    "mfa16d84e025c",
+   "mfa8c3419db44",
    "mfafa0129eda0",
    "mfb3a6a2ca603",
    "mfb87c1ce290a",
@@ -19468,8 +19469,8 @@
     "url": "https://arxiv.org/abs/2405.10999",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf268c1f2a49b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf268c1f2a49b.html",
-    "source_name": "arXiv cs.CL",
-    "venue": "arXiv cs.CL",
+    "source_name": "arXiv cs.NE",
+    "venue": "arXiv cs.NE",
     "published_at": "2026-12-24T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -21039,6 +21040,27 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mfa8c3419db44",
+    "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+    "original_title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+    "summary": "国产AI在新药结构预测领域取得全球第一，首选成功率达82%。相关资讯将其称为中国版“AI联合科学家”。",
+    "url": "https://www.qbitai.com/2026/12/519324.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfa8c3419db44",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfa8c3419db44.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-24T09:46:28Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
