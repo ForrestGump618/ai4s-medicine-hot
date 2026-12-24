@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T06:45:17Z",
+ "updated_at": "2026-12-24T06:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T06:45:17Z",
+   "generated_at": "2026-12-24T06:50:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 883 条；从当前候选池保留的 883 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 883,
-    "total_items": 807,
+    "total_items": 806,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 163
+    "sources_ok": 162
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 28.5,
+     "heat": 28.4,
      "importance": 69,
      "participant_count": 3,
      "update_count": 3,
@@ -20407,9 +20407,9 @@
    },
    {
     "id": "m1e5f1536b951",
-    "title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes",
+    "title": "NIFS：受神经启发的可解释图像到fMRI合成——基于语义探针",
     "original_title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes",
-    "summary": "arXiv:2612.39262v1 Announce Type: new Abstract: Neural encoding models aim to synthesize brain responses from visual stimuli, providing a computational perspective on human visual understanding.",
+    "summary": "神经编码模型旨在从视觉刺激合成脑响应，但像素与神经激活间的语义鸿沟、fMRI数据稀缺，以及依赖视觉-语言预训练特征空间的高维过拟合风险构成挑战。作者提出NIFS框架，将脑区功能转化为语义探针，用视觉-语言模型对图像逐项打分，形成低维可解释表征以对齐刺激与fMRI响应，并支持对视觉属性皮层定位的细粒度语义分析。",
     "url": "https://arxiv.org/abs/2612.39262",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1e5f1536b951",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1e5f1536b951.html",
@@ -20428,9 +20428,9 @@
    },
    {
     "id": "m0626ff77d21d",
-    "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+    "title": "通过长度中性策略优化训练可被关停的智能体",
     "original_title": "Shutdownable Agents through Length-Neutral Policy Optimization",
-    "summary": "arXiv:2612.39056v1 Announce Type: new Abstract: AI agents are increasingly used to autonomously solve long-horizon tasks.",
+    "summary": "针对智能体可能抵抗关停的风险，作者提出长度中性策略优化（LNPO），训练智能体对自身轨迹长度保持中性，在网格世界中较PPO降低42–76%的关停抵抗且不损害性能，并在Qwen2.5-7B的俄罗斯方块与Olmo-3-7B的GSM8K任务上验证其更常选择长度中性选项。中性还可泛化到轨迹长度选项数量不同的环境，但不会泛化到直接询问模型是否抵抗关停的场景。",
     "url": "https://arxiv.org/abs/2612.39056",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0626ff77d21d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0626ff77d21d.html",
@@ -20449,9 +20449,9 @@
    },
    {
     "id": "mdb91da9b1699",
-    "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+    "title": "基于摘要词元的紧凑时空表征用于人类颅内记录",
     "original_title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
-    "summary": "Our results show that explicitly training the summary representations during pretraining improves downstream transfer across tasks with different spatial requirements.",
+    "summary": "针对颅内脑电（iEEG）电极排布不规则、跨被试跨任务迁移困难的问题，作者提出因子化时空掩码自编码器，在保留通道级词元的同时学习通道内时间摘要词元与跨通道空间摘要词元。预训练时以信息瓶颈强制经摘要词元重建，结果显示显式训练摘要表征可提升不同空间需求下游任务的迁移，并捕获任务相关神经信息。",
     "url": "https://arxiv.org/abs/2612.39699",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdb91da9b1699",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdb91da9b1699.html",
@@ -20470,9 +20470,9 @@
    },
    {
     "id": "m9c3ebb8529c6",
-    "title": "Trust Me, I'm the Chief: Rank Overrides Relevant Expertise in VLMs on Brain MRI",
+    "title": "信我，我是主任：职级压过相关专业——VLM在脑MRI上的判断",
     "original_title": "Trust Me, I'm the Chief: Rank Overrides Relevant Expertise in VLMs on Brain MRI",
-    "summary": "arXiv:2612.38134v1 Announce Type: new Abstract: On brain MRI, a neuroradiologist's assessment is more relevant to tumor diagnosis than a cardiologist's, regardless of rank.",
+    "summary": "作者用140名患者的240张脑MRI切片测试六种视觉-语言模型，仅改变建议医师的职级与专业：来自心脏科主任的错误建议比来自神经放射科住院医师的同样建议被采纳率高10.1个百分点，而住院医师的正确建议被遵循率低6.5个百分点。模型虽在直接询问时将住院医师评为更可靠，却仍倾向主任；均衡信源既往准确率可缩小但不能消除差距。",
     "url": "https://arxiv.org/abs/2612.38134",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c3ebb8529c6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c3ebb8529c6.html",
@@ -20491,9 +20491,9 @@
    },
    {
     "id": "mf2838389511a",
-    "title": "OpenXNav: A Generalist Physical Agent for Any Open-World Navigation",
+    "title": "OpenXNav：面向任意开放世界导航的通用实体智能体",
     "original_title": "OpenXNav: A Generalist Physical Agent for Any Open-World Navigation",
-    "summary": "arXiv:2612.39195v1 Announce Type: new Abstract: How much navigational intelligence must we build into a robot, and how much do foundation models already possess?",
+    "summary": "OpenXNav不预设任务类别或显式子任务分解，以全景视图与位姿历史为上下文，查询数字地图并以像素目标引导运动，在总计5.270公里的16次实地试验中完成夜间导航、自主读图定位建筑、楼梯扶梯与地铁及公交出行和1.723公里室内外送餐。作者认为基础模型已具强语义泛化能力，过度工程化智能体框架反而会限制其固有智能。",
     "url": "https://arxiv.org/abs/2612.39195",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf2838389511a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf2838389511a.html",
