@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T08:12:22Z",
+ "updated_at": "2026-12-24T08:20:28Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T08:12:22Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 885 条；从当前候选池保留的 885 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T08:20:28Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 886 条；从当前候选池保留的 886 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 885,
-    "total_items": 766,
+    "new_items": 886,
+    "total_items": 805,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 164
+    "sources_ok": 160
    },
    "sections": [
     {
@@ -1862,6 +1862,7 @@
    "me27c8d72fe15",
    "me2b877a51846",
    "me325c0837c66",
+   "me3a020a1855c",
    "me3ab768ab3d1",
    "me41741a570cd",
    "me4587919c155",
@@ -20791,12 +20792,12 @@
     "title": "乐天生物制品松岛生物园区获ISO 45001和ISO 14001认证",
     "original_title": "LOTTE Biologics' Songdo Bio Campus Obtains ISO 45001 and ISO 14001 Certifications",
     "summary": "乐天生物制品宣布，其松岛生物园区已获得ISO 45001职业健康安全管理体系认证。该园区同时获得ISO 14001环境管理体系认证。",
-    "url": "https://www.prnewswire.com/news-releases/lotte-biologics-songdo-bio-campus-obtains-iso-45001-and-iso-14001-certifications-302974723.html",
+    "url": "https://www.prnewswire.com/news-releases/lotte-biologics-songdo-bio-campus-obtains-iso-45001-and-iso-14001-certifications-302974725.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m13a1268affa7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m13a1268affa7.html",
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
-    "published_at": "2026-12-24T08:01:00Z",
+    "published_at": "2026-12-24T08:13:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
@@ -20804,6 +20805,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me3a020a1855c",
+    "title": "「复杂科学 × 科幻」读书会第 1 季：未来星球、生活与无限可能｜分享嘉宾招募",
+    "original_title": "「复杂科学 × 科幻」读书会第 1 季：未来星球、生活与无限可能｜分享嘉宾招募",
+    "summary": "「复杂科学×科幻」读书会第1季招募分享嘉宾，旨在为科学家、创作者与产业实践者搭建跨学科场域，探讨未来星球、生活与无限可能。活动强调复杂系统范式对理解下一代AI与未来社会的意义，并回顾多位科学家深度参与科幻创作的传统。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739254&idx=1&sn=b76c059534e47b921bf685fad074ca57",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me3a020a1855c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me3a020a1855c.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-24T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
