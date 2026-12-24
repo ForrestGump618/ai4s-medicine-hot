@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T16:30:21Z",
+ "updated_at": "2026-12-24T16:35:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T16:30:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 927 条；从当前候选池保留的 927 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T16:35:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 929 条；从当前候选池保留的 929 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 927,
-    "total_items": 820,
+    "new_items": 929,
+    "total_items": 830,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 9,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 147
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -404,55 +404,6 @@
      ]
     },
     {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "mcae7e8aee844",
-       "title": "人工智能与数字孪生模拟预测EVAR近端密封：Endoleak风险指数的单中心经验",
-       "original_title": "Artificial intelligence and digital twin simulations for proximal sealing prediction in EVAR: a single-center experience with the Endoleak Risk Index.",
-       "summary": "单中心研究评估基于数字孪生的PrediSurge PlanOp主动脉内漏风险指数对EVAR术后Ia型内漏的预测准确性及决策影响。20例患者完成38次模拟，6/18例不同情景ERI不同，5例选择较低风险方案，2例（10.0%）治疗指征改变；17例EVAR中4例（23.5%）术中出现Ia型内漏，均经辅助操作解决。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43219338/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcae7e8aee844",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcae7e8aee844.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Cardiovasc Surg (Torino)",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 87.8,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "前瞻性队列研究",
-        "Journal Article",
-        "数字孪生"
-       ]
-      },
-      {
-       "id": "m5eefa3c4461b",
-       "title": "可解释机器学习识别人群队列中新发代谢综合征的基线预测因素",
-       "original_title": "Interpretable machine learning identifies baseline predictors of incident metabolic syndrome in population-based cohorts.",
-       "summary": "研究结合三步特征选择、机器学习和可解释AI，在KORA F4队列中识别新发代谢综合征的基线预测因素，并在UK Biobank外部评估。最终选出空腹血糖、年龄、舒张压、HDL-C、甘油三酯、HbA1c及4种代谢物等10个预测因子，模型AUROC为0.787-0.820。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43229191/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5eefa3c4461b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5eefa3c4461b.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Cardiovasc Diabetol",
-       "published_at": "2026-12-18T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 82.5,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "队列研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
      "name": "分子与药物设计",
      "items": [
       {
@@ -502,6 +453,60 @@
         "同行评议研究",
         "Journal Article",
         "机器学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "mdb1fe0bbf4ab",
+       "title": "多中心验证基于深度学习的棘波检测算法与临床脑电图报告对比",
+       "original_title": "Multicenter validation of a deep learning-based algorithm for spike detection against clinical electroencephalographic reports.",
+       "summary": "研究在波士顿、费城和蒙特利尔三个中心共2438例患者中外部验证SpikeNet2检测发作间期癫痫样放电，并以临床脑电图报告为参考标准。模型在三个中心的AUROC分别为0.90、0.80和0.83，提示其检测性能存在中心间差异。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43239149/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdb1fe0bbf4ab",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdb1fe0bbf4ab.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Epilepsia",
+       "published_at": "2026-12-24T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 82.9,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "前瞻性多中心研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "mcae7e8aee844",
+       "title": "人工智能与数字孪生模拟预测EVAR近端密封：Endoleak风险指数的单中心经验",
+       "original_title": "Artificial intelligence and digital twin simulations for proximal sealing prediction in EVAR: a single-center experience with the Endoleak Risk Index.",
+       "summary": "单中心研究评估基于数字孪生的PrediSurge PlanOp主动脉内漏风险指数对EVAR术后Ia型内漏的预测准确性及决策影响。20例患者完成38次模拟，6/18例不同情景ERI不同，5例选择较低风险方案，2例（10.0%）治疗指征改变；17例EVAR中4例（23.5%）术中出现Ia型内漏，均经辅助操作解决。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43219338/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcae7e8aee844",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcae7e8aee844.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Cardiovasc Surg (Torino)",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 87.8,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "前瞻性队列研究",
+        "Journal Article",
+        "数字孪生"
        ]
       }
      ]
@@ -1534,6 +1539,7 @@
    "m837e8b2eb71f",
    "m83d3b8b6796d",
    "m8479e2501e2f",
+   "m847f498c8726",
    "m8587d4ea3b92",
    "m85aeb4c5fe84",
    "m85da3ca6bb8e",
@@ -1856,6 +1862,7 @@
    "mda3e678d777d",
    "mda81ee0cd4ff",
    "mdacb084541fa",
+   "mdb1fe0bbf4ab",
    "mdb2dfb5a5ded",
    "mdb783fd4bb93",
    "mdb91da9b1699",
@@ -21745,6 +21752,50 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mdb1fe0bbf4ab",
+    "title": "多中心验证基于深度学习的棘波检测算法与临床脑电图报告对比",
+    "original_title": "Multicenter validation of a deep learning-based algorithm for spike detection against clinical electroencephalographic reports.",
+    "summary": "研究在波士顿、费城和蒙特利尔三个中心共2438例患者中外部验证SpikeNet2检测发作间期癫痫样放电，并以临床脑电图报告为参考标准。模型在三个中心的AUROC分别为0.90、0.80和0.83，提示其检测性能存在中心间差异。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239149/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdb1fe0bbf4ab",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdb1fe0bbf4ab.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Epilepsia",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 82.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "前瞻性多中心研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m847f498c8726",
+    "title": "解码丙烯醛驱动的前列腺癌发病机制：单细胞多组学与计算建模识别REXO2",
+    "original_title": "Decoding acrolein-driven prostate cancer pathogenesis: REXO2 identification through single-cell multi-omics and computational modeling.",
+    "summary": "研究整合毒理基因组学、TCGA和单细胞RNA测序数据，筛选出76个候选基因，发现丙烯醛靶标特征在巨噬细胞中富集，并构建含REXO2、PTGS2和DES的三基因风险评分。该评分在TCGA及两个独立队列中预测无病生存，实验显示REXO2具有促癌作用。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237576/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m847f498c8726",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m847f498c8726.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ann Med",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 80.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
