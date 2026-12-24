@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T06:30:17Z",
+ "updated_at": "2026-12-24T06:35:34Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T06:30:17Z",
+   "generated_at": "2026-12-24T06:35:34Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 883 条；从当前候选池保留的 883 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 883,
-    "total_items": 806,
+    "total_items": 802,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 162
+    "sources_ok": 165
    },
    "sections": [
     {
@@ -19899,9 +19899,9 @@
    },
    {
     "id": "mf9c03da9c197",
-    "title": "Verified but Not Validated: Community Recognition as an Engineering Requirement for AI in Real-World Systems",
+    "title": "已核验却未获确认：社区认可作为现实世界AI系统的工程要求",
     "original_title": "Verified but Not Validated: Community Recognition as an Engineering Requirement for AI in Real-World Systems",
-    "summary": "arXiv:2612.38310v1 Announce Type: new Abstract: AI is entering real-world engineering, from water treatment and agriculture to infrastructure planning, and it is increasingly declared ready on the strength of accuracy, robustness, and data.",
+    "summary": "论文指出准确率、鲁棒性等验证标准只表明系统建造正确，而非适合使用者；以肯尼亚农村家庭氯水处理为例说明设计需契合社区实践。作者主张社区认可是工程要求而非伦理附加项，须在设计前验证，并提出认可要求生命周期与关系就绪测试及模板。",
     "url": "https://arxiv.org/abs/2612.38310",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf9c03da9c197",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf9c03da9c197.html",
@@ -19920,9 +19920,9 @@
    },
    {
     "id": "m0e77200c19ae",
-    "title": "When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair",
+    "title": "代码模型何时继承错误：基于LLM程序修复中错误迁移的反事实研究",
     "original_title": "When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair",
-    "summary": "arXiv:2612.37761v1 Announce Type: cross Abstract: A pass/fail score can hide which mistake a model inherits from a faulty draft.",
+    "summary": "研究向模型分别展示同一任务的两份有错草稿，测量修复结果继承哪份错误；主研究含五种模型配置15300次生成。结果显示模型显著偏向复现所展示草稿中的错误，且部分任务中模型原本能答对却会在展示错误草稿后复现错误。",
     "url": "https://arxiv.org/abs/2612.37761",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e77200c19ae",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e77200c19ae.html",
@@ -19941,9 +19941,9 @@
    },
    {
     "id": "mbdf530ad9e2a",
-    "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+    "title": "BatonKV：面向视觉语言模型未见多轮查询的全视场视觉KV组选择",
     "original_title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
-    "summary": "arXiv:2612.39449v1 Announce Type: new Abstract: Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns.",
+    "summary": "BatonKV沿GQA头维度分配视觉KV，以静态二值掩码保留部分KV组全部视觉位置，其余组保留四个均匀空间锚点，文本KV完整保留且无在线选择开销。在Qwen3-VL-32B-Instruct四任务未见查询后续平均中，25%组时达83.75，接近全KV的83.78，并优于多种基线。",
     "url": "https://arxiv.org/abs/2612.39449",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbdf530ad9e2a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbdf530ad9e2a.html",
@@ -19962,9 +19962,9 @@
    },
    {
     "id": "m34343400e72f",
-    "title": "BayesReAct: A Sequential Decision-Making Framework for LLM Agents",
+    "title": "BayesReAct：面向LLM智能体的序列决策框架",
     "original_title": "BayesReAct: A Sequential Decision-Making Framework for LLM Agents",
-    "summary": "arXiv:2612.38526v1 Announce Type: new Abstract: In many applications, LLM agents make sequences of decisions while evidence accumulates and the relevant task state remains uncertain.",
+    "summary": "BayesReAct是受电商供应链运营分析启发的隐式贝叶斯LLM智能体框架，维护持续且证据关联的定性信念状态，并在每次观察后更新。它用结构化定性代理而非校准后验概率或数值效用评估候选动作，在工业应用和公开基准中表现优于对比基线。",
     "url": "https://arxiv.org/abs/2612.38526",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m34343400e72f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m34343400e72f.html",
@@ -19984,9 +19984,9 @@
    },
    {
     "id": "m229324d456e6",
-    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+    "title": "Session Master Kit：运行长期存续的自主循环",
     "original_title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-    "summary": "arXiv:2612.39690v1 Announce Type: new Abstract: Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again.",
+    "summary": "论文提出开源协调套件Session Master Kit，使LLM编码智能体跨多个会话维持自主循环，由一个长期主会话规划审查、多个供应商工作智能体实施、一人决策。决策保存在仅追加账本，并通过上下文限制、启动加载、搜索索引和模型分层管理token；四个项目中1498项任务完成1409项，主会话每请求平均上下文从约38万降至18.5万token。",
     "url": "https://arxiv.org/abs/2612.39690",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m229324d456e6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m229324d456e6.html",
@@ -20005,9 +20005,9 @@
    },
    {
     "id": "m1c37149c3cc9",
-    "title": "Equitable System-Prompt Selection via Constrained Mixed-Strategy GroupDRO",
+    "title": "基于约束混合策略GroupDRO的公平系统提示选择",
     "original_title": "Equitable System-Prompt Selection via Constrained Mixed-Strategy GroupDRO",
-    "summary": "arXiv:2608.04339v2 Announce Type: replace-cross Abstract: Large language models are increasingly used for information seeking, yet semantically equivalent questions phrased in different ways can receive answers of considerably different quality.",
+    "summary": "提出约束混合策略GroupDRO框架，对系统提示池赋权以最小化跨指标与分组的最坏信息质量损失，并约束平均损失接近平均选择。在五个LLM及两个双语医疗和消费金融基准上，三项最坏指标平均降低13.1%、13.2%、13.7%，整体质量接近平均选择。",
     "url": "https://arxiv.org/abs/2608.04339",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1c37149c3cc9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1c37149c3cc9.html",
@@ -20026,9 +20026,9 @@
    },
    {
     "id": "maae976b38dbe",
-    "title": "Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models",
+    "title": "近重复图像选择可在视觉语言模型中迁移偏好",
     "original_title": "Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models",
-    "summary": "arXiv:2610.27943v3 Announce Type: cross Abstract: Subliminal learning is the phenomenon in which a model transmits its preferences to another model through data that do not explicitly express them.",
+    "summary": "研究发现，仅通过选择近重复图像变体、保持源照片和人工描述固定，即可在视觉语言模型间迁移偏好。用偏好目标的策展人选择训练的学生模型在无图像似然读出中表现出更强目标偏好，且该效应在多个模型、图像库和世代间复现。",
     "url": "https://arxiv.org/abs/2610.27943",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maae976b38dbe",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maae976b38dbe.html",
@@ -20047,9 +20047,9 @@
    },
    {
     "id": "mbcbf4893e31e",
-    "title": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
+    "title": "结构保持图神经算子用于重尾扰动下的动态状态估计与稀有事件稳定性评估",
     "original_title": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
-    "summary": "arXiv:2612.38786v1 Announce Type: new Abstract: Heavy-tailed disturbances and sparse synchrophasor measurements complicate dynamic state estimation and short-horizon stability assessment.",
+    "summary": "提出结构保持概率图神经算子，在无隐藏状态训练标签下重建未量测发电机轨迹并量化稳定边界越界风险。跨网格实验显示重建可迁移，但预测覆盖率对网络失配敏感，有限窗口跳变指数恢复仍受限；定向采样在匹配预算下改善越界概率与首达时间估计。",
     "url": "https://arxiv.org/abs/2612.38786",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbcbf4893e31e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbcbf4893e31e.html",
@@ -20068,9 +20068,9 @@
    },
    {
     "id": "m29e23b9bf182",
-    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "title": "超越单智能体：面向多智能体LLM系统提示感染的信息流控制",
     "original_title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-    "summary": "arXiv:2612.37946v1 Announce Type: cross Abstract: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages.",
+    "summary": "研究指出单智能体信息流控制（IFC）在多智能体系统中失效：注入载荷经智能体间消息传播，且数据跨智能体后失去不可信标签。MASIF通过全局变量存储、全局污点追踪与基于属性的访问控制，以及区分信任的通信机制，阻断攻击者控制的自由文本传播。",
     "url": "https://arxiv.org/abs/2612.37946",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m29e23b9bf182",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m29e23b9bf182.html",
@@ -20089,9 +20089,9 @@
    },
    {
     "id": "m72188da2981f",
-    "title": "AnaGlyph: Contrastive Representation Learning for a Topology-Aware LLM on Analog Circuit Netlists",
+    "title": "AnaGlyph：面向模拟电路网表的拓扑感知LLM对比表示学习",
     "original_title": "AnaGlyph: Contrastive Representation Learning for a Topology-Aware LLM on Analog Circuit Netlists",
-    "summary": "These results demonstrate the benefits of topology-aware supervision within the evaluated backbone and circuit distribution.",
+    "summary": "针对SPICE原生网表以拓扑和器件角色承载功能、却常被通用语言模型视为词元序列的表示失配，AnaGlyph用拓扑对比学习、网表-文本对齐和仅响应语言建模适配Qwen3-14B。在统一评测下，拓扑等价F1从10.8%升至62.9%，意图检索R@1从12.4%升至35.8%。",
     "url": "https://arxiv.org/abs/2612.38761",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m72188da2981f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m72188da2981f.html",
@@ -20110,9 +20110,9 @@
    },
    {
     "id": "md7a96f099fc3",
-    "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+    "title": "BennuFork：开发阶段扩展智能体分支以实现无LLM的机器人策略",
     "original_title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
-    "summary": "arXiv:2612.07080v2 Announce Type: replace Abstract: The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step.",
+    "summary": "编码智能体在开发阶段编写机器人控制器，并以Sprout-and-Graft协议并行分叉会话，仅让通过预注册配对门槛的分支回接。所得冻结策略BennuFork推理不调用LLM/VLM，在54个RoboDojo变体自测得分86.4、成功率81.0%，高于最佳官方条目74.2/68.9%。",
     "url": "https://arxiv.org/abs/2612.07080",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md7a96f099fc3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md7a96f099fc3.html",
@@ -20131,9 +20131,9 @@
    },
    {
     "id": "m39a6b23e4fde",
-    "title": "Repairing Reappearance Counting in Video LLMs and Measuring Its Dependence on Event Evidence",
+    "title": "修复视频LLM中的重现计数并测量其对事件证据的依赖",
     "original_title": "Repairing Reappearance Counting in Video LLMs and Measuring Its Dependence on Event Evidence",
-    "summary": "arXiv:2611.09949v3 Announce Type: replace-cross Abstract: In a 7B video language model, event-symbol training raises synthetic reappearance-counting accuracy from a clean-data control of 31/60 to 38/60 at a matched 2,159-step budget; on 18 real clips, a fixed…",
+    "summary": "事件符号训练把7B视频语言模型的合成重现计数从31/60提至38/60；定位监督单独达37/60，完整方案为39/60或40/60（oracle时间线）。但独立工厂上完整方案未超过对照（72.2% vs 76.7%），审计发现五项数据完整性问题，真实视频边界仍存且符号零样本迁移失败。",
     "url": "https://arxiv.org/abs/2611.09949",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m39a6b23e4fde",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m39a6b23e4fde.html",
