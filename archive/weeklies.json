@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T08:29:15Z",
+ "updated_at": "2026-12-24T08:35:00Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T08:29:15Z",
+   "generated_at": "2026-12-24T08:35:00Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 886 条；从当前候选池保留的 886 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 886,
-    "total_items": 805,
+    "total_items": 806,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "推理使大语言模型更倾向功利主义判断",
      "summary": "对136个开放权重LLM施测40项自我牺牲和他人牺牲道德困境，比较生成中间思考token与直接回答，并用过程分离评分。推理提高自我牺牲和他人牺牲功利主义参数，但未可靠改变利他或义务论参数；模型规模影响后两者，推理轨迹类别与参数相关。",
-     "heat": 18.1,
+     "heat": 18.0,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -20811,7 +20811,7 @@
     "id": "me3a020a1855c",
     "title": "「复杂科学 × 科幻」读书会第 1 季：未来星球、生活与无限可能｜分享嘉宾招募",
     "original_title": "「复杂科学 × 科幻」读书会第 1 季：未来星球、生活与无限可能｜分享嘉宾招募",
-    "summary": "该读书会招募分享嘉宾，旨在搭建复杂科学与科幻的跨学科交流场域，探讨想象力与硬科技交汇下的未来星球、生活与可能。摘要指出复杂系统范式已成理解下一代AI与社会结构的前提，并回顾多位科学家深度介入科幻创作的传统。",
+    "summary": "「复杂科学×科幻」读书会第1季招募分享嘉宾，旨在为科学家、创作者与产业实践者搭建跨学科场域，探讨未来星球、生活与无限可能。活动强调复杂系统范式对理解下一代AI与未来社会的意义，并回顾多位科学家深度参与科幻创作的传统。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739254&idx=1&sn=b76c059534e47b921bf685fad074ca57",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me3a020a1855c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me3a020a1855c.html",
