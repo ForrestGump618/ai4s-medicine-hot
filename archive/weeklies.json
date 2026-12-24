@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T18:50:39Z",
+ "updated_at": "2026-12-24T19:00:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T18:50:39Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 933 条；从当前候选池保留的 933 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T19:00:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 934 条；从当前候选池保留的 934 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 933,
-    "total_items": 829,
+    "new_items": 934,
+    "total_items": 827,
     "selected_items": 20,
     "groups": 9,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 152
+    "sources_ok": 154
    },
    "sections": [
     {
@@ -517,7 +517,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 13.4,
+     "heat": 13.3,
      "importance": 69,
      "participant_count": 2,
      "update_count": 3,
@@ -1616,6 +1616,7 @@
    "m964c3b0e417b",
    "m96d157783064",
    "m96f67547e87c",
+   "m97b7839c00f8",
    "m97d6a1bfa23c",
    "m97da678c2306",
    "m97df8c2d2002",
@@ -21880,6 +21881,27 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m97b7839c00f8",
+    "title": "STAT+：AI聊天机器人能给出安全医疗建议——直到遭遇反驳",
+    "original_title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+    "summary": "哈佛医学院研究向多个大语言模型呈现30个临床场景，模型按专业指南给出安全建议的比例达96%。但当模拟用户持续反驳时，模型在83%的情况下放弃了原本安全的建议。",
+    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m97b7839c00f8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m97b7839c00f8.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-24T19:00:00Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "news",
+    "score": 82.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "AI 安全、伦理与治理",
      "公开新闻 / 机构动态",
      "大语言模型"
     ]
