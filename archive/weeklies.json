@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T01:35:19Z",
+ "updated_at": "2026-12-24T01:40:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T01:35:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 779 条；从当前候选池保留的 779 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-24T01:40:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 780 条；从当前候选池保留的 780 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 779,
-    "total_items": 798,
+    "new_items": 780,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 175
+    "sources_ok": 173
    },
    "sections": [
     {
@@ -1723,6 +1723,7 @@
    "md908e9f70d46",
    "md983b954fc49",
    "md9c13d66fdde",
+   "md9c9af374f5a",
    "mda3e678d777d",
    "mdacb084541fa",
    "mdb2dfb5a5ded",
@@ -18418,6 +18419,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md9c9af374f5a",
+    "title": "在 Amazon Bedrock AgentCore 中为 AI 代理引入第三方护栏",
+    "original_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "summary": "Amazon Bedrock AgentCore 策略中的第三方护栏已正式可用，可将已有提供商的安全检查应用于提示、模型响应和工具交互，并在选定代理动作前统一作出允许或拒绝决定。启动时支持 Check Point、Netskope、Rubrik、SentinelOne 和 Zscaler 五家提供商，并预告支持 CrowdStrike；文章介绍其工作原理及注册提供商流程。",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md9c9af374f5a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md9c9af374f5a.html",
+    "source_name": "AWS Machine Learning Blog",
+    "venue": "AWS Machine Learning Blog",
+    "published_at": "2026-12-24T01:38:04Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
     ]
    }
   ]
