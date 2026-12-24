@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T13:15:19Z",
+ "updated_at": "2026-12-24T13:20:40Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T13:15:19Z",
+   "generated_at": "2026-12-24T13:20:40Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 925 条；从当前候选池保留的 925 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 925,
@@ -21686,9 +21686,9 @@
    },
    {
     "id": "m989484585891",
-    "title": "Grit Bio and Vivacta Bio Announce that FDA Granted Orphan Drug Designation to In Vivo CAR-T Therapy GT801 in Systemic Sclerosis",
+    "title": "Grit Bio与Vivacta Bio宣布FDA授予体内CAR-T疗法GT801治疗系统性硬化症孤儿药资格",
     "original_title": "Grit Bio and Vivacta Bio Announce that FDA Granted Orphan Drug Designation to In Vivo CAR-T Therapy GT801 in Systemic Sclerosis",
-    "summary": "SHANGHAI, Dec. 24, 2026 /PRNewswire/ -- Vivacta Biotechnology (Shanghai) Co., Ltd. (\"Vivacta Bio\"), a company spun out of the in vivo CAR-T platform of Beijing Grit Biotherapeutics Co., Ltd. (\"Grit Bio\"), today announced that the U.S. Food and Drug Administra…",
+    "summary": "Vivacta Bio（由Grit Bio体内CAR-T平台分拆成立）宣布，美国FDA已授予体内CAR-T疗法GT801孤儿药资格。该资格用于系统性硬化症治疗。",
     "url": "https://www.prnewswire.com/news-releases/grit-bio-and-vivacta-bio-announce-that-fda-granted-orphan-drug-designation-to-in-vivo-car-t-therapy-gt801-in-systemic-sclerosis-302974719.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m989484585891",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m989484585891.html",
