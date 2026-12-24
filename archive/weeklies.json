@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T19:00:19Z",
+ "updated_at": "2026-12-24T19:05:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T19:00:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 934 条；从当前候选池保留的 934 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T19:05:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 935 条；从当前候选池保留的 935 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 934,
-    "total_items": 827,
+    "new_items": 935,
+    "total_items": 828,
     "selected_items": 20,
     "groups": 9,
     "events": 2,
@@ -1530,6 +1530,7 @@
    "m7d9a7e58edfe",
    "m7de663d27f3d",
    "m7e2930aaecaf",
+   "m7e7ca2f8ce5b",
    "m7ea449ad7024",
    "m7f59bf86abbd",
    "m7f8e09049f42",
@@ -21904,6 +21905,27 @@
      "AI 安全、伦理与治理",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m7e7ca2f8ce5b",
+    "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
+    "original_title": "AI chatbots abandon safe medical advice when facing patient resistance",
+    "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
+    "url": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e7ca2f8ce5b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e7ca2f8ce5b.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-24T19:00:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 69.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
