@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T10:30:33Z",
+ "updated_at": "2026-12-25T10:35:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T10:30:33Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1069 条；从当前候选池保留的 1069 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T10:35:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1073 条；从当前候选池保留的 1073 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1069,
+    "new_items": 1073,
     "total_items": 810,
     "selected_items": 20,
     "groups": 8,
@@ -1274,6 +1274,7 @@
    "m3273df84ca99",
    "m33027367e315",
    "m334db0bd070f",
+   "m3390af11674e",
    "m34343400e72f",
    "m3467c9843d15",
    "m34812b276963",
@@ -1351,6 +1352,7 @@
    "m447132e1c7b6",
    "m447bc760cc93",
    "m44f42f789a5f",
+   "m454b1f1c73fd",
    "m4566b9569013",
    "m456bb04e7fb9",
    "m45ae2569bcb9",
@@ -1485,6 +1487,7 @@
    "m665320563031",
    "m66738359ffe4",
    "m66e11c58d8f2",
+   "m6715fc98880d",
    "m673b54014555",
    "m6756d8f10a95",
    "m6776b5cd0a25",
@@ -2024,6 +2027,7 @@
    "me5516b1a0d23",
    "me55a3729fc5b",
    "me5843023abb5",
+   "me5d01f88bf81",
    "me6652e566801",
    "me685e8868d02",
    "me68bd4d0b8a3",
@@ -24922,6 +24926,94 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3390af11674e",
+    "title": "CRISPR/Cas9介导的Vps34位点591饱和诱变提高酿酒酵母高温发酵性能",
+    "original_title": "[CRISPR/Cas9-mediated saturation mutagenesis at site 591 of Vps34 improves high-temperature fermentation of Saccharomyces cerevisiae].",
+    "summary": "通过CRISPR/Cas9同源重组构建Vps34第591位点的20个点突变体，在42℃下评估生物量和乙醇发酵性能，并结合胞内PI3P定量与AlphaFold3结构模拟初步分析耐热机制。筛选出vps34-D591V和vps34-D591W，其42℃生物量较出发菌株CEN.PK2-1C分别提高36.18%和27.76%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241309/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3390af11674e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3390af11674e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Sheng Wu Gong Cheng Xue Bao",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 65.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "English Abstract",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6715fc98880d",
+    "title": "异构特征交互预测撒哈拉以南非洲生殖、孕产妇和儿童健康连续照护：关系图学习方法",
+    "original_title": "Heterogeneous Feature Interaction for Predicting Reproductive, Maternal, and Child Health Continuum of Care in Sub-Saharan Africa: Relation Graph Learning Approach.",
+    "summary": "研究用T2G-FORMER框架分析29个撒哈拉以南非洲国家DHS数据，预测生殖、孕产妇、新生儿和儿童健康服务利用，并刻画特征间异质交互。模型与7种传统机器学习、3种Transformer及Table2Graph比较，并用网络分析和SHAP解析系统层面模式。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241418/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6715fc98880d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6715fc98880d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Online J Public Health Inform",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m454b1f1c73fd",
+    "title": "基于ReAct模型与检索增强大模型智能体的心血管疾病随访计划生成",
+    "original_title": "[Generation of cardiovascular disease follow-up plans based on the ReAct Model and retrieval-enhanced large model agents].",
+    "summary": "基于LangChain构建心血管疾病医学知识库，设计语义-关键词混合检索增强生成算法并应用ReAct框架，构建可多步推理决策的Our Agent以生成个体化随访计划。纳入100例MIMIC-IV典型心血管病例，通过大模型自动评价与专家双盲评估开展对比和消融实验，Our Agent综合得分97.8分，高于ChatGPT-5.2的94.8分。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241409/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m454b1f1c73fd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m454b1f1c73fd.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nan Fang Yi Ke Da Xue Xue Bao",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 80.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "回顾性研究",
+     "English Abstract",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "me5d01f88bf81",
+    "title": "预测心脏手术患者围术期红细胞输注风险的机器学习模型比较",
+    "original_title": "[Comparison of machine learning models for predicting risks of perioperative red blood cell transfusion in patients undergoing cardiac surgery].",
+    "summary": "回顾性纳入5497例心脏瓣膜与冠心病手术成人患者，整合48项术前变量，经LASSO筛选15个预测特征，构建并验证6种机器学习模型预测围术期异体红细胞输注。以AUC、灵敏度、特异度、约登指数和F1等评价模型，并用SHAP进行可解释性分析和时间序列验证。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241404/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me5d01f88bf81",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me5d01f88bf81.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nan Fang Yi Ke Da Xue Xue Bao",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 75.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
