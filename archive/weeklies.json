@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T07:56:34Z",
+ "updated_at": "2026-12-25T08:05:23Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T07:56:34Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1061 条；从当前候选池保留的 1061 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T08:05:23Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1064 条；从当前候选池保留的 1064 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1061,
-    "total_items": 812,
+    "new_items": 1064,
+    "total_items": 834,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 156
+    "sources_ok": 155
    },
    "sections": [
     {
@@ -1157,6 +1157,7 @@
    "m1782b42bcc28",
    "m17bc2cd6376c",
    "m17db0be93374",
+   "m182c55c8e417",
    "m187226c6b65a",
    "m18b841bf4817",
    "m18c379215511",
@@ -1680,6 +1681,7 @@
    "m98d0fbee8f24",
    "m9924c277f0d5",
    "m993ae2b4e2cc",
+   "m9944a7ae5d91",
    "m99c0fde9c55e",
    "m9a05fa711d67",
    "m9a0ccc9ca5f9",
@@ -1942,6 +1944,7 @@
    "md66511b0e04f",
    "md672bfc12b6a",
    "md6b1dd889f25",
+   "md6c22bf78669",
    "md6d6437a2f5c",
    "md6f879bb1cde",
    "md77277c6875c",
@@ -24728,15 +24731,79 @@
    },
    {
     "id": "m96b05619ad7c",
-    "title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+    "title": "2026年最佳生物科技对话：Beyond Biotech年度精华",
     "original_title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
-    "summary": "The one-liners that stuck with us, a few origin stories, some bold calls on China, obesity and AI, and plenty of practical advice for anyone building a biotech. The post The best biotech conversations of 2026: highlights from a year of Beyond Biotech appeared…",
+    "summary": "文章回顾Beyond Biotech播客2026年的精彩对话，收录令人难忘的金句、创业起源故事，以及对中国、肥胖症和AI的大胆判断。同时为生物科技创业者提供大量实用建议。",
     "url": "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m96b05619ad7c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m96b05619ad7c.html",
     "source_name": "Labiotech · 生物科技",
     "venue": "Labiotech · 生物科技",
     "published_at": "2026-12-24T08:29:45Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9944a7ae5d91",
+    "title": "对 AI 时代的管理实践的几点思考｜AI时代复杂组织架构读书会 第10期",
+    "original_title": "对 AI 时代的管理实践的几点思考｜AI时代复杂组织架构读书会 第10期",
+    "summary": "分享基于一家生物制造企业的实践，介绍AI如何进入核心业务、依据真实业务反馈持续改进，以及执行交给智能体后管理者如何建立对结果的信任。内容还涉及选择值得投入的业务环节、设定可验证完成标准、判断项目进展，以及让错误成为下一轮改进依据。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739262&idx=2&sn=400795d20c55040b9a304c597a228866",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9944a7ae5d91",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9944a7ae5d91.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-25T06:30:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "news",
+    "score": 61.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "智能实验与科研智能体",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "md6c22bf78669",
+    "title": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM",
+    "original_title": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM",
+    "summary": "CoLa-WAM提出任务感知时空压缩模块，将视觉Token压缩约95%，并在紧凑隐空间中联合预测未来特征变化与动作块。仅0.5B参数即可在单张RTX 4090 D上实现约60Hz实时闭环推理，在LIBERO与零样本LIBERO-Plus上达SOTA，双臂真机评测超越π0.5与Fast-WAM。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=3&sn=fa9090d260c954563693543a4dc86a88",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md6c22bf78669",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md6c22bf78669.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-25T04:04:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m182c55c8e417",
+    "title": "机器人如何跟上产线变化？走进三星RX Lab China",
+    "original_title": "机器人如何跟上产线变化？走进三星RX Lab China",
+    "summary": "机器之心 2026-12-25 12:04 北京 目标工业智能。 机器之心发布 产线一换型，机器人原先跑得顺的动作可能就要调整。零件公差不同了，夹具换了位置，作业顺序也可能随之改变。机器人既要在生产节拍内把活干准，也要在工序切换后尽快重新上手。 制造现场的需求，体现了下一代机器人面临的一个共性问题： 任务和环境变化后，机器人能否继续可靠地完成作业？ 三星 Samsung RX（Robotics eXperience）面向这一目标开展研发，致力于让机器人能够在制造、家庭和零售等真实场景中完成实际任务。在这一愿景下，…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=2&sn=c08571b3da38acfb24ab523207070179",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m182c55c8e417",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m182c55c8e417.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-25T04:04:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
