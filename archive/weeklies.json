@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T10:00:15Z",
+ "updated_at": "2026-12-25T10:07:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T10:00:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1066 条；从当前候选池保留的 1066 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T10:07:37Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1069 条；从当前候选池保留的 1069 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1066,
-    "total_items": 807,
+    "new_items": 1069,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 157
+    "sources_ok": 153
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 18.9,
+     "heat": 18.8,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1164,6 +1164,7 @@
    "m1924a2fe4422",
    "m196ce93037e0",
    "m196ff28ced79",
+   "m19c2625b5218",
    "m19f994acc52b",
    "m1a40de0e2a25",
    "m1acd176e10f1",
@@ -1227,6 +1228,7 @@
    "m2829689f59f2",
    "m284c9f7cfd1b",
    "m286cae2e0ef1",
+   "m287a5dfe11c3",
    "m293fe526b9bb",
    "m29a8cf4d1273",
    "m29bd3b39e52b",
@@ -2053,6 +2055,7 @@
    "med5e7814111b",
    "med807eed41f6",
    "medc945b63012",
+   "medd5f497c528",
    "mee49cfb5772d",
    "meeee793ce9a6",
    "meef01d90f136",
@@ -24851,6 +24854,69 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m19c2625b5218",
+    "title": "腾讯云AI网关新版本全球发布，云原生服务治理能力延伸至Agent时代",
+    "original_title": "腾讯云AI网关新版本全球发布，云原生服务治理能力延伸至Agent时代",
+    "summary": "腾讯云AI网关新版本面向全球发布，集成模型、MCP与Agent三大网关并推出AI注册中心，将服务发现、流量调度、安全管理和容灾能力延伸至大模型与智能体规模化应用。文章还介绍多模型统一接入、智能路由、密钥托管、敏感信息脱敏及缓存压缩等降本能力。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=2&sn=3fb554a7f829fb834c5d4b34bf5188df",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19c2625b5218",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19c2625b5218.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-25T03:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m287a5dfe11c3",
+    "title": "PyTorch陈年Bug被揪出！六所高校狂测850万组输入，开源修复方案",
+    "original_title": "PyTorch陈年Bug被揪出！六所高校狂测850万组输入，开源修复方案",
+    "summary": "耶鲁、牛津、剑桥、复旦、维克森林大学和香港城市大学（东莞校区）团队发现，PyTorch的KL散度在两个分布接近时于数值、梯度和梯度符号上大面积出错，且提高计算精度不能解决问题。团队用高精度参考值测试850万组输入，修复两个KL接口并开源代码，已向PyTorch官方提交issue。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=3&sn=91498290e5223ceee0130e0f6478dcb2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m287a5dfe11c3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m287a5dfe11c3.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-25T03:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "medd5f497c528",
+    "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "original_title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "summary": "豆包输入法更新，支持免跳转语音输入、中英混打及工位气声识别，并可通过手动纠正将个人词汇记入词库实现个性化识别。文章还介绍离线语音模型升级与方言识别能力，认为语音输入法正对传统输入法形成降维打击。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=1&sn=217b1e5ad015fad2e8c6a7208e1bd2e3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/medd5f497c528",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/medd5f497c528.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-25T03:06:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
