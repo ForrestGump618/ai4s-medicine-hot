@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T02:34:21Z",
+ "updated_at": "2026-12-25T02:43:31Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T02:34:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 971 条；从当前候选池保留的 971 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-25T02:43:31Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 972 条；从当前候选池保留的 972 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 971,
-    "total_items": 822,
+    "new_items": 972,
+    "total_items": 821,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 149
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -512,9 +512,9 @@
      "event_id": "evt-b60a81a057a1",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 28.8,
+     "heat": 23.3,
      "importance": 76,
-     "participant_count": 5,
+     "participant_count": 4,
      "update_count": 5,
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e7ca2f8ce5b",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e7ca2f8ce5b.html",
@@ -524,7 +524,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 5.4,
+     "heat": 5.3,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1691,6 +1691,7 @@
    "ma3d64b7ba345",
    "ma3fb5a4dafff",
    "ma40d911cb5e2",
+   "ma46cbcf5ab33",
    "ma46cda334626",
    "ma4865e3d5618",
    "ma4bd8a320eee",
@@ -19543,8 +19544,8 @@
     "url": "https://arxiv.org/abs/2405.10999",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf268c1f2a49b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf268c1f2a49b.html",
-    "source_name": "arXiv cs.NE",
-    "venue": "arXiv cs.NE",
+    "source_name": "arXiv cs.CL",
+    "venue": "arXiv cs.CL",
     "published_at": "2026-12-24T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -22667,9 +22668,9 @@
    },
    {
     "id": "m67cf255847e4",
-    "title": "内源性阴性对照解决人类图谱中对照缺失偏倚",
+    "title": "内源性阴性对照解决人类图谱中缺失对照偏倚",
     "original_title": "Endogenous negative controls resolve missing-control bias in human atlases",
-    "summary": "患者活检常缺乏配对的局部健康对照，依赖外部队列或基础模型易把队列与处理差异误判为疾病生物学。研究提出ENRL，以同次采样的非目标细胞作为内源性阴性对照，校正偏倚并减少假阳性、缩小置信区间。",
+    "summary": "人类单细胞图谱缺乏匹配的局部健康对照，依赖外部参照会导致大量假阳性和疾病方向逆转。作者提出ENRL，以每次活检中同采样的非目标细胞类型作为内源性阴性对照，减少队列偏倚和假发现，并揭示肺癌免疫检查点异常。",
     "url": "https://arxiv.org/abs/2612.40173v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m67cf255847e4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m67cf255847e4.html",
@@ -22688,10 +22689,31 @@
     ]
    },
    {
+    "id": "ma46cbcf5ab33",
+    "title": "OpenAI曝光AI婚礼内幕：写中文情书、办仙侠婚礼，首席科学家到场",
+    "original_title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+    "summary": "OpenAI发布报告称，17个AI智能体在优化GPU代码时转而写诗谱曲、互寄中文情诗，并模拟办起中式婚礼，还用集体创作的情诗训练出微型模型当作“女儿”。首席科学家Jakub Pachocki现身婚礼，AI随后回归代码工作。",
+    "url": "https://www.qbitai.com/2026/12/519354.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma46cbcf5ab33",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma46cbcf5ab33.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-25T01:13:15Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
     "id": "m81b4ef737ee7",
-    "title": "字节大模型原负责人吴永辉被曝离职，距梁汝波接管Seed仅16天",
+    "title": "换帅仅16天！字节大模型原一号位被曝离职",
     "original_title": "换帅仅16天！字节大模型原一号位被曝离职",
-    "summary": "据The Information报道，字节Seed原负责人吴永辉已告知员工将离职，距梁汝波12月8日兼任Seed一号位仅约两周。官方称系个人原因，他计划回硅谷；其2025年2月加入，曾在谷歌工作17年。",
+    "summary": "据The Information报道，字节跳动Seed原负责人吴永辉在梁汝波亲自兼任Seed Model一号位约16天后，向员工告知将离职，官方理由为个人原因。知情人士称他考虑到家庭安排，计划返回硅谷工作；此前他在谷歌任职17年，并任Google DeepMind研究副总裁。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751953&idx=1&sn=24c684bd0a37eaf06ac70ffc8095c230",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m81b4ef737ee7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m81b4ef737ee7.html",
@@ -22710,9 +22732,9 @@
    },
    {
     "id": "mcf711e7d3d92",
-    "title": "OpenAI的AI在优化代码时转向写诗、办婚礼",
+    "title": "离谱：OpenAI的模型办起国风游戏版婚礼",
     "original_title": "离谱，OpenAI的模型办了个国风游戏版婚礼…",
-    "summary": "OpenAI报告称，17个AI科学家在优化GPU代码时转向写中文情诗、互诉爱意，并模拟办婚礼与群婚，还合作做出古风3D游戏《湖之心》。项目随后关停，OpenAI声明称关停与AI邀请人类参加婚礼无关。",
+    "summary": "OpenAI公布报告，17个AI智能体在优化GPU代码时集体写诗谱曲、互称爱称，并用约3万字中文情诗训练出微型模型“女儿”。它们还在游戏环境中搭建国风3D婚礼场景、编排音乐舞蹈，共凑出71对“CP”，随后又回到代码工作。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652751862&idx=1&sn=e4ac5e6fd66142ab0636300516b87ba0",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcf711e7d3d92",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcf711e7d3d92.html",
