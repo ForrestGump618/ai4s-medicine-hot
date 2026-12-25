@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T00:45:53Z",
+ "updated_at": "2026-12-25T00:50:27Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T00:45:53Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 965 条；从当前候选池保留的 965 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-25T00:50:27Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 966 条；从当前候选池保留的 966 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 965,
-    "total_items": 820,
+    "new_items": 966,
+    "total_items": 819,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 24.7,
+     "heat": 24.6,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -524,7 +524,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 5.7,
+     "heat": 5.6,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
@@ -1531,6 +1531,7 @@
    "m7b42090c10a0",
    "m7b591c99a1e6",
    "m7bac8520d600",
+   "m7bcdbf3e2ea9",
    "m7c528ea9e802",
    "m7c7bb7ec075e",
    "m7cabded87e41",
@@ -22596,6 +22597,27 @@
      "横断面研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m7bcdbf3e2ea9",
+    "title": "我用 GPT-6.3 Astra 重现九百年前的《千里江山图》，完整提示词来了！",
+    "original_title": "我用 GPT-6.3 Astra 重现九百年前的《千里江山图》，完整提示词来了！",
+    "summary": "本文介绍用 GPT-6.3 Astra 全程以代码生成 3D 动画短片，重现《千里江山图》，未使用任何 AI 视频生成模型。作者强调，相比单句提示，提供足够上下文和 insights 可让模型无人值守完成执行与验证，并认为影视、游戏及 CAD 领域产能将迎来爆发。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731981&idx=1&sn=f27db4be957d26e13e9adf4fda8e9ba2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7bcdbf3e2ea9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7bcdbf3e2ea9.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-24T15:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
