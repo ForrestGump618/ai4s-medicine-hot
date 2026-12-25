@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T13:00:19Z",
+ "updated_at": "2026-12-25T13:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T13:00:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1079 条；从当前候选池保留的 1079 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T13:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1080 条；从当前候选池保留的 1080 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1079,
+    "new_items": 1080,
     "total_items": 809,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 17.3,
+     "heat": 17.1,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1165,6 +1165,7 @@
    "m1924a2fe4422",
    "m196ce93037e0",
    "m196ff28ced79",
+   "m199c7644f1a3",
    "m19c2625b5218",
    "m19f994acc52b",
    "m1a40de0e2a25",
@@ -25143,6 +25144,26 @@
      "分子与药物设计",
      "公开新闻 / 机构动态",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m199c7644f1a3",
+    "title": "为什么有些老人住院之后，身体反而变差了？",
+    "original_title": "为什么有些老人住院之后，身体反而变差了？",
+    "summary": "老年患者住院后即使急性病得到治疗，仍可能因长期卧床、谵妄、院内感染、营养不足及药物调整等出现身体机能下降。约30%～50%出院时功能明显下降，增加再住院、入住护理机构和死亡风险，应尽早活动、预防谵妄并保证营养。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUzMzkxOTc4NA==&mid=2247489727&idx=1&sn=135c4635db0f258fe5830c5cce2585a4",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m199c7644f1a3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m199c7644f1a3.html",
+    "source_name": "微信公众号 · 阿司匹林42195米",
+    "venue": "微信公众号 · 阿司匹林42195米",
+    "published_at": "2026-12-24T13:17:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
