@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T10:16:18Z",
+ "updated_at": "2026-12-25T10:20:48Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T10:16:18Z",
+   "generated_at": "2026-12-25T10:20:48Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1069 条；从当前候选池保留的 1069 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 1069,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 156
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -24865,7 +24865,7 @@
     "id": "m19c2625b5218",
     "title": "腾讯云AI网关新版本全球发布，云原生服务治理能力延伸至Agent时代",
     "original_title": "腾讯云AI网关新版本全球发布，云原生服务治理能力延伸至Agent时代",
-    "summary": "腾讯云AI网关新版本面向全球发布，将模型网关、MCP网关和Agent网关三合一，并推出AI注册中心，把服务发现、流量调度、安全与容灾能力延伸至大模型和智能体规模化应用。网关支持多模型统一接入、智能路由、敏感信息脱敏与成本计量，并通过缓存和Token压缩降低推理开销。",
+    "summary": "腾讯云AI网关新版本面向全球发布，集成模型、MCP与Agent三大网关并推出AI注册中心，将服务发现、流量调度、安全管理和容灾能力延伸至大模型与智能体规模化应用。文章还介绍多模型统一接入、智能路由、密钥托管、敏感信息脱敏及缓存压缩等降本能力。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=2&sn=3fb554a7f829fb834c5d4b34bf5188df",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19c2625b5218",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19c2625b5218.html",
@@ -24886,7 +24886,7 @@
     "id": "m287a5dfe11c3",
     "title": "PyTorch陈年Bug被揪出！六所高校狂测850万组输入，开源修复方案",
     "original_title": "PyTorch陈年Bug被揪出！六所高校狂测850万组输入，开源修复方案",
-    "summary": "来自耶鲁、牛津、剑桥、复旦等六所高校的团队在850万组输入上系统测试PyTorch的KL散度实现，发现分布接近时数值、梯度乃至梯度符号会大面积出错，而“截断到0”掩盖了静默错误。团队以高精度球算术作参考，将公式改写为非负项之和并结合精确差分、解析梯度与严格舍入完成修复，代码已开源并向PyTorch官方提交issue。",
+    "summary": "耶鲁、牛津、剑桥、复旦、维克森林大学和香港城市大学（东莞校区）团队发现，PyTorch的KL散度在两个分布接近时于数值、梯度和梯度符号上大面积出错，且提高计算精度不能解决问题。团队用高精度参考值测试850万组输入，修复两个KL接口并开源代码，已向PyTorch官方提交issue。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=3&sn=91498290e5223ceee0130e0f6478dcb2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m287a5dfe11c3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m287a5dfe11c3.html",
@@ -24907,7 +24907,7 @@
     "id": "medd5f497c528",
     "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
     "original_title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-    "summary": "豆包输入法升级语音输入，支持中英混打、免跳转、气声识别、方言识别和离线增强模型，可通过手动纠正把词汇记入个人词库。文章实测认为其在长尾语音场景和办公环境中的可用性提升，语音输入法开始对传统输入法形成降维打击。",
+    "summary": "豆包输入法更新，支持免跳转语音输入、中英混打及工位气声识别，并可通过手动纠正将个人词汇记入词库实现个性化识别。文章还介绍离线语音模型升级与方言识别能力，认为语音输入法正对传统输入法形成降维打击。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973285&idx=1&sn=217b1e5ad015fad2e8c6a7208e1bd2e3",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/medd5f497c528",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/medd5f497c528.html",
