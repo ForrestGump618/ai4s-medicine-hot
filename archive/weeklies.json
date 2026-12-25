@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T05:15:04Z",
+ "updated_at": "2026-12-25T05:21:49Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T05:15:04Z",
+   "generated_at": "2026-12-25T05:21:49Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 998 条；从当前候选池保留的 998 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 998,
-    "total_items": 834,
+    "total_items": 831,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 21.7,
+     "heat": 21.6,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -23095,9 +23095,9 @@
    },
    {
     "id": "mf73178f28f10",
-    "title": "Lower-Limb Power and Leg-Tuck Performance Are Associated With Grenade-Throwing Qualification in Male Cadets: An Explainable Artificial Intelligence Screening Study.",
+    "title": "下肢爆发力与屈腿成绩与男性学员手榴弹投掷合格相关：一项可解释人工智能筛查研究",
     "original_title": "Lower-Limb Power and Leg-Tuck Performance Are Associated With Grenade-Throwing Qualification in Male Cadets: An Explainable Artificial Intelligence Screening Study.",
-    "summary": "Han, H-P, Huang, T-H, Zheng, C-Z, Lin, H-Y, Ho, W-H, and Chang, N-J.",
+    "summary": "研究对240名男性军校学员进行7项体能测评，以手榴弹投掷≥30米为合格，采用可解释机器学习筛查相关体能特征。结果显示7项指标在合格与不合格者间均有差异，其中飞轮深蹲向心峰值功率、屈腿和3公里跑成绩与投掷距离独立相关。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240554/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf73178f28f10",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf73178f28f10.html",
@@ -23117,9 +23117,9 @@
    },
    {
     "id": "m766072db4824",
-    "title": "Impact of Incivility on Interprofessional Decision-Making in Perioperative Care: A Grounded Theory Study.",
+    "title": "无礼行为对围手术期跨专业决策的影响：一项扎根理论研究",
     "original_title": "Impact of Incivility on Interprofessional Decision-Making in Perioperative Care: A Grounded Theory Study.",
-    "summary": "Incivility hastens decision-making by prioritizing conflict avoidance over ethical protocols, potentially compromising patient autonomy.",
+    "summary": "该扎根理论研究分析24段模拟围手术期会诊录音，涉及外科与麻醉科医生讨论失能痴呆老年患者急诊阑尾炎手术知情同意。核心主题为“文明是伦理周全性的催化剂”：文明互动中麻醉医生共同主导决策并设置时间保障，无礼互动中则出现外科医生主导的打断与愧疚诱导。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240094/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m766072db4824",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m766072db4824.html",
@@ -23139,9 +23139,9 @@
    },
    {
     "id": "m1f306ff2fa0b",
-    "title": "Finding effective decision-trees for supporting people's medical classification tasks.",
+    "title": "寻找有效决策树以支持人们的医学分类任务",
     "original_title": "Finding effective decision-trees for supporting people's medical classification tasks.",
-    "summary": "Additional experiments with a Crohn's disease dataset (N = 124) showed that models trained only on the cancer data selected a tree that significantly outperformed the most complex tree and the average of the two extreme trees in this new medical domain, altho…",
+    "summary": "研究通过众包受试者学习5种规模递增的决策树来识别食管癌疑似病例，考察规则数量与记忆负担的权衡。结果显示规则回忆随树规模增大而下降，分类表现在中型树上最佳，并据此建立预测回忆的机器学习模型以选择训练用决策树；在克罗恩病数据上也有一定泛化。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240344/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f306ff2fa0b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f306ff2fa0b.html",
@@ -23161,9 +23161,9 @@
    },
    {
     "id": "m764be2fa57bc",
-    "title": "PM2.5 toxicity analysis and key toxic component investigation based on dual-fluorescence cell sensors and machine learning.",
+    "title": "基于双荧光细胞传感器与机器学习的PM2.5毒性分析及关键毒性组分研究",
     "original_title": "PM2.5 toxicity analysis and key toxic component investigation based on dual-fluorescence cell sensors and machine learning.",
-    "summary": "Atmospheric fine particulate matter (PM2.5) is a globally important environmental pollutant.",
+    "summary": "研究构建靶向炎症、细胞应激和DNA损伤通路的双荧光报告细胞传感器，建立PM2.5快速毒性评价方法并结合机器学习识别关键毒性驱动组分。结果显示PM2.5急性毒性存在明显地区和季节差异，芜湖秋季样本细胞应激效应最突出，春、秋、冬季样本的炎症和DNA损伤水平高于夏季。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240514/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m764be2fa57bc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m764be2fa57bc.html",
@@ -23183,9 +23183,9 @@
    },
    {
     "id": "m71eec6dd05d1",
-    "title": "Regional mapping of soil Cd and associated risk assessment using multidimensional spatial context fusion network.",
+    "title": "利用多维空间上下文融合网络进行土壤镉区域制图及风险评估",
     "original_title": "Regional mapping of soil Cd and associated risk assessment using multidimensional spatial context fusion network.",
-    "summary": "Accurate spatial mapping of soil cadmium (Cd) is essential for agricultural safety, yet conventional models struggle to capture fine-scale spatial heterogeneity from multi-source environmental covariates.",
+    "summary": "研究构建MDCF-Net，在浙西北利用1973个表层土壤样本和45个协变量预测土壤镉并划分30米农业风险区，其表现优于多种常规机器学习模型。融合图按国家阈值划分为优先保护、安全利用和严格管控区，SHAP与Grad-CAM分别识别主要表格预测因子和栅格分支空间激活模式。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240397/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71eec6dd05d1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71eec6dd05d1.html",
@@ -23205,9 +23205,9 @@
    },
    {
     "id": "mc3c7c515c92c",
-    "title": "Bolt looseness detection under ambient temperature variations using shear horizontal guided waves.",
+    "title": "利用水平剪切导波检测环境温度变化下的螺栓松动",
     "original_title": "Bolt looseness detection under ambient temperature variations using shear horizontal guided waves.",
-    "summary": "Accurate identification of bolt looseness in mechanical joints remains a practical concern for maintaining structural integrity and operational safety.",
+    "summary": "该研究提出基于单对磁致伸缩换能器的SH导波方法，用于环境温度变化下的螺栓松动评估。研究先建立半解析有限元模型量化温度对导波频散特性的影响，再结合PCA、ICA与CNN定位多螺栓接头中的松动螺栓。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240394/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3c7c515c92c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3c7c515c92c.html",
@@ -23227,9 +23227,9 @@
    },
    {
     "id": "m46733b50e04b",
-    "title": "Preoperative prediction of invasiveness in clinical stage IA lung adenocarcinoma manifesting as subsolid nodules using habitat imaging and 2.5D deep learning: a multicenter retrospective study.",
+    "title": "基于生境成像与2.5D深度学习的临床IA期亚实性结节型肺腺癌侵袭性术前预测：多中心回顾性研究",
     "original_title": "Preoperative prediction of invasiveness in clinical stage IA lung adenocarcinoma manifesting as subsolid nodules using habitat imaging and 2.5D deep learning: a multicenter retrospective study.",
-    "summary": "An integrative framework combining habitat imaging, 2.5D deep learning, and clinical variables provided robust, generalizable preoperative prediction of SSN invasiveness and may inform personalized surgical decision-making.",
+    "summary": "该多中心回顾性研究纳入2760个亚实性结节，构建结合生境成像、2.5D深度学习和临床变量的整合框架，用于术前预测临床IA期肺腺癌侵袭性。联合模型在训练、内部验证、外部和时间测试集的AUC分别为0.961、0.923、0.897和0.941，各队列均最高。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240241/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m46733b50e04b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m46733b50e04b.html",
@@ -23249,9 +23249,9 @@
    },
    {
     "id": "mc7eabaedb567",
-    "title": "Deep learning super-resolution reconstruction for 3D MR cholangiopancreatography (MRCP): Initial experience.",
+    "title": "深度学习超分辨率重建用于3D磁共振胰胆管成像（MRCP）：初步经验",
     "original_title": "Deep learning super-resolution reconstruction for 3D MR cholangiopancreatography (MRCP): Initial experience.",
-    "summary": "Super-resolution DL improves image quality in 3D BH- and RT-MRCP while reducing acquisition time.",
+    "summary": "这项前瞻性单中心研究评估工业开发的深度学习算法对3D MRCP的超分辨率重建，关注屏气和呼吸触发采集的图像质量与扫描时间。DL重建改善了各定性指标，正常分辨率联合DL得分最高，低分辨率联合DL在多项指标上优于常规正常分辨率MRCP。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240245/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc7eabaedb567",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc7eabaedb567.html",
@@ -23271,9 +23271,9 @@
    },
    {
     "id": "m5cc7a976a69b",
-    "title": "Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition.",
+    "title": "基于拼图的分层建模自监督学习方法用于可解释超声图像识别",
     "original_title": "Jigsaw-based hierarchical modeling self-supervised learning method for explainable ultrasound images recognition.",
-    "summary": "Currently, most deep-learning-based medical image recognition methods explain their end-to-end predictions only with visualized heatmaps, which highlight discriminative image regions but fail to interpret the causative imaging findings underlying disease, e.g…",
+    "summary": "论文提出名为HiMED的基于拼图的分层自监督学习方法，用于可解释甲状腺超声图像识别，包含结节定位、致病因素量化和诊断可解释层。该方法利用未标注超声图像挖掘图像与结节特征，并结合临床先验与不对称约束正则的多因素识别损失，在甲状腺超声数据集上结节分割Dice系数达91.27%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240384/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5cc7a976a69b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5cc7a976a69b.html",
@@ -23293,9 +23293,9 @@
    },
    {
     "id": "md4980e3757f1",
-    "title": "Pathologist-annotated deep learning model for chromogen-level cell segmentation in brightfield multiplex immunohistochemistry whole-slide images.",
+    "title": "病理医师标注的深度学习模型用于明场多重免疫组化全切片图像的显色剂水平细胞分割",
     "original_title": "Pathologist-annotated deep learning model for chromogen-level cell segmentation in brightfield multiplex immunohistochemistry whole-slide images.",
-    "summary": "Brightfield multiplex immunohistochemistry (BF-mIHC) is increasingly used to characterize the tumour microenvironment by identifying multiple immune cell populations.",
+    "summary": "研究开发并验证基于U-Net的深度学习模型，对明场多重免疫组化全切片图像进行显色剂水平分割和分类，用于分析阴茎鳞癌和非小细胞肺癌的肿瘤微环境免疫细胞。模型以专家病理医师标注的图像块训练，并在盲法测试切片上评估，且按病理医师指定的图像复杂度分层检验稳健性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240439/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md4980e3757f1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md4980e3757f1.html",
@@ -23315,9 +23315,9 @@
    },
    {
     "id": "m99c0fde9c55e",
-    "title": "Development and external validation of a machine learning model for predicting progression to triple organ support in patients with sepsis.",
+    "title": "脓毒症患者进展为三器官支持的机器学习模型开发与外部验证",
     "original_title": "Development and external validation of a machine learning model for predicting progression to triple organ support in patients with sepsis.",
-    "summary": "We developed an interpretable nine-predictor LightGBM model for subsequent TOS risk in patients with sepsis.",
+    "summary": "该研究基于脓毒症成人队列开发并外部验证可解释机器学习模型，用于预测后续三器官支持（呼吸、循环和肾脏支持），并比较八种算法、评估区分度与校准及决策曲线。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240192/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m99c0fde9c55e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m99c0fde9c55e.html",
