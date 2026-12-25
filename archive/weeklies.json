@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T14:40:17Z",
+ "updated_at": "2026-12-25T15:05:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T14:40:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1081 条；从当前候选池保留的 1081 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T15:05:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1083 条；从当前候选池保留的 1083 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1081,
+    "new_items": 1083,
     "total_items": 809,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 16.5,
+     "heat": 16.3,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1392,9 +1392,11 @@
    "m4c46e87e0b9d",
    "m4c4a6540a29a",
    "m4c6ab37e2102",
+   "m4c96d9b3fcae",
    "m4cdbe1753304",
    "m4d5d51bd6fb7",
    "m4d7fee9c3780",
+   "m4d99f1a95fdf",
    "m4dba5f751dc8",
    "m4e4780c65ba1",
    "m4e4f283c2d0d",
@@ -25185,6 +25187,48 @@
     "tags": [
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m4c96d9b3fcae",
+    "title": "什么才是「真正的端侧模型」？面壁智能给出新答案",
+    "original_title": "什么才是「真正的端侧模型」？面壁智能给出新答案",
+    "summary": "面壁智能发布全球首个原生全双工全模态智能体模型 MiniCPM-o 5.5，采用 OmniAgent-Flow 架构，可边感知交流边思考、调用工具并执行任务。该 35B 模型刷新开源全双工全模态 SOTA，成为 100B 参数以下综合表现最强的全模态模型。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724882&idx=1&sn=a47b7003cd507035bcac92146c79a4ae",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c96d9b3fcae",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c96d9b3fcae.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-24T15:13:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m4d99f1a95fdf",
+    "title": "ICLR 2027 | 浙大开源InfoField3D，实现毫秒级机器人视角规划",
+    "original_title": "ICLR 2027 | 浙大开源InfoField3D，实现毫秒级机器人视角规划",
+    "summary": "浙江大学提出 InfoField3D，将依附于物体表面的任务相关信息提升为三维空间中的可微解析场，把视角规划转化为带约束连续优化问题。信息场构建完成后，即使仅使用 CPU 也能实现毫秒级视角推荐。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724882&idx=2&sn=4a092992ee56be58ffb56d0de1bc9cc6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4d99f1a95fdf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4d99f1a95fdf.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-24T15:13:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "人工智能"
     ]
    }
