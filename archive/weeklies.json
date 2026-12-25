@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T23:55:33Z",
+ "updated_at": "2026-12-25T00:00:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T23:55:33Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 957 条；从当前候选池保留的 957 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-25T00:00:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 964 条；从当前候选池保留的 964 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 957,
-    "total_items": 825,
+    "new_items": 964,
+    "total_items": 828,
     "selected_items": 20,
-    "groups": 9,
+    "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -355,6 +355,55 @@
      ]
     },
     {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "md0fa788acd2e",
+       "title": "基于生物信息学、网络药理学与机器学习的厚朴酚治疗子痫前期潜力研究",
+       "original_title": "The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learning analyses.",
+       "summary": "研究结合生物信息学、网络药理学与机器学习筛选厚朴酚作用于子痫前期的靶点，富集于PI3K-Akt与MAPK通路，锁定ADAMTS5为核心靶点并经分子对接与动力学模拟验证。体外缺氧/复氧滋养层细胞实验显示厚朴酚可逆转细胞活力下降和ADAMTS5上调。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43239639/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0fa788acd2e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0fa788acd2e.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Perinat Med",
+       "published_at": "2026-12-25T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 95.4,
+       "score_label": "编辑精选",
+       "tags": [
+        "分子与药物设计",
+        "模型验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "ma04d9f498d96",
+       "title": "基于肽序列预测T细胞表位相关HLA I类等位基因群：微调蛋白语言模型的多标签分类方法",
+       "original_title": "Predicting HLA Class I Allele Groups Associated with T-Cell Epitopes from Peptide Sequence: A Multi-Label Classification Approach with a Fine-Tuned Protein Language Model.",
+       "summary": "研究开发仅需肽序列输入的深度学习框架，预测I类T细胞表位及其相关HLA I类等位基因群。该方法先微调预训练蛋白语言模型提取表位分类特征，再用嵌入构建多标签分类模型，以应对数据有限和类别不平衡。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43225023/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma04d9f498d96",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma04d9f498d96.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Microbiol Biotechnol",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 86.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "蛋白质语言模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -404,33 +453,6 @@
      ]
     },
     {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "ma04d9f498d96",
-       "title": "基于肽序列预测T细胞表位相关HLA I类等位基因群：微调蛋白语言模型的多标签分类方法",
-       "original_title": "Predicting HLA Class I Allele Groups Associated with T-Cell Epitopes from Peptide Sequence: A Multi-Label Classification Approach with a Fine-Tuned Protein Language Model.",
-       "summary": "研究开发仅需肽序列输入的深度学习框架，预测I类T细胞表位及其相关HLA I类等位基因群。该方法先微调预训练蛋白语言模型提取表位分类特征，再用嵌入构建多标签分类模型，以应对数据有限和类别不平衡。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43225023/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma04d9f498d96",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma04d9f498d96.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Microbiol Biotechnol",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 86.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "蛋白质语言模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "卫生系统与健康政策",
      "items": [
       {
@@ -453,33 +475,6 @@
         "同行评议研究",
         "Journal Article",
         "机器学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "生理监测与数字健康",
-     "items": [
-      {
-       "id": "mdb1fe0bbf4ab",
-       "title": "多中心验证基于深度学习的棘波检测算法与临床脑电图报告对比",
-       "original_title": "Multicenter validation of a deep learning-based algorithm for spike detection against clinical electroencephalographic reports.",
-       "summary": "研究在波士顿、费城和蒙特利尔三个中心共2438例患者中外部验证SpikeNet2检测发作间期癫痫样放电，并以临床脑电图报告为参考标准。模型在三个中心的AUROC分别为0.90、0.80和0.83，提示其检测性能存在中心间差异。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43239149/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdb1fe0bbf4ab",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdb1fe0bbf4ab.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Epilepsia",
-       "published_at": "2026-12-24T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 82.9,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "前瞻性多中心研究",
-        "Journal Article",
-        "深度学习"
        ]
       }
      ]
@@ -517,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 31.1,
+     "heat": 31.0,
      "importance": 76,
      "participant_count": 5,
      "update_count": 5,
@@ -1187,6 +1182,7 @@
    "m1d09ff5b8343",
    "m1d531c4593c5",
    "m1db49df87d32",
+   "m1e1ecf6e5919",
    "m1e5f1536b951",
    "m1ea137e1c661",
    "m1ea6378b46d4",
@@ -1328,6 +1324,7 @@
    "m40deed83188f",
    "m41396bc0fc29",
    "m41490ab40fab",
+   "m4159c32e1ab7",
    "m41d52cfe1fe6",
    "m4257bbe86f61",
    "m42a389c7c74d",
@@ -1520,6 +1517,7 @@
    "m780b0bfad6ea",
    "m780f1d95512a",
    "m792d74fb0c74",
+   "m793adc66df44",
    "m798f2c82c74e",
    "m79cab9ed4ec5",
    "m79d2db35f706",
@@ -1550,6 +1548,7 @@
    "m7faa8511888c",
    "m80043df10b09",
    "m8009a9f12f5f",
+   "m80302392f013",
    "m819439f99a6b",
    "m81bb4a1254be",
    "m82e62a089f58",
@@ -1683,6 +1682,7 @@
    "ma25a4cf238ad",
    "ma27554aa526c",
    "ma2ca216b849b",
+   "ma31aab88573c",
    "ma3c8096b91f4",
    "ma3d64b7ba345",
    "ma3fb5a4dafff",
@@ -1851,6 +1851,7 @@
    "md04008886a67",
    "md0b94438bfc9",
    "md0f574ff5714",
+   "md0fa788acd2e",
    "md1393f07f999",
    "md1c6a4cb5569",
    "md2016d8b2e6d",
@@ -1927,6 +1928,7 @@
    "me198529be704",
    "me1a654cd629b",
    "me1a9c0c2d798",
+   "me1c7bc87a62b",
    "me1def64ac47c",
    "me27c8d72fe15",
    "me2b877a51846",
@@ -22422,6 +22424,154 @@
      "医学影像与计算病理",
      "回顾性研究",
      "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "md0fa788acd2e",
+    "title": "基于生物信息学、网络药理学与机器学习的厚朴酚治疗子痫前期潜力研究",
+    "original_title": "The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learning analyses.",
+    "summary": "研究结合生物信息学、网络药理学与机器学习筛选厚朴酚作用于子痫前期的靶点，富集于PI3K-Akt与MAPK通路，锁定ADAMTS5为核心靶点并经分子对接与动力学模拟验证。体外缺氧/复氧滋养层细胞实验显示厚朴酚可逆转细胞活力下降和ADAMTS5上调。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239639/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0fa788acd2e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0fa788acd2e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Perinat Med",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 95.4,
+    "score_label": "编辑精选",
+    "tags": [
+     "分子与药物设计",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m4159c32e1ab7",
+    "title": "不确定性感知与病灶定位引导的智能手机口腔癌筛查深度学习",
+    "original_title": "Uncertainty-Aware and Localization-Guided Deep Learning for Smartphone-Based Oral Cancer Screening",
+    "summary": "研究在3160张筛查队列图像上训练EfficientNet-B2分类器，比较蒙特卡洛dropout、深度集成与异方差损失三种不确定性量化方法对不确定病例的转诊效果。三种方法准确率相近（81%~82%），深度集成校准最佳且达到90%准确所需转诊最少，而病灶定位监督在保持准确率的同时降低校准误差。",
+    "url": "https://doi.org/10.64898/2026.12.20.26370950",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4159c32e1ab7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4159c32e1ab7.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 70.0,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "me1c7bc87a62b",
+    "title": "预测进展为晚期年龄相关性黄斑变性的模型验证与在线风险计算器实现",
+    "original_title": "Evaluating Risk Prediction for Advanced Age-related Macular Degeneration: Validation and Implementation of an Online Risk Calculator",
+    "summary": "研究利用AREDS队列（2738人、5027眼）建立纳入人口学、生活方式、眼部变量、家族史及遗传因素的风险评分模型，并在SLCS外部队列（3228人、5908眼）中进行验证。以AUC评估区分度、以预期与实际进展数之比评估校准度，并分析基线黄斑变性状态的中介作用，最终将模型实现为在线计算器。",
+    "url": "https://doi.org/10.64898/2026.12.21.26370879",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1c7bc87a62b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1c7bc87a62b.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 62.6,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m793adc66df44",
+    "title": "多基因风险评分揭示结直肠癌筛查中被错失的机会",
+    "original_title": "Polygenic risk scores reveal missed opportunities in colorectal cancer screening",
+    "summary": "研究在CARTaGENE、UK Biobank和All of Us三个队列中，按经祖源校正的结直肠癌多基因风险评分分层评估临床平均风险及有家族史成人的筛查情况。结果显示高遗传风险欧洲血统成人的筛查率并不高于全部欧洲血统成人，多数人从未筛查，非欧洲血统人群及高遗传风险非洲、南亚裔人群筛查率更低。",
+    "url": "https://doi.org/10.64898/2026.12.20.26371076",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m793adc66df44",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m793adc66df44.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 60.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "ma31aab88573c",
+    "title": "基于强化学习的PPG心率估计自适应滤波选择之主体独立与外部验证",
+    "original_title": "Subject-Independent and External Validation of Reinforcement Learning-Based Adaptive Filter Selection for PPG Heart-Rate Estimation",
+    "summary": "研究将可解释信号处理操作与统一的峰值估计器结合，所有学习参数仅在按受试者分组的训练折内拟合，并在53名BIDMC受试者上比较Q学习与固定0.7~4 Hz巴特沃斯滤波。Q学习与固定滤波的MAE相近（约3.8 BPM），在SensSmartTech外部数据库上的复现结果一致，提示表格化自适应的收益有限。",
+    "url": "https://doi.org/10.64898/2026.12.14.773050",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma31aab88573c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma31aab88573c.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 59.8,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "强化学习"
+    ]
+   },
+   {
+    "id": "m80302392f013",
+    "title": "突触前与突触后神经元的协同效应产生体内三阶段短时程可塑性",
+    "original_title": "Synergistic effects of presynaptic and postsynaptic neurons give rise to three-stage short-term plasticity in vivo",
+    "summary": "研究在小鼠视网膜-上丘通路中刻画突触与非突触短时程可塑性，发现体内存在三个阶段的易化：突触后树突反应的弱突触可塑性、动作电位传递的强突触可塑性，以及更持久的非突触可塑性。计算模型显示第二阶段非线性继承自第一阶段，第三阶段需两种时间常数不同且方向相反的非突触机制。",
+    "url": "https://doi.org/10.64898/2026.06.11.731703",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m80302392f013",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m80302392f013.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 55.8,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m1e1ecf6e5919",
+    "title": "比利时法兰德斯常规诊疗中的疥疮诊断与管理：一项收敛混合方法研究",
+    "original_title": "Scabies diagnosis and management in routine care in Flanders, Belgium: a convergent mixed-methods study",
+    "summary": "比利时法兰德斯疥疮发病率上升且常规监测与诊疗实践记录有限；该收敛混合方法研究在五个城市及周边调查不同医疗场景的就诊频率、诊断管理路径、照护实践和挑战。研究纳入医务人员与患者，使用基线调查、月度报告、病例报告表、在线问卷和半结构化访谈，定量资料作描述性分析、访谈作主题内容分析。",
+    "url": "https://doi.org/10.64898/2026.12.21.26371100",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1e1ecf6e5919",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1e1ecf6e5919.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 53.7,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
      "人工智能"
     ]
    }
