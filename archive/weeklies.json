@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T16:20:15Z",
+ "updated_at": "2026-12-25T16:35:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T16:20:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1086 条；从当前候选池保留的 1086 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T16:35:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1088 条；从当前候选池保留的 1088 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1086,
-    "total_items": 809,
+    "new_items": 1088,
+    "total_items": 808,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 15.7,
+     "heat": 15.6,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1151,6 +1151,7 @@
    "m15424b16d2f0",
    "m1610777bdcd9",
    "m1656fb9317a6",
+   "m1657b74a9fac",
    "m172a96245266",
    "m173e336fc3d7",
    "m1761f2838ae2",
@@ -1490,6 +1491,7 @@
    "m63d174c98a3f",
    "m6414e8b31921",
    "m6423d6bd03de",
+   "m64531d7c2d42",
    "m646078d314a8",
    "m647cd9e6a7dd",
    "m64ae38f146c0",
@@ -25296,6 +25298,50 @@
      "精准诊断与生物标志物",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m1657b74a9fac",
+    "title": "基于血清代谢组学的机器学习预测自身免疫性肝炎治疗应答：稳定性过滤和SHAP驱动的生物标志物发现研究",
+    "original_title": "Machine learning-based prediction of treatment response in autoimmune hepatitis using serum metabolomics: a stability-filtered and SHAP-driven biomarker discovery study.",
+    "summary": "该单中心回顾性研究纳入180例初治自身免疫性肝炎患者，基于治疗前血清UPLC-MS/MS代谢组学（254种代谢物）结合稳定性过滤筛选标志物，并比较六种机器学习模型。XGBoost（K=5）测试集AUC最高为0.949，决策树为0.948；但因SVM等交叉验证AUC更高，未声称优越性，非激素亚组中XGBoost AUC为0.974。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241490/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1657b74a9fac",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1657b74a9fac.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ann Med",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 81.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "多中心研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m64531d7c2d42",
+    "title": "利用治疗前磁共振成像和临床特征预测肝细胞癌患者载药微球经动脉化疗栓塞后肝功能下降",
+    "original_title": "Predicting liver function decline after drug-eluting bead transarterial chemoembolization in patients with hepatocellular carcinoma using pretreatment magnetic resonance imaging and clinical features.",
+    "summary": "该单中心回顾性研究纳入189例肝细胞癌患者，开发整合双期增强MRI深度学习特征、自动分割器官体积及临床参数的多模态模型，以预测载药微球TACE后ALBI分级升高。模型按151例训练、38例测试划分，并以准确度、敏感度、特异度及F1等评估；摘要结果部分截断，未提供完整预测效能数据。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241438/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m64531d7c2d42",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m64531d7c2d42.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Diagn Interv Radiol",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 74.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "多模态模型"
     ]
    }
   ]
