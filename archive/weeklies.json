@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T01:15:17Z",
+ "updated_at": "2026-12-25T01:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T01:15:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 966 条；从当前候选池保留的 966 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-25T01:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 968 条；从当前候选池保留的 968 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 966,
+    "new_items": 968,
     "total_items": 824,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 142
+    "sources_ok": 140
    },
    "sections": [
     {
@@ -1968,6 +1968,8 @@
    "mec6897a1358f",
    "mec7a2154d7a6",
    "med4efec81955",
+   "med5e7814111b",
+   "med807eed41f6",
    "medc945b63012",
    "mee49cfb5772d",
    "meeee793ce9a6",
@@ -22618,6 +22620,46 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "med807eed41f6",
+    "title": "心脏支架术前加量吃他汀能更安全吗？",
+    "original_title": "心脏支架术前加量吃他汀能更安全吗？",
+    "summary": "ISCAP随机对照研究纳入1202例择期PCI的中国冠心病患者，比较术前2天大剂量与常规剂量他汀。结果显示两组30天和6个月主要不良心脏事件及对比剂肾病均无显著差异，短期冲击加量未改善临床转归，但不否定长期规范他汀治疗。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530962&idx=2&sn=19e3b1d790883df7ae4dc6e856e062c1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med807eed41f6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med807eed41f6.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "med5e7814111b",
+    "title": "胡大一：要充分重视有氧运动能力的训练和提升",
+    "original_title": "胡大一：要充分重视有氧运动能力的训练和提升",
+    "summary": "美国心脏协会科学声明将有氧运动能力列为重要生命指征，其预测心血管病和全因死亡优于多种传统危险因素。Cooper长期数据提示坚持有氧运动可延长健康寿命并降低ASCVD和癌症死亡率，运动仍是不可替代的慢病防治手段。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530962&idx=1&sn=29a35c0a08390b4f7edb03c5e8f29b48",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med5e7814111b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med5e7814111b.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
