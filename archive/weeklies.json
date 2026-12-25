@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T06:05:16Z",
+ "updated_at": "2026-12-25T06:14:44Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T06:05:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 999 条；从当前候选池保留的 999 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T06:14:44Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 998 条；从当前候选池保留的 998 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 999,
-    "total_items": 837,
+    "new_items": 998,
+    "total_items": 818,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 136
+    "sources_ok": 153
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 21.1,
+     "heat": 21.0,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1527,7 +1527,6 @@
    "m7ada27a34c1b",
    "m7ae9de66501b",
    "m7b099276f170",
-   "m7b27172132eb",
    "m7b42090c10a0",
    "m7b591c99a1e6",
    "m7bac8520d600",
@@ -23332,28 +23331,6 @@
     "tags": [
      "疾病管理与治疗决策",
      "外部验证研究",
-     "Journal Article",
-     "机器学习"
-    ]
-   },
-   {
-    "id": "m7b27172132eb",
-    "title": "平衡急诊科心理健康患者的自杀风险与精神科评估资源",
-    "original_title": "Balancing suicide risk and psychiatric evaluation resources for patients with mental health concerns in the emergency department.",
-    "summary": "该调查询问急诊医生应按何种预测自杀风险阈值启动精神科评估，并展示各阈值下被标记患者比例及180天自杀死亡检出比例。385名可联系医生中135名回复，60%建议评估至少75%的急诊心理健康患者，13%仅评估预测风险最高的10%；有持续精神科专业人员可及者选择更宽松阈值。",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240305/",
-    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b27172132eb",
-    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b27172132eb.html",
-    "source_name": "PubMed 期刊论文",
-    "venue": "Gen Hosp Psychiatry",
-    "published_at": "2026-12-20T00:00:00Z",
-    "group": "疾病管理与治疗决策",
-    "type": "paper",
-    "score": 61.4,
-    "score_label": "期刊论文",
-    "tags": [
-     "疾病管理与治疗决策",
-     "同行评议研究",
      "Journal Article",
      "机器学习"
     ]
