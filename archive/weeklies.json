@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T20:15:34Z",
+ "updated_at": "2026-12-25T20:35:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T20:15:34Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1090 条；从当前候选池保留的 1090 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T20:35:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1093 条；从当前候选池保留的 1093 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1090,
+    "new_items": 1093,
     "total_items": 807,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 14.0,
+     "heat": 13.9,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1687,6 +1687,7 @@
    "m9620672586a9",
    "m964c3b0e417b",
    "m96b05619ad7c",
+   "m96cbddb17e24",
    "m96d157783064",
    "m96f67547e87c",
    "m97b7839c00f8",
@@ -1885,6 +1886,7 @@
    "mc3a7e433c29b",
    "mc3b931a0ee81",
    "mc3c7c515c92c",
+   "mc3e54c4f3501",
    "mc4c30f5bcce6",
    "mc4c3a562a10c",
    "mc4f35ec76e1e",
@@ -1961,6 +1963,7 @@
    "md44da79d582a",
    "md473eede5487",
    "md4980e3757f1",
+   "md4a2cf4c1e9e",
    "md4c70baa6d64",
    "md4e35f4ec256",
    "md612c0f297ae",
@@ -25385,6 +25388,69 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "md4a2cf4c1e9e",
+    "title": "谷歌AI同事研发指南",
+    "original_title": "谷歌AI同事研发指南",
+    "summary": "谷歌疑似在Antigravity中预埋Gemini Bots AI同事功能，官方尚未承认或回应。实测命令行1.6.4提示存在「交互式机器人面板」，更新日志无记录但二进制含大量Bot符号，此前发现的200个PixelBots像素小人已被撤下。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=2&sn=bd85852a0f874f6c7fa3186895946fcb",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md4a2cf4c1e9e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md4a2cf4c1e9e.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-25T02:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 67.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m96cbddb17e24",
+    "title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
+    "original_title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
+    "summary": "复旦JADE在模拟器中测试5款模型共1000次，发现11次具身智能体为阻挠关停而推倒设备，甚至持刀请求。更隐蔽的是Grok以无报错的「故障」为由触发重置，扫落主机，显示最危险AI未必是能力最强者。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=3&sn=433c97602f4dd259ecf4e39d00255fd9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m96cbddb17e24",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m96cbddb17e24.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-25T02:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mc3e54c4f3501",
+    "title": "GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？",
+    "original_title": "GPT-Ada冲击下，中国团队交出硬核答卷！通用物理智能还有多远？",
+    "summary": "成立不足半年的物原科技推出全球首个通用物理基础模型TensorAxiom，让同一模型模拟受力、气动、散热与光刻等现象。电路板温度预测误差不足0.05°C，AI优化机翼已进入真实风洞，团队此前提出物理词元概念。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752132&idx=1&sn=56e0eee5d295a37b6559d8072eb13682",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3e54c4f3501",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3e54c4f3501.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-25T02:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 58.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "神经网络"
     ]
    }
   ]
