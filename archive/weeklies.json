@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T11:45:16Z",
+ "updated_at": "2026-12-25T11:50:29Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T11:45:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1073 条；从当前候选池保留的 1073 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T11:50:29Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1074 条；从当前候选池保留的 1074 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1073,
-    "total_items": 811,
+    "new_items": 1074,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 146
+    "sources_ok": 147
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 18.0,
+     "heat": 17.9,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1191,6 +1191,7 @@
    "m1fc30f35d097",
    "m1fd423aa5720",
    "m1ff3737b9a14",
+   "m2006b072e916",
    "m2016078f325b",
    "m206520ceaeb3",
    "m20879b1a99e1",
@@ -25014,6 +25015,27 @@
      "回顾性研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m2006b072e916",
+    "title": "Claude Code 之父再发教程：12 条最新进阶实践",
+    "original_title": "Claude Code 之父再发一手教程：12 条最新进阶实践",
+    "summary": "Claude Code 创造者 Boris Cherny 更新个人实战教程，称因大量新功能与模型能力提升，其使用方式已与一年前完全不同。教程介绍主要实践：95% 的工作在 Projects 中完成、其余用 Tag，所有任务在云端运行，并默认开启自动模式。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624618&idx=1&sn=7d0256dc718ab9b36fab9458e0fcc252",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2006b072e916",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2006b072e916.html",
+    "source_name": "微信公众号 · 夕小瑶科技说",
+    "venue": "微信公众号 · 夕小瑶科技说",
+    "published_at": "2026-12-25T00:13:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
