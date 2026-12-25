@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T22:15:19Z",
+ "updated_at": "2026-12-25T22:35:22Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T22:15:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1093 条；从当前候选池保留的 1093 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T22:35:22Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1095 条；从当前候选池保留的 1095 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1093,
+    "new_items": 1095,
     "total_items": 807,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 13.3,
+     "heat": 13.1,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1868,6 +1868,7 @@
    "mbf1aa411e0a7",
    "mbfaae0d85719",
    "mc004ea6904f4",
+   "mc01842026fcf",
    "mc0206c425bd5",
    "mc069a2e7ef4b",
    "mc074b8832847",
@@ -2018,6 +2019,7 @@
    "mdffa28d71af8",
    "mdfffcad7df21",
    "me00255e091d8",
+   "me01f74ad4de8",
    "me020c4ae1fa4",
    "me072e16fb490",
    "me098d6ba4439",
@@ -25451,6 +25453,50 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "神经网络"
+    ]
+   },
+   {
+    "id": "me01f74ad4de8",
+    "title": "人类引导的虚拟细胞因果知识注入",
+    "original_title": "Human-Guided Causal Knowledge Injection for Virtual Cells.",
+    "summary": "提出一种人类引导的虚拟细胞因果知识注入方法，开发基因相似性感知因果图可视化及混合优化算法，帮助探索概念间因果关系与基因相似性。进一步开发反事实分析策略和可视化以验证并改进因果图，并通过两个真实案例、因果洞察及领域专家反馈证明其有效性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241556/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me01f74ad4de8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me01f74ad4de8.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "IEEE Trans Vis Comput Graph",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 70.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mc01842026fcf",
+    "title": "多尺度微流变学揭示神经支架与脊髓组织的力学不相容性",
+    "original_title": "Multiscale Microrheology Reveals Mechanical Incompatibility between a Neural Scaffold and Spinal Cord Tissue.",
+    "summary": "研究利用原子力显微镜力钳微流变学、本构建模和可解释机器学习，比较干细胞来源脊髓装配体与大鼠白质和灰质。尽管弹性刚度无差异，SCA长期蠕变及有效传输系数更高，分层黏弹性模型显示白质和灰质约比SCA更黏滞、更坚硬；力学相容性指数揭示整体刚度掩盖的差异。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241620/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc01842026fcf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc01842026fcf.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Nano Lett",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
