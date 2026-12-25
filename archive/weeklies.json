@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T00:00:20Z",
+ "updated_at": "2026-12-25T00:05:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T00:00:20Z",
+   "generated_at": "2026-12-25T00:05:16Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 964 条；从当前候选池保留的 964 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 964,
-    "total_items": 828,
+    "total_items": 829,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 142
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 31.0,
+     "heat": 30.9,
      "importance": 76,
      "participant_count": 5,
      "update_count": 5,
