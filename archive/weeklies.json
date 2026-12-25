@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T16:00:16Z",
+ "updated_at": "2026-12-25T16:15:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T16:00:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1084 条；从当前候选池保留的 1084 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T16:15:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1086 条；从当前候选池保留的 1086 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1084,
-    "total_items": 809,
+    "new_items": 1086,
+    "total_items": 772,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 15.9,
+     "heat": 15.8,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1273,6 +1273,7 @@
    "m30e2b1192dd1",
    "m311aff2697a9",
    "m314f65b58d3a",
+   "m320c7a353dc6",
    "m3230aa981b20",
    "m32360c6bd1a2",
    "m32369138bc2e",
@@ -1819,6 +1820,7 @@
    "mb34fbb8e36ea",
    "mb3d1f4db33e0",
    "mb42bb035fb7c",
+   "mb43ee592baaa",
    "mb446143bae0b",
    "mb453690e8550",
    "mb4ff2a098f97",
@@ -23473,8 +23475,8 @@
     "url": "https://arxiv.org/abs/2612.40796",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mce1574d5bc61",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mce1574d5bc61.html",
-    "source_name": "arXiv cs.CV",
-    "venue": "arXiv cs.CV",
+    "source_name": "arXiv cs.RO",
+    "venue": "arXiv cs.RO",
     "published_at": "2026-12-25T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -25251,6 +25253,49 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mb43ee592baaa",
+    "title": "评估用于医学影像的自监督CNN-JEPA表征的可迁移性与鲁棒性",
+    "original_title": "Evaluating Transferability and Robustness of Self-Supervised CNN-JEPA Representations for Medical Imaging",
+    "summary": "利用COVID-19 Radiography数据库的14,814张无标签胸片预训练CNN-JEPA，并以冻结编码器线性探测评估四分类迁移性。在六种输入扰动下用CKA、余弦相似度、邻域重叠和有效秩评估表征稳定性，并分析表征漂移与精度下降的相关性。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774420v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb43ee592baaa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb43ee592baaa.html",
+    "source_name": "bioRxiv · Systems Biology",
+    "venue": "bioRxiv · Systems Biology",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 60.0,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m320c7a353dc6",
+    "title": "自动化构建机制动力学模型助力裂解液无细胞代谢的预测分析",
+    "original_title": "Predictive analysis of lysate-based cell-free metabolism enabled by automated construction of mechanistic kinetic models",
+    "summary": "开发FRENDA工作流，整合蛋白质组、代谢组及生化数据库，自动构建、拟合和分析裂解液无细胞系统动力学模型，并检索或预测动力学参数与代谢物浓度。应用于大肠杆菌转录翻译系统生成57反应模型iMC057，拟合48种条件737个测量值，粒子群优化重现补充、异源酶表达和稀释响应，模拟显示稀释促使代谢向磷酸戊糖途径转移。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774626v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m320c7a353dc6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m320c7a353dc6.html",
+    "source_name": "bioRxiv · Systems Biology",
+    "venue": "bioRxiv · Systems Biology",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "preprint",
+    "score": 57.2,
+    "score_label": "预印本",
+    "tags": [
+     "精准诊断与生物标志物",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
