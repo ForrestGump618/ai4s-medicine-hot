@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T16:15:17Z",
+ "updated_at": "2026-12-25T16:20:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T16:15:17Z",
+   "generated_at": "2026-12-25T16:20:15Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1086 条；从当前候选池保留的 1086 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 1086,
-    "total_items": 772,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 15.8,
+     "heat": 15.7,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -6276,9 +6276,9 @@
    },
    {
     "id": "m1a40de0e2a25",
-    "title": "从定义到验证：基于大语言模型的健康社会决定因素提取实用方法",
+    "title": "从定义到验证：基于LLM提取健康社会决定因素的实用方法",
     "original_title": "From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction",
-    "summary": "研究比较LLM集成方法（council与judge）从4158例临床记录中提取五类健康社会决定因素的准确性。council和judge准确率分别为95.4%和96.9%，独立GPT-5.2为97.0%，仅其相对council的micro-F1优势经Bonferroni校正后仍显著，集成未优于独立GPT-5.2。",
+    "summary": "研究用council与judge两种LLM集成方法，从4158例患者临床记录中提取五类不良健康社会决定因素，并抽样300份评估准确性、精确率、召回率和F1。集成未优于单独GPT-5.2；后者准确率97.0%、micro F1 75.1%、macro F1 77.3%，仅micro F1优势经校正后显著。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a40de0e2a25",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a40de0e2a25.html",
