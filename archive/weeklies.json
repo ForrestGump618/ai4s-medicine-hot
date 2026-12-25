@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T15:05:16Z",
+ "updated_at": "2026-12-25T15:40:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T15:05:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1083 条；从当前候选池保留的 1083 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T15:40:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1084 条；从当前候选池保留的 1084 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1083,
+    "new_items": 1084,
     "total_items": 809,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 16.3,
+     "heat": 16.0,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -1353,6 +1353,7 @@
    "m43e2d733afbd",
    "m43e45ddc5075",
    "m4408d691b06b",
+   "m44120b03c045",
    "m4439b756fd49",
    "m447132e1c7b6",
    "m447bc760cc93",
@@ -25230,6 +25231,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m44120b03c045",
+    "title": "新型胃癌药物使中位生存期翻倍——但重要安全性问题仍待解答",
+    "original_title": "New Gastric Cancer Drug Doubles Median Survivalâbut Important Safety Questions Remain",
+    "summary": "一种新型胃癌药物使患者中位生存期延长一倍，被视为重要进展。但该药仍存在重要安全性问题，有待进一步解答。",
+    "url": "https://trialsitenews.com/p/trialsitenews/new-gastric-cancer-drug-doubles-median-survivalbut-important-safety-questions-remain-0b844ab9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m44120b03c045",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m44120b03c045.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-25T15:37:14Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
