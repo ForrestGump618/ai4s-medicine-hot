@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T00:15:35Z",
+ "updated_at": "2026-12-25T00:20:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T00:15:35Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 964 条；从当前候选池保留的 964 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-25T00:20:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 965 条；从当前候选池保留的 965 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 964,
+    "new_items": 965,
     "total_items": 821,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 142
+    "sources_ok": 141
    },
    "sections": [
     {
@@ -1322,6 +1322,7 @@
    "m3faac46fad72",
    "m40438eb6b44a",
    "m40deed83188f",
+   "m413359a8c041",
    "m41396bc0fc29",
    "m41490ab40fab",
    "m4159c32e1ab7",
@@ -22573,6 +22574,28 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m413359a8c041",
+    "title": "基于机器学习的生育力低下夫妇妊娠预测",
+    "original_title": "Machine learning based pregnancy prediction among subfertile couples",
+    "summary": "该横断面研究利用8607对接受生育治疗夫妇的电子病历数据，经主成分分析将293个以上属性降至23个（含Hunault模型因素），开发并比较机器学习妊娠预测模型。随机森林准确率最高（68.99%），支持向量机为61.03%、贝叶斯网络为60.10%；朴素贝叶斯灵敏度最高（80.92%）。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237656/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m413359a8c041",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m413359a8c041.html",
+    "source_name": "Europe PMC 文献索引",
+    "venue": "Journal of obstetrics and gynaecology : the journal of the Institute of Obstetrics and Gynaecology",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 83.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "横断面研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
