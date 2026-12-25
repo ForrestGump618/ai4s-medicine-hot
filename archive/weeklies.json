@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T04:13:16Z",
+ "updated_at": "2026-12-25T04:22:41Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T04:13:16Z",
+   "generated_at": "2026-12-25T04:22:41Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 975 条；从当前候选池保留的 975 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 975,
-    "total_items": 780,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 149
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -512,9 +512,9 @@
      "event_id": "evt-7d0e25077047",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 27.4,
+     "heat": 22.2,
      "importance": 76,
-     "participant_count": 5,
+     "participant_count": 4,
      "update_count": 7,
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e7ca2f8ce5b",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e7ca2f8ce5b.html",
@@ -19547,8 +19547,8 @@
     "url": "https://arxiv.org/abs/2405.10999",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf268c1f2a49b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf268c1f2a49b.html",
-    "source_name": "arXiv cs.NE",
-    "venue": "arXiv cs.NE",
+    "source_name": "arXiv cs.CL",
+    "venue": "arXiv cs.CL",
     "published_at": "2026-12-24T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
@@ -22756,9 +22756,9 @@
    },
    {
     "id": "mdd235eaa737f",
-    "title": "血液肿瘤FAERS药物警戒安全信号的可扩展确定性及智能体调查",
+    "title": "可扩展的确定性及智能体方法研究FAERS血液肿瘤药物警戒安全信号",
     "original_title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
-    "summary": "研究构建可扩展框架，结合确定性信号检测、多维证据画像和大语言模型智能体，处理约2070万份FAERS报告，在血液肿瘤中调查5223个候选信号，99.9%完成并通过自动验证。外部证据支持41.3%–43.5%的核心药物-事件关联，且支持程度与不成比例性强度几乎无关。",
+    "summary": "研究提出结合确定性信号检测、多维证据分析与大语言模型智能体调查的可扩展框架，用Parquet-DuckDB处理约2070万份FAERS报告。在骨髓瘤、白血病和淋巴瘤中调查5223个候选信号，5220个完成并通过自动验证，外部证据支持41.3–43.5%的核心药物-事件关联。",
     "url": "https://arxiv.org/abs/2612.41316v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdd235eaa737f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdd235eaa737f.html",
@@ -22777,9 +22777,9 @@
    },
    {
     "id": "mca2cf184b7cf",
-    "title": "基于等变神经网络的从小分子到蛋白质的DFT级连续溶剂化",
+    "title": "基于等变神经网络的DFT级连续溶剂化：从小分子到蛋白质",
     "original_title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
-    "summary": "研究提出CosMACE等变神经网络，仅从冻结MACE-OMol特征学习溶质腔静电势，再精确求解屏蔽电荷、σ剖面与介电能量。它在104原子肽上比ωB97M-V/def2-TZVP参考快86倍，单GPU可处理10357原子蛋白，且σ剖面误差中位1%–3%。",
+    "summary": "提出CosMACE等变神经网络，仅从冻结MACE-OMol特征学习溶质腔静电势，再精确求解屏蔽电荷、σ轮廓和介电能量。其在104原子肽上比参考快86倍，单GPU可处理10357原子蛋白质，580原子内分子σ轮廓中位差异1–3%，COSMO-SAC相平衡与DFT表面近乎一致。",
     "url": "https://arxiv.org/abs/2612.40956v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mca2cf184b7cf",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mca2cf184b7cf.html",
@@ -22800,7 +22800,7 @@
     "id": "m9fbd084172ed",
     "title": "DogmaBench：评估AI智能体跨中心法则的跨模态生物分子研究",
     "original_title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
-    "summary": "研究推出开源基准DogmaBench，包含46项源于已发表湿实验的长程任务，覆盖DNA、RNA、蛋白质及跨模态复合物，并在隔离容器中离线验证。15种前沿智能体配置中最佳系统解决67.4%任务，表明编码能力本身不足以保证科学有效性，智能体常搭建可用流程却遗漏关键生物物理约束。",
+    "summary": "推出开源基准DogmaBench，含46项基于已发表湿实验、覆盖DNA、RNA、蛋白质及跨模态复合物的长程任务，在隔离容器中离线验证。15种前沿智能体配置中最佳（Codex/GPT-6.2 Astra）解决67.4%，部分强编码模型低于30%，显示编码能力本身不足以保证科学有效性。",
     "url": "https://arxiv.org/abs/2612.40388v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9fbd084172ed",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9fbd084172ed.html",
