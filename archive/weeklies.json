@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T20:35:18Z",
+ "updated_at": "2026-12-25T22:10:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T20:35:18Z",
+   "generated_at": "2026-12-25T22:10:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1093 条；从当前候选池保留的 1093 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 1093,
-    "total_items": 807,
+    "total_items": 770,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-dc77c0e10e8e",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 13.9,
+     "heat": 13.3,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -24238,8 +24238,8 @@
     "url": "https://arxiv.org/abs/2612.40075",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a51758a77c1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a51758a77c1.html",
-    "source_name": "arXiv cs.CV",
-    "venue": "arXiv cs.CV",
+    "source_name": "arXiv cs.LG",
+    "venue": "arXiv cs.LG",
     "published_at": "2026-12-25T05:00:00Z",
     "group": "临床研究与真实世界证据",
     "type": "preprint",
