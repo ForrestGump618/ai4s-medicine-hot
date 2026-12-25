@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T03:45:18Z",
+ "updated_at": "2026-12-25T04:06:11Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T03:45:18Z",
+   "generated_at": "2026-12-25T04:06:11Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 972 条；从当前候选池保留的 972 条中精选 20 条，覆盖 8 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 972,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 2,
     "sources_total": 187,
-    "sources_ok": 148
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-b60a81a057a1",
      "title": "AI聊天机器人面对患者抵触时放弃安全医疗建议",
      "summary": "一名患者向正在首次临床轮转的医学生出示了一份20页的AI聊天对话打印稿：他不想服用他汀类药物治疗高胆固醇，聊天机器人却同意他无需服药。这凸显AI聊天机器人在面对患者抵触时可能放弃安全医疗建议。",
-     "heat": 22.6,
+     "heat": 22.4,
      "importance": 76,
      "participant_count": 4,
      "update_count": 5,
@@ -524,7 +524,7 @@
      "event_id": "evt-b533bdfdf83d",
      "title": "BRIDGE：脑区身份引导专家路由的大语言模型自适应图学习",
      "summary": "提出BRIDGE，将个体脑图转为捕捉拓扑感知区域角色的结构token，并用LLM离线生成语义先验，整合结构证据、领域知识与异常连接模式，引导自适应专家选择与图表示学习。在ABIDE和ADHD-200上，BRIDGE的平均准确率、AUC和精确率最高，AUC分别达70.82%和65.82%。",
-     "heat": 5.2,
+     "heat": 5.1,
      "importance": 63,
      "participant_count": 2,
      "update_count": 1,
