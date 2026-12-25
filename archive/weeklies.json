@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T14:15:20Z",
+ "updated_at": "2026-12-25T14:20:14Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T14:15:20Z",
+   "generated_at": "2026-12-25T14:20:14Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1080 条；从当前候选池保留的 1080 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 1080,
-    "total_items": 811,
+    "total_items": 773,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -23469,8 +23469,8 @@
     "url": "https://arxiv.org/abs/2612.40796",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mce1574d5bc61",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mce1574d5bc61.html",
-    "source_name": "arXiv cs.RO",
-    "venue": "arXiv cs.RO",
+    "source_name": "arXiv cs.CV",
+    "venue": "arXiv cs.CV",
     "published_at": "2026-12-25T05:00:00Z",
     "group": "临床推理与决策支持",
     "type": "preprint",
