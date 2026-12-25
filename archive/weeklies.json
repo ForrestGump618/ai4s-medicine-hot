@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T11:50:29Z",
+ "updated_at": "2026-12-25T11:55:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T11:50:29Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1074 条；从当前候选池保留的 1074 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-25T11:55:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1079 条；从当前候选池保留的 1079 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1074,
+    "new_items": 1079,
     "total_items": 809,
     "selected_items": 20,
     "groups": 8,
@@ -1116,6 +1116,7 @@
    "m0e8c7dc5c6be",
    "m0e9159367ccb",
    "m0ebd7431d245",
+   "m0efcaf0990a9",
    "m0f1eb93b7c50",
    "m0f360a5be42e",
    "m0f6d12f0374e",
@@ -1243,6 +1244,7 @@
    "m2af7c7c3dc54",
    "m2b2990b41010",
    "m2b40c16de42c",
+   "m2b7ca8b3dc07",
    "m2b9a25adcac0",
    "m2bc5fe129476",
    "m2bed058e335e",
@@ -1266,6 +1268,7 @@
    "m305410bf0fd8",
    "m306707edd799",
    "m3079b85d4c9d",
+   "m30b5769285e6",
    "m30e2b1192dd1",
    "m311aff2697a9",
    "m314f65b58d3a",
@@ -1389,6 +1392,7 @@
    "m4c4a6540a29a",
    "m4c6ab37e2102",
    "m4cdbe1753304",
+   "m4d5d51bd6fb7",
    "m4d7fee9c3780",
    "m4dba5f751dc8",
    "m4e4780c65ba1",
@@ -1479,6 +1483,7 @@
    "m63a89f5ac857",
    "m63bf0e23c548",
    "m63d174c98a3f",
+   "m6414e8b31921",
    "m6423d6bd03de",
    "m646078d314a8",
    "m647cd9e6a7dd",
@@ -25036,6 +25041,108 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m0efcaf0990a9",
+    "title": "Foresee 以 4.78 亿美元交易将 ALDH2 全球权益授予 Mitovera",
+    "original_title": "Foresee Pharmaceuticals grants Mitovera global ALDH2 rights in $478m deal",
+    "summary": "Foresee USA 与 Mitovera 签署全球许可协议，将获 500 万美元首付和最高 4.73 亿美元里程碑付款，并持有对方 19% 股权，另有分级特许权使用费。Mitovera 负责 ALDH2 激活剂项目的未来成本，交易预计增加 Foresee 营运资金和股东权益。",
+    "url": "https://www.pharmaceutical-business-review.com/news/foresee-mitovera-aldh2-rights/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0efcaf0990a9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0efcaf0990a9.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-24T08:36:35Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m30b5769285e6",
+    "title": "Formation Bio 与 Medivir 签署 3.975 亿美元许可协议",
+    "original_title": "Formation Bio signs $397.5m licensing agreement with Medivir",
+    "summary": "Medivir 通过全资子公司 OsteoCat 向 Formation Bio 授权，将获 3000 万美元首付、最高 3.675 亿美元里程碑付款及分级特许权使用费。Formation Bio 将经新设实体 Greenpoint Bio 推进 MIV-711 用于一种未披露的肌肉骨骼疾病，以及成骨不全症和 Perthes 病两种罕见骨病。",
+    "url": "https://www.pharmaceutical-business-review.com/news/formation-bio-signs-397-5m-licensing/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30b5769285e6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30b5769285e6.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-23T12:55:57Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 55.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6414e8b31921",
+    "title": "Gilead 的 CAR-T 疗法 Zenddmya 获 FDA 批准治疗血癌",
+    "original_title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer",
+    "summary": "FDA 批准 Gilead 的 CAR-T 疗法 Zenddmya，用于既往接受至少三线治疗（含抗 CD38 单抗、免疫调节剂和蛋白酶体抑制剂）的多发性骨髓瘤。批准基于 II 期 iMMagine-1 试验的缓解率数据，单次输注，严重细胞因子释放综合征和神经毒性发生率低。",
+    "url": "https://www.pharmaceutical-business-review.com/news/gileads-car-t-cell-therapy-zenddmya-secures/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6414e8b31921",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6414e8b31921.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-23T12:48:23Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "news",
+    "score": 47.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m2b7ca8b3dc07",
+    "title": "Salubris 与 cAMPfield 就口服 IBD 疗法签署 8.25 亿美元许可协议",
+    "original_title": "Salubris and cAMPfield sign $825m licence deal for oral IBD therapy",
+    "summary": "Salubris 将 CAMP002 授权给 cAMPfield，将获 4500 万美元首付及近期付款、里程碑付款和分级特许权使用费，总额最高 8.25 亿美元。cAMPfield 计划 2027 年启动 I 期试验，将口服靶向 α4β7 整合素的疗法用于炎症性肠病。",
+    "url": "https://www.pharmaceutical-business-review.com/news/salubris-and-campfield-sign-825m-licence-deal-for-oral-ibd-therapy/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b7ca8b3dc07",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b7ca8b3dc07.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-22T12:53:04Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 43.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4d5d51bd6fb7",
+    "title": "Amgen 与 Soufflé 签署 71 亿美元 siRNA 药物发现合作",
+    "original_title": "Amgen partners with Soufflé in $7.1bn siRNA medicines discovery deal",
+    "summary": "Amgen 将向 Soufflé 支付 5 亿美元首付并计划另作 1.5 亿至 2 亿美元股权投资，Soufflé 另有资格获最高 63.5 亿美元里程碑付款，双方均可获销售分成。合作扩展至肝脏以外的疾病，结合 Amgen 抗体工程与 Soufflé 的 REMEDY 递送平台，但不包括骨骼肌和心肌细胞类型。",
+    "url": "https://www.pharmaceutical-business-review.com/news/amgen-partners-with-souffle-in-7-1bn-sirna-medicines-discovery-deal/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4d5d51bd6fb7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4d5d51bd6fb7.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-22T12:53:03Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 48.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态",
+     "蛋白质设计"
     ]
    }
   ]
