@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T22:05:20Z",
+ "updated_at": "2026-12-26T23:00:47Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T22:05:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1147 条；从当前候选池保留的 1147 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T23:00:47Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1148 条；从当前候选池保留的 1148 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1147,
+    "new_items": 1148,
     "total_items": 812,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -1737,6 +1737,7 @@
    "m9e1db971ae7c",
    "m9e2ebcd8bf7b",
    "m9e540e26911a",
+   "m9e67fffe497f",
    "m9ea96fb537be",
    "m9f018a4ba28f",
    "m9f0c1dc40667",
@@ -26643,6 +26644,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m9e67fffe497f",
+    "title": "纽约州儿童社区机会与哮喘相关急性医疗利用",
+    "original_title": "Neighborhood Opportunity and Asthma-Related Acute Care Utilization Among Children in New York State.",
+    "summary": "这项回顾性队列研究纳入2023年纽约州57,100名2-17岁哮喘儿童，其中59.3%居住在低机会社区。风险调整后，较高的总体社区机会与每千名儿童减少27.07次急诊就诊和6.49次住院相关，且关联在不同子领域间存在差异。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242746/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9e67fffe497f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9e67fffe497f.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ann Am Thorac Soc",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
