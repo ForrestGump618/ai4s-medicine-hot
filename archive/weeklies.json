@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T16:35:18Z",
+ "updated_at": "2026-12-26T16:40:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T16:35:18Z",
+   "generated_at": "2026-12-26T16:40:19Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1146 条；从当前候选池保留的 1146 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1146,
@@ -332,9 +332,9 @@
       },
       {
        "id": "m0ad0235e090c",
-       "title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
+       "title": "必需大肠杆菌蛋白YdcD的晶体结构及AI预测模型评估",
        "original_title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
-       "summary": "These results indicate that molecular-replacement performance depends not only on overall structural similarity but also on local model accuracy and search-model preparation.",
+       "summary": "研究解析了必需大肠杆菌蛋白YdcD的2.0 Å晶体结构，呈紧凑的β-夹心/双翼折叠。比较五种AI预测模型发现AlphaFold3与实验结构最接近，且基于置信度的修剪可改善多种模型的分子置换结果。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43242574/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ad0235e090c",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ad0235e090c.html",
@@ -26581,9 +26581,9 @@
    },
    {
     "id": "m0ad0235e090c",
-    "title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
+    "title": "必需大肠杆菌蛋白YdcD的晶体结构及AI预测模型评估",
     "original_title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
-    "summary": "These results indicate that molecular-replacement performance depends not only on overall structural similarity but also on local model accuracy and search-model preparation.",
+    "summary": "研究解析了必需大肠杆菌蛋白YdcD的2.0 Å晶体结构，呈紧凑的β-夹心/双翼折叠。比较五种AI预测模型发现AlphaFold3与实验结构最接近，且基于置信度的修剪可改善多种模型的分子置换结果。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242574/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ad0235e090c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ad0235e090c.html",
@@ -26603,9 +26603,9 @@
    },
    {
     "id": "m25926b548988",
-    "title": "Prenatal Chromosomal Microarray Analysis in the NIPT Era: Phenotype Dictates Diagnostic Yield as Pathogenic CNVs Predominate.",
+    "title": "NIPT时代的产前染色体微阵列分析：表型决定诊断率且致病性CNV占主导",
     "original_title": "Prenatal Chromosomal Microarray Analysis in the NIPT Era: Phenotype Dictates Diagnostic Yield as Pathogenic CNVs Predominate.",
-    "summary": "The widespread adoption of non-invasive prenatal testing (NIPT) has fundamentally altered the referral landscape for invasive diagnosis.",
+    "summary": "一项9年回顾性队列研究分析7551例羊水CMA样本，其中2437例按超声表型分层，MSM的CMA阳性率最高（24.35%），其次为SA、ISM和OUA。在结构异常组中，非整倍体检出保持稳定，但致病性CNV绝对数增加逾四倍。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242570/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m25926b548988",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m25926b548988.html",
