@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T10:05:19Z",
+ "updated_at": "2026-12-26T10:40:54Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T10:05:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1132 条；从当前候选池保留的 1132 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T10:40:54Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1136 条；从当前候选池保留的 1136 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1132,
-    "total_items": 833,
+    "new_items": 1136,
+    "total_items": 808,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1160,6 +1160,7 @@
    "m199c7644f1a3",
    "m19c2625b5218",
    "m19f994acc52b",
+   "m19fb4dac3531",
    "m1a40de0e2a25",
    "m1acd176e10f1",
    "m1b43474099d1",
@@ -1809,6 +1810,7 @@
    "mac765033afe0",
    "mac883cc9f2ad",
    "mac965fcccbf1",
+   "macab9d1904f3",
    "mad479a754b63",
    "mad6b88f90ba0",
    "mad8070cabeba",
@@ -1850,6 +1852,7 @@
    "mb74eb36a5cd3",
    "mb784c78ba942",
    "mb7876bbb2354",
+   "mb7a66a6188bd",
    "mb7ce836497f9",
    "mb87afcb9a75d",
    "mb8d5dacb3428",
@@ -2151,6 +2154,7 @@
    "mfa8c3419db44",
    "mfafa0129eda0",
    "mfb3a6a2ca603",
+   "mfb72639703ef",
    "mfb87c1ce290a",
    "mfb959ba942d7",
    "mfbe647b76a38",
@@ -26313,6 +26317,94 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "macab9d1904f3",
+    "title": "DynaAllo：利用蛋白质语言模型和动力学增强图学习的变构位点预测",
+    "original_title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning.",
+    "summary": "变构位点是介导远程功能调控的重要蛋白区域和药物靶点，但现有计算方法多依赖静态结构或预定义几何口袋。DynaAllo融合LoRA适配语言模型的序列表征、局部结构及简正模动态耦合特征，以GATv2进行残基级分类；消融显示多源信息有益，在D24测试集SEN 0.682、F1 0.528。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/macab9d1904f3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/macab9d1904f3.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Chem Inf Model",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 74.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m19fb4dac3531",
+    "title": "3.0与5.0 T加速神经黑色素敏感MRI：AI辅助压缩感知与深度学习重建的方案优化及定量可行性",
+    "original_title": "Accelerated Neuromelanin-Sensitive MRI at 3.0 and 5.0 T: Protocol Optimization and Quantitative Feasibility Using AI-Assisted Compressed Sensing and Deep Learning Reconstruction.",
+    "summary": "该前瞻性研究纳入39名健康志愿者，在3.0与5.0 T优化AI辅助压缩感知联合深度学习重建的神经黑色素敏感MRI方案，并评估5.0 T蓝斑定量可行性。读者间一致性达到良好至优秀（ICC 0.714–0.951，Fleiss' kappa 0.714–0.897）。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242308/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19fb4dac3531",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19fb4dac3531.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Magn Reson Imaging",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 78.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mfb72639703ef",
+    "title": "下咽鳞状细胞癌患者的疾病特异性生存：机器学习模型",
+    "original_title": "Disease-specific survival in patients with hypopharyngeal squamous cell carcinoma: a machine learning model.",
+    "summary": "研究基于SEER的810例晚期下咽鳞状细胞癌患者构建多参数机器学习模型以预测疾病特异性生存，并比较不同解剖亚部位及分析预后变量贡献。模型AUC为0.62；较低淋巴结分期、非单纯放疗、T3分期和已婚状态与较好预测表现相关，亚部位未进入主要预测变量。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242256/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfb72639703ef",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfb72639703ef.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Acta Otolaryngol",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 78.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mb7a66a6188bd",
+    "title": "3 T下人脑加速定量T1与大分子质子分数成像",
+    "original_title": "Accelerated Quantitative T1 and Macromolecular Proton Fraction in the Human Brain at 3 T.",
+    "summary": "研究比较CAIPI-DL、压缩感知与常规CAIPI加速策略，以加速3 T下1 mm各向同性联合T1-大分子质子分数定量脑成像；6名健康受试者参与。CAIPI-DL加权图像降噪最佳、压缩感知次之，二者均降低定量图离散度；CAIPI-DL的ROI中位T1-MPF与CAIPI一致，压缩感知跨会话重复性最高（变异<2.9%）。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242257/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb7a66a6188bd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb7a66a6188bd.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Magn Reson Med",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
