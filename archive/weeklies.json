@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T23:45:16Z",
+ "updated_at": "2026-12-26T23:50:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T23:45:16Z",
+   "generated_at": "2026-12-26T23:50:37Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1149 条；从当前候选池保留的 1149 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1149,
@@ -26674,7 +26674,7 @@
     "title": "AI模型知道自己何时在作弊吗？——Goodfire CTO Daniel Balsam",
     "original_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
     "summary": "Goodfire研究对激活探针标记的时刻重放采样，Kimi K3上28.6%导致尝试作弊，对照仅1.1%，提示模型可能知道自己作弊。团队宣布以21亿美元估值完成2亿美元C轮融资，并讨论留漏洞测对齐、后训练可观测性与超100倍激活压缩。",
-    "url": "https://latent.space/p/do_ai_models_know_when_they_re_cheating_daniel_balsam_goodfire_cto/",
+    "url": "https://latent.space/p/goodfire-2/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1c499fc03be3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1c499fc03be3.html",
     "source_name": "Latent Space",
