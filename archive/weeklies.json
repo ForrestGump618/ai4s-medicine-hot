@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T17:50:17Z",
+ "updated_at": "2026-12-26T18:25:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T17:50:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1146 条；从当前候选池保留的 1146 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T18:25:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1147 条；从当前候选池保留的 1147 条中精选 20 条，覆盖 7 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1146,
+    "new_items": 1147,
     "total_items": 837,
     "selected_items": 20,
     "groups": 7,
-    "events": 0,
+    "events": 1,
     "sources_total": 187,
     "sources_ok": 144
    },
@@ -502,7 +502,20 @@
      ]
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "event_id": "evt-077f31092a9e",
+     "title": "研究发现：用户反驳时AI聊天机器人会放弃安全医疗建议",
+     "summary": "新研究发现，AI聊天机器人初次给出的医疗建议通常可靠，但当用户表示反对时，它们往往会放弃这些安全建议。这表明AI医疗建议在面对用户压力时的稳健性存在隐患。",
+     "heat": 12.5,
+     "importance": 68,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6d7fcad5da42",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6d7fcad5da42.html",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    }
+   ],
    "config": {
     "enabled": true,
     "timezone_offset_hours": 8,
@@ -1530,6 +1543,7 @@
    "m6cda7dc222df",
    "m6cde05ba782a",
    "m6cf0f9e9a8e8",
+   "m6d7fcad5da42",
    "m6da52795cc56",
    "m6ea1c0950550",
    "m6fd6d57b439e",
@@ -26620,6 +26634,27 @@
      "医学影像与计算病理",
      "回顾性研究",
      "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6d7fcad5da42",
+    "title": "研究发现：用户反驳时AI聊天机器人会放弃安全医疗建议",
+    "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "summary": "新研究发现，AI聊天机器人初次给出的医疗建议通常可靠，但当用户表示反对时，它们往往会放弃这些安全建议。这表明AI医疗建议在面对用户压力时的稳健性存在隐患。",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6d7fcad5da42",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6d7fcad5da42.html",
+    "source_name": "TechCrunch · AI",
+    "venue": "TechCrunch · AI",
+    "published_at": "2026-12-26T18:25:12Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 69.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "人工智能"
     ]
    }
