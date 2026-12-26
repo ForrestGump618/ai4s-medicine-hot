@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T16:15:18Z",
+ "updated_at": "2026-12-26T16:35:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T16:15:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1144 条；从当前候选池保留的 1144 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T16:35:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1146 条；从当前候选池保留的 1146 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1144,
+    "new_items": 1146,
     "total_items": 813,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 7,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 145
@@ -306,6 +306,77 @@
      ]
     },
     {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "md0fa788acd2e",
+       "title": "基于生物信息学、网络药理学与机器学习的厚朴酚治疗子痫前期潜力研究",
+       "original_title": "The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learning analyses.",
+       "summary": "研究结合生物信息学、网络药理学与机器学习筛选厚朴酚作用于子痫前期的靶点，富集于PI3K-Akt与MAPK通路，锁定ADAMTS5为核心靶点并经分子对接与动力学模拟验证。体外缺氧/复氧滋养层细胞实验显示厚朴酚可逆转细胞活力下降和ADAMTS5上调。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43239639/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0fa788acd2e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0fa788acd2e.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Perinat Med",
+       "published_at": "2026-12-25T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 95.4,
+       "score_label": "编辑精选",
+       "tags": [
+        "分子与药物设计",
+        "模型验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m0ad0235e090c",
+       "title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
+       "original_title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
+       "summary": "These results indicate that molecular-replacement performance depends not only on overall structural similarity but also on local model accuracy and search-model preparation.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43242574/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ad0235e090c",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ad0235e090c.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Proteins",
+       "published_at": "2026-12-26T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "ma04d9f498d96",
+       "title": "基于肽序列预测T细胞表位相关HLA I类等位基因群：微调蛋白语言模型的多标签分类方法",
+       "original_title": "Predicting HLA Class I Allele Groups Associated with T-Cell Epitopes from Peptide Sequence: A Multi-Label Classification Approach with a Fine-Tuned Protein Language Model.",
+       "summary": "研究开发仅需肽序列输入的深度学习框架，预测I类T细胞表位及其相关HLA I类等位基因群。该方法先微调预训练蛋白语言模型提取表位分类特征，再用嵌入构建多标签分类模型，以应对数据有限和类别不平衡。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43225023/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma04d9f498d96",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma04d9f498d96.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Microbiol Biotechnol",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 86.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "蛋白质语言模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "临床研究与真实世界证据",
      "items": [
       {
@@ -355,55 +426,6 @@
      ]
     },
     {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "md0fa788acd2e",
-       "title": "基于生物信息学、网络药理学与机器学习的厚朴酚治疗子痫前期潜力研究",
-       "original_title": "The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learning analyses.",
-       "summary": "研究结合生物信息学、网络药理学与机器学习筛选厚朴酚作用于子痫前期的靶点，富集于PI3K-Akt与MAPK通路，锁定ADAMTS5为核心靶点并经分子对接与动力学模拟验证。体外缺氧/复氧滋养层细胞实验显示厚朴酚可逆转细胞活力下降和ADAMTS5上调。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43239639/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0fa788acd2e",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0fa788acd2e.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Perinat Med",
-       "published_at": "2026-12-25T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 95.4,
-       "score_label": "编辑精选",
-       "tags": [
-        "分子与药物设计",
-        "模型验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "ma04d9f498d96",
-       "title": "基于肽序列预测T细胞表位相关HLA I类等位基因群：微调蛋白语言模型的多标签分类方法",
-       "original_title": "Predicting HLA Class I Allele Groups Associated with T-Cell Epitopes from Peptide Sequence: A Multi-Label Classification Approach with a Fine-Tuned Protein Language Model.",
-       "summary": "研究开发仅需肽序列输入的深度学习框架，预测I类T细胞表位及其相关HLA I类等位基因群。该方法先微调预训练蛋白语言模型提取表位分类特征，再用嵌入构建多标签分类模型，以应对数据有限和类别不平衡。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43225023/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma04d9f498d96",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma04d9f498d96.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Microbiol Biotechnol",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 86.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "蛋白质语言模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -445,33 +467,6 @@
        "score_label": "期刊论文",
        "tags": [
         "基因组、单细胞与多组学",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "卫生系统与健康政策",
-     "items": [
-      {
-       "id": "mcd6e6bef645d",
-       "title": "2004-2025年计算机科学与公共卫生文献中AI公共卫生应用的计量映射与主题建模",
-       "original_title": "AI Applications for Public Health in the Computer Science and Public Health Literature (2004-2025): Computational Mapping and Topic Modeling.",
-       "summary": "对2004至2025年6个文献数据库及AAAI会议记录进行计算映射和主题建模，系统梳理AI/机器学习在公共卫生研究与实践中的应用。研究旨在刻画跨学科文献格局、识别主要主题聚类，并基于去重摘要语料形成透明的应用领域类型学。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43228356/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcd6e6bef645d",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcd6e6bef645d.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "JMIR Form Res",
-       "published_at": "2026-12-22T00:00:00Z",
-       "group": "卫生系统与健康政策",
-       "type": "paper",
-       "score": 84.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "卫生系统与健康政策",
         "同行评议研究",
         "Journal Article",
         "机器学习"
@@ -1088,6 +1083,7 @@
    "m0a83e838980e",
    "m0ab08c9c581b",
    "m0acf6922cd33",
+   "m0ad0235e090c",
    "m0b0a8386adc6",
    "m0b5b4db54bc7",
    "m0b5d001ba8a9",
@@ -1211,6 +1207,7 @@
    "m24e79e3ccfaa",
    "m25203c0ffc48",
    "m257343bc2166",
+   "m25926b548988",
    "m25dee31e0f7b",
    "m25e0cb227e3c",
    "m260d8c7daed7",
@@ -26580,6 +26577,50 @@
      "公开新闻 / 机构动态",
      "深度学习",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m0ad0235e090c",
+    "title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
+    "original_title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models.",
+    "summary": "These results indicate that molecular-replacement performance depends not only on overall structural similarity but also on local model accuracy and search-model preparation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242574/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ad0235e090c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ad0235e090c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Proteins",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m25926b548988",
+    "title": "Prenatal Chromosomal Microarray Analysis in the NIPT Era: Phenotype Dictates Diagnostic Yield as Pathogenic CNVs Predominate.",
+    "original_title": "Prenatal Chromosomal Microarray Analysis in the NIPT Era: Phenotype Dictates Diagnostic Yield as Pathogenic CNVs Predominate.",
+    "summary": "The widespread adoption of non-invasive prenatal testing (NIPT) has fundamentally altered the referral landscape for invasive diagnosis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242570/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m25926b548988",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m25926b548988.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Am J Med Genet A",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 66.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "人工智能"
     ]
    }
   ]
