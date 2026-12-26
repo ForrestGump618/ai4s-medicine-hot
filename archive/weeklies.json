@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T12:25:18Z",
+ "updated_at": "2026-12-26T13:00:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T12:25:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1139 条；从当前候选池保留的 1139 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T13:00:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1140 条；从当前候选池保留的 1140 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1139,
-    "total_items": 810,
+    "new_items": 1140,
+    "total_items": 811,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1784,6 +1784,7 @@
    "ma5ebd5767aa9",
    "ma607f902fdff",
    "ma61555a92cfa",
+   "ma61b0240b387",
    "ma6867165e80d",
    "ma69d68974b43",
    "ma6e3a9ee4710",
@@ -26471,6 +26472,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "ma61b0240b387",
+    "title": "COVID-19疫苗伤害补偿：法律论文呼吁国会修复失灵体系",
+    "original_title": "COVID-19 Vaccine Injury Compensation: Legal Paper Calls on Congress to Fix a Failing System",
+    "summary": "该法律论文聚焦COVID-19疫苗伤害补偿问题，指出当前补偿体系存在失灵。论文呼吁美国国会采取行动修复这一体系。",
+    "url": "https://trialsitenews.com/p/trialsitenews/covid-19-vaccine-injury-compensation-legal-paper-calls-on-congress-to-fix-a-failing-system-796b6769",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma61b0240b387",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma61b0240b387.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-26T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
