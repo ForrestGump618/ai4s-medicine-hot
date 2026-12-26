@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T04:45:15Z",
+ "updated_at": "2026-12-26T05:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T04:45:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1123 条；从当前候选池保留的 1123 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-26T05:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1127 条；从当前候选池保留的 1127 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1123,
-    "total_items": 825,
+    "new_items": 1127,
+    "total_items": 826,
     "selected_items": 20,
     "groups": 8,
-    "events": 1,
+    "events": 0,
     "sources_total": 187,
     "sources_ok": 143
    },
@@ -507,20 +507,7 @@
      ]
     }
    ],
-   "events": [
-    {
-     "event_id": "evt-f6e62cd42d3d",
-     "title": "基于大语言模型的假名化实体解析",
-     "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 5.0,
-     "importance": 63,
-     "participant_count": 2,
-     "update_count": 3,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4d18c795b88",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4d18c795b88.html",
-     "url": "https://arxiv.org/abs/2612.38044"
-    }
-   ],
+   "events": [],
    "config": {
     "enabled": true,
     "timezone_offset_hours": 8,
@@ -1310,6 +1297,7 @@
    "m378c99593d3a",
    "m37bea098f1ab",
    "m37becdbf5d76",
+   "m383456abf0f2",
    "m38ebb0f596d7",
    "m39031779b4b5",
    "m397ff57910ce",
@@ -1490,6 +1478,7 @@
    "m626e8e1ce1bb",
    "m62bbcbc6dadf",
    "m62db1a570724",
+   "m63135204f5d4",
    "m632d862c0af6",
    "m6337009159dc",
    "m63635974ae6b",
@@ -1542,6 +1531,7 @@
    "m6fd6d57b439e",
    "m6ffaf8a6a2b1",
    "m7044d6eb751c",
+   "m70b62f202676",
    "m70c91e841995",
    "m70e270a81b9c",
    "m70f3af9c4bba",
@@ -1615,6 +1605,7 @@
    "m80043df10b09",
    "m8009a9f12f5f",
    "m80302392f013",
+   "m814157cedaca",
    "m819439f99a6b",
    "m81b4ef737ee7",
    "m81bb4a1254be",
@@ -26126,6 +26117,91 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m70b62f202676",
+    "title": "引用Anthropic的Sholto Douglas",
+    "original_title": "Quoting Sholto Douglas, Anthropic",
+    "summary": "Anthropic的Sholto Douglas回应称，模型5.6虽是最聪明的可用模型，却对规则、法律和护栏过度偏执，成为内部生产力的最大阻碍。他建议定期清理模型自设规则，并让其检查是否过度遵守偶然提及的约束。",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m70b62f202676",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m70b62f202676.html",
+    "source_name": "Simon Willison · 博客",
+    "venue": "Simon Willison · 博客",
+    "published_at": "2026-12-26T05:10:47Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 65.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m814157cedaca",
+    "title": "冲进全球第一梯队的元宝搜索，到底有多能打？",
+    "original_title": "冲进全球第一梯队的元宝搜索，到底有多能打？",
+    "summary": "据Artificial Analysis搜索指数，腾讯元宝搜索旗舰版以82分进入全球第一梯队、位列国内第一，BrowseComp准确度92分并列第三。通用版得80分，每任务平均成本0.022美元、耗时18.7秒。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083275&idx=1&sn=abc970f08b5d525d0cf927d16f13dc81",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m814157cedaca",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m814157cedaca.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-26T03:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 67.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m63135204f5d4",
+    "title": "AI Agent有自己的操作系统了，连屏幕都能按需生成",
+    "original_title": "AI Agent有自己的操作系统了，连屏幕都能按需生成",
+    "summary": "开发者Theo发布专为AI Agent优化的开源操作系统t3os，基于Ubuntu 26.04改造。其测试称相比macOS，工具调用错误减少超70%、权限错误降至零，GUI任务完成速度最高达2倍，并行Agent数量最多达3倍。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083275&idx=2&sn=a1d0fb704b563858a13c05ad5c284fe1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m63135204f5d4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m63135204f5d4.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-26T03:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m383456abf0f2",
+    "title": "倒计时1天！2027 AI 进化峰会，明天现场见",
+    "original_title": "倒计时1天！2027 AI 进化峰会，明天现场见",
+    "summary": "2027 AI进化峰会将于12月26日在上海张江科学会堂举行，近20位AI前沿探索者将齐聚张江AI创新小镇，探讨下一轮智能跃迁的关键变量。文章提供参会时间、地点及报名指引。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083169&idx=1&sn=3aff87f56815be41db79c1b1fa1fc567",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m383456abf0f2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m383456abf0f2.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-25T12:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
