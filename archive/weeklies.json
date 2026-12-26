@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T11:50:16Z",
+ "updated_at": "2026-12-26T12:25:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T11:50:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1138 条；从当前候选池保留的 1138 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T12:25:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1139 条；从当前候选池保留的 1139 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1138,
-    "total_items": 809,
+    "new_items": 1139,
+    "total_items": 810,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -2033,6 +2033,7 @@
    "mdd852d072b9d",
    "mddbabd5f4246",
    "mde016ad5d957",
+   "mde52b40fea2a",
    "mde5b22b4502a",
    "mde808bc615aa",
    "mdebc823a9cfa",
@@ -26444,6 +26445,27 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mde52b40fea2a",
+    "title": "AI去年在科学论文中生成逾10万条虚假引用，同行评审漏掉近半",
+    "original_title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+    "summary": "《自然》一项研究估计，仅2025年语言模型就在研究论文中生成了逾10万条虚假引用，加州大学伯克利分校称同行评审漏掉了其中近半数。该问题在与AI密切相关的领域以及小型研究团队中尤为突出。",
+    "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mde52b40fea2a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mde52b40fea2a.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-26T11:32:50Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
