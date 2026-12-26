@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T14:00:18Z",
+ "updated_at": "2026-12-26T15:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T14:00:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1142 条；从当前候选池保留的 1142 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T15:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1144 条；从当前候选池保留的 1144 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1142,
+    "new_items": 1144,
     "total_items": 812,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1091,6 +1091,7 @@
    "m0b0a8386adc6",
    "m0b5b4db54bc7",
    "m0b5d001ba8a9",
+   "m0b5f4451faa6",
    "m0b9bdad5d540",
    "m0b9cf6624894",
    "m0bc5f8dc465d",
@@ -2011,6 +2012,7 @@
    "md85608d2f57c",
    "md8887fc0dba5",
    "md908e9f70d46",
+   "md966626aa391",
    "md983b954fc49",
    "md9c13d66fdde",
    "md9c9af374f5a",
@@ -26535,6 +26537,49 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md966626aa391",
+    "title": "阿里推出工业级多模态Agent安全基准，下载量近7万",
+    "original_title": "近7万下载量！阿里工业级多模态Agent安全基准火了",
+    "summary": "阿里安全团队推出MMA-SafetyBench多模态Agent安全基准，覆盖网页、桌面、手机、文档、视频五类场景，含1083条对抗轨迹，已被NeurIPS 2026录用。评估九个视觉语言模型显示攻击成功率普遍较高，GPT-5桌面GUI场景达75.12%，凸显视觉入口安全短板。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724909&idx=2&sn=59d7c8b49db702848e6cc3cec3ac7fb2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md966626aa391",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md966626aa391.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-26T13:22:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 67.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m0b5f4451faa6",
+    "title": "CNN也能循环：计算量不到一半，反超循环Transformer",
+    "original_title": "CNN也能玩Loop？不到一半计算量，反超循环Transformer",
+    "summary": "约翰斯·霍普金斯大学团队提出Looped ConvNeXt，将权重共享循环用于CNN，参数量相近下仅4.46 GFLOPs即在ImageNet-1K达80.95%准确率，超过10.11 GFLOPs循环ViT的79.50%。该优势也见于自监督学习和图像生成任务。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724909&idx=1&sn=fe091fbd8ce3fc989c4559ab7fdf69d0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0b5f4451faa6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0b5f4451faa6.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-26T13:22:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 58.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "深度学习",
+     "神经网络"
     ]
    }
   ]
