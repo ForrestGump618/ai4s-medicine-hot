@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T04:35:30Z",
+ "updated_at": "2026-12-26T04:40:27Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T04:35:30Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1122 条；从当前候选池保留的 1122 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-26T04:40:27Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1123 条；从当前候选池保留的 1123 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1122,
+    "new_items": 1123,
     "total_items": 825,
     "selected_items": 20,
     "groups": 8,
@@ -512,7 +512,7 @@
      "event_id": "evt-f6e62cd42d3d",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 5.1,
+     "heat": 5.0,
      "importance": 63,
      "participant_count": 2,
      "update_count": 3,
@@ -1509,6 +1509,7 @@
    "m66e11c58d8f2",
    "m6715fc98880d",
    "m673b54014555",
+   "m67545f1b9b7d",
    "m6756d8f10a95",
    "m6776b5cd0a25",
    "m67cf255847e4",
@@ -26104,6 +26105,27 @@
      "多中心研究",
      "Journal Article",
      "多模态模型"
+    ]
+   },
+   {
+    "id": "m67545f1b9b7d",
+    "title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+    "original_title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+    "summary": "On RheumBench, a rheumatology benchmark of 70 diagnostic cases and 30 management questions, DR.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m67545f1b9b7d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m67545f1b9b7d.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 49.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
