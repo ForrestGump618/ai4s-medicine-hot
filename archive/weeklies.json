@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T07:55:18Z",
+ "updated_at": "2026-12-26T08:00:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T07:55:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1127 条；从当前候选池保留的 1127 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T08:00:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1128 条；从当前候选池保留的 1128 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1127,
-    "total_items": 809,
+    "new_items": 1128,
+    "total_items": 810,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1375,6 +1375,7 @@
    "m49ce147411b8",
    "m49ed6db57ac0",
    "m4a0c617db969",
+   "m4aaa25707357",
    "m4ada51a2d048",
    "m4b15c0f668ab",
    "m4b467d796252",
@@ -26202,6 +26203,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m4aaa25707357",
+    "title": "人工智能虚拟细胞：跨越模态、尺度、背景与扰动，从测量到决策",
+    "original_title": "Artificial Intelligence Virtual Cells: From Measurements to Decisions Across Modality, Scale, Context, and Perturbation",
+    "summary": "人工智能虚拟细胞从多模态、多尺度测量预测细胞状态及扰动响应，但数据泄漏、跨尺度联系不足与剂量/时间/组合覆盖稀疏可使评分难以体现生物学价值。作者提出共享细胞状态潜变量表示及算子，并围绕模态、尺度、背景、扰动四类迁移组织评估，以白血病组合基因激活示例说明数据划分与加性基线决定结论。",
+    "url": "https://doi.org/10.1002/mef2.70112",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4aaa25707357",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4aaa25707357.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "MedComm – Future Medicine",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 75.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
     ]
    }
   ]
