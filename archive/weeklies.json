@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T04:40:27Z",
+ "updated_at": "2026-12-26T04:45:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T04:40:27Z",
+   "generated_at": "2026-12-26T04:45:15Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1123 条；从当前候选池保留的 1123 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 1123,
@@ -26087,9 +26087,9 @@
    },
    {
     "id": "m143bde69b24d",
-    "title": "Prediction of checkpoint inhibitor pneumonitis at first response assessment using chest CT delta-habitat features and clinical parameters in NSCLC: A multicenter retrospective study.",
+    "title": "基于胸部CT栖息地变化特征与临床参数在首次疗效评估时预测NSCLC免疫检查点抑制剂相关肺炎：多中心回顾性研究",
     "original_title": "Prediction of checkpoint inhibitor pneumonitis at first response assessment using chest CT delta-habitat features and clinical parameters in NSCLC: A multicenter retrospective study.",
-    "summary": "Age, direct bilirubin, and basophil count met the univariable screening criterion, whereas only age remained independently associated with CIP after multivariable adjustment.",
+    "summary": "该多中心回顾性研究纳入346例接受免疫检查点抑制剂治疗的NSCLC患者，整合基线临床参数与治疗前及首次随访胸部CT的Delta-Habitat特征，构建预测后续免疫相关肺炎的多模态模型。模型以首次疗效评估为预测节点，采用ExtraTrees分类器并联合临床变量形成联合模型，通过外部中心队列验证区分度。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43241654/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m143bde69b24d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m143bde69b24d.html",
@@ -26109,9 +26109,9 @@
    },
    {
     "id": "m67545f1b9b7d",
-    "title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+    "title": "从专科病例到医生风格提示：DR. INFO Synapse在RheumBench与HealthBench上的表现",
     "original_title": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
-    "summary": "On RheumBench, a rheumatology benchmark of 70 diagnostic cases and 30 management questions, DR.",
+    "summary": "该文报告DR. INFO Synapse在RheumBench总分51.5、列十套AI系统第二，其简明提示下管理题得分72.6%为最高，但作者认为这反映基准表现而非临床实用性。基准的冗长模板与真实医生提问（中位9词）不符，可混淆智能体系统评分；Synapse在基准模板下的管理题得分比医生风格提示低8.7分。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m67545f1b9b7d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m67545f1b9b7d.html",
