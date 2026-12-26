@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T08:31:17Z",
+ "updated_at": "2026-12-26T08:41:58Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T08:31:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1128 条；从当前候选池保留的 1128 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T08:41:58Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1129 条；从当前候选池保留的 1129 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1128,
-    "total_items": 812,
+    "new_items": 1129,
+    "total_items": 810,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1181,6 +1181,7 @@
    "m1f0bb2c303e9",
    "m1f1aea708d6c",
    "m1f306ff2fa0b",
+   "m1fa7a8659138",
    "m1fc30f35d097",
    "m1fd423aa5720",
    "m1ff3737b9a14",
@@ -26225,6 +26226,27 @@
      "同行评议研究",
      "Journal Article",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m1fa7a8659138",
+    "title": "研究者剔除阿里巴巴Qwen模型97%的神经元，发现其推理核心仍完好",
+    "original_title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+    "summary": "项目Cale在未重新训练的情况下，从阿里巴巴350亿参数的Qwen模型中分离出仅约30亿参数的“推理核心”。团队移除97%的MoE神经元后，该模型仍能解决逻辑问题并使用工具，但丢失了事实性知识；开发者希望借此让强大模型能在笔记本和智能手机上本地运行。",
+    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1fa7a8659138",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1fa7a8659138.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-26T08:00:06Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
