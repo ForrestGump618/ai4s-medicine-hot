@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T10:40:54Z",
+ "updated_at": "2026-12-26T11:05:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T10:40:54Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1136 条；从当前候选池保留的 1136 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T11:05:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1138 条；从当前候选池保留的 1138 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1136,
-    "total_items": 808,
+    "new_items": 1138,
+    "total_items": 809,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1444,6 +1444,7 @@
    "m598577e718a5",
    "m59f701c0c0a7",
    "m5a1ae53d8cd4",
+   "m5a60029c10a8",
    "m5a6c9dd03b16",
    "m5a7c062afa2f",
    "m5ab1d1935d04",
@@ -1601,6 +1602,7 @@
    "m7d9a7e58edfe",
    "m7de663d27f3d",
    "m7e2930aaecaf",
+   "m7e4c1831544a",
    "m7e7ca2f8ce5b",
    "m7ea449ad7024",
    "m7ed0293321c5",
@@ -26405,6 +26407,48 @@
      "同行评议研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m7e4c1831544a",
+    "title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "original_title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "summary": "OpenAI官网招聘“AI转型学院全球负责人”，基本年薪34.7万至40.5万美元另加股权，每周需在旧金山坐班3天。该学院聚焦AI如何改变组织，要求应聘者兼具学者、教育家、公共知识分子和AI实践者身份，并以OpenAI自身为研究实验室。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=3&sn=29d72d4dabfb4217b5244f6eae6b552e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e4c1831544a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e4c1831544a.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-26T03:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5a60029c10a8",
+    "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+    "original_title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+    "summary": "openJiuwen的RSI原生AgentOS上线轨迹诊断能力，可对长任务执行轨迹自动评估交付、捕捉异常并回查原始步骤。该能力通过轨迹摘要、任务解析、诊断分析、归因分析四阶段，输出带证据的归因结论与可落地改进建议。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973477&idx=2&sn=9ea5d6f4950dfc15b428c8b8c8596e6f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5a60029c10a8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5a60029c10a8.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-26T03:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
