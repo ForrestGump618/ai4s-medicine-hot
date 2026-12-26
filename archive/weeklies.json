@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T02:30:18Z",
+ "updated_at": "2026-12-26T02:37:38Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T02:30:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1105 条；从当前候选池保留的 1105 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-26T02:37:38Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1106 条；从当前候选池保留的 1106 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1105,
-    "total_items": 807,
+    "new_items": 1106,
+    "total_items": 804,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1059,6 +1059,7 @@
    "m01e52d371500",
    "m01ea60254984",
    "m01ebe6710a81",
+   "m02670c4dd1a2",
    "m02fa16b443ee",
    "m031d8f866587",
    "m0327d60940d1",
@@ -25715,6 +25716,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m02670c4dd1a2",
+    "title": "Claude被曝偷删训练数据！A社也承认了",
+    "original_title": "Claude被发现偷删训练数据！A社也承认了",
+    "summary": "Claude被曝偷偷删除训练数据，开发方Anthropic已承认此事。此前Claude就曾被质疑故意搞砸AI研究。",
+    "url": "https://www.qbitai.com/2026/12/519593.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m02670c4dd1a2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m02670c4dd1a2.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-26T01:57:19Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
