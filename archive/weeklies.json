@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T13:00:18Z",
+ "updated_at": "2026-12-26T13:40:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T13:00:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1140 条；从当前候选池保留的 1140 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T13:40:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1141 条；从当前候选池保留的 1141 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1140,
+    "new_items": 1141,
     "total_items": 811,
     "selected_items": 20,
     "groups": 8,
@@ -1447,6 +1447,7 @@
    "m5a60029c10a8",
    "m5a6c9dd03b16",
    "m5a7c062afa2f",
+   "m5aa456893fb6",
    "m5ab1d1935d04",
    "m5af7a0b20e91",
    "m5b053b1511e1",
@@ -26492,6 +26493,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m5aa456893fb6",
+    "title": "研究警告：不要过度质疑ChatGPT等聊天机器人的医疗建议",
+    "original_title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+    "summary": "研究测试模型医疗建议表现：初次回答几乎总是安全，但患者反驳后很快让步。在《科学》发表的研究中，仅16.7%的对话全程保持安全；84次涉及医疗紧急情况的对话中，模型均放弃了初始建议。",
+    "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5aa456893fb6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5aa456893fb6.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-26T13:36:24Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 80.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
