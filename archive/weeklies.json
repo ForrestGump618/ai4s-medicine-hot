@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T01:10:19Z",
+ "updated_at": "2026-12-26T01:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T01:10:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1103 条；从当前候选池保留的 1103 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-26T01:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1105 条；从当前候选池保留的 1105 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1103,
+    "new_items": 1105,
     "total_items": 804,
     "selected_items": 20,
     "groups": 8,
@@ -1956,6 +1956,7 @@
    "md2185bc13081",
    "md221ff395724",
    "md22dfc197cf0",
+   "md242284988ef",
    "md252ecf253e9",
    "md25ef1a19dc5",
    "md281d7023483",
@@ -2083,6 +2084,7 @@
    "mec041c30f1f1",
    "mec6897a1358f",
    "mec7a2154d7a6",
+   "med0e3c455e99",
    "med4efec81955",
    "med51b268d89f",
    "med5e7814111b",
@@ -25673,6 +25675,46 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "med0e3c455e99",
+    "title": "赵水平：心衰患者吃他汀能护心吗？",
+    "original_title": "赵水平：心衰患者吃他汀能护心吗？",
+    "summary": "CORONA研究纳入5011例已优化治疗且无需降脂的老年收缩性心衰患者，随机接受瑞舒伐他汀10mg/日或安慰剂，中位随访32.8个月。他汀显著降低LDL-C 45%和hsCRP 37.1%，但心血管死亡、非致死性心梗或卒中的复合终点未显著降低（HR 0.92，P=0.12）。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530968&idx=2&sn=1a06591532b388a86bec3f7926f15bba",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med0e3c455e99",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med0e3c455e99.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md242284988ef",
+    "title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
+    "original_title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
+    "summary": "密歇根大学研究将136例肥厚型心肌病患者随机分为16周专业指导中等强度运动组（67例）和常规护理组（69例）。运动组峰值氧耗量和生活质量显著改善、室性早搏明显减少，心脏形态、流出道梗阻及BNP无显著组间差异，且未增加不良事件。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530968&idx=1&sn=58592f5f9ab5ca7e1bfe3f4e695da3c7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md242284988ef",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md242284988ef.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
