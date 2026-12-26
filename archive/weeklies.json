@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T02:37:38Z",
+ "updated_at": "2026-12-26T03:55:53Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T02:37:38Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1106 条；从当前候选池保留的 1106 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-26T03:55:53Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1109 条；从当前候选池保留的 1109 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 1106,
-    "total_items": 804,
+    "new_items": 1109,
+    "total_items": 805,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -512,7 +512,7 @@
      "event_id": "evt-f6e62cd42d3d",
      "title": "基于大语言模型的假名化实体解析",
      "summary": "提出Blueprint，将实体解析的设计与执行分离：托管模型生成身份规则和分块键，本地模型作出匹配决策，且不向托管模型发送真实记录，通过隐私过滤和验证器提供假名化保障。在六个基准（含合成患者基准）和两个本地模型上，优于三种先前LLM方法中最强者。",
-     "heat": 5.4,
+     "heat": 5.2,
      "importance": 63,
      "participant_count": 2,
      "update_count": 3,
@@ -1052,6 +1052,7 @@
   "week_id": "2026-W52",
   "seen_ids": [
    "m00153d77113c",
+   "m00eb80744c71",
    "m0104ad66cb45",
    "m010b66d50809",
    "m014bef84d5b0",
@@ -1617,6 +1618,7 @@
    "m8479e2501e2f",
    "m847f498c8726",
    "m850b64d8597d",
+   "m857c9abd62cf",
    "m8587d4ea3b92",
    "m85aeb4c5fe84",
    "m85da3ca6bb8e",
@@ -1929,6 +1931,7 @@
    "mcb2f0d2e1bc0",
    "mcb5cf95bb91c",
    "mcc58475d261d",
+   "mccab26a07c5f",
    "mcce3922fea13",
    "mcd14a5eb896b",
    "mcd6e6bef645d",
@@ -25736,6 +25739,71 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mccab26a07c5f",
+    "title": "CoVEvoAgent：将定量蛋白质语言模型连接至可追溯LLM报告，用于SARS-CoV-2基因组监测",
+    "original_title": "CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
+    "summary": "研究提出SARS-CoV-2监测系统CoVEvoAgent，包含序列蛋白语言模型CoVEvo、外部评估层和可追溯报告层。经DAPT与SFT后，CoVEvo的零样本结合相关性和靶内相关性提升，报告层99.8%数值主张经工具追溯并在无支持时弃答。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774799v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mccab26a07c5f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mccab26a07c5f.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 76.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m857c9abd62cf",
+    "title": "PLM-EditBench：解析LLM引导蛋白质语言模型参数修改中的编辑位置与更新方式",
+    "original_title": "PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
+    "summary": "研究提出PLM-EditBench，在4个蛋白质语言模型和20项非生成预测任务（25,236个测试项）上评估编辑位置与更新规则各自的贡献。结果显示，在测试的LLM和训练预算下，LLM设计的更新方案较固定梯度协议提升平均分，且更新规则的影响大于编辑位置选择。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775061v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m857c9abd62cf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m857c9abd62cf.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 76.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m00eb80744c71",
+    "title": "US-Flexalign：用于蛋白质和RNA柔性结构比对的统一平台",
+    "original_title": "US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs",
+    "summary": "研究推出首个在统一TM-score框架下对蛋白质和RNA进行柔性结构比对的平台US-Flexalign，整合递归铰链识别的增量刚体比对、片段级重比对和细粒度片段连接。它较FATCAT和ARTEMIS准确率高3.4%–53.3%、运行时间降低逾75%，可检测远源同源物并处理实验模型中的结构不连续。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775544v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m00eb80744c71",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m00eb80744c71.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.3,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
      "人工智能"
     ]
    }
