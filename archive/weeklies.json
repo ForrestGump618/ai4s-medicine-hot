@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T13:50:19Z",
+ "updated_at": "2026-12-26T14:00:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T13:50:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1141 条；从当前候选池保留的 1141 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T14:00:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1142 条；从当前候选池保留的 1142 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1141,
-    "total_items": 811,
+    "new_items": 1142,
+    "total_items": 812,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1758,6 +1758,7 @@
    "ma1986f6e7c68",
    "ma19ca7bd059c",
    "ma1a010214277",
+   "ma23bf9513182",
    "ma2432f2c9215",
    "ma25a4cf238ad",
    "ma27554aa526c",
@@ -26514,6 +26515,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "ma23bf9513182",
+    "title": "一种受审视的mRNA疫苗脂质：历史上的毁静脉化合物能否解释心脏损伤？",
+    "original_title": "An mRNA Vaccine Lipid Under Scrutiny: Could a Historically Used Vein-Destroying Compound Help Explain Cardiac Injury?",
+    "summary": "该文聚焦一种受到审视的 mRNA 疫苗脂质，探讨其与心脏损伤的潜在关联。作者提出一个待检验的假设：一种历史上曾使用、可破坏静脉的化合物，是否有助于解释这种心脏损伤。",
+    "url": "https://trialsitenews.com/p/trialsitenews/an-mrna-vaccine-lipid-under-scrutiny-could-a-historically-used-vein-destroying-compound-help-explain-cardiac-injury-ab9fe873",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma23bf9513182",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma23bf9513182.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-26T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
