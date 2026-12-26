@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T10:00:21Z",
+ "updated_at": "2026-12-26T10:05:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T10:00:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1129 条；从当前候选池保留的 1129 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T10:05:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1132 条；从当前候选池保留的 1132 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1129,
-    "total_items": 834,
+    "new_items": 1132,
+    "total_items": 833,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1095,6 +1095,7 @@
    "m0b9cf6624894",
    "m0bc5f8dc465d",
    "m0bf2162fbc93",
+   "m0c03c15e5f36",
    "m0c497e653230",
    "m0c6f8e9d035a",
    "m0c74164587d7",
@@ -1546,6 +1547,7 @@
    "m72f60d321c02",
    "m7308fe9e3f69",
    "m736458a0e8cc",
+   "m73839f1d2240",
    "m73bc43e4dc0c",
    "m73d924ca8a18",
    "m73dc49957b1c",
@@ -1592,6 +1594,7 @@
    "m7cabded87e41",
    "m7cd50d237018",
    "m7ce992697130",
+   "m7cf6c8380350",
    "m7d6acb30c7ef",
    "m7d7f5a0289fc",
    "m7d9a7e58edfe",
@@ -26247,6 +26250,69 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m0c03c15e5f36",
+    "title": "48小时7项突破！从新材料到人造太阳，科学AI迈向自主科研",
+    "original_title": "48小时7项突破！从新材料到人造太阳，科学AI迈向自主科研",
+    "summary": "研究者构建FrontierAI4S基准，涵盖蛋白质折叠、晶体生成、核聚变控制等20项科学任务，检验AI能否自主研发科学算法并超越前沿方法。两款科研智能体在隔离环境中各挑战全部任务，每次限一张H100、限时48小时，由智能体自主决定实验方向。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=3&sn=594335c5628f0d3edf3128f58e545121",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c03c15e5f36",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c03c15e5f36.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-26T07:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 69.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m7cf6c8380350",
+    "title": "AI数学也产能过剩了？费马大定理推广版都没轮上发布！",
+    "original_title": "AI数学也产能过剩了？费马大定理推广版都没轮上发布！",
+    "summary": "Sutherland核验Alpöge与Claude的Lean证明库，除公开的41条外又发现62条定理，其中60条通过独立机器检查。证明库只有代码而无论文，需借助AI还原编码；其中一条与费马大定理推广相关，但未列入公开结果。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=2&sn=34ceb614fb24437db83d67699b2b2004",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7cf6c8380350",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7cf6c8380350.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-26T07:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m73839f1d2240",
+    "title": "正面接招GPT-Ada！中国黑马让AI「造世界」：2028提前来了",
+    "original_title": "正面接招GPT-Ada！中国黑马让AI「造世界」：2028提前来了",
+    "summary": "厘清智能发布Litchi World多尺度物理仿真平台白皮书，称其为智能体参与构建和迭代的仿真器，并计划开源LitchiCore。团队原先预计2028年可能迎来机器人应用集中落地，前沿模型进展使部分原计划两年后考虑的事项已可尝试。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752305&idx=1&sn=d1488d691fb6b0623f313a9bd344d5da",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73839f1d2240",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73839f1d2240.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-26T07:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
