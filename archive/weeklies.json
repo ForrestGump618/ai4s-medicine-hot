@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T20:45:44Z",
+ "updated_at": "2026-12-27T20:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-27T20:45:44Z",
+   "generated_at": "2026-12-27T20:50:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 7 条；从当前候选池保留的 7 条中精选 6 条，覆盖 3 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 7,
@@ -75,7 +75,7 @@
        "id": "m09b31e411bda",
        "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
        "original_title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
-       "summary": "新智元 2026-12-27 20:59 北京 刚刚，OpenAI向GitHub一口气推送了6篇数学手稿。 总裁Greg Brockman表示：这次突破，直指「七大千禧难题」之一的完整强BSD猜想。 耐人寻味的是，在这组足以改写数论史的巨著旁，他们顺手给6天前论文的「命题18.3」附了一句勘误——人类苦磨数十年的学术丰碑，此刻竟被AI推入了以「周」为单位的极速迭代。 12月19日的4篇论文，已证出指r与沙群有限性，相当于拿到了克雷百万美元悬赏的入场券（弱版BSD），但最关键的首项系数c依然空着。 12月25日，圣…",
+       "summary": "OpenAI称已攻克完整强BSD猜想，12月25日手稿填补首项系数c空白，并将结论从椭圆曲线推广至任意数域高维阿贝尔簇，采用新工具《合成算术上同调》局部绕道锁定c。此前弱版BSD的Lean形式化仅经机器验证，强版手稿仍标“未核查”，最终裁决权在人类。",
        "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09b31e411bda",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09b31e411bda.html",
@@ -1309,7 +1309,7 @@
     "id": "m09b31e411bda",
     "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
     "original_title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
-    "summary": "新智元 2026-12-27 20:59 北京 刚刚，OpenAI向GitHub一口气推送了6篇数学手稿。 总裁Greg Brockman表示：这次突破，直指「七大千禧难题」之一的完整强BSD猜想。 耐人寻味的是，在这组足以改写数论史的巨著旁，他们顺手给6天前论文的「命题18.3」附了一句勘误——人类苦磨数十年的学术丰碑，此刻竟被AI推入了以「周」为单位的极速迭代。 12月19日的4篇论文，已证出指r与沙群有限性，相当于拿到了克雷百万美元悬赏的入场券（弱版BSD），但最关键的首项系数c依然空着。 12月25日，圣…",
+    "summary": "OpenAI称已攻克完整强BSD猜想，12月25日手稿填补首项系数c空白，并将结论从椭圆曲线推广至任意数域高维阿贝尔簇，采用新工具《合成算术上同调》局部绕道锁定c。此前弱版BSD的Lean形式化仅经机器验证，强版手稿仍标“未核查”，最终裁决权在人类。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09b31e411bda",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09b31e411bda.html",
