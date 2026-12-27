@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T01:00:28Z",
+ "updated_at": "2026-12-27T01:05:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T01:00:28Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1157 条；从当前候选池保留的 1157 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T01:05:15Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1159 条；从当前候选池保留的 1159 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1157,
+    "new_items": 1159,
     "total_items": 829,
     "selected_items": 20,
     "groups": 7,
@@ -1405,6 +1405,7 @@
    "m4e725d7fb339",
    "m4e850a7af894",
    "m4e9e264c5b04",
+   "m4ef46a28bb96",
    "m4f2a72b452c8",
    "m4f53cad9b4eb",
    "m50435451b5ad",
@@ -1701,6 +1702,7 @@
    "m948ba09a79f7",
    "m94e62a87c544",
    "m95039f3e9693",
+   "m951f180f6d38",
    "m9541c993a195",
    "m957df9e5a294",
    "m9620672586a9",
@@ -26865,6 +26867,46 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m951f180f6d38",
+    "title": "长期服用他汀类降脂药会引发痴呆吗？",
+    "original_title": "长期吃他汀降脂药会引起痴呆吗？",
+    "summary": "现有研究对他汀与认知的关系结论不一，但多数研究显示服用他汀不会造成认知下降，并可能降低痴呆风险。少数观察提示特定人群可能出现认知异常，临床可减量或换用对中枢影响较小的他汀。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530972&idx=2&sn=469b2d429ffddbb700d995f2178af461",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m951f180f6d38",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m951f180f6d38.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4ef46a28bb96",
+    "title": "胡大一：应对失配性疾病的挑战",
+    "original_title": "胡大一：迎接失配性疾病的挑战",
+    "summary": "文章指出，肥胖、代谢综合征、2型糖尿病等慢性病源于人类进化缓慢与生活方式快速变化之间的失配。应对失配性疾病需超越单纯生物医学模式，重视社会环境与生活方式/行为，并把健康融入所有政策。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530972&idx=1&sn=5b03f9dfffda75633101a6916cbb42fa",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4ef46a28bb96",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4ef46a28bb96.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
