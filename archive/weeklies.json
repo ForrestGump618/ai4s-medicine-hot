@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T04:05:36Z",
+ "updated_at": "2026-12-27T04:25:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T04:05:36Z",
+   "generated_at": "2026-12-27T04:25:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1166 条；从当前候选池保留的 1166 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1166,
@@ -25981,8 +25981,8 @@
    {
     "id": "ma6e6012a3fb4",
     "title": "环境酚类混合物暴露与妊娠糖尿病：血浆代谢物统计中介及可解释机器学习预测",
-    "original_title": "Environmental phenol mixture exposure and gestational diabetes mellitus: statistical mediation by plasma metabolites and prediction using interpretable machine learning.",
-    "summary": "巢式病例对照研究纳入162例妊娠糖尿病和324例对照，检测孕16周前16种血清酚及血浆非靶向代谢组。BPA、BP-1、4-OH-BP和TCS与妊娠糖尿病风险升高相关，混合物呈正相关，精氨酸生物合成显著富集，并构建可解释XGBoost预测模型。",
+    "original_title": "Environmental Phenol Mixture Exposure and Gestational Diabetes Mellitus: Statistical Mediation by Plasma Metabolites and Prediction Using Interpretable Machine Learning.",
+    "summary": "巢式病例对照研究纳入162例妊娠糖尿病和324例匹配对照，检测孕16周前16种血清酚类；BPA、BP-1、4-OH-BP和TCS与GDM风险升高相关，混合暴露亦呈正相关，4-OH-BP和BP-1贡献较大。代谢组学分析提示精氨酸生物合成显著富集，并构建可解释XGBoost模型用于GDM预测。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43241873/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma6e6012a3fb4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma6e6012a3fb4.html",
