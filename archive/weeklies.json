@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T18:00:15Z",
+ "updated_at": "2026-12-27T18:35:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,18 +14,44 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-27T18:00:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 2 条；从当前候选池保留的 2 条中精选 2 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T18:35:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 3 条；从当前候选池保留的 3 条中精选 3 条，覆盖 3 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 2,
+    "new_items": 3,
     "total_items": 818,
-    "selected_items": 2,
-    "groups": 2,
+    "selected_items": 3,
+    "groups": 3,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 143
    },
    "sections": [
+    {
+     "name": "临床推理与决策支持",
+     "items": [
+      {
+       "id": "m9c7e9964a20f",
+       "title": "单图不足1元，科研绘图超越GPT-6 Astra：开源FigArchitect图形工作台",
+       "original_title": "单图不到 1 块钱，科研绘图超越 GPT-6 Astra！上海 AI Lab 等开源 FigArchitect，给多模态模型一套会改图的「工作台」",
+       "summary": "上海AI Lab等开源面向原生可编辑科研绘图的Agent Harness FigArchitect，验证轻量低成本多模态模型在状态化图形环境中的科研绘图能力。该系统不先整图生图再重建，而以分层契约与异构工具直接构建可编辑矢量对象，单图API成本较Codex–Astra降低约93%。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668746&idx=1&sn=b9bad5b910ecc27120b686485033e4aa",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c7e9964a20f",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c7e9964a20f.html",
+       "source_name": "微信公众号 · 我爱计算机视觉",
+       "venue": "微信公众号 · 我爱计算机视觉",
+       "published_at": "2026-12-27T15:53:00Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 65.6,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
     {
      "name": "临床研究与真实世界证据",
      "items": [
@@ -1122,6 +1148,7 @@
  "state": {
   "week_id": "2026-W53",
   "seen_ids": [
+   "m9c7e9964a20f",
    "md05a57e502fa",
    "md3c635d95873"
   ],
@@ -1167,6 +1194,27 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m9c7e9964a20f",
+    "title": "单图不足1元，科研绘图超越GPT-6 Astra：开源FigArchitect图形工作台",
+    "original_title": "单图不到 1 块钱，科研绘图超越 GPT-6 Astra！上海 AI Lab 等开源 FigArchitect，给多模态模型一套会改图的「工作台」",
+    "summary": "上海AI Lab等开源面向原生可编辑科研绘图的Agent Harness FigArchitect，验证轻量低成本多模态模型在状态化图形环境中的科研绘图能力。该系统不先整图生图再重建，而以分层契约与异构工具直接构建可编辑矢量对象，单图API成本较Codex–Astra降低约93%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668746&idx=1&sn=b9bad5b910ecc27120b686485033e4aa",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c7e9964a20f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c7e9964a20f.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-27T15:53:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 65.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
