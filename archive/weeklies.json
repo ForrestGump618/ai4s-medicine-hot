@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T16:35:17Z",
+ "updated_at": "2026-12-27T16:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,18 +14,44 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-27T16:35:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 1 条；从当前候选池保留的 1 条中精选 1 条，覆盖 1 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T16:40:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 2 条；从当前候选池保留的 2 条中精选 2 条，覆盖 2 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1,
+    "new_items": 2,
     "total_items": 818,
-    "selected_items": 1,
-    "groups": 1,
+    "selected_items": 2,
+    "groups": 2,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 145
    },
    "sections": [
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "md05a57e502fa",
+       "title": "通过表格基础模型适配进行ALS生存整合预测",
+       "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+       "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
+       "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
+       "source_name": "medRxiv · Health Informatics",
+       "venue": "medRxiv · Health Informatics",
+       "published_at": "2026-12-27T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "preprint",
+       "score": 62.3,
+       "score_label": "预印本",
+       "tags": [
+        "临床研究与真实世界证据",
+        "预印本（未经同行评议）",
+        "基础模型"
+       ]
+      }
+     ]
+    },
     {
      "name": "疾病管理与治疗决策",
      "items": [
@@ -1096,6 +1122,7 @@
  "state": {
   "week_id": "2026-W53",
   "seen_ids": [
+   "md05a57e502fa",
    "md3c635d95873"
   ],
   "pool": [
@@ -1119,6 +1146,27 @@
      "外部验证研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "md05a57e502fa",
+    "title": "通过表格基础模型适配进行ALS生存整合预测",
+    "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+    "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 62.3,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
