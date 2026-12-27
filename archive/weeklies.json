@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T06:00:17Z",
+ "updated_at": "2026-12-27T07:45:51Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T06:00:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1185 条；从当前候选池保留的 1185 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T07:45:51Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1186 条；从当前候选池保留的 1186 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1185,
-    "total_items": 813,
+    "new_items": 1186,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1741,6 +1741,7 @@
    "m9924c277f0d5",
    "m993ae2b4e2cc",
    "m9944a7ae5d91",
+   "m998877f97cd8",
    "m99c0fde9c55e",
    "m9a05fa711d67",
    "m9a0ccc9ca5f9",
@@ -27495,6 +27496,27 @@
      "队列研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m998877f97cd8",
+    "title": "237行纯代码挑战神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "original_title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "summary": "翁家翌提出237行纯代码方案，挑战神经网络作为AI主流路径的既有认知。文章由此引发对神经网络是否只是通向AGI「脚手架」的讨论。",
+    "url": "https://www.qbitai.com/2026/12/519778.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m998877f97cd8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m998877f97cd8.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-27T04:32:38Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
