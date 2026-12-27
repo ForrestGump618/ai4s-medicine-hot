@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T02:35:30Z",
+ "updated_at": "2026-12-27T03:05:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T02:35:30Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1163 条；从当前候选池保留的 1163 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T03:05:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1165 条；从当前候选池保留的 1165 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1163,
-    "total_items": 816,
+    "new_items": 1165,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 141
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -1428,6 +1428,7 @@
    "m5409a79eeb44",
    "m5480334a6405",
    "m548e2f5ac4c0",
+   "m550ac054e525",
    "m555a104dc4ad",
    "m55bd48192aea",
    "m55e51ca68c50",
@@ -2070,6 +2071,7 @@
    "me09a781b21bd",
    "me0a246c342d2",
    "me0a47a749923",
+   "me0b6743ff173",
    "me0de468c304b",
    "me12951ff1562",
    "me147da9a24c6",
@@ -26992,6 +26994,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me0b6743ff173",
+    "title": "OpenAI华人研究员：纯代码击败神经网络",
+    "original_title": "OpenAI华人研究员：纯代码击败神经网络",
+    "summary": "新智元 2026-12-26 23:11 美国 近日，OpenAI研究工程师翁家翌发表了长文——《用代码击败神经网络》。 他得出了一个反常识的结论：代码是人工智能的第一种形式，也将是最后一种。 6.3 Astra，完全不用神经网络，仅靠纯代码和「启发式学习」，就在图像分类、雅达利游戏甚至围棋上，击败了AlexNet、DQN等经典神经网络模型。 六个月前，翁家翌还认为，AI绝对无法纯靠写Python代码来解决ImageNet难题。 但打脸来得太快：6.3 Astra写出了一段仅237行的纯代码，在 mageNet上…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752419&idx=1&sn=b46fd1934b2f405570a153e5c1055fcf",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me0b6743ff173",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me0b6743ff173.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-26T15:11:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m550ac054e525",
+    "title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
+    "original_title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
+    "summary": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m550ac054e525",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m550ac054e525.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 65.7,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质设计"
     ]
    }
   ]
