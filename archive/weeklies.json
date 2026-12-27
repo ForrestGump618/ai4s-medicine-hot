@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T08:15:20Z",
+ "updated_at": "2026-12-27T08:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T08:15:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1186 条；从当前候选池保留的 1186 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T08:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1187 条；从当前候选池保留的 1187 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1186,
-    "total_items": 813,
+    "new_items": 1187,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1292,6 +1292,7 @@
    "m357af7ac64fa",
    "m359e768ed02a",
    "m35d2691582c7",
+   "m360aa510e618",
    "m362c3b3e2eab",
    "m362ed7beae8f",
    "m364b22b713c2",
@@ -27517,6 +27518,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m360aa510e618",
+    "title": "信仰、恐惧与MMR疫苗：基督徒及科学与政治的分离",
+    "original_title": "Faith, Fear and the MMR Vaccine: Christians and Separating Science from Politics",
+    "summary": "文章以“信仰、恐惧与MMR疫苗”为题，讨论基督徒群体以及将科学与政治区分开来的问题。内容涉及信仰与恐惧在MMR疫苗议题中的交织，并强调科学议题与政治因素应予以区分。",
+    "url": "https://trialsitenews.com/p/trialsitenews/faith-fear-and-the-mmr-vaccine-can-christians-separate-science-from-politics-194f09e1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m360aa510e618",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m360aa510e618.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-27T02:31:40Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
