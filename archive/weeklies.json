@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T04:00:16Z",
+ "updated_at": "2026-12-27T04:05:36Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T04:00:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1165 条；从当前候选池保留的 1165 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T04:05:36Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1166 条；从当前候选池保留的 1166 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1165,
-    "total_items": 809,
+    "new_items": 1166,
+    "total_items": 813,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1432,6 +1432,7 @@
    "m555a104dc4ad",
    "m55bd48192aea",
    "m55e51ca68c50",
+   "m55f0972d3bbf",
    "m55f8323e2b54",
    "m563f0ab6f322",
    "m565a5f5b4e5d",
@@ -27036,6 +27037,27 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m55f0972d3bbf",
+    "title": "GitHub狂揽3.4万星！硅谷顶级 AI 知识库方案升级了",
+    "original_title": "GitHub狂揽3.4万星！硅谷顶级 AI 知识库方案升级了",
+    "summary": "YC 总裁 Garry Tan 开源的 AI 知识库 GBrain 获超 3.4 万星、采用 MIT 协议，其记忆以纯文本 Markdown 按人物、公司、会议等七类文件夹存于本地硬盘。新版支持免密钥本地运行、跨 Claude Code/Cursor 等工具的 MCP 互通与团队协作权限，并新增大仓库同步及来源可信度与时效检查。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732008&idx=1&sn=ffc4871f4c25309d678751ab97326cd5",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m55f0972d3bbf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m55f0972d3bbf.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-26T15:39:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 68.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
