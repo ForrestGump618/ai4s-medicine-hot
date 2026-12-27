@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T14:05:26Z",
+ "updated_at": "2026-12-27T14:20:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T14:05:26Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1191 条；从当前候选池保留的 1191 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T14:20:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1192 条；从当前候选池保留的 1192 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1191,
+    "new_items": 1192,
     "total_items": 816,
     "selected_items": 20,
     "groups": 7,
@@ -1101,6 +1101,7 @@
    "m0d660a5c9a24",
    "m0d95f7232b03",
    "m0db5e035ae2e",
+   "m0e25dfe067d5",
    "m0e77200c19ae",
    "m0e8c7dc5c6be",
    "m0e9159367ccb",
@@ -27626,6 +27627,27 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m0e25dfe067d5",
+    "title": "海马认知地图形成、稳定与漂移的OLM中间神经元调控网络模型",
+    "original_title": "A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons",
+    "summary": "研究提出海马CA1网络计算模型，模拟新环境中位置野经BTSP样可塑性快速形成，并由OLM中间神经元抑制增强而稳定。模型利用锥体细胞内在兴奋性的随机波动再现认知地图的表征漂移。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775802v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e25dfe067d5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e25dfe067d5.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 55.0,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
