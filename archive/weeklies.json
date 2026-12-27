@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T02:00:40Z",
+ "updated_at": "2026-12-27T02:05:22Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T02:00:40Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1159 条；从当前候选池保留的 1159 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T02:05:22Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1160 条；从当前候选池保留的 1160 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1159,
-    "total_items": 813,
+    "new_items": 1160,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1474,6 +1474,7 @@
    "m613620243bb7",
    "m615426994a18",
    "m615e87f847c9",
+   "m617feb91b03a",
    "m6184f94d6ff4",
    "m61dc16335fb6",
    "m61e688a52b81",
@@ -26907,6 +26908,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m617feb91b03a",
+    "title": "蚂蚁百灵开源新一代Flash模型Ling-3.3-flash",
+    "original_title": "刚刚，蚂蚁百灵开源新一代Flash模型！",
+    "summary": "蚂蚁百灵发布并开源新一代Flash模型Ling-3.3-flash，延续560B总参数、25B激活参数，支持1M Token上下文。该模型在智能指数、智能体任务、多模态理解与推理效率上提升，定价为每百万Token输入2.2元、输出8.8元，已在Hugging Face开源并适配平头哥真武AI芯片。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083307&idx=1&sn=58efcf89e78d914fbd00e7e7a9b6427c",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m617feb91b03a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m617feb91b03a.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-26T05:26:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
