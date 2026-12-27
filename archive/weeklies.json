@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T20:00:21Z",
+ "updated_at": "2026-12-27T20:45:44Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-27T20:00:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 3 条；从当前候选池保留的 3 条中精选 3 条，覆盖 3 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T20:45:44Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 7 条；从当前候选池保留的 7 条中精选 6 条，覆盖 3 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 3,
-    "total_items": 818,
-    "selected_items": 3,
+    "new_items": 7,
+    "total_items": 819,
+    "selected_items": 6,
     "groups": 3,
     "events": 0,
     "sources_total": 187,
@@ -48,6 +48,69 @@
         "临床推理与决策支持",
         "公开新闻 / 机构动态",
         "大语言模型"
+       ]
+      },
+      {
+       "id": "md4d540079c56",
+       "title": "推荐6个免费skill，让AI做的网页不再千篇一律",
+       "original_title": "推荐 6 个免费skill，让 AI 做的网页不再千篇一律！",
+       "summary": "推荐6个免费开源 Skill，帮助 AI 生成的网页摆脱千篇一律的排版与风格。其中 antialgorithm 通过随机组合版式并记住上一版设计手法，避免设计重复；unslop-anything 参考数百万条用户评论制定检查规则，把复杂页面改得清爽易用。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732038&idx=1&sn=25325af1413b80e33101426031639a83",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md4d540079c56",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md4d540079c56.html",
+       "source_name": "微信公众号 · Datawhale",
+       "venue": "微信公众号 · Datawhale",
+       "published_at": "2026-12-27T15:30:00Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 60.2,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m09b31e411bda",
+       "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
+       "original_title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
+       "summary": "新智元 2026-12-27 20:59 北京 刚刚，OpenAI向GitHub一口气推送了6篇数学手稿。 总裁Greg Brockman表示：这次突破，直指「七大千禧难题」之一的完整强BSD猜想。 耐人寻味的是，在这组足以改写数论史的巨著旁，他们顺手给6天前论文的「命题18.3」附了一句勘误——人类苦磨数十年的学术丰碑，此刻竟被AI推入了以「周」为单位的极速迭代。 12月19日的4篇论文，已证出指r与沙群有限性，相当于拿到了克雷百万美元悬赏的入场券（弱版BSD），但最关键的首项系数c依然空着。 12月25日，圣…",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09b31e411bda",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09b31e411bda.html",
+       "source_name": "微信公众号 · 新智元",
+       "venue": "微信公众号 · 新智元",
+       "published_at": "2026-12-27T12:59:00Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 53.6,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "m1e64874ec1d7",
+       "title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
+       "original_title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
+       "summary": "巴克莱估算 Anthropic 四季度营收环比增速从三季度的 47% 降至 14%，并称是谷底，预计 2027 年重新加快。公司背负约 9009 亿美元算力承诺，其高增长可持续性引发市场担忧。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=2&sn=d9652b9d7f9541ccb35af68e019d5765",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1e64874ec1d7",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1e64874ec1d7.html",
+       "source_name": "微信公众号 · 新智元",
+       "venue": "微信公众号 · 新智元",
+       "published_at": "2026-12-27T07:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 53.6,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "人工智能"
        ]
       }
      ]
@@ -1148,9 +1211,13 @@
  "state": {
   "week_id": "2026-W53",
   "seen_ids": [
+   "m09b31e411bda",
+   "m185b5f64646a",
+   "m1e64874ec1d7",
    "m9c7e9964a20f",
    "md05a57e502fa",
-   "md3c635d95873"
+   "md3c635d95873",
+   "md4d540079c56"
   ],
   "pool": [
    {
@@ -1215,6 +1282,90 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "md4d540079c56",
+    "title": "推荐6个免费skill，让AI做的网页不再千篇一律",
+    "original_title": "推荐 6 个免费skill，让 AI 做的网页不再千篇一律！",
+    "summary": "推荐6个免费开源 Skill，帮助 AI 生成的网页摆脱千篇一律的排版与风格。其中 antialgorithm 通过随机组合版式并记住上一版设计手法，避免设计重复；unslop-anything 参考数百万条用户评论制定检查规则，把复杂页面改得清爽易用。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732038&idx=1&sn=25325af1413b80e33101426031639a83",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md4d540079c56",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md4d540079c56.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-27T15:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m09b31e411bda",
+    "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
+    "original_title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
+    "summary": "新智元 2026-12-27 20:59 北京 刚刚，OpenAI向GitHub一口气推送了6篇数学手稿。 总裁Greg Brockman表示：这次突破，直指「七大千禧难题」之一的完整强BSD猜想。 耐人寻味的是，在这组足以改写数论史的巨著旁，他们顺手给6天前论文的「命题18.3」附了一句勘误——人类苦磨数十年的学术丰碑，此刻竟被AI推入了以「周」为单位的极速迭代。 12月19日的4篇论文，已证出指r与沙群有限性，相当于拿到了克雷百万美元悬赏的入场券（弱版BSD），但最关键的首项系数c依然空着。 12月25日，圣…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09b31e411bda",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09b31e411bda.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-27T12:59:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m1e64874ec1d7",
+    "title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
+    "original_title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
+    "summary": "巴克莱估算 Anthropic 四季度营收环比增速从三季度的 47% 降至 14%，并称是谷底，预计 2027 年重新加快。公司背负约 9009 亿美元算力承诺，其高增长可持续性引发市场担忧。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=2&sn=d9652b9d7f9541ccb35af68e019d5765",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1e64874ec1d7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1e64874ec1d7.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-27T07:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m185b5f64646a",
+    "title": "中国队硬刚GPT-Ada，物理智能RSI时刻来临",
+    "original_title": "中国队重磅出手，硬刚OpenAI GPT-Ada！物理智能RSI时刻来了",
+    "summary": "赛索德智能推出 Agentic RSI 平台，让开发者用自然语言描述任务、在仿真中验证后再部署到端侧，运行时不调用外部 API。该框架在双臂仿真任务中零示范平均成功率达 94.80%，并在自动驾驶基准上超过人类驾驶基准。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=1&sn=f08280329b5112f535727928cbdd6263",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m185b5f64646a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m185b5f64646a.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-27T07:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
