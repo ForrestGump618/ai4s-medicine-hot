@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T12:20:16Z",
+ "updated_at": "2026-12-27T12:25:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T12:20:16Z",
+   "generated_at": "2026-12-27T12:25:19Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1191 条；从当前候选池保留的 1191 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1191,
@@ -27548,7 +27548,7 @@
     "id": "mfccabcfff0bc",
     "title": "一条Rollout就够了，多模态OPD提速11.5倍，性能反超在线蒸馏",
     "original_title": "一条Rollout就够了，多模态OPD提速11.5倍，性能反超在线蒸馏",
-    "summary": "机器之心 2026-12-27 12:28 北京 代码和复现脚本都已经放在 GitHub 上了 作者介绍：本文第一作者杨淳泽为西安交通大学计算机科学与技术学院二年级博士生，目前在腾讯天衍实验室（Tencent Jarvis Lab）实习，主要研究多模态大模型推理与高效后训练。论文通讯作者为西安交通大学助理教授刘启东、腾讯天衍实验室主任吴贤，以及中国医学科学院智能医学研究所 / 西安交通大学教授李辰。 给 Qwen3-VL-2B 这类端侧小模型提升多模态推理能力，一个很自然的做法是拿大模型生成的思维链做 SFT，或…",
+    "summary": "该文提出R³-OPD，仅用初始学生模型采样的一条rollout做离线在策略蒸馏，将多模态视觉在策略蒸馏的GPU开销降低11.5倍，性能超过在线蒸馏。作者指出直接离线化效果不佳源于固定轨迹下视觉关键token未被标注，以及错误词的梯度质量按学生自身分布流向其他词。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083424&idx=3&sn=78741c8e9f0a21790eb02b57231c6d6d",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfccabcfff0bc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfccabcfff0bc.html",
@@ -27567,9 +27567,9 @@
    },
    {
     "id": "mf722a5ab7d59",
-    "title": "通用杀死具身？看看Pi创始人怎么说",
+    "title": "通用AI会杀死具身智能吗？Pi创始人谈智能与机器人",
     "original_title": "通用杀死具身？看看Pi创始人怎么说",
-    "summary": "原创 关注具身智能的 2026-12-27 12:28 北京 Sergey Levine 做客 Dwarkesh Patel，播客时长 70 分钟。 编辑｜ooc 最近 OpenAI 发布 GPT-Ada 后，具身智能行业又迎来了一场关于自身存在价值的讨论。 这个能写代码、设计芯片、制作游戏的通用模型，在机器人评测中也取得了不俗的成绩。另外，OpenAI 已经开始寻求与机器人制造商及使用方的合作，并提到了实时机器人控制 API。 一时间，「通用模型杀死具身模型」的声音再次出现。甚至有许多观点认为，那些埋头研究机器…",
+    "summary": "Dwarkesh Patel与Physical Intelligence联合创始人Sergey Levine对谈，讨论通用大模型是否会直接演化出机器人控制能力、具身智能是否仍需单独研究。Levine认为过去几年AI进步主要由数据驱动，而大规模学习积累的先验知识使模型能凭少量新经验掌握陌生技能。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083424&idx=2&sn=4f55ea636a9994efac988852f0497633",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf722a5ab7d59",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf722a5ab7d59.html",
@@ -27590,7 +27590,7 @@
     "id": "m007bb0f62f09",
     "title": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
     "original_title": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
-    "summary": "机器之心 2026-12-27 12:28 北京 相信未来的10年，我们会看到更多的AI设计的新一代药物分子成功的进入三期，并且成功上市。 机器之心发布 2026 年 10 月，美国媒体 Pipeline Watch 列出了四款处于 Ⅲ 期临床的 AI 相关药物，分别来自于中国的德睿智药 （MindRank） 、英矽智能、美国 Nasdaq 上市公司 Generate 和 Relay Therapeutics。中美之间的科技竞赛，也延续到了 AI 制药领域。 2025 年，诺奖谷歌 DeepMind 首席执行官德…",
+    "summary": "文章介绍AI制药进展：已进入III期临床的AI相关药物包括德睿智药的口服小分子GLP-1受体激动剂MDR-001，其从立项到启动III期不到五年。该公司的抗体-抗原结构预测模型InteraFold-2.1在公开基准复评中居首，创始人认为基座模型的扩展规律将继续在制药领域生效。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083424&idx=1&sn=52a3c49a9b4327d5cf62bac3b204c822",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m007bb0f62f09",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m007bb0f62f09.html",
@@ -27609,9 +27609,9 @@
    },
    {
     "id": "m3d3d4a41b745",
-    "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+    "title": "双相情感障碍与Akap11突变小鼠的睡眠纺锤波趋同特征",
     "original_title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
-    "summary": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment.",
+    "summary": "研究比较夜间高密度脑电，发现双相障碍与精神分裂症同样存在15 Hz纺锤波缺陷，且双相障碍另有额区慢sigma功率升高和低幅11 Hz纺锤波增多；Akap11突变小鼠也出现类似低幅纺锤波增多，提示遗传贡献。以慢纺锤波指标为主的分类器可高准确区分双相障碍与健康对照，但区分双相障碍与精神分裂症较差，经脑电基础模型微调后改善。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d3d4a41b745",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d3d4a41b745.html",
