@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T02:30:20Z",
+ "updated_at": "2026-12-27T02:35:30Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T02:30:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1162 条；从当前候选池保留的 1162 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T02:35:30Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1163 条；从当前候选池保留的 1163 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1162,
+    "new_items": 1163,
     "total_items": 816,
     "selected_items": 20,
     "groups": 7,
@@ -1665,6 +1665,7 @@
    "m8af3f80bc335",
    "m8b2051933152",
    "m8c11f70a71b1",
+   "m8c18f5e073dc",
    "m8c2866a54622",
    "m8c8901220079",
    "m8cc37a8a5b20",
@@ -26970,6 +26971,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8c18f5e073dc",
+    "title": "信仰、恐惧与MMR疫苗：基督徒能否将科学与政治分开？",
+    "original_title": "Faith, Fear and the MMR Vaccine: Can Christians Separate Science from Politics?",
+    "summary": "本文以“信仰、恐惧与MMR疫苗”为主题，讨论相关争议。核心问题是基督徒能否将科学与政治区分开来。",
+    "url": "https://trialsitenews.com/p/trialsitenews/faith-fear-and-the-mmr-vaccine-can-christians-separate-science-from-politics-194f09e1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8c18f5e073dc",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8c18f5e073dc.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-27T02:31:40Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
