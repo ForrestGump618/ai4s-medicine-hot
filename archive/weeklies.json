@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T02:25:19Z",
+ "updated_at": "2026-12-27T02:30:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T02:25:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1161 条；从当前候选池保留的 1161 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T02:30:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 1162 条；从当前候选池保留的 1162 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1161,
+    "new_items": 1162,
     "total_items": 816,
     "selected_items": 20,
     "groups": 7,
@@ -1140,6 +1140,7 @@
    "m1610777bdcd9",
    "m1656fb9317a6",
    "m1657b74a9fac",
+   "m167dc2610747",
    "m172a96245266",
    "m173e336fc3d7",
    "m1761f2838ae2",
@@ -26949,6 +26950,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m167dc2610747",
+    "title": "华尔街想要你的临床试验中心，但谁在照护患者？",
+    "original_title": "Wall Street Wants Your Clinical Trial Site. But Whoâs Looking After the Patients?",
+    "summary": "华尔街资本正寻求收购临床试验中心。文章追问在此过程中由谁负责患者照护。",
+    "url": "https://trialsitenews.com/p/trialsitenews/wall-street-wants-your-clinical-trial-site.-but-whos-looking-after-the-patients-adc68d88",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m167dc2610747",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m167dc2610747.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-27T02:29:53Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 46.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
      "公开新闻 / 机构动态"
     ]
    }
