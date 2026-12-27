@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T04:35:17Z",
+ "updated_at": "2026-12-27T04:40:23Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T04:35:17Z",
+   "generated_at": "2026-12-27T04:40:23Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1185 条；从当前候选池保留的 1185 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1185,
-    "total_items": 815,
+    "total_items": 830,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -168,9 +168,9 @@
       },
       {
        "id": "m7ecaa01457ad",
-       "title": "STD NMR-validated modelling of protein-glycan complexes from AlphaFold2 structures.",
+       "title": "基于AlphaFold2结构的蛋白-聚糖复合物STD NMR验证建模",
        "original_title": "STD NMR-validated modelling of protein-glycan complexes from AlphaFold2 structures.",
-       "summary": "Protein-glycan interactions play a crucial role in essential biological processes and host-pathogen recognition.",
+       "summary": "该研究建立了一套新流程：把常规分子建模与定量STD NMR结合模式验证相结合，以AlphaFold2蛋白结构为起点，构建经实验验证的蛋白-糖模拟物复合物三维模型。该流程用α-葡萄糖苷酶与两种sp2-亚氨基糖衍生物的相互作用进行了验证。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43242951/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ecaa01457ad",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ecaa01457ad.html",
@@ -27345,9 +27345,9 @@
    },
    {
     "id": "m7ecaa01457ad",
-    "title": "STD NMR-validated modelling of protein-glycan complexes from AlphaFold2 structures.",
+    "title": "基于AlphaFold2结构的蛋白-聚糖复合物STD NMR验证建模",
     "original_title": "STD NMR-validated modelling of protein-glycan complexes from AlphaFold2 structures.",
-    "summary": "Protein-glycan interactions play a crucial role in essential biological processes and host-pathogen recognition.",
+    "summary": "该研究建立了一套新流程：把常规分子建模与定量STD NMR结合模式验证相结合，以AlphaFold2蛋白结构为起点，构建经实验验证的蛋白-糖模拟物复合物三维模型。该流程用α-葡萄糖苷酶与两种sp2-亚氨基糖衍生物的相互作用进行了验证。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242951/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7ecaa01457ad",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7ecaa01457ad.html",
@@ -27367,9 +27367,9 @@
    },
    {
     "id": "m928bd39273e1",
-    "title": "AI-driven discovery of novel efficacy-limited GluN2A positive allosteric modulators for the treatment of depression.",
+    "title": "AI驱动发现新型疗效受限型GluN2A正向别构调节剂用于抑郁症治疗",
     "original_title": "AI-driven discovery of novel efficacy-limited GluN2A positive allosteric modulators for the treatment of depression.",
-    "summary": "Dysfunctional synaptic plasticity is a recognized pathological feature of major depressive disorder (MDD).",
+    "summary": "转录组数据库挖掘与机器学习显示，重度抑郁症患者及慢性束缚应激小鼠前额叶皮层的NMDA受体GluN2A亚基显著下调。研究用DrugCLIP深度学习虚拟筛选1300万化合物库并结合双电极电压钳鉴定出新型骨架化合物Y2，其功能效价达亚微摩尔级（EC50=0.73 μM），且最大效能受限。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242809/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m928bd39273e1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m928bd39273e1.html",
@@ -27389,9 +27389,9 @@
    },
    {
     "id": "m2fa2f9d76aa6",
-    "title": "AI-assisted fracture detection by radiology residents in emergency radiography: a prospective before-after study.",
+    "title": "急诊X线摄影中放射科住院医师AI辅助骨折检测：前瞻性前后对照研究",
     "original_title": "AI-assisted fracture detection by radiology residents in emergency radiography: a prospective before-after study.",
-    "summary": "AI-supported resident reporting showed numerically higher overall sensitivity without statistically significant differences in overall diagnostic performance.",
+    "summary": "该前瞻性单中心前后对照研究让4名放射科住院医师先在无AI支持、后有AI辅助的条件下各用7周判读急诊X线片（共1167例）。AI辅助下敏感度由92.0%升至96.7%、特异度由99.4%升至99.8%、准确率由97.4%升至98.8%，但总体差异均无统计学意义；值班时段的敏感度虽有探索性升高，但交互作用不显著。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243054/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2fa2f9d76aa6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2fa2f9d76aa6.html",
@@ -27411,9 +27411,9 @@
    },
    {
     "id": "m6a1d5f5a639e",
-    "title": "Deep learning-assisted detection of clinically significant prostate cancer using conventional transrectal ultrasound.",
+    "title": "深度学习辅助常规经直肠超声检测临床显著性前列腺癌",
     "original_title": "Deep learning-assisted detection of clinically significant prostate cancer using conventional transrectal ultrasound.",
-    "summary": "DL-assisted conventional TRUS showed potential as an adjunctive tool for patient-level csPCa risk assessment and pre-biopsy risk stratification.",
+    "summary": "研究开发并外部验证了级联深度学习框架，用于常规灰阶经直肠超声下的前列腺分割与临床显著性前列腺癌分类，共纳入418例活检患者。患者水平的AUC内部为0.77、外部为0.70；探索性亚组中联合模型AUC为0.86，高于多参数MRI的0.63，而外部对比为0.73对0.77，差异无统计学意义。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243053/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6a1d5f5a639e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6a1d5f5a639e.html",
@@ -27433,9 +27433,9 @@
    },
    {
     "id": "m7f0db2b20539",
-    "title": "A novel LAMC2 variant potentially associated with non-syndromic tooth agenesis with enamel defects: Insights from bioinformatics analysis and molecular dynamics.",
+    "title": "新型LAMC2变异或与非综合征性牙缺失伴釉质缺陷相关：生物信息学与分子动力学分析",
     "original_title": "A novel LAMC2 variant potentially associated with non-syndromic tooth agenesis with enamel defects: Insights from bioinformatics analysis and molecular dynamics.",
-    "summary": "A laminin subunit γ2 (LAMC2) variant (c.1622 G>A, p.Cys541Tyr) was identified through WES and Sanger sequencing.",
+    "summary": "研究对一例非综合征性先天性牙缺失伴釉质缺陷患者进行全外显子测序并经Sanger验证，检出LAMC2变异c.1622G>A（p.Cys541Tyr），该位点在多种物种间高度保守。多项计算预测与分子动力学模拟提示该变异显著损害蛋白稳定性与结构并引起结构重排，而亚细胞定位预测未见显著影响。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242801/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7f0db2b20539",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7f0db2b20539.html",
@@ -27455,9 +27455,9 @@
    },
    {
     "id": "md4a464c98a9d",
-    "title": "Automated recognition of advanced interatrial block from digital 12‑lead ECGs: A preregistered, blinded and stratified validation against two readers.",
+    "title": "数字12导联心电图自动识别高级别房间传导阻滞：针对两名读图者的预注册盲法分层验证",
     "original_title": "Automated recognition of advanced interatrial block from digital 12‑lead ECGs: A preregistered, blinded and stratified validation against two readers.",
-    "summary": "The algorithm agreed with each reader as well as the readers agreed with each other.",
+    "summary": "研究开发并预注册验证了基于数字心电图中位搏动的自动算法，用于识别高级别房间传导阻滞；算法运行于116,033份窦性心律心电图，两名盲法心内科医生判读360份分层样本。读者间kappa为0.35，算法与读者为0.45和0.47，达到预设标准；敏感性随读者分歧判定规则而异，多数漏检源于P波窗过短。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243067/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md4a464c98a9d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md4a464c98a9d.html",
@@ -27477,9 +27477,9 @@
    },
    {
     "id": "mdd013ee2f1c9",
-    "title": "Boundary-aware feature analysis of clinical time series via k-nearest neighbour ego-networks.",
+    "title": "基于k近邻自我网络的临床时间序列边界感知特征分析",
     "original_title": "Boundary-aware feature analysis of clinical time series via k-nearest neighbour ego-networks.",
-    "summary": "Borderline clinical cases, characterised by highly similar patient profiles but divergent outcomes, present a persistent challenge in medical decision-making.",
+    "summary": "针对临床相似但结局不同的边界病例，研究提出边界感知特征分析框架，将患者相似性建模与邻域结构学习结合。该方法通过比较患者与同结局及相反结局邻居的辅助任务，识别与结局分歧相关的特征及差异阈值，并将纵向轨迹嵌入相似空间。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242803/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdd013ee2f1c9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdd013ee2f1c9.html",
