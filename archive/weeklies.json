@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T03:05:18Z",
+ "updated_at": "2026-12-27T03:10:35Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T03:05:18Z",
+   "generated_at": "2026-12-27T03:10:35Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 1165 条；从当前候选池保留的 1165 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 1165,
@@ -23,7 +23,7 @@
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -27000,7 +27000,7 @@
     "id": "me0b6743ff173",
     "title": "OpenAI华人研究员：纯代码击败神经网络",
     "original_title": "OpenAI华人研究员：纯代码击败神经网络",
-    "summary": "新智元 2026-12-26 23:11 美国 近日，OpenAI研究工程师翁家翌发表了长文——《用代码击败神经网络》。 他得出了一个反常识的结论：代码是人工智能的第一种形式，也将是最后一种。 6.3 Astra，完全不用神经网络，仅靠纯代码和「启发式学习」，就在图像分类、雅达利游戏甚至围棋上，击败了AlexNet、DQN等经典神经网络模型。 六个月前，翁家翌还认为，AI绝对无法纯靠写Python代码来解决ImageNet难题。 但打脸来得太快：6.3 Astra写出了一段仅237行的纯代码，在 mageNet上…",
+    "summary": "OpenAI研究工程师翁家翌称，6.3 Astra无需神经网络，仅靠纯代码与启发式学习在图像分类、雅达利游戏和围棋中击败经典神经网络模型。他认为若大模型足够强，可直接写出最优规则代码，AI终局可能是体积小、低耗电的纯代码程序而非千亿参数黑盒。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752419&idx=1&sn=b46fd1934b2f405570a153e5c1055fcf",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me0b6743ff173",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me0b6743ff173.html",
@@ -27019,9 +27019,9 @@
    },
    {
     "id": "m550ac054e525",
-    "title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
+    "title": "EnzymeOS：加速酶工程的统一AI原生平台",
     "original_title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
-    "summary": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented.",
+    "summary": "EnzymeOS是统一AI原生计算平台，整合高通量宏基因组发现、家族特异性生成设计与机器学习引导定向进化，基于约260亿条去重天然序列。其流程可将5000条生成序列筛至96孔板，报告阶段产率、结构置信度和催化位点组成；评分模块可复现已发表ProteinGym零样本值，MLDE基准显示更优代理模型取决于文库设计。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m550ac054e525",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m550ac054e525.html",
