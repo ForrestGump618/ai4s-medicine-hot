@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T00:05:15Z",
+ "updated_at": "2026-12-28T00:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T00:05:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 11 条；从当前候选池保留的 11 条中精选 10 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T00:50:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 12 条；从当前候选池保留的 12 条中精选 10 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 11,
-    "total_items": 817,
+    "new_items": 12,
+    "total_items": 818,
     "selected_items": 10,
     "groups": 5,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 142
+    "sources_ok": 140
    },
    "sections": [
     {
@@ -1309,6 +1309,7 @@
    "m09b31e411bda",
    "m185b5f64646a",
    "m1e64874ec1d7",
+   "m4746670a61e3",
    "m4c6987fd51dd",
    "m5c7cd346e4aa",
    "m8f3a7b36ee50",
@@ -1549,6 +1550,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "分子与药物设计",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4746670a61e3",
+    "title": "Hugel肉毒素获土耳其批准、HA填充剂获巴西批准，扩展全球版图",
+    "original_title": "Hugel secures approvals for botulinum toxin in Türkiye and HA filler in Brazil, expanding its global footprint",
+    "summary": "Hugel于2026年在四国新增肉毒素获批、三国新增填充剂获批，累计覆盖74国（肉毒素）与60国（填充剂）。土耳其批准其肉毒素用于四项医美及治疗适应症，同时公司进入巴西HA填充剂市场。",
+    "url": "https://www.prnewswire.com/news-releases/hugel-secures-approvals-for-botulinum-toxin-in-turkiye-and-ha-filler-in-brazil-expanding-its-global-footprint-302975036.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4746670a61e3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4746670a61e3.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T00:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
