@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T19:45:17Z",
+ "updated_at": "2026-12-28T20:10:54Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T19:45:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 84 条；从当前候选池保留的 84 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T20:10:54Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 86 条；从当前候选池保留的 86 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 84,
-    "total_items": 793,
+    "new_items": 86,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 142
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -1553,6 +1553,7 @@
    "m139f11610848",
    "m159c76011a17",
    "m185b5f64646a",
+   "m1967e12e08c6",
    "m1a0396198894",
    "m1e64874ec1d7",
    "m1ed9680e56b0",
@@ -1614,6 +1615,7 @@
    "md32042723376",
    "md3c635d95873",
    "md4d540079c56",
+   "mdc4670976ea7",
    "mdd2b07c2ef8d",
    "mef46aa2f2611",
    "mf0071dcadf58",
@@ -3405,6 +3407,49 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mdc4670976ea7",
+    "title": "显微镜生成建模揭示蛋白质定位的序列决定因素",
+    "original_title": "Generative modeling of microscopy reveals sequence determinants of protein localization",
+    "summary": "研究利用自回归生成图像模型Vermeer，依据蛋白质序列与细胞形态标志染色生成荧光图像，以学习蛋白质定位的序列决定因素。该模型无需人工标注即可识别多种定位信号，复现序列缺失诱导的定位变化，并在322种人类蛋白中发现候选定位序列。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777043v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdc4670976ea7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdc4670976ea7.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 60.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m1967e12e08c6",
+    "title": "DuoPro：基于图块的层级模型用于蛋白质间接触预测",
+    "original_title": "DuoPro: a patch-based hierarchical model for inter-protein contact prediction",
+    "summary": "研究提出深度学习模型DuoPro，通过基于图块的采样缓解接触与非接触残基对严重不平衡，并结合层级信息交换和两阶段课程学习捕捉局部特征与全局结构背景。在Test270及CASP13至CASP16二聚体数据集上，DuoPro均优于现有方法，能找回先进结构预测模型遗漏的蛋白间接触。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776990v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1967e12e08c6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1967e12e08c6.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 57.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "深度学习"
     ]
    }
   ]
