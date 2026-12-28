@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T21:50:16Z",
+ "updated_at": "2026-12-28T22:05:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T21:50:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 93 条；从当前候选池保留的 93 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T22:05:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 94 条；从当前候选池保留的 94 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 93,
+    "new_items": 94,
     "total_items": 797,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -1621,6 +1621,7 @@
    "md10d136cb86f",
    "md32042723376",
    "md3c635d95873",
+   "md44132e0e86c",
    "md4d540079c56",
    "mdc4670976ea7",
    "mdd2b07c2ef8d",
@@ -3606,6 +3607,27 @@
      "预印本（未经同行评议）",
      "生成式模型",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "md44132e0e86c",
+    "title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
+    "original_title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
+    "summary": "Efficient translation is essential for protein production, and in turn for engineering genetic circuits and metabolic pathways.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776446v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md44132e0e86c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md44132e0e86c.html",
+    "source_name": "bioRxiv · Synthetic Biology",
+    "venue": "bioRxiv · Synthetic Biology",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "preprint",
+    "score": 54.6,
+    "score_label": "预印本",
+    "tags": [
+     "精准诊断与生物标志物",
+     "预印本（未经同行评议）",
+     "生成式模型"
     ]
    }
   ]
