@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T13:20:18Z",
+ "updated_at": "2026-12-28T13:25:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T13:20:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 51 条；从当前候选池保留的 51 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T13:25:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 57 条；从当前候选池保留的 57 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 51,
-    "total_items": 816,
+    "new_items": 57,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -29,6 +29,27 @@
     {
      "name": "临床推理与决策支持",
      "items": [
+      {
+       "id": "t57960738238c",
+       "title": "利用人工智能改善患者对其前列腺癌诊断的理解",
+       "original_title": "Improving Patient Understanding of Their Prostate Cancer Diagnosis Using AI",
+       "summary": "研究旨在确定ChatGPT（人工智能驱动的聊天机器人）能否帮助患者更好地理解自己的病理结果与前列腺癌诊断。该研究聚焦于AI辅助患者理解诊断信息的潜在作用。",
+       "url": "https://clinicaltrials.gov/study/NCT07040501",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t57960738238c",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t57960738238c.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Case Comprehensive Cancer Center",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "trial",
+       "score": 80.0,
+       "score_label": "临床试验",
+       "tags": [
+        "临床推理与决策支持",
+        "在研临床试验登记",
+        "大语言模型"
+       ]
+      },
       {
        "id": "m36ee3bb7fc30",
        "title": "利用开源大语言模型流水线对兽医病理报告进行结构化与检索",
@@ -74,47 +95,24 @@
        ]
       },
       {
-       "id": "m3dfa2627223a",
-       "title": "结合分形标度的新一代定量血流分数比值：与压力导丝血流储备分数的验证",
-       "original_title": "Next-Generation Quantitative Flow Ratio With Fractal Scaling: Validation Against Pressure-Wire Fractional Flow Reserve.",
-       "summary": "该研究分析多中心ReVEAL队列中390条血管的配对压力导丝FFR与iFR测量，由盲法核心实验室分析员对同一造影数据分别应用QFR 2与QFR 3。两种QFR均与PW-FFR显著相关且QFR 3相关性数值上更强（r=0.59 vs 0.51），研究采用分类指标、Pearson相关、Bland-Altman与ROC分析评估诊断性能，以iFR为次要参考标准并预设亚组分析最佳图像质量人群。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244498/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3dfa2627223a",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3dfa2627223a.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Catheter Cardiovasc Interv",
+       "id": "t61ac70b15927",
+       "title": "ACCESS 2：人工智能用于儿童糖尿病眼底检查研究2",
+       "original_title": "ACCESS 2: AI for pediatriC diabetiC Eye examS Study 2",
+       "summary": "本研究旨在确定在诊疗现场使用自主人工智能软件的非散瞳眼底相机能否提高接受糖尿病视网膜病变筛查的服务不足糖尿病青少年比例。同时评估该自主AI系统从糖尿病青少年视网膜图像中检测糖尿病视网膜病变的诊断准确性。",
+       "url": "https://clinicaltrials.gov/study/NCT05463289",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t61ac70b15927",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t61ac70b15927.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Johns Hopkins University",
        "published_at": "2026-12-28T00:00:00Z",
        "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 68.8,
-       "score_label": "期刊论文",
+       "type": "trial",
+       "score": 69.9,
+       "score_label": "临床试验",
        "tags": [
         "临床推理与决策支持",
-        "多中心研究",
-        "Journal Article",
+        "在研临床试验登记",
         "人工智能"
-       ]
-      },
-      {
-       "id": "m93a728df2373",
-       "title": "结合主动少样本校准的机器学习改进微塑料相关消毒副产物生成的理解与预测",
-       "original_title": "Machine learning with active few-shot calibration improves the understanding and prediction of microplastic-associated disinfection byproduct formation.",
-       "summary": "基于27篇文献的1244项微塑料相关消毒副产物测量数据，模型细化提升了交叉验证表现，但未稳定改善对未见文献的预测。研究提出少样本校准法，仅用每篇文献少量测量即可校正偏差；外部验证中LightGBM零样本R²为0.48，主动校准后达0.90。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243698/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m93a728df2373",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m93a728df2373.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Water Res",
-       "published_at": "2026-12-24T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 66.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床推理与决策支持",
-        "外部验证研究",
-        "Journal Article",
-        "机器学习"
        ]
       }
      ]
@@ -122,6 +120,49 @@
     {
      "name": "医学影像与计算病理",
      "items": [
+      {
+       "id": "t8ab87718282d",
+       "title": "THERM-PAD：AI辅助红外热成像用于外周动脉疾病检测、血管体区灌注评估和血运重建后监测",
+       "original_title": "THERM-PAD: Artificial Intelligence-Assisted Infrared Thermography for Peripheral Artery Disease Detection, Angiosome-Based Perfusion Assessment, and Post-Revascularization Monitoring",
+       "summary": "THERM-PAD为多中心观察性非随机临床研究，评估AI辅助红外热成像在疑似或确诊外周动脉疾病及严重肢体缺血患者中的诊断与监测能力。计划至少纳入600名成人，包括至少400例确诊PAD或CLI患者和200例无PAD/CLI者，并采集下肢红外热图像。",
+       "url": "https://clinicaltrials.gov/study/NCT08009365",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t8ab87718282d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t8ab87718282d.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Acibadem City Clinic",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "trial",
+       "score": 80.0,
+       "score_label": "临床试验",
+       "tags": [
+        "医学影像与计算病理",
+        "在研临床试验登记",
+        "深度学习",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "t26dc19b374f4",
+       "title": "AI辅助超声评估双胎妊娠",
+       "original_title": "Assessment of Twin Gestation With AI-Assisted Ultrasound",
+       "summary": "本研究旨在评估AI超声工具检测双胎妊娠及估算双胎孕周的诊断准确性。研究纳入700名孕14周前入组并随访至分娩的孕妇（350例双胎、350例单胎），以孕早期头臀长或IVF确定孕周、专家超声和分娩核实双胎。",
+       "url": "https://clinicaltrials.gov/study/NCT08012602",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t26dc19b374f4",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t26dc19b374f4.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "University of North Carolina, Chapel Hill",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "trial",
+       "score": 71.3,
+       "score_label": "临床试验",
+       "tags": [
+        "医学影像与计算病理",
+        "在研临床试验登记",
+        "人工智能"
+       ]
+      },
       {
        "id": "m84731efc3ff7",
        "title": "S-Detect 与经验丰富放射科医师在乳腺病变超声评估中的诊断性能比较",
@@ -163,120 +204,6 @@
         "医学影像与计算病理",
         "模型验证研究",
         "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "mef46aa2f2611",
-       "title": "超快多动脉期采集用于钆塞酸增强肝脏MRI：提高动脉期成像成功率",
-       "original_title": "Ultrafast multi-arterial phase acquisition for gadoxetic acid-enhanced liver MRI: Improved arterial-phase imaging success rate.",
-       "summary": "单中心回顾性研究比较单动脉期（13秒/期）与单次12秒屏气内三动脉期（4秒/期）钆塞酸增强MRI的成像效果。多动脉期组获得最佳动脉期的成功率显著更高（两位阅片者分别为89.2%对52.9%、94.6%对70.6%），各结构对比噪声比无显著差异。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243681/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mef46aa2f2611",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mef46aa2f2611.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Eur J Radiol",
-       "published_at": "2026-12-23T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 69.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "1 期临床试验",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "mf0071dcadf58",
-       "title": "深部自发性脑出血早期血肿扩大的多模态预测与快速风险评分",
-       "original_title": "Multimodal prediction and rapid risk scoring for early hematoma expansion in deep spontaneous intracerebral hemorrhage.",
-       "summary": "多中心回顾性研究纳入478例深部自发性脑出血患者，比较临床、报告文本、深度学习影像及组合模型对早期血肿扩大的预测效能。全多模态模型外部测试AUC最高（0.808），衍生的七项床旁评分AUC为0.736，优于BRAIN和HEP评分。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243678/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf0071dcadf58",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf0071dcadf58.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Eur J Radiol",
-       "published_at": "2026-12-25T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 68.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "多中心研究",
-        "Journal Article",
-        "多模态模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "基因组、单细胞与多组学",
-     "items": [
-      {
-       "id": "m5ab223c0292e",
-       "title": "TAF15通过FASN介导的脂质代谢抑制卵巢癌双硫死亡并维持GLUT1膜定位",
-       "original_title": "TAF15 Inhibits Disulfidptosis in Ovarian Cancer Through FASN-Mediated Lipid Metabolism to Sustain GLUT1 Membrane Localization.",
-       "summary": "整合单细胞RNA测序与TCGA数据及机器学习分析，鉴定TAF15为卵巢癌预后不良相关的关键双硫死亡相关基因；敲低TAF15可增强葡萄糖饥饿下的双硫死亡，且可被还原剂逆转。机制上TAF15直接结合并稳定FASN mRNA，促进脂肪酸合成与棕榈酸水平，进而维持GLUT1棕榈酰化及膜定位，增强葡萄糖摄取与NADPH生成以抑制双硫死亡。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244174/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5ab223c0292e",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5ab223c0292e.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Adv Sci (Weinh)",
-       "published_at": "2026-12-27T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 61.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "m4e435b5dd554",
-       "title": "校准收缩池化与迁移边界用于零样本CRISPRi扰动预测",
-       "original_title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
-       "summary": "研究提出校准收缩池化（CPOOL）及Tether模型，保留共享跨靶标均值并降低跨研究噪声，用于零样本预测CRISPRi敲低响应。在15个公共筛选的留一研究验证和两个盲测中，方法较平均、岭回归和PIE降低响应加权MSE，但部分基线效果相近，且单细胞筛选可靠性多为负。",
-       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776148v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e435b5dd554",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e435b5dd554.html",
-       "source_name": "bioRxiv · Bioinformatics",
-       "venue": "bioRxiv · Bioinformatics",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "preprint",
-       "score": 52.2,
-       "score_label": "预印本",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "预印本（未经同行评议）",
-        "神经网络",
-        "单细胞组学"
-       ]
-      },
-      {
-       "id": "m8f3a7b36ee50",
-       "title": "基于活体结直肠癌类器官汇总核体积的全息断层扫描评估多柔比星敏感性",
-       "original_title": "Holotomographic estimation of doxorubicin sensitivity from summed nuclear volume in living colorectal cancer organoids",
-       "summary": "研究结合全息断层扫描与AI核分割，无需荧光标记即可在活体类器官中连续量化汇总核体积并构建时间分辨剂量反应曲线。在多柔比星处理的结直肠癌类器官中，基于核体积的IC50在第2至第3天下降约三倍，且类器官整体体积仍可扩张，显示与传统终点或尺寸测量不同的敏感性估计。",
-       "url": "https://doi.org/10.64898/2026.12.06.767049",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8f3a7b36ee50",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8f3a7b36ee50.html",
-       "source_name": "biorxiv 预印本",
-       "venue": "bioRxiv",
-       "published_at": "2026-12-25T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "preprint",
-       "score": 50.7,
-       "score_label": "预印本",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "预印本（未经同行评议）",
         "人工智能"
        ]
       }
@@ -352,6 +279,53 @@
      ]
     },
     {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "t88448fc7f5f4",
+       "title": "瑞士基层医疗中的AI环境记录助手",
+       "original_title": "AI-based Ambient Scribe in Swiss Primary Care",
+       "summary": "该临床试验旨在评估基于AI的环境记录助手能否减少瑞士基层医生在常规工作时间之外用于病历记录的时间。研究比较软件启用前后6个月的常规数据，并将尚未使用的医生随机分组、间隔3个月先后启用，以比较使用组与未使用组的记录时长、病历长度、接诊量及职业倦怠。",
+       "url": "https://clinicaltrials.gov/study/NCT08013837",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t88448fc7f5f4",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t88448fc7f5f4.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "University of St.Gallen",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "trial",
+       "score": 67.0,
+       "score_label": "临床试验",
+       "tags": [
+        "临床研究与真实世界证据",
+        "在研临床试验登记",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "md05a57e502fa",
+       "title": "通过表格基础模型适配进行ALS生存整合预测",
+       "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+       "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
+       "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
+       "source_name": "medRxiv · Health Informatics",
+       "venue": "medRxiv · Health Informatics",
+       "published_at": "2026-12-27T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "preprint",
+       "score": 62.3,
+       "score_label": "预印本",
+       "tags": [
+        "临床研究与真实世界证据",
+        "预印本（未经同行评议）",
+        "基础模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "分子与药物设计",
      "items": [
       {
@@ -396,6 +370,54 @@
         "预印本（未经同行评议）",
         "深度学习",
         "科研智能体"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "md3c635d95873",
+       "title": "术前患者报告结局非线性影响股骨髋臼撞击综合征髋关节镜术后临床显著结局达标轨迹：机器学习生存分析",
+       "original_title": "Preoperative Patient-Reported Outcomes Exert a Nonlinear Influence on Trajectories of Clinically Significant Outcome Achievement After Hip Arthroscopy for Femoroacetabular Impingement Syndrome: A Machine Learning Survival Analysis.",
+       "summary": "本研究利用随机生存森林对1231例股骨髋臼撞击综合征患者髋关节镜术后临床显著结局达标进行个体化时间预测，并识别延迟或欠佳达标的预测因素。术后MCID、SCB和PASS达标率分别为87.0%、56.3%和61.1%，平均达标时间约105、137和129天，术前患者报告结局呈非线性影响。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243596/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3c635d95873",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3c635d95873.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Arthroscopy",
+       "published_at": "2026-12-27T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 69.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "t1f5941f7eeca",
+       "title": "利用数字孪生支持创伤后疼痛管理",
+       "original_title": "Using a Digital Twin to Support Pain Care After Trauma",
+       "summary": "本研究将测试PainTwin数字工具能否帮助临床医生追踪创伤后疼痛变化并提供更合适的疼痛管理。该工具整合就诊信息和患者简要报告形成摘要供医生参考，不作出诊断或自动处方或调整治疗；参与者随机分为使用PainTwin组和常规护理组，比较90天时疼痛相关日常活动干扰变化。",
+       "url": "https://clinicaltrials.gov/study/NCT08011471",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t1f5941f7eeca",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t1f5941f7eeca.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Ukrainian Society of Regional Anesthesia and Pain Therapy",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "trial",
+       "score": 68.5,
+       "score_label": "临床试验",
+       "tags": [
+        "疾病管理与治疗决策",
+        "在研临床试验登记",
+        "数字孪生"
        ]
       }
      ]
@@ -449,52 +471,26 @@
      ]
     },
     {
-     "name": "临床研究与真实世界证据",
+     "name": "基因组、单细胞与多组学",
      "items": [
       {
-       "id": "md05a57e502fa",
-       "title": "通过表格基础模型适配进行ALS生存整合预测",
-       "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
-       "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
-       "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
-       "source_name": "medRxiv · Health Informatics",
-       "venue": "medRxiv · Health Informatics",
-       "published_at": "2026-12-27T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "preprint",
-       "score": 62.3,
-       "score_label": "预印本",
-       "tags": [
-        "临床研究与真实世界证据",
-        "预印本（未经同行评议）",
-        "基础模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "md3c635d95873",
-       "title": "术前患者报告结局非线性影响股骨髋臼撞击综合征髋关节镜术后临床显著结局达标轨迹：机器学习生存分析",
-       "original_title": "Preoperative Patient-Reported Outcomes Exert a Nonlinear Influence on Trajectories of Clinically Significant Outcome Achievement After Hip Arthroscopy for Femoroacetabular Impingement Syndrome: A Machine Learning Survival Analysis.",
-       "summary": "本研究利用随机生存森林对1231例股骨髋臼撞击综合征患者髋关节镜术后临床显著结局达标进行个体化时间预测，并识别延迟或欠佳达标的预测因素。术后MCID、SCB和PASS达标率分别为87.0%、56.3%和61.1%，平均达标时间约105、137和129天，术前患者报告结局呈非线性影响。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243596/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3c635d95873",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3c635d95873.html",
+       "id": "m5ab223c0292e",
+       "title": "TAF15通过FASN介导的脂质代谢抑制卵巢癌双硫死亡并维持GLUT1膜定位",
+       "original_title": "TAF15 Inhibits Disulfidptosis in Ovarian Cancer Through FASN-Mediated Lipid Metabolism to Sustain GLUT1 Membrane Localization.",
+       "summary": "整合单细胞RNA测序与TCGA数据及机器学习分析，鉴定TAF15为卵巢癌预后不良相关的关键双硫死亡相关基因；敲低TAF15可增强葡萄糖饥饿下的双硫死亡，且可被还原剂逆转。机制上TAF15直接结合并稳定FASN mRNA，促进脂肪酸合成与棕榈酸水平，进而维持GLUT1棕榈酰化及膜定位，增强葡萄糖摄取与NADPH生成以抑制双硫死亡。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244174/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5ab223c0292e",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5ab223c0292e.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "Arthroscopy",
+       "venue": "Adv Sci (Weinh)",
        "published_at": "2026-12-27T00:00:00Z",
-       "group": "疾病管理与治疗决策",
+       "group": "基因组、单细胞与多组学",
        "type": "paper",
-       "score": 69.4,
+       "score": 61.0,
        "score_label": "期刊论文",
        "tags": [
-        "疾病管理与治疗决策",
-        "外部验证研究",
+        "基因组、单细胞与多组学",
+        "同行评议研究",
         "Journal Article",
         "机器学习"
        ]
@@ -1594,7 +1590,13 @@
    "mf0071dcadf58",
    "mf03597310d4f",
    "mf2a893c9ba75",
-   "mf97600c6f53e"
+   "mf97600c6f53e",
+   "t1f5941f7eeca",
+   "t26dc19b374f4",
+   "t57960738238c",
+   "t61ac70b15927",
+   "t88448fc7f5f4",
+   "t8ab87718282d"
   ],
   "pool": [
    {
@@ -2673,6 +2675,133 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "t57960738238c",
+    "title": "利用人工智能改善患者对其前列腺癌诊断的理解",
+    "original_title": "Improving Patient Understanding of Their Prostate Cancer Diagnosis Using AI",
+    "summary": "研究旨在确定ChatGPT（人工智能驱动的聊天机器人）能否帮助患者更好地理解自己的病理结果与前列腺癌诊断。该研究聚焦于AI辅助患者理解诊断信息的潜在作用。",
+    "url": "https://clinicaltrials.gov/study/NCT07040501",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t57960738238c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t57960738238c.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Case Comprehensive Cancer Center",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "trial",
+    "score": 80.0,
+    "score_label": "临床试验",
+    "tags": [
+     "临床推理与决策支持",
+     "在研临床试验登记",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "t8ab87718282d",
+    "title": "THERM-PAD：AI辅助红外热成像用于外周动脉疾病检测、血管体区灌注评估和血运重建后监测",
+    "original_title": "THERM-PAD: Artificial Intelligence-Assisted Infrared Thermography for Peripheral Artery Disease Detection, Angiosome-Based Perfusion Assessment, and Post-Revascularization Monitoring",
+    "summary": "THERM-PAD为多中心观察性非随机临床研究，评估AI辅助红外热成像在疑似或确诊外周动脉疾病及严重肢体缺血患者中的诊断与监测能力。计划至少纳入600名成人，包括至少400例确诊PAD或CLI患者和200例无PAD/CLI者，并采集下肢红外热图像。",
+    "url": "https://clinicaltrials.gov/study/NCT08009365",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t8ab87718282d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t8ab87718282d.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Acibadem City Clinic",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "trial",
+    "score": 80.0,
+    "score_label": "临床试验",
+    "tags": [
+     "医学影像与计算病理",
+     "在研临床试验登记",
+     "深度学习",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "t26dc19b374f4",
+    "title": "AI辅助超声评估双胎妊娠",
+    "original_title": "Assessment of Twin Gestation With AI-Assisted Ultrasound",
+    "summary": "本研究旨在评估AI超声工具检测双胎妊娠及估算双胎孕周的诊断准确性。研究纳入700名孕14周前入组并随访至分娩的孕妇（350例双胎、350例单胎），以孕早期头臀长或IVF确定孕周、专家超声和分娩核实双胎。",
+    "url": "https://clinicaltrials.gov/study/NCT08012602",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t26dc19b374f4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t26dc19b374f4.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "University of North Carolina, Chapel Hill",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "trial",
+    "score": 71.3,
+    "score_label": "临床试验",
+    "tags": [
+     "医学影像与计算病理",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "t61ac70b15927",
+    "title": "ACCESS 2：人工智能用于儿童糖尿病眼底检查研究2",
+    "original_title": "ACCESS 2: AI for pediatriC diabetiC Eye examS Study 2",
+    "summary": "本研究旨在确定在诊疗现场使用自主人工智能软件的非散瞳眼底相机能否提高接受糖尿病视网膜病变筛查的服务不足糖尿病青少年比例。同时评估该自主AI系统从糖尿病青少年视网膜图像中检测糖尿病视网膜病变的诊断准确性。",
+    "url": "https://clinicaltrials.gov/study/NCT05463289",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t61ac70b15927",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t61ac70b15927.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Johns Hopkins University",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "trial",
+    "score": 69.9,
+    "score_label": "临床试验",
+    "tags": [
+     "临床推理与决策支持",
+     "在研临床试验登记",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "t1f5941f7eeca",
+    "title": "利用数字孪生支持创伤后疼痛管理",
+    "original_title": "Using a Digital Twin to Support Pain Care After Trauma",
+    "summary": "本研究将测试PainTwin数字工具能否帮助临床医生追踪创伤后疼痛变化并提供更合适的疼痛管理。该工具整合就诊信息和患者简要报告形成摘要供医生参考，不作出诊断或自动处方或调整治疗；参与者随机分为使用PainTwin组和常规护理组，比较90天时疼痛相关日常活动干扰变化。",
+    "url": "https://clinicaltrials.gov/study/NCT08011471",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t1f5941f7eeca",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t1f5941f7eeca.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Ukrainian Society of Regional Anesthesia and Pain Therapy",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "trial",
+    "score": 68.5,
+    "score_label": "临床试验",
+    "tags": [
+     "疾病管理与治疗决策",
+     "在研临床试验登记",
+     "数字孪生"
+    ]
+   },
+   {
+    "id": "t88448fc7f5f4",
+    "title": "瑞士基层医疗中的AI环境记录助手",
+    "original_title": "AI-based Ambient Scribe in Swiss Primary Care",
+    "summary": "该临床试验旨在评估基于AI的环境记录助手能否减少瑞士基层医生在常规工作时间之外用于病历记录的时间。研究比较软件启用前后6个月的常规数据，并将尚未使用的医生随机分组、间隔3个月先后启用，以比较使用组与未使用组的记录时长、病历长度、接诊量及职业倦怠。",
+    "url": "https://clinicaltrials.gov/study/NCT08013837",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t88448fc7f5f4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t88448fc7f5f4.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "University of St.Gallen",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "trial",
+    "score": 67.0,
+    "score_label": "临床试验",
+    "tags": [
+     "临床研究与真实世界证据",
+     "在研临床试验登记",
+     "人工智能"
     ]
    }
   ]
