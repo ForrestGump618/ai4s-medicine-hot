@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T07:35:24Z",
+ "updated_at": "2026-12-28T07:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T07:35:24Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 21 条；从当前候选池保留的 21 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T07:40:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 22 条；从当前候选池保留的 22 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 21,
+    "new_items": 22,
     "total_items": 815,
     "selected_items": 13,
     "groups": 6,
@@ -1382,6 +1382,7 @@
   "seen_ids": [
    "m09b31e411bda",
    "m0bc5fc1923d3",
+   "m1041983dccf0",
    "m185b5f64646a",
    "m1a0396198894",
    "m1e64874ec1d7",
@@ -1846,6 +1847,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1041983dccf0",
+    "title": "给汽车电池筛选电解液，给哈勃老照片提升清晰度，国产AI搞科研这么全能了？！",
+    "original_title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+    "summary": "该资讯介绍国产AI在科研中的两类应用：为汽车电池筛选电解液，以及提升哈勃老照片的清晰度。同时以反问提出，国产AI在科研领域是否已如此全能。",
+    "url": "https://www.qbitai.com/2026/12/519851.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1041983dccf0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1041983dccf0.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-27T11:16:52Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
