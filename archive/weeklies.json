@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T04:10:15Z",
+ "updated_at": "2026-12-28T04:35:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,21 +14,65 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T04:10:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 14 条；从当前候选池保留的 14 条中精选 10 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T04:35:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 20 条；从当前候选池保留的 20 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 14,
+    "new_items": 20,
     "total_items": 830,
-    "selected_items": 10,
-    "groups": 5,
+    "selected_items": 13,
+    "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 144
    },
    "sections": [
     {
      "name": "临床推理与决策支持",
      "items": [
+      {
+       "id": "m1a0396198894",
+       "title": "可解释二维CNN用于血清拉曼光谱肺癌诊断",
+       "original_title": "Interpretable 2D-CNN for lung cancer diagnosis using serum Raman spectroscopy.",
+       "summary": "研究利用格拉姆角差场将一维血清拉曼光谱转为二维图像，并构建二维卷积神经网络模型，在49名受试者中区分肺鳞癌、肺腺癌、小细胞肺癌与健康对照。严格按受试者划分数据时，模型在光谱和受试者水平分别达到97.63%和100%的平衡准确率，Grad-CAM与光谱遮挡分析提示1503-1543 cm⁻¹区域具有重要性。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243756/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a0396198894",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a0396198894.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Spectrochim Acta A Mol Biomol Spectrosc",
+       "published_at": "2026-12-22T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 73.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "m93a728df2373",
+       "title": "结合主动少样本校准的机器学习改进微塑料相关消毒副产物生成的理解与预测",
+       "original_title": "Machine learning with active few-shot calibration improves the understanding and prediction of microplastic-associated disinfection byproduct formation.",
+       "summary": "基于27篇文献的1244项微塑料相关消毒副产物测量数据，模型细化提升了交叉验证表现，但未稳定改善对未见文献的预测。研究提出少样本校准法，仅用每篇文献少量测量即可校正偏差；外部验证中LightGBM零样本R²为0.48，主动校准后达0.90。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243698/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m93a728df2373",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m93a728df2373.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Water Res",
+       "published_at": "2026-12-24T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 66.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
       {
        "id": "m9c7e9964a20f",
        "title": "单图不足1元，科研绘图超越GPT-6 Astra：开源FigArchitect图形工作台",
@@ -51,66 +95,25 @@
        ]
       },
       {
-       "id": "md4d540079c56",
-       "title": "推荐6个免费skill，让AI做的网页不再千篇一律",
-       "original_title": "推荐 6 个免费skill，让 AI 做的网页不再千篇一律！",
-       "summary": "推荐6个免费开源 Skill，帮助 AI 生成的网页摆脱千篇一律的排版与风格。其中 antialgorithm 通过随机组合版式并记住上一版设计手法，避免设计重复；unslop-anything 参考数百万条用户评论制定检查规则，把复杂页面改得清爽易用。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732038&idx=1&sn=25325af1413b80e33101426031639a83",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md4d540079c56",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md4d540079c56.html",
-       "source_name": "微信公众号 · Datawhale",
-       "venue": "微信公众号 · Datawhale",
-       "published_at": "2026-12-27T15:30:00Z",
+       "id": "mb1378f806f12",
+       "title": "不进行或延迟CT的临床风险：一种证据图谱的全文本提取方法",
+       "original_title": "The clinical risks of withholding or delaying CT: a full-text extraction method for mapping the evidence.",
+       "summary": "研究用本地运行的大语言模型（Qwen2.5）从1314条PubMed记录全文中提取带引文依据的后果估计值，覆盖七种急性病症与八类低产出CT指征。1230篇全文共提取654条估计值，最终158条直接估计中145条关于诊断产出、13条关于危害，75条人工参考估计仅回收30条。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243677/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1378f806f12",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1378f806f12.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Eur J Radiol",
+       "published_at": "2026-12-23T00:00:00Z",
        "group": "临床推理与决策支持",
-       "type": "news",
-       "score": 60.2,
-       "score_label": "机构/产业动态",
+       "type": "paper",
+       "score": 62.3,
+       "score_label": "期刊论文",
        "tags": [
         "临床推理与决策支持",
-        "公开新闻 / 机构动态",
+        "同行评议研究",
+        "Journal Article",
         "大语言模型"
-       ]
-      },
-      {
-       "id": "m09b31e411bda",
-       "title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
-       "original_title": "再获菲奖级成果？OpenAI攻克完整强BSD猜想",
-       "summary": "OpenAI称已攻克完整强BSD猜想，12月25日手稿填补首项系数c空白，并将结论从椭圆曲线推广至任意数域高维阿贝尔簇，采用新工具《合成算术上同调》局部绕道锁定c。此前弱版BSD的Lean形式化仅经机器验证，强版手稿仍标“未核查”，最终裁决权在人类。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752812&idx=1&sn=e4b4baf8d4f0c992883bf64cbeb24fdd",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09b31e411bda",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09b31e411bda.html",
-       "source_name": "微信公众号 · 新智元",
-       "venue": "微信公众号 · 新智元",
-       "published_at": "2026-12-27T12:59:00Z",
-       "group": "临床推理与决策支持",
-       "type": "news",
-       "score": 53.6,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "临床推理与决策支持",
-        "公开新闻 / 机构动态",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "m1e64874ec1d7",
-       "title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
-       "original_title": "Claude营收增速恐从47%掉到14%，9000亿账单还得付",
-       "summary": "巴克莱估算 Anthropic 四季度营收环比增速从三季度的 47% 降至 14%，并称是谷底，预计 2027 年重新加快。公司背负约 9009 亿美元算力承诺，其高增长可持续性引发市场担忧。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752644&idx=2&sn=d9652b9d7f9541ccb35af68e019d5765",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1e64874ec1d7",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1e64874ec1d7.html",
-       "source_name": "微信公众号 · 新智元",
-       "venue": "微信公众号 · 新智元",
-       "published_at": "2026-12-27T07:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "news",
-       "score": 53.6,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "临床推理与决策支持",
-        "公开新闻 / 机构动态",
-        "人工智能"
        ]
       }
      ]
@@ -180,6 +183,77 @@
        "tags": [
         "分子与药物设计",
         "公开新闻 / 机构动态"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "医学影像与计算病理",
+     "items": [
+      {
+       "id": "mb7db6f01091c",
+       "title": "基于视频的计算机辅助巴雷特食管检测系统",
+       "original_title": "A video-based computer-aided Barrett's esophagus detection system.",
+       "summary": "研究开发并验证基于视频的人工智能计算机辅助检测系统，用于识别巴雷特食管黏膜，共纳入164例患者的4193张图像和172段视频。内部验证中，联合内镜与组织学数据集训练的集成模型召回率最高（0.971），组织学模型mAP@0.5最高（0.890）。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243978/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb7db6f01091c",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb7db6f01091c.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Formos Med Assoc",
+       "published_at": "2026-12-27T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 69.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "模型验证研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "mef46aa2f2611",
+       "title": "超快多动脉期采集用于钆塞酸增强肝脏MRI：提高动脉期成像成功率",
+       "original_title": "Ultrafast multi-arterial phase acquisition for gadoxetic acid-enhanced liver MRI: Improved arterial-phase imaging success rate.",
+       "summary": "单中心回顾性研究比较单动脉期（13秒/期）与单次12秒屏气内三动脉期（4秒/期）钆塞酸增强MRI的成像效果。多动脉期组获得最佳动脉期的成功率显著更高（两位阅片者分别为89.2%对52.9%、94.6%对70.6%），各结构对比噪声比无显著差异。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243681/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mef46aa2f2611",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mef46aa2f2611.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Eur J Radiol",
+       "published_at": "2026-12-23T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 69.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "1 期临床试验",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "mf0071dcadf58",
+       "title": "深部自发性脑出血早期血肿扩大的多模态预测与快速风险评分",
+       "original_title": "Multimodal prediction and rapid risk scoring for early hematoma expansion in deep spontaneous intracerebral hemorrhage.",
+       "summary": "多中心回顾性研究纳入478例深部自发性脑出血患者，比较临床、报告文本、深度学习影像及组合模型对早期血肿扩大的预测效能。全多模态模型外部测试AUC最高（0.808），衍生的七项床旁评分AUC为0.736，优于BRAIN和HEP评分。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243678/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf0071dcadf58",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf0071dcadf58.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Eur J Radiol",
+       "published_at": "2026-12-25T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 68.7,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "多中心研究",
+        "Journal Article",
+        "多模态模型"
        ]
       }
      ]
@@ -1308,17 +1382,23 @@
   "seen_ids": [
    "m09b31e411bda",
    "m185b5f64646a",
+   "m1a0396198894",
    "m1e64874ec1d7",
    "m4746670a61e3",
    "m4c6987fd51dd",
    "m5c7cd346e4aa",
    "m811a835566aa",
    "m8f3a7b36ee50",
+   "m93a728df2373",
    "m9c7e9964a20f",
    "ma67cb63e9424",
+   "mb1378f806f12",
+   "mb7db6f01091c",
    "md05a57e502fa",
    "md3c635d95873",
    "md4d540079c56",
+   "mef46aa2f2611",
+   "mf0071dcadf58",
    "mf2a893c9ba75"
   ],
   "pool": [
@@ -1613,6 +1693,138 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mb7db6f01091c",
+    "title": "基于视频的计算机辅助巴雷特食管检测系统",
+    "original_title": "A video-based computer-aided Barrett's esophagus detection system.",
+    "summary": "研究开发并验证基于视频的人工智能计算机辅助检测系统，用于识别巴雷特食管黏膜，共纳入164例患者的4193张图像和172段视频。内部验证中，联合内镜与组织学数据集训练的集成模型召回率最高（0.971），组织学模型mAP@0.5最高（0.890）。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243978/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb7db6f01091c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb7db6f01091c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Formos Med Assoc",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 69.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mf0071dcadf58",
+    "title": "深部自发性脑出血早期血肿扩大的多模态预测与快速风险评分",
+    "original_title": "Multimodal prediction and rapid risk scoring for early hematoma expansion in deep spontaneous intracerebral hemorrhage.",
+    "summary": "多中心回顾性研究纳入478例深部自发性脑出血患者，比较临床、报告文本、深度学习影像及组合模型对早期血肿扩大的预测效能。全多模态模型外部测试AUC最高（0.808），衍生的七项床旁评分AUC为0.736，优于BRAIN和HEP评分。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243678/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf0071dcadf58",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf0071dcadf58.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Eur J Radiol",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 68.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "多中心研究",
+     "Journal Article",
+     "多模态模型"
+    ]
+   },
+   {
+    "id": "m93a728df2373",
+    "title": "结合主动少样本校准的机器学习改进微塑料相关消毒副产物生成的理解与预测",
+    "original_title": "Machine learning with active few-shot calibration improves the understanding and prediction of microplastic-associated disinfection byproduct formation.",
+    "summary": "基于27篇文献的1244项微塑料相关消毒副产物测量数据，模型细化提升了交叉验证表现，但未稳定改善对未见文献的预测。研究提出少样本校准法，仅用每篇文献少量测量即可校正偏差；外部验证中LightGBM零样本R²为0.48，主动校准后达0.90。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243698/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m93a728df2373",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m93a728df2373.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Water Res",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 66.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mef46aa2f2611",
+    "title": "超快多动脉期采集用于钆塞酸增强肝脏MRI：提高动脉期成像成功率",
+    "original_title": "Ultrafast multi-arterial phase acquisition for gadoxetic acid-enhanced liver MRI: Improved arterial-phase imaging success rate.",
+    "summary": "单中心回顾性研究比较单动脉期（13秒/期）与单次12秒屏气内三动脉期（4秒/期）钆塞酸增强MRI的成像效果。多动脉期组获得最佳动脉期的成功率显著更高（两位阅片者分别为89.2%对52.9%、94.6%对70.6%），各结构对比噪声比无显著差异。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243681/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mef46aa2f2611",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mef46aa2f2611.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Eur J Radiol",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 69.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "1 期临床试验",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mb1378f806f12",
+    "title": "不进行或延迟CT的临床风险：一种证据图谱的全文本提取方法",
+    "original_title": "The clinical risks of withholding or delaying CT: a full-text extraction method for mapping the evidence.",
+    "summary": "研究用本地运行的大语言模型（Qwen2.5）从1314条PubMed记录全文中提取带引文依据的后果估计值，覆盖七种急性病症与八类低产出CT指征。1230篇全文共提取654条估计值，最终158条直接估计中145条关于诊断产出、13条关于危害，75条人工参考估计仅回收30条。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243677/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1378f806f12",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1378f806f12.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Eur J Radiol",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 62.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m1a0396198894",
+    "title": "可解释二维CNN用于血清拉曼光谱肺癌诊断",
+    "original_title": "Interpretable 2D-CNN for lung cancer diagnosis using serum Raman spectroscopy.",
+    "summary": "研究利用格拉姆角差场将一维血清拉曼光谱转为二维图像，并构建二维卷积神经网络模型，在49名受试者中区分肺鳞癌、肺腺癌、小细胞肺癌与健康对照。严格按受试者划分数据时，模型在光谱和受试者水平分别达到97.63%和100%的平衡准确率，Grad-CAM与光谱遮挡分析提示1503-1543 cm⁻¹区域具有重要性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243756/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a0396198894",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a0396198894.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Spectrochim Acta A Mol Biomol Spectrosc",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 73.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
