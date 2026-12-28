@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T22:35:17Z",
+ "updated_at": "2026-12-28T22:40:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T22:35:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 94 条；从当前候选池保留的 94 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T22:40:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 107 条；从当前候选池保留的 107 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 94,
-    "total_items": 797,
+    "new_items": 107,
+    "total_items": 821,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 7,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 144
@@ -186,25 +186,238 @@
        ]
       },
       {
-       "id": "mb7db6f01091c",
-       "title": "基于视频的计算机辅助巴雷特食管检测系统",
-       "original_title": "A video-based computer-aided Barrett's esophagus detection system.",
-       "summary": "研究开发并验证基于视频的人工智能计算机辅助检测系统，用于识别巴雷特食管黏膜，共纳入164例患者的4193张图像和172段视频。内部验证中，联合内镜与组织学数据集训练的集成模型召回率最高（0.971），组织学模型mAP@0.5最高（0.890）。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243978/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb7db6f01091c",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb7db6f01091c.html",
+       "id": "m60de961be0b9",
+       "title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
+       "original_title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
+       "summary": "Radiomic models are reported to predict estrogen receptor (ER), progesterone receptor (PR) and human epidermal growth factor receptor 2 (HER2) status from brain-metastasis magnetic resonance imaging (MRI), often with the lesion rather than the patient as the…",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43250012/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m60de961be0b9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m60de961be0b9.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "J Formos Med Assoc",
-       "published_at": "2026-12-27T00:00:00Z",
+       "venue": "PLoS One",
+       "published_at": "2026-12-28T00:00:00Z",
        "group": "医学影像与计算病理",
        "type": "paper",
-       "score": 69.5,
+       "score": 71.2,
        "score_label": "期刊论文",
        "tags": [
         "医学影像与计算病理",
-        "模型验证研究",
+        "回顾性研究",
+        "Journal Article",
+        "放射组学"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "mba4f05be9017",
+       "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
+       "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+       "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Natl Cancer Inst",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 89.3,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "同行评议研究",
         "Journal Article",
         "人工智能"
+       ]
+      },
+      {
+       "id": "m6b9eec7eb4c8",
+       "title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
+       "original_title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
+       "summary": "First, the International Classification of Diseases, 10th Revision, encoded diagnoses, clinical biomarkers, and administrative data from the electronic health record system can be utilized to predict the length of stay (LOS) for patients admitted to the emerg…",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249918/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b9eec7eb4c8",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b9eec7eb4c8.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Adv Health Inf Sci Pract",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 85.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床研究与真实世界证据",
+        "回顾性研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m4a3689b7b9d2",
+       "title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
+       "original_title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
+       "summary": "The findings emphasize that LogitBoost demonstrates a modest performance advantage over the other evaluated algorithms in classifying childhood stunting status.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43250018/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a3689b7b9d2",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a3689b7b9d2.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "PLoS One",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 84.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床研究与真实世界证据",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "基因组、单细胞与多组学",
+     "items": [
+      {
+       "id": "m0c050f0867a4",
+       "title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+       "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+       "summary": "In silico gene perturbation (scTenifoldKnk/scTenifoldOE) suggested that knockdown of upregulated EPS15 and NCK1 was associated with leukocyte aggregation, neutrophil migration, and IL-17/NF-κB/chemokine signaling, whereas overexpression of downregulated BRAF,…",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "PLoS One",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 83.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m0bcdffc7f66f",
+       "title": "stGPTNet：微调基础模型实现空间转录组学可迁移空间域识别",
+       "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+       "summary": "stGPTNet将预训练转录组基础模型与空间图建模结合，支持监督式空间域识别及样本和平台间空间注释迁移。模型在标注有限场景中表现提升，并可实现人源预训练表征向小鼠组织的跨物种迁移。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Bioinformatics",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 75.7,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "同行评议研究",
+        "Journal Article",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "m50511fb41252",
+       "title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
+       "original_title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
+       "summary": "The CRS omics literature increasingly emphasizes multicellular interactions and translationally oriented questions, but robust independent functional, spatial, and clinical validation remains limited.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249304/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50511fb41252",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50511fb41252.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Inflamm Res",
+       "published_at": "2026-12-23T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 72.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "前瞻性队列研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "m4697eb1af8ed",
+       "title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
+       "original_title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
+       "summary": "The results indicated that upregulated HBB and CATSPERB aggravated myocardial fibrosis and impaired cardiac function, whereas decreased IL17RB and CYP11A1 might impair cardioprotection.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43246954/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4697eb1af8ed",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4697eb1af8ed.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Pediatr Discov",
+       "published_at": "2026-12-24T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 78.5,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m06318087d79b",
+       "title": "基于分组GOSLON-Yardstick的唇腭裂患者颌面生长分析深度学习模型",
+       "original_title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
+       "summary": "横断面研究使用589张单侧唇腭裂口内扫描图像开发并验证CNN模型，按分组GOSLON Yardstick指数分类。VGG16表现最佳，准确率0.90、F1分数0.89；与两名正畸专家评估的kappa系数为0.983。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244867/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06318087d79b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06318087d79b.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Cleft Palate Craniofac J",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 76.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "横断面研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "md3c635d95873",
+       "title": "术前患者报告结局非线性影响股骨髋臼撞击综合征髋关节镜术后临床显著结局达标轨迹：机器学习生存分析",
+       "original_title": "Preoperative Patient-Reported Outcomes Exert a Nonlinear Influence on Trajectories of Clinically Significant Outcome Achievement After Hip Arthroscopy for Femoroacetabular Impingement Syndrome: A Machine Learning Survival Analysis.",
+       "summary": "本研究利用随机生存森林对1231例股骨髋臼撞击综合征患者髋关节镜术后临床显著结局达标进行个体化时间预测，并识别延迟或欠佳达标的预测因素。术后MCID、SCB和PASS达标率分别为87.0%、56.3%和61.1%，平均达标时间约105、137和129天，术前患者报告结局呈非线性影响。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43243596/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3c635d95873",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3c635d95873.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Arthroscopy",
+       "published_at": "2026-12-27T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 69.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
        ]
       }
      ]
@@ -255,146 +468,6 @@
         "Journal Article",
         "蛋白质语言模型"
        ]
-      },
-      {
-       "id": "ma67cb63e9424",
-       "title": "Nucleo提升RNA结构预测的全局准确性",
-       "original_title": "Improved global accuracy in RNA structure prediction with Nucleo",
-       "summary": "Nucleo是基于AlphaFold 3与Protenix的RNA共折叠模型，采用RNA特异性比对与模板、条件模块及自蒸馏，在60个挑战性RNA基准上显著提高全局精度。结合AI智能体工作流后，其在CASP17盲测中Z-score排名第一，并在零样本RNA设计排序测试中优于RibonanzaNet和Protenix。",
-       "url": "https://doi.org/10.64898/2026.12.07.771142",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma67cb63e9424",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma67cb63e9424.html",
-       "source_name": "biorxiv 预印本",
-       "venue": "bioRxiv",
-       "published_at": "2026-12-25T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "preprint",
-       "score": 66.9,
-       "score_label": "预印本",
-       "tags": [
-        "分子与药物设计",
-        "预印本（未经同行评议）",
-        "深度学习",
-        "科研智能体"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "m06318087d79b",
-       "title": "基于分组GOSLON-Yardstick的唇腭裂患者颌面生长分析深度学习模型",
-       "original_title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
-       "summary": "横断面研究使用589张单侧唇腭裂口内扫描图像开发并验证CNN模型，按分组GOSLON Yardstick指数分类。VGG16表现最佳，准确率0.90、F1分数0.89；与两名正畸专家评估的kappa系数为0.983。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244867/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06318087d79b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06318087d79b.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Cleft Palate Craniofac J",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 76.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "横断面研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "md3c635d95873",
-       "title": "术前患者报告结局非线性影响股骨髋臼撞击综合征髋关节镜术后临床显著结局达标轨迹：机器学习生存分析",
-       "original_title": "Preoperative Patient-Reported Outcomes Exert a Nonlinear Influence on Trajectories of Clinically Significant Outcome Achievement After Hip Arthroscopy for Femoroacetabular Impingement Syndrome: A Machine Learning Survival Analysis.",
-       "summary": "本研究利用随机生存森林对1231例股骨髋臼撞击综合征患者髋关节镜术后临床显著结局达标进行个体化时间预测，并识别延迟或欠佳达标的预测因素。术后MCID、SCB和PASS达标率分别为87.0%、56.3%和61.1%，平均达标时间约105、137和129天，术前患者报告结局呈非线性影响。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243596/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3c635d95873",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3c635d95873.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Arthroscopy",
-       "published_at": "2026-12-27T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 69.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "外部验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "t1f5941f7eeca",
-       "title": "利用数字孪生支持创伤后疼痛管理",
-       "original_title": "Using a Digital Twin to Support Pain Care After Trauma",
-       "summary": "本研究将测试PainTwin数字工具能否帮助临床医生追踪创伤后疼痛变化并提供更合适的疼痛管理。该工具整合就诊信息和患者简要报告形成摘要供医生参考，不作出诊断或自动处方或调整治疗；参与者随机分为使用PainTwin组和常规护理组，比较90天时疼痛相关日常活动干扰变化。",
-       "url": "https://clinicaltrials.gov/study/NCT08011471",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t1f5941f7eeca",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t1f5941f7eeca.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "Ukrainian Society of Regional Anesthesia and Pain Therapy",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "trial",
-       "score": 68.5,
-       "score_label": "临床试验",
-       "tags": [
-        "疾病管理与治疗决策",
-        "在研临床试验登记",
-        "数字孪生"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "临床研究与真实世界证据",
-     "items": [
-      {
-       "id": "mba4f05be9017",
-       "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
-       "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
-       "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Natl Cancer Inst",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 89.3,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床研究与真实世界证据",
-        "同行评议研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "t88448fc7f5f4",
-       "title": "瑞士基层医疗中的AI环境记录助手",
-       "original_title": "AI-based Ambient Scribe in Swiss Primary Care",
-       "summary": "该临床试验旨在评估基于AI的环境记录助手能否减少瑞士基层医生在常规工作时间之外用于病历记录的时间。研究比较软件启用前后6个月的常规数据，并将尚未使用的医生随机分组、间隔3个月先后启用，以比较使用组与未使用组的记录时长、病历长度、接诊量及职业倦怠。",
-       "url": "https://clinicaltrials.gov/study/NCT08013837",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t88448fc7f5f4",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t88448fc7f5f4.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "University of St.Gallen",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "trial",
-       "score": 67.0,
-       "score_label": "临床试验",
-       "tags": [
-        "临床研究与真实世界证据",
-        "在研临床试验登记",
-        "人工智能"
-       ]
       }
      ]
     },
@@ -421,80 +494,6 @@
         "同行评议研究",
         "Journal Article",
         "基础模型"
-       ]
-      },
-      {
-       "id": "md01e6ae9a9b6",
-       "title": "ACROBiosystems与bioSeedin联合发起“Design to Deal”全球AI蛋白药物设计挑战赛",
-       "original_title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
-       "summary": "“Design to Deal”全球AI蛋白药物设计挑战赛正式启动，由ACROBiosystems与bioSeedin联合推出。该挑战赛于2026年12月9日在2026 AIDD创新大会（ADIC）上宣布，摘要后续内容未完整提供。",
-       "url": "https://www.prnewswire.com/news-releases/acrobiosystems-and-bioseedin-jointly-launch-the-design-to-deal-global-ai-protein-drug-design-challenge-302975227.html",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md01e6ae9a9b6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md01e6ae9a9b6.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-28T18:05:00Z",
-       "group": "药物发现与药理",
-       "type": "news",
-       "score": 63.5,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "药物发现与药理",
-        "公开新闻 / 机构动态",
-        "人工智能"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "基因组、单细胞与多组学",
-     "items": [
-      {
-       "id": "m0bcdffc7f66f",
-       "title": "stGPTNet：微调基础模型实现空间转录组学可迁移空间域识别",
-       "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
-       "summary": "stGPTNet将预训练转录组基础模型与空间图建模结合，支持监督式空间域识别及样本和平台间空间注释迁移。模型在标注有限场景中表现提升，并可实现人源预训练表征向小鼠组织的跨物种迁移。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Bioinformatics",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 75.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "同行评议研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "智能实验与科研智能体",
-     "items": [
-      {
-       "id": "m9c62593019e3",
-       "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
-       "original_title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
-       "summary": "剑桥学者用三行 Python 代码实现 MNIST 手写数字分类器，全部权重仅 154 字节，准确率达 95%。其以梯度运算和逆傅里叶变换提取 57 个特征，并利用 64 位整数溢出由 57 字节字符生成 570 个权重。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c62593019e3",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c62593019e3.html",
-       "source_name": "微信公众号 · 机器之心",
-       "venue": "微信公众号 · 机器之心",
-       "published_at": "2026-12-28T04:00:00Z",
-       "group": "智能实验与科研智能体",
-       "type": "news",
-       "score": 66.4,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "智能实验与科研智能体",
-        "公开新闻 / 机构动态",
-        "大语言模型"
        ]
       }
      ]
@@ -1542,6 +1541,7 @@
  "state": {
   "week_id": "2026-W53",
   "seen_ids": [
+   "m01169c44ea26",
    "m0297c80b29aa",
    "m06318087d79b",
    "m069eb2ebea27",
@@ -1549,6 +1549,8 @@
    "m0a52bf851845",
    "m0bc5fc1923d3",
    "m0bcdffc7f66f",
+   "m0c050f0867a4",
+   "m0dedcb6456c5",
    "m1041983dccf0",
    "m1332227ddfb1",
    "m139f11610848",
@@ -1562,22 +1564,29 @@
    "m24a31cee5157",
    "m2bbf2a0f9790",
    "m30af4252c3f7",
+   "m31e518c45010",
+   "m336a754e3a43",
    "m34f7b46d48ca",
    "m36ee3bb7fc30",
    "m3dfa2627223a",
+   "m4697eb1af8ed",
    "m4746670a61e3",
    "m48bd6b8d04aa",
+   "m4a3689b7b9d2",
    "m4c0b1ccd2b1f",
    "m4c6987fd51dd",
    "m4e435b5dd554",
    "m4ea5a2605c20",
+   "m50511fb41252",
    "m56829d58e992",
    "m57b88adce8c8",
    "m5ab223c0292e",
    "m5c7cd346e4aa",
+   "m60de961be0b9",
    "m629a01c8555b",
    "m652449832d0c",
    "m6b702cd1fc96",
+   "m6b9eec7eb4c8",
    "m6d257743b6e5",
    "m70ca6b802870",
    "m7393471523d9",
@@ -1589,6 +1598,8 @@
    "m811a835566aa",
    "m84731efc3ff7",
    "m85a042b2a5d4",
+   "m879b107b65da",
+   "m8bf9b9c1a6d7",
    "m8f3a7b36ee50",
    "m8fc4b0d3ca3d",
    "m92be8ba66fc7",
@@ -1611,6 +1622,7 @@
    "mb9c4a77c44b8",
    "mba4f05be9017",
    "mc3024cd3e5d2",
+   "mc4626c00f20e",
    "mc82c89de5df0",
    "mc9386d730815",
    "mcb408916cd47",
@@ -3628,6 +3640,292 @@
      "精准诊断与生物标志物",
      "预印本（未经同行评议）",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m6b9eec7eb4c8",
+    "title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
+    "original_title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
+    "summary": "First, the International Classification of Diseases, 10th Revision, encoded diagnoses, clinical biomarkers, and administrative data from the electronic health record system can be utilized to predict the length of stay (LOS) for patients admitted to the emerg…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249918/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b9eec7eb4c8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b9eec7eb4c8.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Adv Health Inf Sci Pract",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 85.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m4a3689b7b9d2",
+    "title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
+    "original_title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
+    "summary": "The findings emphasize that LogitBoost demonstrates a modest performance advantage over the other evaluated algorithms in classifying childhood stunting status.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250018/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a3689b7b9d2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a3689b7b9d2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 84.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m0c050f0867a4",
+    "title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+    "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+    "summary": "In silico gene perturbation (scTenifoldKnk/scTenifoldOE) suggested that knockdown of upregulated EPS15 and NCK1 was associated with leukocyte aggregation, neutrophil migration, and IL-17/NF-κB/chemokine signaling, whereas overexpression of downregulated BRAF,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 83.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m60de961be0b9",
+    "title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
+    "original_title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
+    "summary": "Radiomic models are reported to predict estrogen receptor (ER), progesterone receptor (PR) and human epidermal growth factor receptor 2 (HER2) status from brain-metastasis magnetic resonance imaging (MRI), often with the lesion rather than the patient as the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250012/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m60de961be0b9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m60de961be0b9.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 71.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "放射组学"
+    ]
+   },
+   {
+    "id": "m01169c44ea26",
+    "title": "Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma.",
+    "original_title": "Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma.",
+    "summary": "Neuroblastoma, the deadliest pediatric solid tumor, is frequently driven by amplification of MYC family oncogenes (MYC or MYCN), yet effective targeted therapies remain lacking.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250199/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m01169c44ea26",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m01169c44ea26.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Proc Natl Acad Sci U S A",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 68.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "模型验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m879b107b65da",
+    "title": "Adaptive Goal Setting Incorporating Machine Learning-Based Clustering and Physical Activity: Cohort Analytic Study of North American mHealth App Users.",
+    "original_title": "Adaptive Goal Setting Incorporating Machine Learning-Based Clustering and Physical Activity: Cohort Analytic Study of North American mHealth App Users.",
+    "summary": "The digital well-being app increased mean daily step count over a 12-week period.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250242/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m879b107b65da",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m879b107b65da.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Form Res",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m31e518c45010",
+    "title": "Explainability is not decision-neutral in clinical language models.",
+    "original_title": "Explainability is not decision-neutral in clinical language models.",
+    "summary": "Guidance for trustworthy clinical artificial intelligence increasingly requires language models to explain themselves: to reason step by step, to document the basis for a recommendation, and to expose that reasoning for audit.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250038/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m31e518c45010",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m31e518c45010.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLOS Digit Health",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 62.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m336a754e3a43",
+    "title": "Can Beauty Save? Goethe's Ewig-Weibliche and the Limits of Aesthetic Perfection.",
+    "original_title": "Can Beauty Save? Goethe's Ewig-Weibliche and the Limits of Aesthetic Perfection.",
+    "summary": "Can beauty itself bring fulfillment, happiness, or even redemption?",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250150/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m336a754e3a43",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m336a754e3a43.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Craniofac Surg",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mc4626c00f20e",
+    "title": "Lightning Injury Severity Predictor Model.",
+    "original_title": "Lightning Injury Severity Predictor Model.",
+    "summary": "This study presents a novel and interpretable machine learning framework for predicting lightning injury severity at the individual level.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250021/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc4626c00f20e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc4626c00f20e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ann Afr Med",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m8bf9b9c1a6d7",
+    "title": "Causal effect of prolonged continuous renal replacement therapy on mortality of patients in the ICU: A retrospective cohort study.",
+    "original_title": "Causal effect of prolonged continuous renal replacement therapy on mortality of patients in the ICU: A retrospective cohort study.",
+    "summary": "Continuous renal replacement therapy (CRRT) is a life-sustaining intervention widely used in critically ill patients with acute kidney injury, yet the optimal timing for its discontinuation remains unclear.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250020/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8bf9b9c1a6d7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8bf9b9c1a6d7.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLOS Digit Health",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m4697eb1af8ed",
+    "title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
+    "original_title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
+    "summary": "The results indicated that upregulated HBB and CATSPERB aggravated myocardial fibrosis and impaired cardiac function, whereas decreased IL17RB and CYP11A1 might impair cardioprotection.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43246954/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4697eb1af8ed",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4697eb1af8ed.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Pediatr Discov",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 78.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m50511fb41252",
+    "title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
+    "original_title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
+    "summary": "The CRS omics literature increasingly emphasizes multicellular interactions and translationally oriented questions, but robust independent functional, spatial, and clinical validation remains limited.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249304/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50511fb41252",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50511fb41252.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Inflamm Res",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 72.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "前瞻性队列研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m0dedcb6456c5",
+    "title": "Integrated Single-Cell and Bulk Transcriptomic Analyses Reveal Cellular Landscapes and Potential Regulators of Necroptosis in Lupus Nephritis.",
+    "original_title": "Integrated Single-Cell and Bulk Transcriptomic Analyses Reveal Cellular Landscapes and Potential Regulators of Necroptosis in Lupus Nephritis.",
+    "summary": "This study provides a comprehensive characterization of necroptosis-associated alterations in LN and identifies renal and peripheral cell subsets involved in necroptotic activation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43248749/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0dedcb6456c5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0dedcb6456c5.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Inflamm Res",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 65.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
