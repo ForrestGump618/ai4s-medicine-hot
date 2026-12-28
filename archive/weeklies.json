@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T20:57:58Z",
+ "updated_at": "2026-12-28T21:12:09Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T20:57:58Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 88 条；从当前候选池保留的 88 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T21:12:09Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 89 条；从当前候选池保留的 89 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 88,
+    "new_items": 89,
     "total_items": 799,
     "selected_items": 20,
     "groups": 8,
@@ -1603,6 +1603,7 @@
    "maaca262d8aca",
    "mab51648727b0",
    "mb1378f806f12",
+   "mb6fd787786e0",
    "mb7db6f01091c",
    "mb9c4a77c44b8",
    "mba4f05be9017",
@@ -3495,6 +3496,26 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mb6fd787786e0",
+    "title": "TransMedics将出席第45届摩根大通年度医疗健康大会",
+    "original_title": "TransMedics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "summary": "TransMedics是一家医疗科技公司，致力于为终末期肺、心脏和肝衰竭患者革新器官移植治疗。公司宣布其管理团队成员将出席第45届摩根大通年度医疗健康大会并进行展示。",
+    "url": "https://www.prnewswire.com/news-releases/transmedics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975457.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6fd787786e0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6fd787786e0.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T21:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
