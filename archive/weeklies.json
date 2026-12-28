@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T14:30:18Z",
+ "updated_at": "2026-12-28T15:05:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T14:30:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 62 条；从当前候选池保留的 62 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T15:05:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 63 条；从当前候选池保留的 63 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 62,
+    "new_items": 63,
     "total_items": 799,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 9,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -210,75 +210,6 @@
      ]
     },
     {
-     "name": "智能实验与科研智能体",
-     "items": [
-      {
-       "id": "m9c62593019e3",
-       "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
-       "original_title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
-       "summary": "剑桥学者用三行 Python 代码实现 MNIST 手写数字分类器，全部权重仅 154 字节，准确率达 95%。其以梯度运算和逆傅里叶变换提取 57 个特征，并利用 64 位整数溢出由 57 字节字符生成 570 个权重。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c62593019e3",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c62593019e3.html",
-       "source_name": "微信公众号 · 机器之心",
-       "venue": "微信公众号 · 机器之心",
-       "published_at": "2026-12-28T04:00:00Z",
-       "group": "智能实验与科研智能体",
-       "type": "news",
-       "score": 66.4,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "智能实验与科研智能体",
-        "公开新闻 / 机构动态",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m139f11610848",
-       "title": "智能体控制冷冻FIB-SEM实现自主薄片制备",
-       "original_title": "Agentic control of cryo-FIB-SEM for autonomous lamella preparation",
-       "summary": "研究开发了通用大语言模型智能体自主操作冷冻FIB-SEM制备薄片的框架，可由自然语言描述实验，并结合图像解读、结果推理、代码执行与分层安全控制。在两种仪器、七个载网的四次运行中，智能体选择70个位点并制备50个完整薄片，其中32个估计≤200 nm；每片抛光1–11次，61项实验决策的离线评估显示模型间存在差异。",
-       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m139f11610848",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m139f11610848.html",
-       "source_name": "bioRxiv · Cell Biology",
-       "venue": "bioRxiv · Cell Biology",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "智能实验与科研智能体",
-       "type": "preprint",
-       "score": 59.5,
-       "score_label": "预印本",
-       "tags": [
-        "智能实验与科研智能体",
-        "预印本（未经同行评议）",
-        "大语言模型",
-        "科研智能体"
-       ]
-      },
-      {
-       "id": "mcb408916cd47",
-       "title": "TinkerBee：面向自主科学推理的智能体代谢模型构建系统",
-       "original_title": "TinkerBee: an agentic metabolic model builder as a foundation for autonomous scientific reasoning",
-       "summary": "TinkerBee是一种自主重建物种特异性代谢模型并据此指导科学发现的智能体系统。它从4,149篇文献提取632,794条标准化事实，构建解脂耶氏酵母菌株模型iYlBee，其质量评分87.8%，优于专家模型和酵母共识模型，并识别逾2,000个机制缺口、提出可检验假设并设计实验。",
-       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776212v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb408916cd47",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb408916cd47.html",
-       "source_name": "bioRxiv · Systems Biology",
-       "venue": "bioRxiv · Systems Biology",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "智能实验与科研智能体",
-       "type": "preprint",
-       "score": 59.4,
-       "score_label": "预印本",
-       "tags": [
-        "智能实验与科研智能体",
-        "预印本（未经同行评议）",
-        "人工智能"
-       ]
-      }
-     ]
-    },
-    {
      "name": "临床研究与真实世界证据",
      "items": [
       {
@@ -369,6 +300,54 @@
         "分子与药物设计",
         "预印本（未经同行评议）",
         "深度学习",
+        "科研智能体"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "智能实验与科研智能体",
+     "items": [
+      {
+       "id": "m9c62593019e3",
+       "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+       "original_title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+       "summary": "剑桥学者用三行 Python 代码实现 MNIST 手写数字分类器，全部权重仅 154 字节，准确率达 95%。其以梯度运算和逆傅里叶变换提取 57 个特征，并利用 64 位整数溢出由 57 字节字符生成 570 个权重。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c62593019e3",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c62593019e3.html",
+       "source_name": "微信公众号 · 机器之心",
+       "venue": "微信公众号 · 机器之心",
+       "published_at": "2026-12-28T04:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "news",
+       "score": 66.4,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "智能实验与科研智能体",
+        "公开新闻 / 机构动态",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m139f11610848",
+       "title": "智能体控制冷冻FIB-SEM实现自主薄片制备",
+       "original_title": "Agentic control of cryo-FIB-SEM for autonomous lamella preparation",
+       "summary": "研究开发了通用大语言模型智能体自主操作冷冻FIB-SEM制备薄片的框架，可由自然语言描述实验，并结合图像解读、结果推理、代码执行与分层安全控制。在两种仪器、七个载网的四次运行中，智能体选择70个位点并制备50个完整薄片，其中32个估计≤200 nm；每片抛光1–11次，61项实验决策的离线评估显示模型间存在差异。",
+       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m139f11610848",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m139f11610848.html",
+       "source_name": "bioRxiv · Cell Biology",
+       "venue": "bioRxiv · Cell Biology",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "preprint",
+       "score": 59.5,
+       "score_label": "预印本",
+       "tags": [
+        "智能实验与科研智能体",
+        "预印本（未经同行评议）",
+        "大语言模型",
         "科研智能体"
        ]
       }
@@ -466,6 +445,32 @@
         "药物发现与药理",
         "预印本（未经同行评议）",
         "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "AI 安全、伦理与治理",
+     "items": [
+      {
+       "id": "m1332227ddfb1",
+       "title": "2026年AI媒体：AI娱乐与互动世界的崛起",
+       "original_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+       "summary": "2026年AI生成歌曲走红，付费微短剧应用最热门的20部作品中18部为AI生成，Netflix据报以5.87亿美元收购一家AI电影制作初创公司。Suno、Seedance等工具推动短剧、连载和混剪类娱乐规模化，图像与视频模型也拓展至交互世界模拟、空间智能和机器人领域。",
+       "url": "https://latent.space/p/ai-media-2026/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1332227ddfb1",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1332227ddfb1.html",
+       "source_name": "Latent Space",
+       "venue": "Latent Space",
+       "published_at": "2026-12-28T15:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "news",
+       "score": 62.3,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "公开新闻 / 机构动态",
+        "计算机视觉"
        ]
       }
      ]
@@ -1545,6 +1550,7 @@
    "m0a52bf851845",
    "m0bc5fc1923d3",
    "m1041983dccf0",
+   "m1332227ddfb1",
    "m139f11610848",
    "m159c76011a17",
    "m185b5f64646a",
@@ -2910,6 +2916,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1332227ddfb1",
+    "title": "2026年AI媒体：AI娱乐与互动世界的崛起",
+    "original_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "summary": "2026年AI生成歌曲走红，付费微短剧应用最热门的20部作品中18部为AI生成，Netflix据报以5.87亿美元收购一家AI电影制作初创公司。Suno、Seedance等工具推动短剧、连载和混剪类娱乐规模化，图像与视频模型也拓展至交互世界模拟、空间智能和机器人领域。",
+    "url": "https://latent.space/p/ai-media-2026/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1332227ddfb1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1332227ddfb1.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-28T15:00:00Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "news",
+    "score": 62.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "公开新闻 / 机构动态",
+     "计算机视觉"
     ]
    }
   ]
