@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T12:15:20Z",
+ "updated_at": "2026-12-28T12:20:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T12:15:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 45 条；从当前候选池保留的 45 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T12:20:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 47 条；从当前候选池保留的 47 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 45,
+    "new_items": 47,
     "total_items": 813,
     "selected_items": 20,
     "groups": 9,
@@ -1587,10 +1587,12 @@
    "md0f059f20359",
    "md3c635d95873",
    "md4d540079c56",
+   "mdd2b07c2ef8d",
    "mef46aa2f2611",
    "mf0071dcadf58",
    "mf03597310d4f",
-   "mf2a893c9ba75"
+   "mf2a893c9ba75",
+   "mf97600c6f53e"
   ],
   "pool": [
    {
@@ -2541,6 +2543,48 @@
     "tags": [
      "智能实验与科研智能体",
      "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mf97600c6f53e",
+    "title": "AI编程时代的降熵方法与工程实践",
+    "original_title": "AI 编程时代的降熵方法与工程实践",
+    "summary": "文章指出AI编码使生成速度远超人类审查带宽，全量人工审码与文档驱动开发在长期项目中均失效；进而提出架构驱动开发（ADD）与多Agent架构协作看板arch-model，主张以共同视图实现人机及AI间对齐。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=1&sn=98c5e4ca3748fac76b2bad74f06afc11",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf97600c6f53e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf97600c6f53e.html",
+    "source_name": "微信公众号 · 腾讯技术工程",
+    "venue": "微信公众号 · 腾讯技术工程",
+    "published_at": "2026-12-28T09:43:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mdd2b07c2ef8d",
+    "title": "元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强",
+    "original_title": "元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强",
+    "summary": "元宝搜索在Artificial Analysis搜索指数中位列全球第一梯队、国内第一，BrowseComp准确率达92%，通用版单任务耗时与成本均为国内最低；EvoBrowseComp评测中旗舰版综合得分44.25%居国产搜索API首位，通用版0.39秒耗时最短。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=2&sn=2c9a1781fb12b067dc0e7c88f7182c5b",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdd2b07c2ef8d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdd2b07c2ef8d.html",
+    "source_name": "微信公众号 · 腾讯技术工程",
+    "venue": "微信公众号 · 腾讯技术工程",
+    "published_at": "2026-12-28T09:43:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "人工智能"
     ]
    }
