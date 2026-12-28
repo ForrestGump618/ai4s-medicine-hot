@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T16:20:19Z",
+ "updated_at": "2026-12-28T16:30:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T16:20:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 66 条；从当前候选池保留的 66 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T16:30:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 67 条；从当前候选池保留的 67 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 66,
+    "new_items": 67,
     "total_items": 798,
     "selected_items": 20,
     "groups": 9,
@@ -1577,6 +1577,7 @@
    "m81179b8ef97e",
    "m811a835566aa",
    "m84731efc3ff7",
+   "m85a042b2a5d4",
    "m8f3a7b36ee50",
    "m8fc4b0d3ca3d",
    "m93a728df2373",
@@ -3003,6 +3004,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m85a042b2a5d4",
+    "title": "HealthWell基金会设立新基金援助Castleman病患者",
+    "original_title": "HealthWell Foundation Opens New Fund to Assist Individuals Living with Castleman Disease",
+    "summary": "HealthWell基金会宣布设立新基金，为保险不足的Castleman病患者提供经济援助。该独立非营利组织表示，符合条件的患者现可申请资助。",
+    "url": "https://www.prnewswire.com/news-releases/healthwell-foundation-opens-new-fund-to-assist-individuals-living-with-castleman-disease-302975371.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85a042b2a5d4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85a042b2a5d4.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T16:24:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
