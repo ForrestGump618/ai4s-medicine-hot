@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T11:00:20Z",
+ "updated_at": "2026-12-28T11:10:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T11:00:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 42 条；从当前候选池保留的 42 条中精选 18 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T11:10:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 43 条；从当前候选池保留的 43 条中精选 18 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 42,
-    "total_items": 812,
+    "new_items": 43,
+    "total_items": 813,
     "selected_items": 18,
     "groups": 9,
     "events": 0,
@@ -1544,6 +1544,7 @@
    "md4d540079c56",
    "mef46aa2f2611",
    "mf0071dcadf58",
+   "mf03597310d4f",
    "mf2a893c9ba75"
   ],
   "pool": [
@@ -2433,6 +2434,26 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "mf03597310d4f",
+    "title": "Micropos Medical：Raypilot临床经验获意大利媒体积极报道",
+    "original_title": "Micropos Medical: Positive clinical experiences with Raypilot highlighted in Italian media",
+    "summary": "瑞典Micropos Medical公司的Raypilot®技术于2026年12月27日登上意大利《L'Eco di Bergamo》报。报道突出该技术在Papa Giovanni XXIII医院初步临床应用中的鼓舞性结果。",
+    "url": "https://www.prnewswire.com/news-releases/micropos-medical-positive-clinical-experiences-with-raypilot-highlighted-in-italian-media-302975261.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf03597310d4f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf03597310d4f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T11:05:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
