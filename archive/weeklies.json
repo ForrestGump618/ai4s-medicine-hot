@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T19:20:15Z",
+ "updated_at": "2026-12-28T19:40:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T19:20:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 83 条；从当前候选池保留的 83 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T19:40:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 84 条；从当前候选池保留的 84 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 83,
+    "new_items": 84,
     "total_items": 798,
     "selected_items": 20,
     "groups": 8,
@@ -1602,6 +1602,7 @@
    "mab51648727b0",
    "mb1378f806f12",
    "mb7db6f01091c",
+   "mb9c4a77c44b8",
    "mba4f05be9017",
    "mc3024cd3e5d2",
    "mc82c89de5df0",
@@ -3383,6 +3384,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mb9c4a77c44b8",
+    "title": "从患者门户消息中提取患者需求：跨心血管-肾脏-代谢分期",
+    "original_title": "Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages",
+    "summary": "研究构建了经医生验证的大语言模型流程HEARD，从2009—2026年5500万条患者门户消息中提取1959万条需求，并用ANCHOR算法按2026年CKM指南将需求对应至患者分期（0—4期）。各分期主题构成各具特征且可复现，每患者年聚类需求数从0期到4期近乎翻倍，十大需求簇中五项与就医组织协调有关。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb9c4a77c44b8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb9c4a77c44b8.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 55.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
