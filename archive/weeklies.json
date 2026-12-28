@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T16:50:19Z",
+ "updated_at": "2026-12-28T16:55:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T16:50:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 77 条；从当前候选池保留的 77 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T16:55:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 79 条；从当前候选池保留的 79 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 77,
-    "total_items": 799,
+    "new_items": 79,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1569,6 +1569,7 @@
    "m36ee3bb7fc30",
    "m3dfa2627223a",
    "m4746670a61e3",
+   "m48bd6b8d04aa",
    "m4c0b1ccd2b1f",
    "m4c6987fd51dd",
    "m4e435b5dd554",
@@ -1606,6 +1607,7 @@
    "mba4f05be9017",
    "mc3024cd3e5d2",
    "mc82c89de5df0",
+   "mc9386d730815",
    "mcb408916cd47",
    "md05a57e502fa",
    "md0f059f20359",
@@ -3255,6 +3257,49 @@
      "智能实验与科研智能体",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m48bd6b8d04aa",
+    "title": "单细胞肺图谱识别与慢阻肺急性加重相关的淋巴富集内型",
+    "original_title": "A single-cell lung atlas identifies a lymphoid-enriched endotype associated with exacerbations in chronic obstructive pulmonary disease",
+    "summary": "研究构建101人肺实质单细胞转录组图谱，结合临床表型与一年随访，发现轻度COPD已有杯状细胞、成纤维细胞和巨噬细胞转录改变。免疫细胞组成聚类识别淋巴富集COPD组，其随访急性加重更多，相关转录特征在独立痰液队列中与后续加重相关，并开发scPIT预测肺功能。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776263v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m48bd6b8d04aa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m48bd6b8d04aa.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 54.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "mc9386d730815",
+    "title": "ALS相关FUS突变破坏残基动态通讯网络和配体结合口袋，影响FUS-TNPO1识别",
+    "original_title": "ALS-associated mutations in FUS induces disruptions in dynamic residue communication networks and ligand-binding pockets, influencing FUS-TNPO1 recognition",
+    "summary": "FUS经TNPO1识别核定位信号入核，NLS突变致核输入受损、胞质积聚并引起ALS；研究用整合计算框架分析R521C、R521H和P525L对FUS-TNPO1识别的影响。三种突变引起不同的蛋白动力学与残基通讯网络改变，随机森林可区分四种分子状态，网络、能量、界面及口袋分析揭示突变热点和TNPO1局部可及性变化。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776299v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc9386d730815",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc9386d730815.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
