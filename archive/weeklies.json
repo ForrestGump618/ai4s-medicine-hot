@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T07:40:17Z",
+ "updated_at": "2026-12-28T07:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T07:40:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 22 条；从当前候选池保留的 22 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T07:50:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 24 条；从当前候选池保留的 24 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 22,
-    "total_items": 815,
+    "new_items": 24,
+    "total_items": 817,
     "selected_items": 13,
     "groups": 6,
     "events": 0,
@@ -1392,8 +1392,10 @@
    "m811a835566aa",
    "m8f3a7b36ee50",
    "m93a728df2373",
+   "m942746d13487",
    "m9c7e9964a20f",
    "ma67cb63e9424",
+   "ma7095aaf8d9d",
    "mb1378f806f12",
    "mb7db6f01091c",
    "md05a57e502fa",
@@ -1863,6 +1865,48 @@
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m942746d13487",
+    "title": "泛函分析（二）第六讲：隐式层、DEQ与隐式微分",
+    "original_title": "泛函分析（二）第六讲:隐式层、DEQ与隐式微分",
+    "summary": "集智学园「面向应用的泛函分析」第二期第六讲将于12月30日举行，围绕隐式层、深度平衡模型（DEQ）与隐式微分展开。课程从连续动力系统与隐式Euler方法出发，讲解Banach不动点定理、隐函数定理、Neumann级数和单调算子，并解读Lipschitz Multiscale DEQ、Pencil-DEQ等前沿论文。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739302&idx=2&sn=5920ed2a20b5f4b4e759ed660b4e713f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m942746d13487",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m942746d13487.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-28T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "ma7095aaf8d9d",
+    "title": "PNAS：全球湖泊同步性上升揭示行星尺度的生态耦合",
+    "original_title": "PNAS：全球湖泊同步性上升揭示⾏星尺度的⽣态耦合",
+    "summary": "一项整合全球约2000个湖泊卫星遥感、长期监测与百年沉积记录的研究发现，2000年以来，全球湖泊的浮游植物和水体颜色等生态指标同步性日益增强，且与全球气候及社会经济活动的同步变化密切相关。湖泊失去各自节奏可能削弱依靠空间差异分散生态风险的能力，使湖泊治理需从地方尺度走向行星尺度。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739302&idx=1&sn=0095d2e214c7df84dbf770fbea2db0e0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma7095aaf8d9d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma7095aaf8d9d.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-28T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
