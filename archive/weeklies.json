@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T00:50:18Z",
+ "updated_at": "2026-12-28T01:05:26Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T00:50:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 12 条；从当前候选池保留的 12 条中精选 10 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T01:05:26Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 14 条；从当前候选池保留的 14 条中精选 10 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 12,
+    "new_items": 14,
     "total_items": 818,
     "selected_items": 10,
     "groups": 5,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 140
+    "sources_ok": 138
    },
    "sections": [
     {
@@ -1312,12 +1312,14 @@
    "m4746670a61e3",
    "m4c6987fd51dd",
    "m5c7cd346e4aa",
+   "m811a835566aa",
    "m8f3a7b36ee50",
    "m9c7e9964a20f",
    "ma67cb63e9424",
    "md05a57e502fa",
    "md3c635d95873",
-   "md4d540079c56"
+   "md4d540079c56",
+   "mf2a893c9ba75"
   ],
   "pool": [
    {
@@ -1564,6 +1566,46 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-28T00:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mf2a893c9ba75",
+    "title": "从甘蔗蜡里走出的降脂药多廿烷醇",
+    "original_title": "从甘蔗蜡里走出的降脂药多廿烷醇",
+    "summary": "多廿烷醇是从甘蔗蜡提纯的长链脂肪醇复合物，可抑制胆固醇合成，并具抗氧化、抗血小板等多效性。临床试验显示常规剂量可降低LDL-C和总胆固醇、升高HDL-C，不良反应较少。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530976&idx=2&sn=777dc70cf3c3e33a8e6625d49ec861bc",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf2a893c9ba75",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf2a893c9ba75.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m811a835566aa",
+    "title": "胡大一：说说化验单上显示血脂正常，就真的正常吗？",
+    "original_title": "胡大一：说说化验单上显示血脂正常，就真的正常吗？",
+    "summary": "文章指出化验单显示血脂正常不等于达标，低密度脂蛋白胆固醇目标应随心血管风险分层。已患冠心病或缺血性卒中者应降至1.8 mmol/L以下，高危人群一级预防应低于2.6 mmol/L。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530976&idx=1&sn=5ae4453ed6c3d435222a0b45746d4328",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m811a835566aa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m811a835566aa.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-28T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
