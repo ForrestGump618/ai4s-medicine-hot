@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T13:45:16Z",
+ "updated_at": "2026-12-28T13:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T13:45:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 57 条；从当前候选池保留的 57 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T13:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 59 条；从当前候选池保留的 59 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 57,
-    "total_items": 798,
+    "new_items": 59,
+    "total_items": 794,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1554,6 +1554,7 @@
    "m36ee3bb7fc30",
    "m3dfa2627223a",
    "m4746670a61e3",
+   "m4c0b1ccd2b1f",
    "m4c6987fd51dd",
    "m4e435b5dd554",
    "m4ea5a2605c20",
@@ -1576,6 +1577,7 @@
    "ma11c95e31b84",
    "ma67cb63e9424",
    "ma7095aaf8d9d",
+   "ma7732f2a85c6",
    "maaca262d8aca",
    "mb1378f806f12",
    "mb7db6f01091c",
@@ -2802,6 +2804,49 @@
      "临床研究与真实世界证据",
      "在研临床试验登记",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m4c0b1ccd2b1f",
+    "title": "TSGR 淘宝主搜 ITEM&SKU 混合粒度生成式检索：不只生成，更要价值选优",
+    "original_title": "TSGR 淘宝主搜 ITEM&SKU 混合粒度生成式检索：不只生成，更要价值选优",
+    "summary": "TSGR 是淘宝主搜结合价值预估的 ITEM&SKU 混合粒度生成式检索方案，通过四层 SID 实现混合粒度检索，并在训练中引入 CTR 等价值对齐任务联合训练。推理时由打分模块对生成结果重排，在保障 item 多样性的同时优选 sku，线上取得显著效果。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513195&idx=1&sn=7f9722418d9337f9cd02325f9b6e0c27",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c0b1ccd2b1f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c0b1ccd2b1f.html",
+    "source_name": "微信公众号 · 阿里技术",
+    "venue": "微信公众号 · 阿里技术",
+    "published_at": "2026-12-28T11:19:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "ma7732f2a85c6",
+    "title": "开源社区下载量超 1800 万，OmniVoice 是什么？",
+    "original_title": "开源社区下载量超 1800 万，OmniVoice 是什么？",
+    "summary": "OmniVoice 是小米 AI 实验室新一代 Kaldi 团队发布的多语言零样本语音合成模型，支持 600 余种语言，可依据文本或参考音频生成语音并复现相似说话人特征。截至 2026 年 12 月中旬，其在 Hugging Face 累计下载突破 1800 万次，GitHub Star 达 1.85 万、Fork 超 2700。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&mid=2247521094&idx=1&sn=55d6a1f2adc800423d678662939b77ea",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma7732f2a85c6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma7732f2a85c6.html",
+    "source_name": "微信公众号 · 小米技术",
+    "venue": "微信公众号 · 小米技术",
+    "published_at": "2026-12-28T09:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 63.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "神经网络"
     ]
    }
   ]
