@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T16:00:20Z",
+ "updated_at": "2026-12-28T16:05:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T16:00:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 65 条；从当前候选池保留的 65 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T16:05:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 66 条；从当前候选池保留的 66 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 65,
+    "new_items": 66,
     "total_items": 798,
     "selected_items": 20,
     "groups": 9,
@@ -1593,6 +1593,7 @@
    "mb1378f806f12",
    "mb7db6f01091c",
    "mc3024cd3e5d2",
+   "mc82c89de5df0",
    "mcb408916cd47",
    "md05a57e502fa",
    "md0f059f20359",
@@ -2981,6 +2982,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mc82c89de5df0",
+    "title": "重构 GitHub DNS：构建更简单、更具韧性的技术栈",
+    "original_title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "summary": "GitHub 内部 DNS 查询失败时，解析器、权威服务器或记录同步系统的问题症状相似，导致根因难辨。Edge Foundation 团队用 PowerDNS 重构内部 DNS 架构，合并多个组件并由各主机提供本地记录，上线前用真实生产查询验证行为与性能。",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc82c89de5df0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc82c89de5df0.html",
+    "source_name": "GitHub Blog · AI & ML",
+    "venue": "GitHub Blog · AI & ML",
+    "published_at": "2026-12-28T16:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
