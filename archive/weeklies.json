@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T23:55:19Z",
+ "updated_at": "2026-12-28T00:00:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-27T23:55:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 7 条；从当前候选池保留的 7 条中精选 6 条，覆盖 3 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T00:00:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 10 条；从当前候选池保留的 10 条中精选 9 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 7,
-    "total_items": 817,
-    "selected_items": 6,
-    "groups": 3,
+    "new_items": 10,
+    "total_items": 813,
+    "selected_items": 9,
+    "groups": 5,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 144
@@ -116,6 +116,55 @@
      ]
     },
     {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m5c7cd346e4aa",
+       "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
+       "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
+       "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "ChemMedChem",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 76.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "ma67cb63e9424",
+       "title": "Nucleo提升RNA结构预测的全局准确性",
+       "original_title": "Improved global accuracy in RNA structure prediction with Nucleo",
+       "summary": "Nucleo是基于AlphaFold 3与Protenix的RNA共折叠模型，采用RNA特异性比对与模板、条件模块及自蒸馏，在60个挑战性RNA基准上显著提高全局精度。结合AI智能体工作流后，其在CASP17盲测中Z-score排名第一，并在零样本RNA设计排序测试中优于RibonanzaNet和Protenix。",
+       "url": "https://doi.org/10.64898/2026.12.07.771142",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma67cb63e9424",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma67cb63e9424.html",
+       "source_name": "biorxiv 预印本",
+       "venue": "bioRxiv",
+       "published_at": "2026-12-25T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "preprint",
+       "score": 66.9,
+       "score_label": "预印本",
+       "tags": [
+        "分子与药物设计",
+        "预印本（未经同行评议）",
+        "深度学习",
+        "科研智能体"
+       ]
+      }
+     ]
+    },
+    {
      "name": "临床研究与真实世界证据",
      "items": [
       {
@@ -137,6 +186,32 @@
         "临床研究与真实世界证据",
         "预印本（未经同行评议）",
         "基础模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "基因组、单细胞与多组学",
+     "items": [
+      {
+       "id": "m8f3a7b36ee50",
+       "title": "基于活体结直肠癌类器官汇总核体积的全息断层扫描评估多柔比星敏感性",
+       "original_title": "Holotomographic estimation of doxorubicin sensitivity from summed nuclear volume in living colorectal cancer organoids",
+       "summary": "研究结合全息断层扫描与AI核分割，无需荧光标记即可在活体类器官中连续量化汇总核体积并构建时间分辨剂量反应曲线。在多柔比星处理的结直肠癌类器官中，基于核体积的IC50在第2至第3天下降约三倍，且类器官整体体积仍可扩张，显示与传统终点或尺寸测量不同的敏感性估计。",
+       "url": "https://doi.org/10.64898/2026.12.06.767049",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8f3a7b36ee50",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8f3a7b36ee50.html",
+       "source_name": "biorxiv 预印本",
+       "venue": "bioRxiv",
+       "published_at": "2026-12-25T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "preprint",
+       "score": 50.7,
+       "score_label": "预印本",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "预印本（未经同行评议）",
+        "人工智能"
        ]
       }
      ]
@@ -1214,7 +1289,10 @@
    "m09b31e411bda",
    "m185b5f64646a",
    "m1e64874ec1d7",
+   "m5c7cd346e4aa",
+   "m8f3a7b36ee50",
    "m9c7e9964a20f",
+   "ma67cb63e9424",
    "md05a57e502fa",
    "md3c635d95873",
    "md4d540079c56"
@@ -1365,6 +1443,71 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5c7cd346e4aa",
+    "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
+    "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
+    "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "ChemMedChem",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 76.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "ma67cb63e9424",
+    "title": "Nucleo提升RNA结构预测的全局准确性",
+    "original_title": "Improved global accuracy in RNA structure prediction with Nucleo",
+    "summary": "Nucleo是基于AlphaFold 3与Protenix的RNA共折叠模型，采用RNA特异性比对与模板、条件模块及自蒸馏，在60个挑战性RNA基准上显著提高全局精度。结合AI智能体工作流后，其在CASP17盲测中Z-score排名第一，并在零样本RNA设计排序测试中优于RibonanzaNet和Protenix。",
+    "url": "https://doi.org/10.64898/2026.12.07.771142",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma67cb63e9424",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma67cb63e9424.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 66.9,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m8f3a7b36ee50",
+    "title": "基于活体结直肠癌类器官汇总核体积的全息断层扫描评估多柔比星敏感性",
+    "original_title": "Holotomographic estimation of doxorubicin sensitivity from summed nuclear volume in living colorectal cancer organoids",
+    "summary": "研究结合全息断层扫描与AI核分割，无需荧光标记即可在活体类器官中连续量化汇总核体积并构建时间分辨剂量反应曲线。在多柔比星处理的结直肠癌类器官中，基于核体积的IC50在第2至第3天下降约三倍，且类器官整体体积仍可扩张，显示与传统终点或尺寸测量不同的敏感性估计。",
+    "url": "https://doi.org/10.64898/2026.12.06.767049",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8f3a7b36ee50",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8f3a7b36ee50.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 50.7,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
      "人工智能"
     ]
    }
