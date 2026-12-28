@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T11:40:21Z",
+ "updated_at": "2026-12-28T11:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T11:40:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 43 条；从当前候选池保留的 43 条中精选 18 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T11:50:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 44 条；从当前候选池保留的 44 条中精选 19 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 43,
-    "total_items": 813,
-    "selected_items": 18,
+    "new_items": 44,
+    "total_items": 810,
+    "selected_items": 19,
     "groups": 9,
     "events": 0,
     "sources_total": 187,
@@ -304,6 +304,28 @@
         "同行评议研究",
         "Journal Article",
         "机器学习"
+       ]
+      },
+      {
+       "id": "m4e435b5dd554",
+       "title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
+       "original_title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
+       "summary": "Profiling every human cell type with genome-scale CRISPR interference (CRISPRi) is costly and slow.",
+       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776148v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e435b5dd554",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e435b5dd554.html",
+       "source_name": "bioRxiv · Bioinformatics",
+       "venue": "bioRxiv · Bioinformatics",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "preprint",
+       "score": 52.2,
+       "score_label": "预印本",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "预印本（未经同行评议）",
+        "神经网络",
+        "单细胞组学"
        ]
       },
       {
@@ -1515,6 +1537,7 @@
    "m3dfa2627223a",
    "m4746670a61e3",
    "m4c6987fd51dd",
+   "m4e435b5dd554",
    "m4ea5a2605c20",
    "m57b88adce8c8",
    "m5ab223c0292e",
@@ -2454,6 +2477,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4e435b5dd554",
+    "title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
+    "original_title": "Calibrated Shrinkage Pooling and Transfer Boundaries for Zero-Shot CRISPRi Perturbation Prediction",
+    "summary": "Profiling every human cell type with genome-scale CRISPR interference (CRISPRi) is costly and slow.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776148v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e435b5dd554",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e435b5dd554.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 52.2,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "神经网络",
+     "单细胞组学"
     ]
    }
   ]
