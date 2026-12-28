@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T08:00:16Z",
+ "updated_at": "2026-12-28T08:09:39Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T08:00:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 24 条；从当前候选池保留的 24 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T08:09:39Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 26 条；从当前候选池保留的 26 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 24,
-    "total_items": 834,
+    "new_items": 26,
+    "total_items": 812,
     "selected_items": 13,
     "groups": 6,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1389,11 +1389,13 @@
    "m4746670a61e3",
    "m4c6987fd51dd",
    "m5c7cd346e4aa",
+   "m6d257743b6e5",
    "m811a835566aa",
    "m8f3a7b36ee50",
    "m93a728df2373",
    "m942746d13487",
    "m9c7e9964a20f",
+   "ma11c95e31b84",
    "ma67cb63e9424",
    "ma7095aaf8d9d",
    "mb1378f806f12",
@@ -1912,6 +1914,48 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "ma11c95e31b84",
+    "title": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形",
+    "original_title": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形",
+    "summary": "筷子科技发布商业视频生成与编辑模型评测标准ViCoBench，基于逾千万真实任务归纳11大类130多个场景标签，截至2026年12月22日7款模型累计141,470个评分单元、覆盖36个行业。该标准要求总分至少90分且重点项至少4分，并指出同一参考视频在不同指令下对错相反。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752887&idx=1&sn=1c0f23dbca5368b23a56ae24b3212897",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma11c95e31b84",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma11c95e31b84.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-28T02:32:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6d257743b6e5",
+    "title": "Opus 5.6封神之作全网爆火！1.7万行代码，3D人在屏幕里「活」过来了",
+    "original_title": "Opus 5.6封神之作全网爆火！1.7万行代码，3D人在屏幕里「活」过来了",
+    "summary": "开发者Eddiz用Opus 5.6编写17393行纯代码，未用图像或3D建模，在3.3MB网页中生成可交互3D数字人Nobody，含近20万根虚拟毛发和5万多个软组织仿真单元。该数字人可捏脸、泼水、受光照风吹和温度影响，并能通过年龄滑块从8岁变到90岁，项目已在GitHub开源。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652752887&idx=2&sn=338109022fd19990b16f0fc22161e4d9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6d257743b6e5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6d257743b6e5.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-28T02:32:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
