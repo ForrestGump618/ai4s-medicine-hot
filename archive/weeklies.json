@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T14:15:21Z",
+ "updated_at": "2026-12-28T14:30:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T14:15:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 61 条；从当前候选池保留的 61 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T14:30:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 62 条；从当前候选池保留的 62 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 61,
-    "total_items": 798,
+    "new_items": 62,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1542,6 +1542,7 @@
   "seen_ids": [
    "m0297c80b29aa",
    "m09b31e411bda",
+   "m0a52bf851845",
    "m0bc5fc1923d3",
    "m1041983dccf0",
    "m139f11610848",
@@ -2882,6 +2883,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-28T13:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0a52bf851845",
+    "title": "中国生物医药引擎持续加速：四款新药获批、先进生物药及对西方肿瘤学的挑战",
+    "original_title": "Chinaâs Biopharma Engine Keeps Accelerating: Four Drug Approvals, Advanced Biologics and a Challenge to Western Oncology",
+    "summary": "中国生物医药产业势头持续走强，报道提到四款药物获批，以及先进生物制品取得的进展。文章还指出，中国在肿瘤治疗领域正向西方发起挑战。",
+    "url": "https://trialsitenews.com/p/trialsitenews/chinas-biopharma-engine-keeps-accelerating-four-drug-approvals-advanced-biologics-and-a-challenge-to-western-oncology-92f9417b",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a52bf851845",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a52bf851845.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-28T14:30:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
