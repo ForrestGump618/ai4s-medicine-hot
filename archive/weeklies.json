@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T18:20:19Z",
+ "updated_at": "2026-12-28T18:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T18:20:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 81 条；从当前候选池保留的 81 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T18:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 82 条；从当前候选池保留的 82 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 81,
-    "total_items": 797,
+    "new_items": 82,
+    "total_items": 798,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1569,6 +1569,7 @@
    "m4c6987fd51dd",
    "m4e435b5dd554",
    "m4ea5a2605c20",
+   "m56829d58e992",
    "m57b88adce8c8",
    "m5ab223c0292e",
    "m5c7cd346e4aa",
@@ -3339,6 +3340,27 @@
      "药物发现与药理",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m56829d58e992",
+    "title": "不靠遥操作示范、不接三维感知插件：从 Franka 真机棋局看清华×流形空间 Phycoder 的物理试错之道",
+    "original_title": "不靠遥操作示范、不接三维感知插件：从 Franka 真机棋局看清华×流形空间 Phycoder 的物理试错之道",
+    "summary": "清华与流形空间发布具身基础模型Phycoder及强化学习框架SPARK，仅凭相机画面和本体状态在Franka真机上完成数独、井字棋与数字滑块等桌面操作。其训练仅用约3070个等效H100 GPU小时、不足PEAR十分之一，40项任务成功率75.0%，在线强化后标准评测达81.35%，超过GPT-6 Astra的80.6%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668771&idx=1&sn=68f989300ab04cd5732beb53ec73d56a",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m56829d58e992",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m56829d58e992.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-28T14:48:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 58.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "强化学习"
     ]
    }
   ]
