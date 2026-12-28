@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T20:20:17Z",
+ "updated_at": "2026-12-28T20:50:46Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T20:20:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 86 条；从当前候选池保留的 86 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T20:50:46Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 88 条；从当前候选池保留的 88 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 86,
+    "new_items": 88,
     "total_items": 799,
     "selected_items": 20,
     "groups": 8,
@@ -1588,6 +1588,7 @@
    "m85a042b2a5d4",
    "m8f3a7b36ee50",
    "m8fc4b0d3ca3d",
+   "m92be8ba66fc7",
    "m93a728df2373",
    "m942746d13487",
    "m94e4648a33c5",
@@ -1612,6 +1613,7 @@
    "md01e6ae9a9b6",
    "md05a57e502fa",
    "md0f059f20359",
+   "md10d136cb86f",
    "md32042723376",
    "md3c635d95873",
    "md4d540079c56",
@@ -3445,6 +3447,49 @@
     "group": "分子与药物设计",
     "type": "preprint",
     "score": 57.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "md10d136cb86f",
+    "title": "稀疏变量选择释放机器学习在高维基因组数据中的潜力",
+    "original_title": "Sparse variable selection unlocks machine learning for high-dimensional genomic data",
+    "summary": "研究提出两阶段流程：先用快速贝叶斯线性模型联合拟合全基因组标记以定位性状相关区域，再以完整标记密度输入下游学习器。在39,125名英国生物样本库参与者的2,922种血浆蛋白中，该法将输入维度降低逾1,100倍，所选区域可跨队列与检测平台重复，并提升线性模型、XGBoost及表格基础模型的预测性能。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776461v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md10d136cb86f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md10d136cb86f.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 64.8,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m92be8ba66fc7",
+    "title": "学习碱基编辑器的RNA脱靶图谱",
+    "original_title": "Learning the RNA Off-Target Landscape of Base Editors",
+    "summary": "研究提出基于序列与预测二级结构的深度学习模型BE-RNAmap，用于预测RNA脱靶易感性；在14个编辑器数据集中，排名前0.1%的编码位点编辑指数达转录组编码平均的8–83倍。尽管单个编辑事件呈随机性，易感位点仍表现出可重复、脱氨酶特异的偏好，并可在不同研究及相关构建体间迁移。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776155v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m92be8ba66fc7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m92be8ba66fc7.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 52.1,
     "score_label": "预印本",
     "tags": [
      "分子与药物设计",
