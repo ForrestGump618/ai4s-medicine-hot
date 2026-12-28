@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T23:40:18Z",
+ "updated_at": "2026-12-28T23:53:50Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T23:40:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 108 条；从当前候选池保留的 108 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T23:53:50Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 109 条；从当前候选池保留的 109 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 108,
+    "new_items": 109,
     "total_items": 821,
     "selected_items": 20,
     "groups": 7,
@@ -1560,6 +1560,7 @@
    "m1a0396198894",
    "m1e64874ec1d7",
    "m1ed9680e56b0",
+   "m1ef11d0545cb",
    "m21caaf5e3992",
    "m24a31cee5157",
    "m2bbf2a0f9790",
@@ -3948,6 +3949,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m1ef11d0545cb",
+    "title": "QSAR-Evo：用于QSAR模型演化的一个人机协同多智能体框架",
+    "original_title": "QSAR-Evo: A human-in-the-loop multi-agent framework for QSAR model evolution",
+    "summary": "QSAR-Evo是一个人机协同的多智能体框架，可提出建模策略并执行数据准备、特征生成、训练评估，并迭代优化QSAR模型。它通过记忆系统保存发现与证据；在OpenADMET PXR盲测挑战中用于开发PXR-Evo模型，原文摘要未给出最终成绩。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775664v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ef11d0545cb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ef11d0545cb.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 59.6,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
