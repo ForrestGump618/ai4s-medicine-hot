@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T22:45:40Z",
+ "updated_at": "2026-12-28T22:50:38Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T22:45:40Z",
+   "generated_at": "2026-12-28T22:50:38Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 107 条；从当前候选池保留的 107 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 107,
@@ -23,7 +23,7 @@
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 143
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -187,9 +187,9 @@
       },
       {
        "id": "m60de961be0b9",
-       "title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
+       "title": "控制数据泄漏的MRI影像组学评估用于预测乳腺癌脑转移受体状态",
        "original_title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
-       "summary": "Radiomic models are reported to predict estrogen receptor (ER), progesterone receptor (PR) and human epidermal growth factor receptor 2 (HER2) status from brain-metastasis magnetic resonance imaging (MRI), often with the lesion rather than the patient as the…",
+       "summary": "该回顾性研究在嵌套交叉验证中严格将预处理、协调和特征选择置于训练折内，评估MRI影像组学预测乳腺癌脑转移ER、PR和HER2状态。结果显示642个影像组学特征的平均AUROC仅约0.47、0.46和0.57，提示在控制数据泄漏后预测性能接近随机，原先基于病灶随机划分的高性能可能受泄漏影响。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43250012/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m60de961be0b9",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m60de961be0b9.html",
@@ -236,9 +236,9 @@
       },
       {
        "id": "m6b9eec7eb4c8",
-       "title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
+       "title": "利用电子健康记录临床文档通过自动化机器学习预测急诊入院后住院时长：基于MIMIC-IV数据库的回顾性研究",
        "original_title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
-       "summary": "First, the International Classification of Diseases, 10th Revision, encoded diagnoses, clinical biomarkers, and administrative data from the electronic health record system can be utilized to predict the length of stay (LOS) for patients admitted to the emerg…",
+       "summary": "该回顾性研究基于MIMIC-IV数据库，利用急诊入院患者的ICD-10编码诊断、临床生物标志物和行政数据，通过自动化机器学习预测住院时长。结果显示最佳模型为树模型与神经网络的加权集成，表明电子健康记录数据与AutoML可用于住院时长预测并辅助医疗决策。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43249918/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b9eec7eb4c8",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b9eec7eb4c8.html",
@@ -258,9 +258,9 @@
       },
       {
        "id": "m4a3689b7b9d2",
-       "title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
+       "title": "利用机器学习技术预测孟加拉国五岁以下儿童发育迟缓",
        "original_title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
-       "summary": "The findings emphasize that LogitBoost demonstrates a modest performance advantage over the other evaluated algorithms in classifying childhood stunting status.",
+       "summary": "该研究基于2022年孟加拉国人口与健康调查的4053名五岁以下儿童数据，采用八种机器学习算法和四种特征选择方法预测发育迟缓并识别关键社会人口学风险因素。结果显示约24%儿童发育迟缓，LogitBoost表现最佳，准确率0.778、F1值0.872。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43250018/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a3689b7b9d2",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a3689b7b9d2.html",
@@ -285,9 +285,9 @@
      "items": [
       {
        "id": "m0c050f0867a4",
-       "title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+       "title": "整合单细胞转录组与加权基因共表达网络分析识别间质性膀胱炎的T细胞相关诊断标志物及药物重定位候选物",
        "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
-       "summary": "In silico gene perturbation (scTenifoldKnk/scTenifoldOE) suggested that knockdown of upregulated EPS15 and NCK1 was associated with leukocyte aggregation, neutrophil migration, and IL-17/NF-κB/chemokine signaling, whereas overexpression of downregulated BRAF,…",
+       "summary": "该研究整合单细胞与批量转录组、WGCNA和机器学习，分析间质性膀胱炎/膀胱疼痛综合征膀胱组织，构建10基因诊断模型（AUC 0.865）并筛选关键基因和候选药物。T细胞亚群分析显示关键基因沿伪时间动态表达，计算机基因扰动提示EPS15和NCK1等与白细胞聚集及炎症信号相关。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
@@ -3644,9 +3644,9 @@
    },
    {
     "id": "m6b9eec7eb4c8",
-    "title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
+    "title": "利用电子健康记录临床文档通过自动化机器学习预测急诊入院后住院时长：基于MIMIC-IV数据库的回顾性研究",
     "original_title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
-    "summary": "First, the International Classification of Diseases, 10th Revision, encoded diagnoses, clinical biomarkers, and administrative data from the electronic health record system can be utilized to predict the length of stay (LOS) for patients admitted to the emerg…",
+    "summary": "该回顾性研究基于MIMIC-IV数据库，利用急诊入院患者的ICD-10编码诊断、临床生物标志物和行政数据，通过自动化机器学习预测住院时长。结果显示最佳模型为树模型与神经网络的加权集成，表明电子健康记录数据与AutoML可用于住院时长预测并辅助医疗决策。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43249918/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b9eec7eb4c8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b9eec7eb4c8.html",
@@ -3666,9 +3666,9 @@
    },
    {
     "id": "m4a3689b7b9d2",
-    "title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
+    "title": "利用机器学习技术预测孟加拉国五岁以下儿童发育迟缓",
     "original_title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
-    "summary": "The findings emphasize that LogitBoost demonstrates a modest performance advantage over the other evaluated algorithms in classifying childhood stunting status.",
+    "summary": "该研究基于2022年孟加拉国人口与健康调查的4053名五岁以下儿童数据，采用八种机器学习算法和四种特征选择方法预测发育迟缓并识别关键社会人口学风险因素。结果显示约24%儿童发育迟缓，LogitBoost表现最佳，准确率0.778、F1值0.872。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250018/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a3689b7b9d2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a3689b7b9d2.html",
@@ -3688,9 +3688,9 @@
    },
    {
     "id": "m0c050f0867a4",
-    "title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+    "title": "整合单细胞转录组与加权基因共表达网络分析识别间质性膀胱炎的T细胞相关诊断标志物及药物重定位候选物",
     "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
-    "summary": "In silico gene perturbation (scTenifoldKnk/scTenifoldOE) suggested that knockdown of upregulated EPS15 and NCK1 was associated with leukocyte aggregation, neutrophil migration, and IL-17/NF-κB/chemokine signaling, whereas overexpression of downregulated BRAF,…",
+    "summary": "该研究整合单细胞与批量转录组、WGCNA和机器学习，分析间质性膀胱炎/膀胱疼痛综合征膀胱组织，构建10基因诊断模型（AUC 0.865）并筛选关键基因和候选药物。T细胞亚群分析显示关键基因沿伪时间动态表达，计算机基因扰动提示EPS15和NCK1等与白细胞聚集及炎症信号相关。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
@@ -3710,9 +3710,9 @@
    },
    {
     "id": "m60de961be0b9",
-    "title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
+    "title": "控制数据泄漏的MRI影像组学评估用于预测乳腺癌脑转移受体状态",
     "original_title": "Leakage-controlled evaluation of MRI radiomics for receptor-status prediction in breast-cancer brain metastases.",
-    "summary": "Radiomic models are reported to predict estrogen receptor (ER), progesterone receptor (PR) and human epidermal growth factor receptor 2 (HER2) status from brain-metastasis magnetic resonance imaging (MRI), often with the lesion rather than the patient as the…",
+    "summary": "该回顾性研究在嵌套交叉验证中严格将预处理、协调和特征选择置于训练折内，评估MRI影像组学预测乳腺癌脑转移ER、PR和HER2状态。结果显示642个影像组学特征的平均AUROC仅约0.47、0.46和0.57，提示在控制数据泄漏后预测性能接近随机，原先基于病灶随机划分的高性能可能受泄漏影响。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250012/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m60de961be0b9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m60de961be0b9.html",
@@ -3732,9 +3732,9 @@
    },
    {
     "id": "m01169c44ea26",
-    "title": "Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma.",
+    "title": "鉴定一种抑制WDR5并降解RBM39的双模态调节剂用于MYCN驱动神经母细胞瘤",
     "original_title": "Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma.",
-    "summary": "Neuroblastoma, the deadliest pediatric solid tumor, is frequently driven by amplification of MYC family oncogenes (MYC or MYCN), yet effective targeted therapies remain lacking.",
+    "summary": "该研究采用AI赋能的药物发现流程，鉴定出小分子KMS01，可抑制WDR5/N-MYC转录活性并作为分子胶招募RBM39至CRL4-DCAF15泛素连接酶促其降解。WDR5过表达和DCAF15敲除分别部分抵抗KMS01，联合时抵抗更强，且KMS01在异种移植模型中稳健持久抑制神经母细胞瘤并耐受良好。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250199/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m01169c44ea26",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m01169c44ea26.html",
