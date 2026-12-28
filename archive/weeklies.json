@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T21:20:17Z",
+ "updated_at": "2026-12-28T21:35:35Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T21:20:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 89 条；从当前候选池保留的 89 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T21:35:35Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 90 条；从当前候选池保留的 90 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 89,
+    "new_items": 90,
     "total_items": 797,
     "selected_items": 20,
     "groups": 8,
@@ -1544,6 +1544,7 @@
   "seen_ids": [
    "m0297c80b29aa",
    "m06318087d79b",
+   "m069eb2ebea27",
    "m09b31e411bda",
    "m0a52bf851845",
    "m0bc5fc1923d3",
@@ -3515,6 +3516,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m069eb2ebea27",
+    "title": "Azitra收到NYSE American不合规通知",
+    "original_title": "Azitra Receives Notice of Non-Compliance from NYSE American",
+    "summary": "临床阶段生物制药公司Azitra宣布，于2026年12月23日收到纽约证券交易所美国板块的不合规通知。该公司专注于精准皮肤病学创新疗法及高价值化妆品蛋白和肽。",
+    "url": "https://www.prnewswire.com/news-releases/azitra-receives-notice-of-non-compliance-from-nyse-american-302975440.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m069eb2ebea27",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m069eb2ebea27.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T21:30:00Z",
+    "group": "医学影像与计算病理",
+    "type": "news",
+    "score": 43.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "医学影像与计算病理",
      "公开新闻 / 机构动态"
     ]
    }
