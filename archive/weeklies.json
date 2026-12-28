@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T09:25:18Z",
+ "updated_at": "2026-12-28T09:50:54Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T09:25:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 30 条；从当前候选池保留的 30 条中精选 15 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T09:50:54Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 32 条；从当前候选池保留的 32 条中精选 15 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 30,
+    "new_items": 32,
     "total_items": 817,
     "selected_items": 15,
     "groups": 8,
@@ -1437,6 +1437,7 @@
    "m185b5f64646a",
    "m1a0396198894",
    "m1e64874ec1d7",
+   "m2bbf2a0f9790",
    "m4746670a61e3",
    "m4c6987fd51dd",
    "m57b88adce8c8",
@@ -1455,6 +1456,7 @@
    "mb1378f806f12",
    "mb7db6f01091c",
    "md05a57e502fa",
+   "md0f059f20359",
    "md3c635d95873",
    "md4d540079c56",
    "mef46aa2f2611",
@@ -2092,6 +2094,46 @@
     "score_label": "机构/产业动态",
     "tags": [
      "生理监测与数字健康",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m2bbf2a0f9790",
+    "title": "观点：美国卫生政策正在阻碍HIV预防",
+    "original_title": "Opinion: HIV prevention is being held back by American health policy",
+    "summary": "文章认为美国卫生政策正阻碍HIV预防，尽管每年一次用药的里程碑即将到来，最需要的人群却可能无法获得。PrEP已从2012年每日口服发展到2021年每两月注射和2025年每半年注射，每年注射、每月口服候选药处于3期试验，每周口服制剂正接受FDA审评。",
+    "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2bbf2a0f9790",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2bbf2a0f9790.html",
+    "source_name": "STAT · First Opinion",
+    "venue": "STAT · First Opinion",
+    "published_at": "2026-12-28T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md0f059f20359",
+    "title": "观点：PCOS已更名PMOS，保险仍称其一种治疗为美容",
+    "original_title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+    "summary": "作者因PMOS（由PCOS更名）导致的多毛症每周接受面部电解治疗；更名反映该病对全身影响更广，包括不孕、胰岛素抵抗和多毛症。文章指出，保险仍将其中一种治疗归为美容项目。",
+    "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0f059f20359",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0f059f20359.html",
+    "source_name": "STAT · First Opinion",
+    "venue": "STAT · First Opinion",
+    "published_at": "2026-12-28T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
