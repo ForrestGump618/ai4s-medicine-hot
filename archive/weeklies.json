@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T16:30:16Z",
+ "updated_at": "2026-12-28T16:35:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T16:30:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 67 条；从当前候选池保留的 67 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T16:35:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 76 条；从当前候选池保留的 76 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 67,
-    "total_items": 798,
+    "new_items": 76,
+    "total_items": 799,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
@@ -210,53 +210,6 @@
      ]
     },
     {
-     "name": "临床研究与真实世界证据",
-     "items": [
-      {
-       "id": "t88448fc7f5f4",
-       "title": "瑞士基层医疗中的AI环境记录助手",
-       "original_title": "AI-based Ambient Scribe in Swiss Primary Care",
-       "summary": "该临床试验旨在评估基于AI的环境记录助手能否减少瑞士基层医生在常规工作时间之外用于病历记录的时间。研究比较软件启用前后6个月的常规数据，并将尚未使用的医生随机分组、间隔3个月先后启用，以比较使用组与未使用组的记录时长、病历长度、接诊量及职业倦怠。",
-       "url": "https://clinicaltrials.gov/study/NCT08013837",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t88448fc7f5f4",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t88448fc7f5f4.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "University of St.Gallen",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "trial",
-       "score": 67.0,
-       "score_label": "临床试验",
-       "tags": [
-        "临床研究与真实世界证据",
-        "在研临床试验登记",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "md05a57e502fa",
-       "title": "通过表格基础模型适配进行ALS生存整合预测",
-       "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
-       "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
-       "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
-       "source_name": "medRxiv · Health Informatics",
-       "venue": "medRxiv · Health Informatics",
-       "published_at": "2026-12-27T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "preprint",
-       "score": 62.3,
-       "score_label": "预印本",
-       "tags": [
-        "临床研究与真实世界证据",
-        "预印本（未经同行评议）",
-        "基础模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "分子与药物设计",
      "items": [
       {
@@ -279,6 +232,28 @@
         "同行评议研究",
         "Journal Article",
         "机器学习"
+       ]
+      },
+      {
+       "id": "m24a31cee5157",
+       "title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+       "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+       "summary": "Viral compound-protein interaction (CPI) data are sparse and unevenly distributed, limiting the reliable prioritization of small-molecule candidates for newly encountered viral targets.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 75.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "外部验证研究",
+        "Journal Article",
+        "蛋白质语言模型"
        ]
       },
       {
@@ -306,56 +281,30 @@
      ]
     },
     {
-     "name": "智能实验与科研智能体",
-     "items": [
-      {
-       "id": "m9c62593019e3",
-       "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
-       "original_title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
-       "summary": "剑桥学者用三行 Python 代码实现 MNIST 手写数字分类器，全部权重仅 154 字节，准确率达 95%。其以梯度运算和逆傅里叶变换提取 57 个特征，并利用 64 位整数溢出由 57 字节字符生成 570 个权重。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c62593019e3",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c62593019e3.html",
-       "source_name": "微信公众号 · 机器之心",
-       "venue": "微信公众号 · 机器之心",
-       "published_at": "2026-12-28T04:00:00Z",
-       "group": "智能实验与科研智能体",
-       "type": "news",
-       "score": 66.4,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "智能实验与科研智能体",
-        "公开新闻 / 机构动态",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m139f11610848",
-       "title": "智能体控制冷冻FIB-SEM实现自主薄片制备",
-       "original_title": "Agentic control of cryo-FIB-SEM for autonomous lamella preparation",
-       "summary": "研究开发了通用大语言模型智能体自主操作冷冻FIB-SEM制备薄片的框架，可由自然语言描述实验，并结合图像解读、结果推理、代码执行与分层安全控制。在两种仪器、七个载网的四次运行中，智能体选择70个位点并制备50个完整薄片，其中32个估计≤200 nm；每片抛光1–11次，61项实验决策的离线评估显示模型间存在差异。",
-       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m139f11610848",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m139f11610848.html",
-       "source_name": "bioRxiv · Cell Biology",
-       "venue": "bioRxiv · Cell Biology",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "智能实验与科研智能体",
-       "type": "preprint",
-       "score": 59.5,
-       "score_label": "预印本",
-       "tags": [
-        "智能实验与科研智能体",
-        "预印本（未经同行评议）",
-        "大语言模型",
-        "科研智能体"
-       ]
-      }
-     ]
-    },
-    {
      "name": "疾病管理与治疗决策",
      "items": [
+      {
+       "id": "m06318087d79b",
+       "title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
+       "original_title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
+       "summary": "ObjectiveThis study aimed to develop and validate a deep learning model for analyzing the maxillofacial growth prognosis of individuals born with cleft lip and palate using the grouped GOSLON Yardstick occlusal index.DesignThis cross-sectional study developed…",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244867/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06318087d79b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06318087d79b.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Cleft Palate Craniofac J",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 76.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "横断面研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
       {
        "id": "md3c635d95873",
        "title": "术前患者报告结局非线性影响股骨髋臼撞击综合征髋关节镜术后临床显著结局达标轨迹：机器学习生存分析",
@@ -402,49 +351,49 @@
      ]
     },
     {
-     "name": "药物发现与药理",
+     "name": "临床研究与真实世界证据",
      "items": [
       {
-       "id": "mc3024cd3e5d2",
-       "title": "QSARmil：一个分子多实例机器学习软件包",
-       "original_title": "QSARmil: A Package for Molecular Multi-Instance Machine Learning.",
-       "summary": "QSARmil 是面向分子应用的多实例学习 Python 软件包，集成实例生成（如构象）、二维与三维描述符计算以及多种多实例学习算法，形成统一工作流程。该包旨在让多实例学习更便捷地应用于分子性质预测任务。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244434/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3024cd3e5d2",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3024cd3e5d2.html",
+       "id": "mba4f05be9017",
+       "title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+       "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+       "summary": "In this simulation study, a domain-specific AI system produced a higher yield of eligible, actively recruiting trial recommendations than either comparator; expert-rated suitability of eligible recommendations did not differ significantly.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Inf Model",
+       "venue": "J Natl Cancer Inst",
        "published_at": "2026-12-28T00:00:00Z",
-       "group": "药物发现与药理",
+       "group": "临床研究与真实世界证据",
        "type": "paper",
-       "score": 91.1,
+       "score": 89.3,
        "score_label": "编辑精选",
        "tags": [
-        "药物发现与药理",
+        "临床研究与真实世界证据",
         "同行评议研究",
         "Journal Article",
-        "基础模型"
+        "人工智能"
        ]
       },
       {
-       "id": "m159c76011a17",
-       "title": "先验知识引导的分子表征学习（PRIMOL）用于可泛化药物发现",
-       "original_title": "Prior-informed molecular representation learning (PRIMOL) for generalizable drug discovery",
-       "summary": "提出模型无关框架PRIMOL，通过分子内子结构引导的对比目标，将药物化学规则或大语言模型离线注释等外部知识嵌入分子表征，且不增加推理开销。在ADMET基准中保持预测准确性的同时强化预设先验，并在药物发现中改善分布外泛化、抑制检测伪影捷径及实现零样本跨实验迁移。",
-       "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776306v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m159c76011a17",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m159c76011a17.html",
-       "source_name": "bioRxiv · Bioinformatics",
-       "venue": "bioRxiv · Bioinformatics",
+       "id": "t88448fc7f5f4",
+       "title": "瑞士基层医疗中的AI环境记录助手",
+       "original_title": "AI-based Ambient Scribe in Swiss Primary Care",
+       "summary": "该临床试验旨在评估基于AI的环境记录助手能否减少瑞士基层医生在常规工作时间之外用于病历记录的时间。研究比较软件启用前后6个月的常规数据，并将尚未使用的医生随机分组、间隔3个月先后启用，以比较使用组与未使用组的记录时长、病历长度、接诊量及职业倦怠。",
+       "url": "https://clinicaltrials.gov/study/NCT08013837",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t88448fc7f5f4",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t88448fc7f5f4.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "University of St.Gallen",
        "published_at": "2026-12-28T00:00:00Z",
-       "group": "药物发现与药理",
-       "type": "preprint",
-       "score": 59.6,
-       "score_label": "预印本",
+       "group": "临床研究与真实世界证据",
+       "type": "trial",
+       "score": 67.0,
+       "score_label": "临床试验",
        "tags": [
-        "药物发现与药理",
-        "预印本（未经同行评议）",
-        "大语言模型"
+        "临床研究与真实世界证据",
+        "在研临床试验登记",
+        "人工智能"
        ]
       }
      ]
@@ -479,25 +428,78 @@
      "name": "基因组、单细胞与多组学",
      "items": [
       {
-       "id": "m5ab223c0292e",
-       "title": "TAF15通过FASN介导的脂质代谢抑制卵巢癌双硫死亡并维持GLUT1膜定位",
-       "original_title": "TAF15 Inhibits Disulfidptosis in Ovarian Cancer Through FASN-Mediated Lipid Metabolism to Sustain GLUT1 Membrane Localization.",
-       "summary": "整合单细胞RNA测序与TCGA数据及机器学习分析，鉴定TAF15为卵巢癌预后不良相关的关键双硫死亡相关基因；敲低TAF15可增强葡萄糖饥饿下的双硫死亡，且可被还原剂逆转。机制上TAF15直接结合并稳定FASN mRNA，促进脂肪酸合成与棕榈酸水平，进而维持GLUT1棕榈酰化及膜定位，增强葡萄糖摄取与NADPH生成以抑制双硫死亡。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244174/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5ab223c0292e",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5ab223c0292e.html",
+       "id": "m0bcdffc7f66f",
+       "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+       "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+       "summary": "Here we introduce stGPTNet, a learning framework that integrates pretrained transcriptomic foundation models with spatial graph modeling.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "Adv Sci (Weinh)",
-       "published_at": "2026-12-27T00:00:00Z",
+       "venue": "Bioinformatics",
+       "published_at": "2026-12-28T00:00:00Z",
        "group": "基因组、单细胞与多组学",
        "type": "paper",
-       "score": 61.0,
+       "score": 75.7,
        "score_label": "期刊论文",
        "tags": [
         "基因组、单细胞与多组学",
         "同行评议研究",
         "Journal Article",
-        "机器学习"
+        "基础模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "智能实验与科研智能体",
+     "items": [
+      {
+       "id": "m9c62593019e3",
+       "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+       "original_title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+       "summary": "剑桥学者用三行 Python 代码实现 MNIST 手写数字分类器，全部权重仅 154 字节，准确率达 95%。其以梯度运算和逆傅里叶变换提取 57 个特征，并利用 64 位整数溢出由 57 字节字符生成 570 个权重。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c62593019e3",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c62593019e3.html",
+       "source_name": "微信公众号 · 机器之心",
+       "venue": "微信公众号 · 机器之心",
+       "published_at": "2026-12-28T04:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "news",
+       "score": 66.4,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "智能实验与科研智能体",
+        "公开新闻 / 机构动态",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "药物发现与药理",
+     "items": [
+      {
+       "id": "mc3024cd3e5d2",
+       "title": "QSARmil：一个分子多实例机器学习软件包",
+       "original_title": "QSARmil: A Package for Molecular Multi-Instance Machine Learning.",
+       "summary": "QSARmil 是面向分子应用的多实例学习 Python 软件包，集成实例生成（如构象）、二维与三维描述符计算以及多种多实例学习算法，形成统一工作流程。该包旨在让多实例学习更便捷地应用于分子性质预测任务。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244434/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3024cd3e5d2",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3024cd3e5d2.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "药物发现与药理",
+       "type": "paper",
+       "score": 91.1,
+       "score_label": "编辑精选",
+       "tags": [
+        "药物发现与药理",
+        "同行评议研究",
+        "Journal Article",
+        "基础模型"
        ]
       }
      ]
@@ -1546,9 +1548,11 @@
   "week_id": "2026-W53",
   "seen_ids": [
    "m0297c80b29aa",
+   "m06318087d79b",
    "m09b31e411bda",
    "m0a52bf851845",
    "m0bc5fc1923d3",
+   "m0bcdffc7f66f",
    "m1041983dccf0",
    "m1332227ddfb1",
    "m139f11610848",
@@ -1556,6 +1560,9 @@
    "m185b5f64646a",
    "m1a0396198894",
    "m1e64874ec1d7",
+   "m1ed9680e56b0",
+   "m21caaf5e3992",
+   "m24a31cee5157",
    "m2bbf2a0f9790",
    "m30af4252c3f7",
    "m34f7b46d48ca",
@@ -1569,9 +1576,11 @@
    "m57b88adce8c8",
    "m5ab223c0292e",
    "m5c7cd346e4aa",
+   "m629a01c8555b",
    "m6d257743b6e5",
    "m70ca6b802870",
    "m78303c83c306",
+   "m7b0010a77361",
    "m7b2f26834dbe",
    "m7f27f2e4ec7b",
    "m81179b8ef97e",
@@ -1591,8 +1600,10 @@
    "ma7095aaf8d9d",
    "ma7732f2a85c6",
    "maaca262d8aca",
+   "mab51648727b0",
    "mb1378f806f12",
    "mb7db6f01091c",
+   "mba4f05be9017",
    "mc3024cd3e5d2",
    "mc82c89de5df0",
    "mcb408916cd47",
@@ -3024,6 +3035,204 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m21caaf5e3992",
+    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "original_title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "summary": "Picture a team running a customer-facing conversational AI workload on Amazon Bedrock. It is deployed across more than 20 AWS Regions, it serves millions of end users, and it has been pinned to the same foundation model (FM) since it went live more than two y…",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m21caaf5e3992",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m21caaf5e3992.html",
+    "source_name": "AWS Machine Learning Blog",
+    "venue": "AWS Machine Learning Blog",
+    "published_at": "2026-12-28T16:30:45Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 68.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "mba4f05be9017",
+    "title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+    "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+    "summary": "In this simulation study, a domain-specific AI system produced a higher yield of eligible, actively recruiting trial recommendations than either comparator; expert-rated suitability of eligible recommendations did not differ significantly.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Natl Cancer Inst",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 89.3,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床研究与真实世界证据",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m06318087d79b",
+    "title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
+    "original_title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
+    "summary": "ObjectiveThis study aimed to develop and validate a deep learning model for analyzing the maxillofacial growth prognosis of individuals born with cleft lip and palate using the grouped GOSLON Yardstick occlusal index.DesignThis cross-sectional study developed…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244867/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06318087d79b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06318087d79b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Cleft Palate Craniofac J",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 76.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "横断面研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m0bcdffc7f66f",
+    "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+    "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+    "summary": "Here we introduce stGPTNet, a learning framework that integrates pretrained transcriptomic foundation models with spatial graph modeling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 75.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m24a31cee5157",
+    "title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+    "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+    "summary": "Viral compound-protein interaction (CPI) data are sparse and unevenly distributed, limiting the reliable prioritization of small-molecule candidates for newly encountered viral targets.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Chem Inf Model",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 75.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "外部验证研究",
+     "Journal Article",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "mab51648727b0",
+    "title": "[Mechanisms of licochalcone A in alleviating acetaminophen-induced acute liver injury in mice: a network pharmacology and machine learning-based study].",
+    "original_title": "[Mechanisms of licochalcone A in alleviating acetaminophen-induced acute liver injury in mice: a network pharmacology and machine learning-based study].",
+    "summary": "LicA pretreatment may alleviate APAP-induced ALI in mice by enhancing HO-1-related antioxidant defense and modulating DDIT3/CHOP-mediated stress and apoptotic signaling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244686/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mab51648727b0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mab51648727b0.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Zhejiang Da Xue Xue Bao Yi Xue Ban",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 69.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "English Abstract",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m1ed9680e56b0",
+    "title": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.",
+    "original_title": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.",
+    "summary": "Matching individuals to specific SSIs could substantially increase expected benefit, although a prospective validation of this preliminary result is needed.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244838/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ed9680e56b0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ed9680e56b0.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Psychol Med",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 68.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "随机对照试验",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m7b0010a77361",
+    "title": "Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging.",
+    "original_title": "Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging.",
+    "summary": "Mass spectrometry imaging (MSI) enables untargeted and spatially resolved profiling of thousands of molecules within tissue sections.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244903/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b0010a77361",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b0010a77361.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Anal Chem",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 61.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m629a01c8555b",
+    "title": "The gut microbiota and metabolites are associated with moyamoya disease occurrence.",
+    "original_title": "The gut microbiota and metabolites are associated with moyamoya disease occurrence.",
+    "summary": "UNLABELLED: The intricate mechanisms through which the gut microbiota affects moyamoya disease (MMD) development remain poorly understood.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244900/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m629a01c8555b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m629a01c8555b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Microbiol Spectr",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 60.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
     ]
    }
   ]
