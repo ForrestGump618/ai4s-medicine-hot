@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T16:35:18Z",
+ "updated_at": "2026-12-28T16:50:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T16:35:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 76 条；从当前候选池保留的 76 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T16:50:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 77 条；从当前候选池保留的 77 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 76,
+    "new_items": 77,
     "total_items": 799,
     "selected_items": 20,
     "groups": 9,
@@ -236,9 +236,9 @@
       },
       {
        "id": "m24a31cee5157",
-       "title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+       "title": "ViroBind：面向病毒的冷启动化合物-蛋白相互作用建模用于靶点中心抗病毒候选优先级排序",
        "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
-       "summary": "Viral compound-protein interaction (CPI) data are sparse and unevenly distributed, limiting the reliable prioritization of small-molecule candidates for newly encountered viral targets.",
+       "summary": "ViroBind整合多视角分子描述符、蛋白语言模型、病毒域适应、灰标签弱监督和靶点中心排序，用于新病毒靶点候选化合物优先级评估。严格支架簇冷蛋白划分下平均AUROC为0.769、AUPRC为0.775、Precision@10为0.499；外部验证AUROC为0.918。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
@@ -285,9 +285,9 @@
      "items": [
       {
        "id": "m06318087d79b",
-       "title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
+       "title": "基于分组GOSLON-Yardstick的唇腭裂患者颌面生长分析深度学习模型",
        "original_title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
-       "summary": "ObjectiveThis study aimed to develop and validate a deep learning model for analyzing the maxillofacial growth prognosis of individuals born with cleft lip and palate using the grouped GOSLON Yardstick occlusal index.DesignThis cross-sectional study developed…",
+       "summary": "横断面研究使用589张单侧唇腭裂口内扫描图像开发并验证CNN模型，按分组GOSLON Yardstick指数分类。VGG16表现最佳，准确率0.90、F1分数0.89；与两名正畸专家评估的kappa系数为0.983。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43244867/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06318087d79b",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06318087d79b.html",
@@ -355,9 +355,9 @@
      "items": [
       {
        "id": "mba4f05be9017",
-       "title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+       "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
        "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
-       "summary": "In this simulation study, a domain-specific AI system produced a higher yield of eligible, actively recruiting trial recommendations than either comparator; expert-rated suitability of eligible recommendations did not differ significantly.",
+       "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
@@ -429,9 +429,9 @@
      "items": [
       {
        "id": "m0bcdffc7f66f",
-       "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+       "title": "stGPTNet：微调基础模型实现空间转录组学可迁移空间域识别",
        "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
-       "summary": "Here we introduce stGPTNet, a learning framework that integrates pretrained transcriptomic foundation models with spatial graph modeling.",
+       "summary": "stGPTNet将预训练转录组基础模型与空间图建模结合，支持监督式空间域识别及样本和平台间空间注释迁移。模型在标注有限场景中表现提升，并可实现人源预训练表征向小鼠组织的跨物种迁移。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
@@ -1609,6 +1609,7 @@
    "mcb408916cd47",
    "md05a57e502fa",
    "md0f059f20359",
+   "md32042723376",
    "md3c635d95873",
    "md4d540079c56",
    "mdd2b07c2ef8d",
@@ -3039,9 +3040,9 @@
    },
    {
     "id": "m21caaf5e3992",
-    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "title": "为快速变化的模型而设计：在Amazon Bedrock上管理基础模型生命周期终止",
     "original_title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-    "summary": "Picture a team running a customer-facing conversational AI workload on Amazon Bedrock. It is deployed across more than 20 AWS Regions, it serves millions of end users, and it has been pinned to the same foundation model (FM) since it went live more than two y…",
+    "summary": "文章以Amazon Bedrock上固定使用同一基础模型多年的生产工作负载为例，说明模型弃用通知会引发跨区域迁移和工程负担。作者指出基础模型应被视为具有已发布三态生命周期的版本化组件，而非固定依赖，并讨论生命周期管理机制。",
     "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m21caaf5e3992",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m21caaf5e3992.html",
@@ -3061,9 +3062,9 @@
    },
    {
     "id": "mba4f05be9017",
-    "title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+    "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
     "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
-    "summary": "In this simulation study, a domain-specific AI system produced a higher yield of eligible, actively recruiting trial recommendations than either comparator; expert-rated suitability of eligible recommendations did not differ significantly.",
+    "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
@@ -3083,9 +3084,9 @@
    },
    {
     "id": "m06318087d79b",
-    "title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
+    "title": "基于分组GOSLON-Yardstick的唇腭裂患者颌面生长分析深度学习模型",
     "original_title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
-    "summary": "ObjectiveThis study aimed to develop and validate a deep learning model for analyzing the maxillofacial growth prognosis of individuals born with cleft lip and palate using the grouped GOSLON Yardstick occlusal index.DesignThis cross-sectional study developed…",
+    "summary": "横断面研究使用589张单侧唇腭裂口内扫描图像开发并验证CNN模型，按分组GOSLON Yardstick指数分类。VGG16表现最佳，准确率0.90、F1分数0.89；与两名正畸专家评估的kappa系数为0.983。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244867/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06318087d79b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06318087d79b.html",
@@ -3105,9 +3106,9 @@
    },
    {
     "id": "m0bcdffc7f66f",
-    "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+    "title": "stGPTNet：微调基础模型实现空间转录组学可迁移空间域识别",
     "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
-    "summary": "Here we introduce stGPTNet, a learning framework that integrates pretrained transcriptomic foundation models with spatial graph modeling.",
+    "summary": "stGPTNet将预训练转录组基础模型与空间图建模结合，支持监督式空间域识别及样本和平台间空间注释迁移。模型在标注有限场景中表现提升，并可实现人源预训练表征向小鼠组织的跨物种迁移。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
@@ -3127,9 +3128,9 @@
    },
    {
     "id": "m24a31cee5157",
-    "title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+    "title": "ViroBind：面向病毒的冷启动化合物-蛋白相互作用建模用于靶点中心抗病毒候选优先级排序",
     "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
-    "summary": "Viral compound-protein interaction (CPI) data are sparse and unevenly distributed, limiting the reliable prioritization of small-molecule candidates for newly encountered viral targets.",
+    "summary": "ViroBind整合多视角分子描述符、蛋白语言模型、病毒域适应、灰标签弱监督和靶点中心排序，用于新病毒靶点候选化合物优先级评估。严格支架簇冷蛋白划分下平均AUROC为0.769、AUPRC为0.775、Precision@10为0.499；外部验证AUROC为0.918。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
@@ -3149,9 +3150,9 @@
    },
    {
     "id": "mab51648727b0",
-    "title": "[Mechanisms of licochalcone A in alleviating acetaminophen-induced acute liver injury in mice: a network pharmacology and machine learning-based study].",
+    "title": "甘草查尔酮A缓解对乙酰氨基酚诱导小鼠急性肝损伤机制：基于网络药理学与机器学习的研究",
     "original_title": "[Mechanisms of licochalcone A in alleviating acetaminophen-induced acute liver injury in mice: a network pharmacology and machine learning-based study].",
-    "summary": "LicA pretreatment may alleviate APAP-induced ALI in mice by enhancing HO-1-related antioxidant defense and modulating DDIT3/CHOP-mediated stress and apoptotic signaling.",
+    "summary": "研究将40只雄性C57BL/6小鼠分为五组，评估甘草查尔酮A对APAP诱导急性肝损伤的保护作用及机制。结合网络药理学、公共转录组数据和机器学习筛选关键靶点，并用qRT-PCR和Western blot验证。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244686/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mab51648727b0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mab51648727b0.html",
@@ -3171,9 +3172,9 @@
    },
    {
     "id": "m1ed9680e56b0",
-    "title": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.",
+    "title": "将个体匹配至抑郁数字单次干预：治疗效应异质性的机器学习分析",
     "original_title": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.",
-    "summary": "Matching individuals to specific SSIs could substantially increase expected benefit, although a prospective validation of this preliminary result is needed.",
+    "summary": "该研究对7,505名有抑郁症状的美国成人进行异质性分析，用广义随机森林估计12种数字单次干预相对于注意控制的个体化效应，并以潜在剖面分析分组。总体干预仅带来小幅获益；识别出的四个参与者簇中，部分干预在特定簇中效果更明显，基于异质性的分配策略在总体上显示更大获益。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244838/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ed9680e56b0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ed9680e56b0.html",
@@ -3193,9 +3194,9 @@
    },
    {
     "id": "m7b0010a77361",
-    "title": "Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging.",
+    "title": "用于质谱成像跨样本与多模态整合的分子图像表征自监督学习",
     "original_title": "Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging.",
-    "summary": "Mass spectrometry imaging (MSI) enables untargeted and spatially resolved profiling of thousands of molecules within tissue sections.",
+    "summary": "研究提出MSImage2Vec框架，为每个分子图像生成固定长度的空间信息表征向量，并通过自监督训练与图像增强实现跨样本应用，无需像素级对齐。学习到的表征可捕捉有生物学意义的空间模式且对形态变化稳健，支持分子图像聚类、空间相似性搜索、组间比较及与其他空间组学模态整合。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244903/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b0010a77361",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b0010a77361.html",
@@ -3215,9 +3216,9 @@
    },
    {
     "id": "m629a01c8555b",
-    "title": "The gut microbiota and metabolites are associated with moyamoya disease occurrence.",
+    "title": "肠道菌群及代谢物与烟雾病发生相关",
     "original_title": "The gut microbiota and metabolites are associated with moyamoya disease occurrence.",
-    "summary": "UNLABELLED: The intricate mechanisms through which the gut microbiota affects moyamoya disease (MMD) development remain poorly understood.",
+    "summary": "研究比较烟雾病患者与健康对照的肠道菌群和代谢物，发现微生物多样性及多种菌属相对丰度存在差异，并突出咖啡因代谢通路相关代谢物。菌群、代谢物与临床指标的相关性提示其可能参与烟雾病发生并具诊断标志物潜力，人工智能预测模型评估了其诊断价值。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244900/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m629a01c8555b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m629a01c8555b.html",
@@ -3233,6 +3234,27 @@
      "同行评议研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "md32042723376",
+    "title": "OnKoLoop：肿瘤学中基于证据的假设生成多智能体框架",
+    "original_title": "OnKoLoop: A Multi-Agent Framework for Evidence-Grounded Hypothesis Generation in Oncology",
+    "summary": "研究开发模块化多智能体框架OnKoLoop，生成竞争性假设并链接来源论断及支持或矛盾证据，评估14个语言模型在SciFact和BioDSA-1K上的表现。托管模型平均优于本地模型，但最佳本地模型可媲美一个托管模型；所有模型中证据支持维度得分最低，尽管可证伪性较高。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777024v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md32042723376",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md32042723376.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 56.6,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
