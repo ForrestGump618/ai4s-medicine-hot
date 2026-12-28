@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T22:50:38Z",
+ "updated_at": "2026-12-28T22:55:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T22:50:38Z",
+   "generated_at": "2026-12-28T22:55:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 107 条；从当前候选池保留的 107 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 107,
@@ -329,9 +329,9 @@
       },
       {
        "id": "m50511fb41252",
-       "title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
+       "title": "单细胞与空间组学时代的慢性鼻窦炎细胞生态图谱",
        "original_title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
-       "summary": "The CRS omics literature increasingly emphasizes multicellular interactions and translationally oriented questions, but robust independent functional, spatial, and clinical validation remains limited.",
+       "summary": "该文献计量分析纳入截至2026年7月的77篇慢性鼻窦炎单细胞与空间组学研究，2024年后发文占79.2%，中国通讯作者51篇、美国16篇。证据含30项组学原创高维研究、12项组学辅助临床或实验研究、25项公共数据整合分析及10篇综述或方法学文献。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43249304/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50511fb41252",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50511fb41252.html",
@@ -356,9 +356,9 @@
      "items": [
       {
        "id": "m4697eb1af8ed",
-       "title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
+       "title": "基于整合加权基因共表达网络分析、机器学习分析与体内验证构建肥厚型心肌病纤维化风险特征",
        "original_title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
-       "summary": "The results indicated that upregulated HBB and CATSPERB aggravated myocardial fibrosis and impaired cardiac function, whereas decreased IL17RB and CYP11A1 might impair cardioprotection.",
+       "summary": "研究利用多模态生物信息学从GSE244614筛选心脏成纤维细胞活化相关基因，对28例HCM样本分型，并结合WGCNA与四种机器学习算法筛选纤维化相关生物标志物。LASSO模型诊断AUC达0.996并鉴定HBB、IL17RB、NMRAL2P、CATSPERB和CYP11A1五个候选标志物，列线图经外部队列验证，动物模型多模态证据进行功能验证。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43246954/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4697eb1af8ed",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4697eb1af8ed.html",
@@ -3623,9 +3623,9 @@
    },
    {
     "id": "md44132e0e86c",
-    "title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
+    "title": "分裂GFP变阻器揭示密码子顺序影响蛋白产量与表达负担",
     "original_title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
-    "summary": "Efficient translation is essential for protein production, and in turn for engineering genetic circuits and metabolic pathways.",
+    "summary": "研究开发分裂GFP变阻器，通过侧翼拆分内含肽重建超折叠GFP，测量编码插入序列对产量和生长的影响，发现高起始速率下翻译转为延伸受限。相同密码子组成下，多种密码子斜坡优于单一斜坡，细胞和无细胞产量最高提升63倍和76倍，TASEP模型再现该趋势，表明密码子顺序而非仅组成是关键决定因素。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776446v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md44132e0e86c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md44132e0e86c.html",
@@ -3754,9 +3754,9 @@
    },
    {
     "id": "m879b107b65da",
-    "title": "Adaptive Goal Setting Incorporating Machine Learning-Based Clustering and Physical Activity: Cohort Analytic Study of North American mHealth App Users.",
+    "title": "结合机器学习聚类与身体活动的自适应目标设定：北美移动健康应用用户队列分析研究",
     "original_title": "Adaptive Goal Setting Incorporating Machine Learning-Based Clustering and Physical Activity: Cohort Analytic Study of North American mHealth App Users.",
-    "summary": "The digital well-being app increased mean daily step count over a 12-week period.",
+    "summary": "该队列分析研究评估在带经济激励的移动健康身体活动干预中，加入基于机器学习的聚类自适应目标设定是否改善效果。研究纳入1249名北美员工，比较静态目标对照组与自适应目标干预组从基线至第12周主要和次要结局的变化。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250242/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m879b107b65da",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m879b107b65da.html",
@@ -3776,9 +3776,9 @@
    },
    {
     "id": "m31e518c45010",
-    "title": "Explainability is not decision-neutral in clinical language models.",
+    "title": "临床语言模型中的可解释性并非决策中立",
     "original_title": "Explainability is not decision-neutral in clinical language models.",
-    "summary": "Guidance for trustworthy clinical artificial intelligence increasingly requires language models to explain themselves: to reason step by step, to document the basis for a recommendation, and to expose that reasoning for audit.",
+    "summary": "研究检验“要求模型解释决策不会改变决策”的引出中立性假设，以急诊科收治或出院决策为场景，用三种开放权重语言模型评估2000例真实中危急诊就诊。结果显示，要求模型记录临床推理与决策风险等可解释性指令会提高收治率，提示解释要求本身会改变模型决策。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250038/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m31e518c45010",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m31e518c45010.html",
@@ -3798,9 +3798,9 @@
    },
    {
     "id": "m336a754e3a43",
-    "title": "Can Beauty Save? Goethe's Ewig-Weibliche and the Limits of Aesthetic Perfection.",
+    "title": "美能拯救吗？歌德的永恒女性与审美完美的局限",
     "original_title": "Can Beauty Save? Goethe's Ewig-Weibliche and the Limits of Aesthetic Perfection.",
-    "summary": "Can beauty itself bring fulfillment, happiness, or even redemption?",
+    "summary": "文章借歌德《浮士德》中海伦与格蕾琴的对比，探讨美与“永恒女性”的区别，指出审美完美并非人类满足与救赎的充分来源。作者将这些主题联系当代整形美容外科，强调患者满意度还取决于身份认同、心理整合与个人意义，而不只取决于审美结果。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250150/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m336a754e3a43",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m336a754e3a43.html",
@@ -3820,9 +3820,9 @@
    },
    {
     "id": "mc4626c00f20e",
-    "title": "Lightning Injury Severity Predictor Model.",
+    "title": "雷电伤害严重程度预测模型",
     "original_title": "Lightning Injury Severity Predictor Model.",
-    "summary": "This study presents a novel and interpretable machine learning framework for predicting lightning injury severity at the individual level.",
+    "summary": "研究基于印度西孟加拉邦2005—2024年102例雷电相关法医尸检记录，结合人口学与同期气象参数，开发并评估个体层面雷电伤害严重程度的机器学习决策模型。模型采用决策树分类器并以80:20划分训练测试集，使用准确率和AUC等指标评估性能。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250021/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc4626c00f20e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc4626c00f20e.html",
@@ -3842,9 +3842,9 @@
    },
    {
     "id": "m8bf9b9c1a6d7",
-    "title": "Causal effect of prolonged continuous renal replacement therapy on mortality of patients in the ICU: A retrospective cohort study.",
+    "title": "延长连续性肾脏替代治疗对ICU患者死亡率的因果效应：回顾性队列研究",
     "original_title": "Causal effect of prolonged continuous renal replacement therapy on mortality of patients in the ICU: A retrospective cohort study.",
-    "summary": "Continuous renal replacement therapy (CRRT) is a life-sustaining intervention widely used in critically ill patients with acute kidney injury, yet the optimal timing for its discontinuation remains unclear.",
+    "summary": "该回顾性队列研究利用大型真实世界临床数据库，评估超越基于尿量阈值的常规停用标准继续CRRT对ICU患者死亡率的因果影响。研究采用校准欠采样双机器学习框架估计平均处理效应，并用E值和稳健性值进行敏感性分析，再用X-learner估计条件平均处理效应及亚组异质性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250020/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8bf9b9c1a6d7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8bf9b9c1a6d7.html",
@@ -3864,9 +3864,9 @@
    },
    {
     "id": "m4697eb1af8ed",
-    "title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
+    "title": "基于整合加权基因共表达网络分析、机器学习分析与体内验证构建肥厚型心肌病纤维化风险特征",
     "original_title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co-Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation.",
-    "summary": "The results indicated that upregulated HBB and CATSPERB aggravated myocardial fibrosis and impaired cardiac function, whereas decreased IL17RB and CYP11A1 might impair cardioprotection.",
+    "summary": "研究利用多模态生物信息学从GSE244614筛选心脏成纤维细胞活化相关基因，对28例HCM样本分型，并结合WGCNA与四种机器学习算法筛选纤维化相关生物标志物。LASSO模型诊断AUC达0.996并鉴定HBB、IL17RB、NMRAL2P、CATSPERB和CYP11A1五个候选标志物，列线图经外部队列验证，动物模型多模态证据进行功能验证。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43246954/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4697eb1af8ed",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4697eb1af8ed.html",
@@ -3886,9 +3886,9 @@
    },
    {
     "id": "m50511fb41252",
-    "title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
+    "title": "单细胞与空间组学时代的慢性鼻窦炎细胞生态图谱",
     "original_title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
-    "summary": "The CRS omics literature increasingly emphasizes multicellular interactions and translationally oriented questions, but robust independent functional, spatial, and clinical validation remains limited.",
+    "summary": "该文献计量分析纳入截至2026年7月的77篇慢性鼻窦炎单细胞与空间组学研究，2024年后发文占79.2%，中国通讯作者51篇、美国16篇。证据含30项组学原创高维研究、12项组学辅助临床或实验研究、25项公共数据整合分析及10篇综述或方法学文献。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43249304/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50511fb41252",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50511fb41252.html",
@@ -3908,9 +3908,9 @@
    },
    {
     "id": "m0dedcb6456c5",
-    "title": "Integrated Single-Cell and Bulk Transcriptomic Analyses Reveal Cellular Landscapes and Potential Regulators of Necroptosis in Lupus Nephritis.",
+    "title": "整合单细胞与批量转录组分析揭示狼疮性肾炎细胞景观及坏死性凋亡潜在调控因子",
     "original_title": "Integrated Single-Cell and Bulk Transcriptomic Analyses Reveal Cellular Landscapes and Potential Regulators of Necroptosis in Lupus Nephritis.",
-    "summary": "This study provides a comprehensive characterization of necroptosis-associated alterations in LN and identifies renal and peripheral cell subsets involved in necroptotic activation.",
+    "summary": "研究整合狼疮性肾炎肾脏组织与外周血批量及单细胞RNA测序数据，发现肾组织坏死性凋亡相关通路显著激活并伴RIPK3和MLKL磷酸化升高。单细胞分析显示系膜细胞为主要高坏死性凋亡活性亚群，并优先鉴定TNFRSF1A为潜在调控因子，外周血CD4+ T细胞也呈坏死性凋亡相关特征。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43248749/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0dedcb6456c5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0dedcb6456c5.html",
