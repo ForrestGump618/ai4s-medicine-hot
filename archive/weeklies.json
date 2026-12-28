@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T21:45:16Z",
+ "updated_at": "2026-12-28T21:50:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T21:45:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 91 条；从当前候选池保留的 91 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T21:50:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 93 条；从当前候选池保留的 93 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 91,
-    "total_items": 796,
+    "new_items": 93,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -1576,9 +1576,11 @@
    "m5ab223c0292e",
    "m5c7cd346e4aa",
    "m629a01c8555b",
+   "m652449832d0c",
    "m6b702cd1fc96",
    "m6d257743b6e5",
    "m70ca6b802870",
+   "m7393471523d9",
    "m78303c83c306",
    "m7b0010a77361",
    "m7b2f26834dbe",
@@ -3560,6 +3562,50 @@
      "预印本（未经同行评议）",
      "基础模型",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m7393471523d9",
+    "title": "通过位置适应与稀疏预训练扩展基因组基础模型的感受野",
+    "original_title": "Extending the Receptive Field of Genomic Foundation Models through Positional Adaptation and Sparse Pretraining",
+    "summary": "研究聚焦无需完整长上下文预训练的位置中心扩展策略，评估YaRN和DRoPE，并引入稀疏预训练方法SparsePT。在标准基因组基准上评测这些方法捕捉不同尺度相互作用的能力。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774749v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7393471523d9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7393471523d9.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 63.5,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m652449832d0c",
+    "title": "Promera-2：基于开源生成模型的少样本抗体设计",
+    "original_title": "Promera-2: few-shot antibody design with an open-source generative model",
+    "summary": "发布开源纳米抗体设计流程Promera-2，包含协同折叠模型、推理缩放序列优化及质量与多样性权衡技术。在17个治疗相关靶点中15个获得命中，每设计命中率13%，并验证APJ受体部分激动剂候选。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776524v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m652449832d0c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m652449832d0c.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 61.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "蛋白质设计"
     ]
    }
   ]
