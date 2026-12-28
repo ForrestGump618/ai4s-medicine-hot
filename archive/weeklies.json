@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T21:35:35Z",
+ "updated_at": "2026-12-28T21:40:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T21:35:35Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 90 条；从当前候选池保留的 90 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T21:40:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 91 条；从当前候选池保留的 91 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 90,
-    "total_items": 797,
+    "new_items": 91,
+    "total_items": 792,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1612,6 +1612,7 @@
    "mc82c89de5df0",
    "mc9386d730815",
    "mcb408916cd47",
+   "mcec95783f1e5",
    "md01e6ae9a9b6",
    "md05a57e502fa",
    "md0f059f20359",
@@ -3537,6 +3538,28 @@
     "tags": [
      "医学影像与计算病理",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mcec95783f1e5",
+    "title": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models",
+    "original_title": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models",
+    "summary": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcec95783f1e5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcec95783f1e5.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 62.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "生成式模型"
     ]
    }
   ]
