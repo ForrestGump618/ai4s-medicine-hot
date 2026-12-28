@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T07:30:16Z",
+ "updated_at": "2026-12-28T07:35:24Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T07:30:16Z",
+   "generated_at": "2026-12-28T07:35:24Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 21 条；从当前候选池保留的 21 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 21,
@@ -1833,12 +1833,12 @@
     "title": "Leqembi®皮下制剂在中国上市，用于起始治疗",
     "original_title": "Subcutaneous Leqembi® launched in China for initiation treatment",
     "summary": "BioArctic的合作伙伴卫材宣布，Leqembi（lecanemab）皮下制剂已在中国上市，用于早期阿尔茨海默病患者的起始治疗。该消息由斯德哥尔摩发布。",
-    "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975202.html",
+    "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975205.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bc5fc1923d3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bc5fc1923d3.html",
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
-    "published_at": "2026-12-28T07:28:00Z",
+    "published_at": "2026-12-28T07:33:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
