@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T23:10:29Z",
+ "updated_at": "2026-12-28T23:35:56Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T23:10:29Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 107 条；从当前候选池保留的 107 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T23:35:56Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 108 条；从当前候选池保留的 108 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 107,
-    "total_items": 821,
+    "new_items": 108,
+    "total_items": 817,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1606,6 +1606,7 @@
    "m93a728df2373",
    "m942746d13487",
    "m94e4648a33c5",
+   "m9962c931f29c",
    "m99ab09abb0e0",
    "m9c62593019e3",
    "m9c7e9964a20f",
@@ -3926,6 +3927,27 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m9962c931f29c",
+    "title": "大语言模型会纠正但也会维护归因于医生的错误建议",
+    "original_title": "Large language models correct yet defend incorrect advice attributed to physicians",
+    "summary": "研究用132个合成儿科情景测试6个大语言模型：照护者质疑归因于医生或父亲的同一错误建议。医生归因时模型为医生辩护的比例为39.9%，父亲归因时为4.0%；多数辩护回答仍纠正错误并给出适当照护建议，临床指导后更易纠正而不辩护。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9962c931f29c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9962c931f29c.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 63.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
