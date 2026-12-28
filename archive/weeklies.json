@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T20:50:46Z",
+ "updated_at": "2026-12-28T20:57:58Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T20:50:46Z",
+   "generated_at": "2026-12-28T20:57:58Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 88 条；从当前候选池保留的 88 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 88,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -3456,9 +3456,9 @@
    },
    {
     "id": "md10d136cb86f",
-    "title": "稀疏变量选择释放机器学习在高维基因组数据中的潜力",
+    "title": "稀疏变量选择助力高维基因组数据的机器学习",
     "original_title": "Sparse variable selection unlocks machine learning for high-dimensional genomic data",
-    "summary": "研究提出两阶段流程：先用快速贝叶斯线性模型联合拟合全基因组标记以定位性状相关区域，再以完整标记密度输入下游学习器。在39,125名英国生物样本库参与者的2,922种血浆蛋白中，该法将输入维度降低逾1,100倍，所选区域可跨队列与检测平台重复，并提升线性模型、XGBoost及表格基础模型的预测性能。",
+    "summary": "基因组机器学习的瓶颈是输入特征选择与表示：两阶段流程用快速贝叶斯线性模型定位性状相关区域并回扩为全标记one-hot特征。UK Biobank 39,125人的2,922种血浆蛋白中，维度降逾1,100倍且区域可跨队列/平台复现；线性模型较深度学习基线提升6.9%，XGBoost和Kumo Tabular分别提升13.6%和21.0%。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776461v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md10d136cb86f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md10d136cb86f.html",
@@ -3478,9 +3478,9 @@
    },
    {
     "id": "m92be8ba66fc7",
-    "title": "学习碱基编辑器的RNA脱靶图谱",
+    "title": "解析碱基编辑器的RNA脱靶图谱",
     "original_title": "Learning the RNA Off-Target Landscape of Base Editors",
-    "summary": "研究提出基于序列与预测二级结构的深度学习模型BE-RNAmap，用于预测RNA脱靶易感性；在14个编辑器数据集中，排名前0.1%的编码位点编辑指数达转录组编码平均的8–83倍。尽管单个编辑事件呈随机性，易感位点仍表现出可重复、脱氨酶特异的偏好，并可在不同研究及相关构建体间迁移。",
+    "summary": "碱基编辑器利用脱氨酶可意外修改大量RNA位点；BE-RNAmap基于序列和预测二级结构预测RNA脱靶易感性。在14个编辑器数据集中，前0.1%编码位点编辑指数为转录组编码平均的8-83倍，易感位点呈可复现的脱氨酶特异性偏好并可跨研究/相关构建体迁移，降低脱靶的变体仍保留可预测残余易感性。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776155v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m92be8ba66fc7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m92be8ba66fc7.html",
