@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T08:35:22Z",
+ "updated_at": "2026-12-28T08:40:33Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T08:35:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 29 条；从当前候选池保留的 29 条中精选 14 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T08:40:33Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 30 条；从当前候选池保留的 30 条中精选 15 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 29,
-    "total_items": 839,
-    "selected_items": 14,
-    "groups": 7,
+    "new_items": 30,
+    "total_items": 840,
+    "selected_items": 15,
+    "groups": 8,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 144
@@ -331,6 +331,31 @@
         "智能实验与科研智能体",
         "公开新闻 / 机构动态",
         "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "m70ca6b802870",
+       "title": "灵北公司bexicaserin在日本获孤儿药资格，用于治疗发育性癫痫性脑病（DEE）相关癫痫发作",
+       "original_title": "Lundbeck's bexicaserin receives orphan drug designation in Japan for seizures associated with developmental and epileptic encephalopathies (DEEs)",
+       "summary": "日本厚生劳动省授予在研药物bexicaserin孤儿药资格，用于治疗发育性癫痫性脑病相关癫痫发作。该资格是bexicaserin研发进程中的又一监管里程碑。",
+       "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m70ca6b802870",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m70ca6b802870.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-28T08:34:00Z",
+       "group": "生理监测与数字健康",
+       "type": "news",
+       "score": 46.7,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "生理监测与数字健康",
+        "公开新闻 / 机构动态"
        ]
       }
      ]
@@ -1417,6 +1442,7 @@
    "m57b88adce8c8",
    "m5c7cd346e4aa",
    "m6d257743b6e5",
+   "m70ca6b802870",
    "m811a835566aa",
    "m8f3a7b36ee50",
    "m93a728df2373",
@@ -2047,6 +2073,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m70ca6b802870",
+    "title": "灵北公司bexicaserin在日本获孤儿药资格，用于治疗发育性癫痫性脑病（DEE）相关癫痫发作",
+    "original_title": "Lundbeck's bexicaserin receives orphan drug designation in Japan for seizures associated with developmental and epileptic encephalopathies (DEEs)",
+    "summary": "日本厚生劳动省授予在研药物bexicaserin孤儿药资格，用于治疗发育性癫痫性脑病相关癫痫发作。该资格是bexicaserin研发进程中的又一监管里程碑。",
+    "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m70ca6b802870",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m70ca6b802870.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T08:34:00Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 46.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
