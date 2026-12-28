@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T12:50:18Z",
+ "updated_at": "2026-12-28T13:20:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T12:50:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 50 条；从当前候选池保留的 50 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T13:20:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 51 条；从当前候选池保留的 51 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 50,
-    "total_items": 815,
+    "new_items": 51,
+    "total_items": 816,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1554,6 +1554,7 @@
    "m1a0396198894",
    "m1e64874ec1d7",
    "m2bbf2a0f9790",
+   "m34f7b46d48ca",
    "m36ee3bb7fc30",
    "m3dfa2627223a",
    "m4746670a61e3",
@@ -2652,6 +2653,26 @@
      "药物发现与药理",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m34f7b46d48ca",
+    "title": "医学与营养科学——永不相逢",
+    "original_title": "Medicine and Nutritional ScienceâNever the Twain Shall Meet",
+    "summary": "文章以“永不相逢”为喻，指出医学与营养科学如同两条平行线，长期彼此隔绝、难以交汇。摘要与标题相同，未提供具体研究内容或结论。",
+    "url": "https://trialsitenews.com/p/dr_ron_brown/medicine-and-nutritional-sciencenever-the-twain-shall-meet-576b16c5",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m34f7b46d48ca",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m34f7b46d48ca.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-28T12:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
