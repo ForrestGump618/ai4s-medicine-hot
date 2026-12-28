@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T12:00:19Z",
+ "updated_at": "2026-12-28T12:05:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T12:00:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 44 条；从当前候选池保留的 44 条中精选 19 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T12:05:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 45 条；从当前候选池保留的 45 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 44,
-    "total_items": 812,
-    "selected_items": 19,
+    "new_items": 45,
+    "total_items": 813,
+    "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 187,
@@ -352,32 +352,6 @@
      ]
     },
     {
-     "name": "临床研究与真实世界证据",
-     "items": [
-      {
-       "id": "md05a57e502fa",
-       "title": "通过表格基础模型适配进行ALS生存整合预测",
-       "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
-       "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
-       "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
-       "source_name": "medRxiv · Health Informatics",
-       "venue": "medRxiv · Health Informatics",
-       "published_at": "2026-12-27T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "preprint",
-       "score": 62.3,
-       "score_label": "预印本",
-       "tags": [
-        "临床研究与真实世界证据",
-        "预印本（未经同行评议）",
-        "基础模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "智能实验与科研智能体",
      "items": [
       {
@@ -399,6 +373,53 @@
         "智能实验与科研智能体",
         "公开新闻 / 机构动态",
         "大语言模型"
+       ]
+      },
+      {
+       "id": "mcb408916cd47",
+       "title": "TinkerBee：面向自主科学推理的智能体代谢模型构建系统",
+       "original_title": "TinkerBee: an agentic metabolic model builder as a foundation for autonomous scientific reasoning",
+       "summary": "TinkerBee是一种自主重建物种特异性代谢模型并据此指导科学发现的智能体系统。它从4,149篇文献提取632,794条标准化事实，构建解脂耶氏酵母菌株模型iYlBee，其质量评分87.8%，优于专家模型和酵母共识模型，并识别逾2,000个机制缺口、提出可检验假设并设计实验。",
+       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776212v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb408916cd47",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb408916cd47.html",
+       "source_name": "bioRxiv · Systems Biology",
+       "venue": "bioRxiv · Systems Biology",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "preprint",
+       "score": 59.4,
+       "score_label": "预印本",
+       "tags": [
+        "智能实验与科研智能体",
+        "预印本（未经同行评议）",
+        "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "md05a57e502fa",
+       "title": "通过表格基础模型适配进行ALS生存整合预测",
+       "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+       "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
+       "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
+       "source_name": "medRxiv · Health Informatics",
+       "venue": "medRxiv · Health Informatics",
+       "published_at": "2026-12-27T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "preprint",
+       "score": 62.3,
+       "score_label": "预印本",
+       "tags": [
+        "临床研究与真实世界证据",
+        "预印本（未经同行评议）",
+        "基础模型"
        ]
       }
      ]
@@ -1561,6 +1582,7 @@
    "mb1378f806f12",
    "mb7db6f01091c",
    "mc3024cd3e5d2",
+   "mcb408916cd47",
    "md05a57e502fa",
    "md0f059f20359",
    "md3c635d95873",
@@ -2499,6 +2521,27 @@
      "预印本（未经同行评议）",
      "神经网络",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mcb408916cd47",
+    "title": "TinkerBee：面向自主科学推理的智能体代谢模型构建系统",
+    "original_title": "TinkerBee: an agentic metabolic model builder as a foundation for autonomous scientific reasoning",
+    "summary": "TinkerBee是一种自主重建物种特异性代谢模型并据此指导科学发现的智能体系统。它从4,149篇文献提取632,794条标准化事实，构建解脂耶氏酵母菌株模型iYlBee，其质量评分87.8%，优于专家模型和酵母共识模型，并识别逾2,000个机制缺口、提出可检验假设并设计实验。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776212v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb408916cd47",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb408916cd47.html",
+    "source_name": "bioRxiv · Systems Biology",
+    "venue": "bioRxiv · Systems Biology",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 59.4,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
