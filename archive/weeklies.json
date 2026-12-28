@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T00:00:17Z",
+ "updated_at": "2026-12-28T00:05:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T00:00:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 10 条；从当前候选池保留的 10 条中精选 9 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T00:05:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 11 条；从当前候选池保留的 11 条中精选 10 条，覆盖 5 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 10,
-    "total_items": 813,
-    "selected_items": 9,
+    "new_items": 11,
+    "total_items": 817,
+    "selected_items": 10,
     "groups": 5,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 142
    },
    "sections": [
     {
@@ -160,6 +160,26 @@
         "预印本（未经同行评议）",
         "深度学习",
         "科研智能体"
+       ]
+      },
+      {
+       "id": "m4c6987fd51dd",
+       "title": "信达生物宣布NMPA受理首创双特异性抗体Efdamrofusp Alfa（VEGFR/CR1）用于nAMD的新药申请",
+       "original_title": "Innovent Announces NMPA Acceptance of a New Drug Application for Efdamrofusp Alfa (VEGFR/CR1), a First-in-class Bispecific Antibody for nAMD",
+       "summary": "信达生物宣布，NMPA已受理Efdamrofusp Alfa（VEGFR/CR1）用于nAMD的新药申请。该药是用于nAMD的首创双特异性抗体。",
+       "url": "https://www.prnewswire.com/news-releases/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfrcr1-a-first-in-class-bispecific-antibody-for-namd-302975027.html",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c6987fd51dd",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c6987fd51dd.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "news",
+       "score": 44.7,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "分子与药物设计",
+        "公开新闻 / 机构动态"
        ]
       }
      ]
@@ -1289,6 +1309,7 @@
    "m09b31e411bda",
    "m185b5f64646a",
    "m1e64874ec1d7",
+   "m4c6987fd51dd",
    "m5c7cd346e4aa",
    "m8f3a7b36ee50",
    "m9c7e9964a20f",
@@ -1509,6 +1530,26 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m4c6987fd51dd",
+    "title": "信达生物宣布NMPA受理首创双特异性抗体Efdamrofusp Alfa（VEGFR/CR1）用于nAMD的新药申请",
+    "original_title": "Innovent Announces NMPA Acceptance of a New Drug Application for Efdamrofusp Alfa (VEGFR/CR1), a First-in-class Bispecific Antibody for nAMD",
+    "summary": "信达生物宣布，NMPA已受理Efdamrofusp Alfa（VEGFR/CR1）用于nAMD的新药申请。该药是用于nAMD的首创双特异性抗体。",
+    "url": "https://www.prnewswire.com/news-releases/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfrcr1-a-first-in-class-bispecific-antibody-for-namd-302975027.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c6987fd51dd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c6987fd51dd.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 44.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
