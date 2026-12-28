@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T17:50:20Z",
+ "updated_at": "2026-12-28T18:10:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T17:50:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 80 条；从当前候选池保留的 80 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T18:10:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 81 条；从当前候选池保留的 81 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 80,
-    "total_items": 797,
+    "new_items": 81,
+    "total_items": 798,
     "selected_items": 20,
-    "groups": 9,
+    "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -399,27 +399,49 @@
      ]
     },
     {
-     "name": "AI 安全、伦理与治理",
+     "name": "药物发现与药理",
      "items": [
       {
-       "id": "m1332227ddfb1",
-       "title": "2026年AI媒体：AI娱乐与互动世界的崛起",
-       "original_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-       "summary": "2026年AI生成歌曲走红，付费微短剧应用最热门的20部作品中18部为AI生成，Netflix据报以5.87亿美元收购一家AI电影制作初创公司。Suno、Seedance等工具推动短剧、连载和混剪类娱乐规模化，图像与视频模型也拓展至交互世界模拟、空间智能和机器人领域。",
-       "url": "https://latent.space/p/ai-media-2026/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1332227ddfb1",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1332227ddfb1.html",
-       "source_name": "Latent Space",
-       "venue": "Latent Space",
-       "published_at": "2026-12-28T15:00:00Z",
-       "group": "AI 安全、伦理与治理",
+       "id": "mc3024cd3e5d2",
+       "title": "QSARmil：一个分子多实例机器学习软件包",
+       "original_title": "QSARmil: A Package for Molecular Multi-Instance Machine Learning.",
+       "summary": "QSARmil 是面向分子应用的多实例学习 Python 软件包，集成实例生成（如构象）、二维与三维描述符计算以及多种多实例学习算法，形成统一工作流程。该包旨在让多实例学习更便捷地应用于分子性质预测任务。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244434/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3024cd3e5d2",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3024cd3e5d2.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "药物发现与药理",
+       "type": "paper",
+       "score": 91.1,
+       "score_label": "编辑精选",
+       "tags": [
+        "药物发现与药理",
+        "同行评议研究",
+        "Journal Article",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "md01e6ae9a9b6",
+       "title": "ACROBiosystems与bioSeedin联合发起“Design to Deal”全球AI蛋白药物设计挑战赛",
+       "original_title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
+       "summary": "“Design to Deal”全球AI蛋白药物设计挑战赛正式启动，由ACROBiosystems与bioSeedin联合推出。该挑战赛于2026年12月9日在2026 AIDD创新大会（ADIC）上宣布，摘要后续内容未完整提供。",
+       "url": "https://www.prnewswire.com/news-releases/acrobiosystems-and-bioseedin-jointly-launch-the-design-to-deal-global-ai-protein-drug-design-challenge-302975227.html",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md01e6ae9a9b6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md01e6ae9a9b6.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-28T18:05:00Z",
+       "group": "药物发现与药理",
        "type": "news",
-       "score": 62.3,
+       "score": 63.5,
        "score_label": "机构/产业动态",
        "tags": [
-        "AI 安全、伦理与治理",
+        "药物发现与药理",
         "公开新闻 / 机构动态",
-        "计算机视觉"
+        "人工智能"
        ]
       }
      ]
@@ -473,33 +495,6 @@
         "智能实验与科研智能体",
         "公开新闻 / 机构动态",
         "大语言模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "药物发现与药理",
-     "items": [
-      {
-       "id": "mc3024cd3e5d2",
-       "title": "QSARmil：一个分子多实例机器学习软件包",
-       "original_title": "QSARmil: A Package for Molecular Multi-Instance Machine Learning.",
-       "summary": "QSARmil 是面向分子应用的多实例学习 Python 软件包，集成实例生成（如构象）、二维与三维描述符计算以及多种多实例学习算法，形成统一工作流程。该包旨在让多实例学习更便捷地应用于分子性质预测任务。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244434/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3024cd3e5d2",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3024cd3e5d2.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Inf Model",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "药物发现与药理",
-       "type": "paper",
-       "score": 91.1,
-       "score_label": "编辑精选",
-       "tags": [
-        "药物发现与药理",
-        "同行评议研究",
-        "Journal Article",
-        "基础模型"
        ]
       }
      ]
@@ -1610,6 +1605,7 @@
    "mc82c89de5df0",
    "mc9386d730815",
    "mcb408916cd47",
+   "md01e6ae9a9b6",
    "md05a57e502fa",
    "md0f059f20359",
    "md32042723376",
@@ -3322,6 +3318,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "md01e6ae9a9b6",
+    "title": "ACROBiosystems与bioSeedin联合发起“Design to Deal”全球AI蛋白药物设计挑战赛",
+    "original_title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
+    "summary": "“Design to Deal”全球AI蛋白药物设计挑战赛正式启动，由ACROBiosystems与bioSeedin联合推出。该挑战赛于2026年12月9日在2026 AIDD创新大会（ADIC）上宣布，摘要后续内容未完整提供。",
+    "url": "https://www.prnewswire.com/news-releases/acrobiosystems-and-bioseedin-jointly-launch-the-design-to-deal-global-ai-protein-drug-design-challenge-302975227.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md01e6ae9a9b6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md01e6ae9a9b6.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T18:05:00Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 63.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
