@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T12:20:18Z",
+ "updated_at": "2026-12-28T12:35:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T12:20:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 47 条；从当前候选池保留的 47 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T12:35:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 48 条；从当前候选池保留的 48 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 47,
-    "total_items": 813,
+    "new_items": 48,
+    "total_items": 814,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
@@ -213,75 +213,6 @@
      ]
     },
     {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "m5c7cd346e4aa",
-       "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
-       "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
-       "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "ChemMedChem",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 76.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "ma67cb63e9424",
-       "title": "Nucleo提升RNA结构预测的全局准确性",
-       "original_title": "Improved global accuracy in RNA structure prediction with Nucleo",
-       "summary": "Nucleo是基于AlphaFold 3与Protenix的RNA共折叠模型，采用RNA特异性比对与模板、条件模块及自蒸馏，在60个挑战性RNA基准上显著提高全局精度。结合AI智能体工作流后，其在CASP17盲测中Z-score排名第一，并在零样本RNA设计排序测试中优于RibonanzaNet和Protenix。",
-       "url": "https://doi.org/10.64898/2026.12.07.771142",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma67cb63e9424",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma67cb63e9424.html",
-       "source_name": "biorxiv 预印本",
-       "venue": "bioRxiv",
-       "published_at": "2026-12-25T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "preprint",
-       "score": 66.9,
-       "score_label": "预印本",
-       "tags": [
-        "分子与药物设计",
-        "预印本（未经同行评议）",
-        "深度学习",
-        "科研智能体"
-       ]
-      },
-      {
-       "id": "m4c6987fd51dd",
-       "title": "信达生物宣布NMPA受理首创双特异性抗体Efdamrofusp Alfa（VEGFR/CR1）用于nAMD的新药申请",
-       "original_title": "Innovent Announces NMPA Acceptance of a New Drug Application for Efdamrofusp Alfa (VEGFR/CR1), a First-in-class Bispecific Antibody for nAMD",
-       "summary": "信达生物宣布，NMPA已受理Efdamrofusp Alfa（VEGFR/CR1）用于nAMD的新药申请。该药是用于nAMD的首创双特异性抗体。",
-       "url": "https://www.prnewswire.com/news-releases/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfrcr1-a-first-in-class-bispecific-antibody-for-namd-302975027.html",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c6987fd51dd",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c6987fd51dd.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "news",
-       "score": 44.7,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "分子与药物设计",
-        "公开新闻 / 机构动态"
-       ]
-      }
-     ]
-    },
-    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -376,6 +307,28 @@
        ]
       },
       {
+       "id": "m139f11610848",
+       "title": "智能体控制冷冻FIB-SEM实现自主薄片制备",
+       "original_title": "Agentic control of cryo-FIB-SEM for autonomous lamella preparation",
+       "summary": "研究开发了通用大语言模型智能体自主操作冷冻FIB-SEM制备薄片的框架，可由自然语言描述实验，并结合图像解读、结果推理、代码执行与分层安全控制。在两种仪器、七个载网的四次运行中，智能体选择70个位点并制备50个完整薄片，其中32个估计≤200 nm；每片抛光1–11次，61项实验决策的离线评估显示模型间存在差异。",
+       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m139f11610848",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m139f11610848.html",
+       "source_name": "bioRxiv · Cell Biology",
+       "venue": "bioRxiv · Cell Biology",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "preprint",
+       "score": 59.5,
+       "score_label": "预印本",
+       "tags": [
+        "智能实验与科研智能体",
+        "预印本（未经同行评议）",
+        "大语言模型",
+        "科研智能体"
+       ]
+      },
+      {
        "id": "mcb408916cd47",
        "title": "TinkerBee：面向自主科学推理的智能体代谢模型构建系统",
        "original_title": "TinkerBee: an agentic metabolic model builder as a foundation for autonomous scientific reasoning",
@@ -394,6 +347,55 @@
         "智能实验与科研智能体",
         "预印本（未经同行评议）",
         "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m5c7cd346e4aa",
+       "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
+       "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
+       "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "ChemMedChem",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 76.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "ma67cb63e9424",
+       "title": "Nucleo提升RNA结构预测的全局准确性",
+       "original_title": "Improved global accuracy in RNA structure prediction with Nucleo",
+       "summary": "Nucleo是基于AlphaFold 3与Protenix的RNA共折叠模型，采用RNA特异性比对与模板、条件模块及自蒸馏，在60个挑战性RNA基准上显著提高全局精度。结合AI智能体工作流后，其在CASP17盲测中Z-score排名第一，并在零样本RNA设计排序测试中优于RibonanzaNet和Protenix。",
+       "url": "https://doi.org/10.64898/2026.12.07.771142",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma67cb63e9424",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma67cb63e9424.html",
+       "source_name": "biorxiv 预印本",
+       "venue": "bioRxiv",
+       "published_at": "2026-12-25T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "preprint",
+       "score": 66.9,
+       "score_label": "预印本",
+       "tags": [
+        "分子与药物设计",
+        "预印本（未经同行评议）",
+        "深度学习",
+        "科研智能体"
        ]
       }
      ]
@@ -1550,6 +1552,7 @@
    "m09b31e411bda",
    "m0bc5fc1923d3",
    "m1041983dccf0",
+   "m139f11610848",
    "m185b5f64646a",
    "m1a0396198894",
    "m1e64874ec1d7",
@@ -2586,6 +2589,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m139f11610848",
+    "title": "智能体控制冷冻FIB-SEM实现自主薄片制备",
+    "original_title": "Agentic control of cryo-FIB-SEM for autonomous lamella preparation",
+    "summary": "研究开发了通用大语言模型智能体自主操作冷冻FIB-SEM制备薄片的框架，可由自然语言描述实验，并结合图像解读、结果推理、代码执行与分层安全控制。在两种仪器、七个载网的四次运行中，智能体选择70个位点并制备50个完整薄片，其中32个估计≤200 nm；每片抛光1–11次，61项实验决策的离线评估显示模型间存在差异。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m139f11610848",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m139f11610848.html",
+    "source_name": "bioRxiv · Cell Biology",
+    "venue": "bioRxiv · Cell Biology",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 59.5,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "科研智能体"
     ]
    }
   ]
