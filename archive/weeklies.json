@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T17:45:18Z",
+ "updated_at": "2026-12-28T17:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T17:45:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 79 条；从当前候选池保留的 79 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T17:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 80 条；从当前候选池保留的 80 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 79,
-    "total_items": 793,
+    "new_items": 80,
+    "total_items": 797,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
@@ -1578,6 +1578,7 @@
    "m5ab223c0292e",
    "m5c7cd346e4aa",
    "m629a01c8555b",
+   "m6b702cd1fc96",
    "m6d257743b6e5",
    "m70ca6b802870",
    "m78303c83c306",
@@ -3300,6 +3301,27 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m6b702cd1fc96",
+    "title": "CellGemma 的化学输入解耦与零样本崩溃：肠道微生物代谢物泄漏感知诊断基准",
+    "original_title": "Chemical Input Decoupling and Zero-Shot Collapse in CellGemma: A Leakage-Aware Diagnostic Benchmark of Gut Microbial Metabolites",
+    "summary": "研究对 CellGemma 的肠道微生物短链脂肪酸零样本预测开展泄漏感知诊断，严格零样本预测未优于结构打乱或均值漂移基线。分布内羧酸类 HDAC 抑制剂同样崩溃，反驳单纯域错配，支持≤10 μM 效力区间与语料记忆混杂；Vorinostat 探针在10/10丁酸样本中恢复一致性。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777077v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b702cd1fc96",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b702cd1fc96.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 51.4,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
