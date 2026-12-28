@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T15:05:18Z",
+ "updated_at": "2026-12-28T15:20:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T15:05:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 63 条；从当前候选池保留的 63 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T15:20:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 65 条；从当前候选池保留的 65 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 63,
-    "total_items": 799,
+    "new_items": 65,
+    "total_items": 800,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
@@ -1557,6 +1557,7 @@
    "m1a0396198894",
    "m1e64874ec1d7",
    "m2bbf2a0f9790",
+   "m30af4252c3f7",
    "m34f7b46d48ca",
    "m36ee3bb7fc30",
    "m3dfa2627223a",
@@ -1570,6 +1571,7 @@
    "m5c7cd346e4aa",
    "m6d257743b6e5",
    "m70ca6b802870",
+   "m78303c83c306",
    "m7b2f26834dbe",
    "m7f27f2e4ec7b",
    "m81179b8ef97e",
@@ -2937,6 +2939,48 @@
      "AI 安全、伦理与治理",
      "公开新闻 / 机构动态",
      "计算机视觉"
+    ]
+   },
+   {
+    "id": "m78303c83c306",
+    "title": "ICLR 2027 | AI写完深度研究报告，到底能查得多广、挖得多深？",
+    "original_title": "ICLR 2027 | AI写完深度研究报告，到底能查得多广、挖得多深？",
+    "summary": "浙江大学与腾讯提出DRBench Pro，从维基百科知识子树生成调研题和评分细则，构建覆盖24个领域、144项任务和44,102条细则的基准，并评测16个深度研究智能体。该工作已被ICLR 2027接收，代码和数据集已公开。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724953&idx=2&sn=fd696973e1847679cff8ccfcebfc9376",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m78303c83c306",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m78303c83c306.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-28T10:07:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m30af4252c3f7",
+    "title": "又一个难题被「彻底解决」？这次轮到了KV Cache",
+    "original_title": "又一个难题被「彻底解决」？这次轮到了KV Cache",
+    "summary": "蔡泽凡宣布在128K上下文下将KV Cache从36 GiB降至3.75 GiB且性能不降反升，称已彻底解决该问题。江翰文质疑这一表述，强调KV Cache优化涉及工程权衡，并称合作者事先未获通知。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724953&idx=1&sn=a554e6dff3c7a078f68298371003fdf7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m30af4252c3f7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m30af4252c3f7.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-28T10:07:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 58.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "神经网络"
     ]
    }
   ]
