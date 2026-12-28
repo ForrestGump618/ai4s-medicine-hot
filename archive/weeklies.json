@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T08:13:07Z",
+ "updated_at": "2026-12-28T08:35:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T08:13:07Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 26 条；从当前候选池保留的 26 条中精选 13 条，覆盖 6 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T08:35:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 29 条；从当前候选池保留的 29 条中精选 14 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 26,
-    "total_items": 837,
-    "selected_items": 13,
-    "groups": 6,
+    "new_items": 29,
+    "total_items": 839,
+    "selected_items": 14,
+    "groups": 7,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 144
@@ -95,24 +95,23 @@
        ]
       },
       {
-       "id": "mb1378f806f12",
-       "title": "不进行或延迟CT的临床风险：一种证据图谱的全文本提取方法",
-       "original_title": "The clinical risks of withholding or delaying CT: a full-text extraction method for mapping the evidence.",
-       "summary": "研究用本地运行的大语言模型（Qwen2.5）从1314条PubMed记录全文中提取带引文依据的后果估计值，覆盖七种急性病症与八类低产出CT指征。1230篇全文共提取654条估计值，最终158条直接估计中145条关于诊断产出、13条关于危害，75条人工参考估计仅回收30条。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243677/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1378f806f12",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1378f806f12.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Eur J Radiol",
-       "published_at": "2026-12-23T00:00:00Z",
+       "id": "m57b88adce8c8",
+       "title": "Agent越多，写代码反而越差？CoCoder找到更优分工方式",
+       "original_title": "Agent越多，写代码反而越差？CoCoder找到更优分工方式",
+       "summary": "UT Austin 与牛津提出 CoCoder，先让智能体显式写出架构设计与依赖图，再按内聚性划分任务，将依赖紧密的文件交给同一智能体、其余并行。在 CodeProjectEval 上其通过率达 39.4%，较 Agent Teams 高 9.8 个百分点，速度为单个智能体的 3.13 倍、成本降低 42%。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=3&sn=70ac0fb9ab7fc9fdf0835663a8796053",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m57b88adce8c8",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m57b88adce8c8.html",
+       "source_name": "微信公众号 · 机器之心",
+       "venue": "微信公众号 · 机器之心",
+       "published_at": "2026-12-28T04:00:00Z",
        "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 62.3,
-       "score_label": "期刊论文",
+       "type": "news",
+       "score": 63.5,
+       "score_label": "机构/产业动态",
        "tags": [
         "临床推理与决策支持",
-        "同行评议研究",
-        "Journal Article",
+        "公开新闻 / 机构动态",
         "大语言模型"
        ]
       }
@@ -306,6 +305,32 @@
         "基因组、单细胞与多组学",
         "预印本（未经同行评议）",
         "人工智能"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "智能实验与科研智能体",
+     "items": [
+      {
+       "id": "m9c62593019e3",
+       "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+       "original_title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+       "summary": "剑桥学者用三行 Python 代码实现 MNIST 手写数字分类器，全部权重仅 154 字节，准确率达 95%。其以梯度运算和逆傅里叶变换提取 57 个特征，并利用 64 位整数溢出由 57 字节字符生成 570 个权重。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c62593019e3",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c62593019e3.html",
+       "source_name": "微信公众号 · 机器之心",
+       "venue": "微信公众号 · 机器之心",
+       "published_at": "2026-12-28T04:00:00Z",
+       "group": "智能实验与科研智能体",
+       "type": "news",
+       "score": 66.4,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "智能实验与科研智能体",
+        "公开新闻 / 机构动态",
+        "大语言模型"
        ]
       }
      ]
@@ -1380,6 +1405,7 @@
  "state": {
   "week_id": "2026-W53",
   "seen_ids": [
+   "m0297c80b29aa",
    "m09b31e411bda",
    "m0bc5fc1923d3",
    "m1041983dccf0",
@@ -1388,12 +1414,14 @@
    "m1e64874ec1d7",
    "m4746670a61e3",
    "m4c6987fd51dd",
+   "m57b88adce8c8",
    "m5c7cd346e4aa",
    "m6d257743b6e5",
    "m811a835566aa",
    "m8f3a7b36ee50",
    "m93a728df2373",
    "m942746d13487",
+   "m9c62593019e3",
    "m9c7e9964a20f",
    "ma11c95e31b84",
    "ma67cb63e9424",
@@ -1956,6 +1984,69 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m9c62593019e3",
+    "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+    "original_title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+    "summary": "剑桥学者用三行 Python 代码实现 MNIST 手写数字分类器，全部权重仅 154 字节，准确率达 95%。其以梯度运算和逆傅里叶变换提取 57 个特征，并利用 64 位整数溢出由 57 字节字符生成 570 个权重。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c62593019e3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c62593019e3.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-28T04:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "news",
+    "score": 66.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "智能实验与科研智能体",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m57b88adce8c8",
+    "title": "Agent越多，写代码反而越差？CoCoder找到更优分工方式",
+    "original_title": "Agent越多，写代码反而越差？CoCoder找到更优分工方式",
+    "summary": "UT Austin 与牛津提出 CoCoder，先让智能体显式写出架构设计与依赖图，再按内聚性划分任务，将依赖紧密的文件交给同一智能体、其余并行。在 CodeProjectEval 上其通过率达 39.4%，较 Agent Teams 高 9.8 个百分点，速度为单个智能体的 3.13 倍、成本降低 42%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=3&sn=70ac0fb9ab7fc9fdf0835663a8796053",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m57b88adce8c8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m57b88adce8c8.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-28T04:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 63.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m0297c80b29aa",
+    "title": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？",
+    "original_title": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？",
+    "summary": "物原科技发布通用物理基础模型 TensorAxiom，从数十种控制方程归纳出八类基本物理机制，并生成超 1 亿个仿真样本开展统一预训练。经过少量样本微调，它可应对 12 个领域的 30 项高难度物理仿真任务，速度最高可达传统数值求解器的 1000 倍。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=1&sn=1394f152ea9e58c58045111ed8c216d8",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0297c80b29aa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0297c80b29aa.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-28T04:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
