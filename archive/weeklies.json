@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T14:10:23Z",
+ "updated_at": "2026-12-29T14:15:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T14:10:23Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 271 条；从当前候选池保留的 271 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T14:15:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 272 条；从当前候选池保留的 272 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 271,
+    "new_items": 272,
     "total_items": 835,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 139
+    "sources_ok": 140
    },
    "sections": [
     {
@@ -1828,7 +1828,8 @@
    "t57960738238c",
    "t61ac70b15927",
    "t88448fc7f5f4",
-   "t8ab87718282d"
+   "t8ab87718282d",
+   "tfd4148be85ad"
   ],
   "pool": [
    {
@@ -7589,6 +7590,27 @@
      "外部验证研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "tfd4148be85ad",
+    "title": "聊天机器人在癌症遗传咨询中用于家系图绘制和癌症风险评估",
+    "original_title": "Chatbot Utilization for Pedigree Creation and Cancer Risk Assessment in Cancer Genetic Counseling",
+    "summary": "该临床试验评估聊天机器人能否在癌症遗传咨询患者中帮助采集病史并进行癌症风险评估。聊天机器人通过电话分析患者提供的信息，生成家族史摘要、家系图和癌症风险评估，或可分担遗传咨询师工作并提高咨询可及性。",
+    "url": "https://clinicaltrials.gov/study/NCT07887620",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/tfd4148be85ad",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/tfd4148be85ad.html",
+    "source_name": "ClinicalTrials.gov 在研试验",
+    "venue": "Roswell Park Cancer Institute",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "trial",
+    "score": 69.9,
+    "score_label": "临床试验",
+    "tags": [
+     "疾病管理与治疗决策",
+     "在研临床试验登记",
+     "人工智能"
     ]
    }
   ]
