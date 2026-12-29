@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T23:53:50Z",
+ "updated_at": "2026-12-29T00:00:36Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T23:53:50Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 109 条；从当前候选池保留的 109 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T00:00:36Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 111 条；从当前候选池保留的 111 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 109,
-    "total_items": 821,
+    "new_items": 111,
+    "total_items": 823,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -1590,6 +1590,7 @@
    "m6b9eec7eb4c8",
    "m6d257743b6e5",
    "m70ca6b802870",
+   "m71e48a36b733",
    "m7393471523d9",
    "m78303c83c306",
    "m7b0010a77361",
@@ -1599,6 +1600,7 @@
    "m811a835566aa",
    "m84731efc3ff7",
    "m85a042b2a5d4",
+   "m863f6188d3a0",
    "m879b107b65da",
    "m8bf9b9c1a6d7",
    "m8f3a7b36ee50",
@@ -3970,6 +3972,48 @@
      "药物发现与药理",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m71e48a36b733",
+    "title": "人工智能分析常规超声心动图检测阻塞性冠状动脉疾病：多中心研究",
+    "original_title": "Artificial Intelligence Analysis of Routine Echocardiography to Detect Obstructive Coronary Artery Disease: A Multisite Study",
+    "summary": "研究开发视频AI模型分析静息经胸超声心动图，在单中心12231例开发并于内部及3个外部中心共16459例测试，评估其能否在传统风险因素及室壁运动异常外检出阻塞性CAD。AI-echo检出阻塞性CAD的AUROC为0.85至0.8（原文截断）。",
+    "url": "https://doi.org/10.64898/2026.12.24.26371435",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71e48a36b733",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71e48a36b733.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 67.9,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m863f6188d3a0",
+    "title": "机器学习指导的酶发现与多组分烷烃氧化系统融合工程用于12-氨基十二酸甲酯生产",
+    "original_title": "Machine-learning-guided enzyme discovery and fusion engineering of a multicomponent alkane oxidation system for methyl 12-aminododecanoate production",
+    "summary": "研究以机器学习筛选AlkB、AlkT和ω-转氨酶替代酶，在大肠杆菌中构建DAME至ADAME生物转化。AlkBGp01/AlkG60/AlkTp04组合使HDAME与ODAME合计产量较原始系统提高逾2倍，融合后再提高1.7倍，联用ω-TA EAV41574使ADAME提高3.3倍（原文截断）。",
+    "url": "https://doi.org/10.64898/2026.09.10.749670",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m863f6188d3a0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m863f6188d3a0.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 57.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
