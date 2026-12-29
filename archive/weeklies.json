@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:10:19Z",
+ "updated_at": "2026-12-29T18:15:38Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:10:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 393 条；从当前候选池保留的 393 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T18:15:38Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 394 条；从当前候选池保留的 394 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 393,
+    "new_items": 394,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1616,6 +1616,7 @@
    "m270df3a91897",
    "m271f21a77757",
    "m273582953b3c",
+   "m2a8469994f0d",
    "m2b7d5f012144",
    "m2bbf2a0f9790",
    "m2cfa9c3cd481",
@@ -10334,6 +10335,27 @@
      "预印本（未经同行评议）",
      "大语言模型",
      "多模态模型"
+    ]
+   },
+   {
+    "id": "m2a8469994f0d",
+    "title": "由ACROBiosystems发起的2026 AIDD药物发现创新大会圆满落幕",
+    "original_title": "Initiated by ACROBiosystems, the 2026 AIDD Drug Discovery Innovation Conference Concludes Successfully",
+    "summary": "2026 AIDD药物发现创新大会由ACROBiosystems发起并圆满落幕。随着生成式AI、结构预测与自动化实验不断进步，AI驱动药物发现正从算力与算法的早期探索，迈向与湿实验验证深度融合的新阶段。",
+    "url": "https://www.prnewswire.com/news-releases/initiated-by-acrobiosystems-the-2026-aidd-drug-discovery-innovation-conference-concludes-successfully-302975228.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a8469994f0d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a8469994f0d.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T18:12:00Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 63.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态",
+     "生成式模型"
     ]
    }
   ]
