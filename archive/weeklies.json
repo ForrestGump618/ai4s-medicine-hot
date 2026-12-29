@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:52:18Z",
+ "updated_at": "2026-12-29T17:00:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:52:18Z",
+   "generated_at": "2026-12-29T17:00:16Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 354 条；从当前候选池保留的 354 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 354,
@@ -53,9 +53,9 @@
       },
       {
        "id": "mec62541050f6",
-       "title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
+       "title": "面向宫颈癌认知与风险评估的多语言AI对话系统：开发与评估研究",
        "original_title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
-       "summary": "Conclusions: This study demonstrates the technical feasibility of integrating transparent, guideline-informed risk stratification, RAG-grounded conversational AI, and geospatial health care navigation within a unified multilingual digital health platform.",
+       "summary": "研究设计、开发并评估三层跨平台多语言AI对话系统，整合透明规则风险分层、基于GPT-4o mini的检索增强聊天机器人和地理空间医疗机构推荐模块。系统面向医疗资源不足人群，旨在提升宫颈癌认知、个性化风险评估与就医导航，并强调文化适应与隐私保护。",
        "url": "https://cancer.jmir.org/2026/1/e103866/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mec62541050f6",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mec62541050f6.html",
@@ -428,9 +428,9 @@
      "items": [
       {
        "id": "mda3b5e2c8ae9",
-       "title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
+       "title": "Motif-FPD：通过以基序为中心的大语言模型实现自由形式自然语言驱动的功能蛋白设计",
        "original_title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
-       "summary": "Proteins are the primary executors of biological functions, and Functional Protein Design (FPD) holds immense promise.",
+       "summary": "研究提出NL2Protein任务及首个框架Motif-FPD，以功能基序为中间表示，将自由形式自然语言指令转化为结构化功能基序，再生成完整蛋白序列和三维结构。其核心MFPD-R1大语言模型通过生化思维链推理生成基序，并采用数据构建与分层推理对齐策略应对高质量基序生成瓶颈。",
        "url": "https://doi.org/10.1145/3767308.3835524",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda3b5e2c8ae9",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda3b5e2c8ae9.html",
@@ -7875,9 +7875,9 @@
    },
    {
     "id": "me7235a842751",
-    "title": "Beyond uncertainty: Shaping exploratory motivation through diagnosticity and volatility",
+    "title": "超越不确定性：通过诊断性与波动性塑造探索动机",
     "original_title": "Beyond uncertainty: Shaping exploratory motivation through diagnosticity and volatility",
-    "summary": "Curiosity drives exploration toward uncertain options, yet uncertainty alone does not make an option informative: exploration is worthwhile only when the uncertainty is expected to be resolved by sampling.",
+    "summary": "研究基于主动推理推导诊断性与波动性如何影响互信息，并通过模拟设计可分离不确定性与互信息的两臂老虎机任务。计算模型比较和fMRI显示，纳入预期不确定性降低的后验熵调整互信息模型更能解释参与者的选择。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776732v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me7235a842751",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me7235a842751.html",
@@ -8351,9 +8351,9 @@
    },
    {
     "id": "mda3b5e2c8ae9",
-    "title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
+    "title": "Motif-FPD：通过以基序为中心的大语言模型实现自由形式自然语言驱动的功能蛋白设计",
     "original_title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
-    "summary": "Proteins are the primary executors of biological functions, and Functional Protein Design (FPD) holds immense promise.",
+    "summary": "研究提出NL2Protein任务及首个框架Motif-FPD，以功能基序为中间表示，将自由形式自然语言指令转化为结构化功能基序，再生成完整蛋白序列和三维结构。其核心MFPD-R1大语言模型通过生化思维链推理生成基序，并采用数据构建与分层推理对齐策略应对高质量基序生成瓶颈。",
     "url": "https://doi.org/10.1145/3767308.3835524",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda3b5e2c8ae9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda3b5e2c8ae9.html",
@@ -8373,9 +8373,9 @@
    },
    {
     "id": "m2db2b79957a2",
-    "title": "Development and silent trial of DynaMELD, a Dynamic Model of End-Stage Liver Disease for personalized waitlist prioritization.",
+    "title": "DynaMELD：用于个性化候补名单优先排序的终末期肝病动态模型的开发与静默试验",
     "original_title": "Development and silent trial of DynaMELD, a Dynamic Model of End-Stage Liver Disease for personalized waitlist prioritization.",
-    "summary": "DynaMELD demonstrates that equity-driven model design and improved predictive accuracy are complementary objectives in transplant prioritization.",
+    "summary": "开发深度学习生存模型DynaMELD，利用时变实验室指标速度及复杂协变量交互预测终末期肝病患者的死亡或退出风险。基于美国5.3万余例等待名单患者训练并在加拿大外部验证，随后整合入电子病历开展382例回顾性静默试验，以评估公平性与实时应用可行性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43249961/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2db2b79957a2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2db2b79957a2.html",
@@ -8985,9 +8985,9 @@
    },
    {
     "id": "m3c38228ded11",
-    "title": "Illness Events, Psychosocial Domains, and Meaning Making in Cancer-Related Weibo Posts by Poster Role: Large Language Model–Assisted Content Analysis",
+    "title": "按发帖者角色分析癌症相关微博帖子中的疾病事件、心理社会领域与意义建构：大语言模型辅助的内容分析",
     "original_title": "Illness Events, Psychosocial Domains, and Meaning Making in Cancer-Related Weibo Posts by Poster Role: Large Language Model–Assisted Content Analysis",
-    "summary": "Public social media provides access to naturally occurring cancer narratives, but aggregating posts across poster roles may obscure differences in the experiences expressed.",
+    "summary": "研究利用经评估的大语言模型辅助标注框架，分析2020年1月至2025年4月公开癌症相关微博叙事，刻画发帖者角色相关的模式。独立留出样本中发帖者角色加权准确率为92.2%，疾病情境与三个主题维度为70.0%–79.0%，并进行了分类误差和疾病情境构成的稳健性分析。",
     "url": "https://cancer.jmir.org/2026/1/e95256/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c38228ded11",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c38228ded11.html",
@@ -9006,9 +9006,9 @@
    },
    {
     "id": "med441d299861",
-    "title": "Error analysis in cryo-EM protein structure models at Protein Data Bank scale",
+    "title": "蛋白质数据库规模下冷冻电镜蛋白质结构模型的误差分析",
     "original_title": "Error analysis in cryo-EM protein structure models at Protein Data Bank scale",
-    "summary": "The increasing use of cryo-electron microscopy (cryo-EM) for protein structure determination has created a strong need for reliable methods to assess model quality.",
+    "summary": "研究基于深度学习逐氨基酸模型质量评分DAQ，分析14,015个冷冻电镜图谱（2.5–5 Å）中11,745个模型、184,772条链。结果显示48.1%图谱中的14.5%结构存在潜在建模错误，包括延伸至长区域的错误，并识别常见错误类型及DAQ与现有指标在验证中的互补作用。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43161381/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med441d299861",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med441d299861.html",
@@ -9028,9 +9028,9 @@
    },
    {
     "id": "mec62541050f6",
-    "title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
+    "title": "面向宫颈癌认知与风险评估的多语言AI对话系统：开发与评估研究",
     "original_title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
-    "summary": "Conclusions: This study demonstrates the technical feasibility of integrating transparent, guideline-informed risk stratification, RAG-grounded conversational AI, and geospatial health care navigation within a unified multilingual digital health platform.",
+    "summary": "研究设计、开发并评估三层跨平台多语言AI对话系统，整合透明规则风险分层、基于GPT-4o mini的检索增强聊天机器人和地理空间医疗机构推荐模块。系统面向医疗资源不足人群，旨在提升宫颈癌认知、个性化风险评估与就医导航，并强调文化适应与隐私保护。",
     "url": "https://cancer.jmir.org/2026/1/e103866/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mec62541050f6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mec62541050f6.html",
@@ -9091,9 +9091,9 @@
    },
    {
     "id": "m13ce13e66501",
-    "title": "AI Driven Quality Control: Siamese ConvNeXt-Based Deep Learning Model for Block-Slide Tissue Section Completeness in Histopathology *",
+    "title": "AI驱动质控：基于Siamese ConvNeXt的病理组织块-切片组织完整性的深度学习模型",
     "original_title": "AI Driven Quality Control: Siamese ConvNeXt-Based Deep Learning Model for Block-Slide Tissue Section Completeness in Histopathology *",
-    "summary": "Real-time quality control of block-to-slide tissue completeness represents a significant bottleneck in histopathology workflows.",
+    "summary": "开发基于Siamese ConvNeXt的深度学习模型，比较组织块与切片图像对以评估组织完整性。在980对数据中训练，留出测试集(n=198)最佳模型ROC-AUC 0.916、敏感度0.925、精确率0.864，误差主要来自组织外观不匹配和低色彩对比，提示需进一步前瞻性多中心验证。",
     "url": "https://doi.org/10.64898/2026.12.23.773798",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m13ce13e66501",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m13ce13e66501.html",
@@ -9112,9 +9112,9 @@
    },
    {
     "id": "mb4088e90f158",
-    "title": "De Novo Ice-Binding Protein Design with Generative Deep Learning",
+    "title": "基于生成式深度学习的冰结合蛋白从头设计",
     "original_title": "De Novo Ice-Binding Protein Design with Generative Deep Learning",
-    "summary": "Designing de novo proteins that recognize inorganic solids represents a significant challenge for current deep learning-based protein design methods.",
+    "summary": "以模拟无机晶体的蛋白表面作为替代靶点，利用RFdiffusion和ProteinMPNN在昆虫抗冻蛋白RiAFP冰结合面上生成候选结合蛋白，并用纳升冷冻镜评估12个设计的冰晶塑形能力。设计h8及其延伸体h8-extN3可形成特征性冰晶，证明基于结构的深度学习可从零生成功能性冰结合蛋白，为蛋白-无机界面设计提供新思路。",
     "url": "https://doi.org/10.64898/2026.12.23.776266",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4088e90f158",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4088e90f158.html",
@@ -9134,9 +9134,9 @@
    },
    {
     "id": "maf2c354db733",
-    "title": "Machine Learning Analysis to Define Cell Lineage in Leiomyosarcoma",
+    "title": "机器学习分析确定平滑肌肉瘤细胞谱系",
     "original_title": "Machine Learning Analysis to Define Cell Lineage in Leiomyosarcoma",
-    "summary": "We found a correlation between LMS showing either a 'vessel' or 'muscle wall' methylation signature and their site of origin, but notably we also identified some exceptions.",
+    "summary": "研究对49例正常平滑肌样本进行EPIC甲基化分析，用随机森林区分血管壁与子宫肌层平滑肌的甲基化特征。随后将该分类器应用于67例平滑肌肉瘤，以判定其甲基化特征更接近血管壁还是子宫肌层来源。",
     "url": "https://doi.org/10.64898/2026.05.08.723931",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maf2c354db733",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maf2c354db733.html",
