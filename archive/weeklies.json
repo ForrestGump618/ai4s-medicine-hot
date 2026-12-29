@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T04:30:19Z",
+ "updated_at": "2026-12-29T04:40:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T04:30:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 120 条；从当前候选池保留的 120 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T04:40:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 121 条；从当前候选池保留的 121 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 120,
-    "total_items": 826,
+    "new_items": 121,
+    "total_items": 827,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -1623,6 +1623,7 @@
    "m9c7e9964a20f",
    "m9ec9cabcd427",
    "ma11c95e31b84",
+   "ma27a833954f6",
    "ma67cb63e9424",
    "ma7095aaf8d9d",
    "ma7732f2a85c6",
@@ -4214,6 +4215,28 @@
      "预印本（未经同行评议）",
      "机器学习",
      "神经网络"
+    ]
+   },
+   {
+    "id": "ma27a833954f6",
+    "title": "编码器为主与稀疏：编码器-解码器蛋白质语言模型的容量分配",
+    "original_title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
+    "summary": "训练120个编码器-解码器蛋白质语言模型（40M–1B活跃参数），比较层分配及稠密/稀疏MoE，用预训练损失、217项ProteinGym零样本适应度预测和21项监督任务评估。将5/6层给编码器可提升零样本适应度预测并减少活跃参数；MoE降低预训练损失并改善适应度预测。",
+    "url": "https://arxiv.org/abs/2612.43002v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma27a833954f6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma27a833954f6.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-26T19:44:07Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 58.9,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "蛋白质设计"
     ]
    }
   ]
