@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T08:17:03Z",
+ "updated_at": "2026-12-29T08:26:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T08:17:03Z",
+   "generated_at": "2026-12-29T08:26:13Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 131 条；从当前候选池保留的 131 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 131,
-    "total_items": 828,
+    "total_items": 842,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -4357,9 +4357,9 @@
    },
    {
     "id": "m4c77abc93ab9",
-    "title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
+    "title": "ZYMA：面向多尺度生物催化的证伪驱动自进化建模",
     "original_title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
-    "summary": "Self-evolving AI agents are reshaping scientific discovery by automating hypothesis generation, code synthesis and experimentation, yet remain largely confined to domains with deterministic verifiers or static tool orchestration.",
+    "summary": "ZYMA是证伪驱动的自进化建模框架，将表示与模型设计视为可证伪假设，在严格盲测隔离下通过对抗性分布外压力测试筛选可泛化方案。经832代自主进化，它在34个多尺度基准中32个优于基线，并零样本迁移至大量外部实体与人类代谢物数据。",
     "url": "https://arxiv.org/abs/2612.44748v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c77abc93ab9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c77abc93ab9.html",
@@ -4378,9 +4378,9 @@
    },
    {
     "id": "m32c4c52907bd",
-    "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+    "title": "ShiftMind：用于NMR结构解析的双系统强化学习",
     "original_title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
-    "summary": "These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+    "summary": "ShiftMind采用双系统强化学习，由冻结专家提出候选、推理语言模型验证修订，并结合双奖励与课程学习从NMR谱推断分子结构。其176B模型在Spectune-524和FairNMR-500上Top-1准确率达91.41%和90.20%，在Spectune-524上超过专家top-20覆盖4.01个百分点。",
     "url": "https://arxiv.org/abs/2612.44685v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m32c4c52907bd",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m32c4c52907bd.html",
@@ -4400,9 +4400,9 @@
    },
    {
     "id": "mb3ae0a801e6e",
-    "title": "Theory of Evolutionary Computation: What, Why, and Where To",
+    "title": "进化计算理论：是什么、为什么以及走向何方",
     "original_title": "Theory of Evolutionary Computation: What, Why, and Where To",
-    "summary": "Evolutionary computation is a classical subfield of artificial intelligence that studies evolutionary algorithms (EAs), a class of randomized heuristic optimization algorithms.",
+    "summary": "进化计算研究受自然进化启发的随机启发式优化算法，已成功应用于蛋白质工程、化学反应路径控制、芯片布局等复杂黑箱与多目标优化任务。但理论与实证研究长期并行发展、互动有限，许多理论发现尚未被理论社区之外充分理解。",
     "url": "https://arxiv.org/abs/2612.44453v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb3ae0a801e6e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb3ae0a801e6e.html",
@@ -4421,9 +4421,9 @@
    },
    {
     "id": "mc1fb69e3247d",
-    "title": "Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT",
+    "title": "材料信息驱动的光谱适应血管基础模型用于光子计数显微CT在体全脑血管分割",
     "original_title": "Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT",
-    "summary": "Whole-brain cerebrovascular mapping in living mice through an intact skull remains inaccessible to conventional micro-CT because iodine-enhanced vessels and calcium-rich bone exhibit overlapping attenuation.",
+    "summary": "该研究提出材料信息框架，结合光谱感知参考构建与基础模型适应，从光子计数micro-CT实现活体小鼠全脑血管分割，并生成可审查候选掩膜用于标注。VesselSpec接受总能量、碘、钙三输入，在两例留出动物上将全脑Dice从0.262/0.157提升至0.819/0.726。",
     "url": "https://arxiv.org/abs/2612.43883v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc1fb69e3247d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc1fb69e3247d.html",
@@ -4442,9 +4442,9 @@
    },
    {
     "id": "m5a02d61a7219",
-    "title": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
+    "title": "MolDiscoveryBench：AI智能体能基于真实实验数据做出药物发现决策吗？",
     "original_title": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
-    "summary": "A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting.",
+    "summary": "MolDiscoveryBench通过100个来自六个研发领域的真实决策任务，检验语言模型智能体能否同时完成分子提名、性质预测和排序保持。在统一协议下最强系统仅通过31/100任务；即使排序准确，预测值也常超出容差。",
     "url": "https://arxiv.org/abs/2612.43443v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5a02d61a7219",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5a02d61a7219.html",
