@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T10:55:18Z",
+ "updated_at": "2026-12-29T11:00:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T10:55:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 140 条；从当前候选池保留的 140 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T11:00:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 141 条；从当前候选池保留的 141 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 140,
-    "total_items": 826,
+    "new_items": 141,
+    "total_items": 827,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1609,6 +1609,7 @@
    "m70ca6b802870",
    "m71a38686481e",
    "m71e48a36b733",
+   "m7204cbc36d02",
    "m7393471523d9",
    "m73f1199b9f5e",
    "m7724cef1dc47",
@@ -4660,6 +4661,27 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m7204cbc36d02",
+    "title": "UTR-CoMap：面向理性mRNA设计的翻译与稳定性情境感知联合建模",
+    "original_title": "UTR-CoMap: context-aware joint modeling of translation and stability for rational mRNA design",
+    "summary": "该研究开发UTR-CoMap框架，整合内源转录组与合成报告实验，联合建模翻译效率与mRNA半衰期，并在多数人和小鼠细胞情境中提升翻译效率预测。该框架在独立构建体上优于基线，还建立条件生成与筛选流程优化抗原特异5'UTR，优先命中BNT162b2和mRNA-1273的5'UTR。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776540v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7204cbc36d02",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7204cbc36d02.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 51.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "深度学习"
     ]
    }
   ]
