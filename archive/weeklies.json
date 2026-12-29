@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T06:25:29Z",
+ "updated_at": "2026-12-29T06:30:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T06:25:29Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 124 条；从当前候选池保留的 124 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T06:30:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 125 条；从当前候选池保留的 125 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 124,
-    "total_items": 840,
+    "new_items": 125,
+    "total_items": 841,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1607,6 +1607,7 @@
    "m7f2e5fb25fc3",
    "m81179b8ef97e",
    "m811a835566aa",
+   "m815b8ad694b6",
    "m84731efc3ff7",
    "m85a042b2a5d4",
    "m863f6188d3a0",
@@ -4304,6 +4305,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m815b8ad694b6",
+    "title": "[AINews] #DeClaude——开发者对 Anthropic 的情绪跌至新低……而 $ANT 突破 2 万亿美元",
+    "original_title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+    "summary": "尽管 $ANT 市值达 2.06 万亿美元、Opus/Sonnet 5.6 被普遍视为最强模型，但开发者对 Anthropic 的不满升温：#deClaude 运动声势渐大。此前该公司阻止他人进行大模型预训练的争议，以及周末披露 Claude Desktop 内名为 Umber Finch 的加密模块发起 153 次系统查询，已越过编辑部的预警阈值。",
+    "url": "https://latent.space/p/ainews-declaude/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m815b8ad694b6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m815b8ad694b6.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-29T06:27:20Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 62.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
