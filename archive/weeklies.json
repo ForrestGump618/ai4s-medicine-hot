@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T02:35:19Z",
+ "updated_at": "2026-12-29T02:55:23Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T02:35:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 114 条；从当前候选池保留的 114 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T02:55:23Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 115 条；从当前候选池保留的 115 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 114,
+    "new_items": 115,
     "total_items": 823,
     "selected_items": 20,
     "groups": 7,
@@ -1586,6 +1586,7 @@
    "m57b88adce8c8",
    "m5ab223c0292e",
    "m5c7cd346e4aa",
+   "m607f193da6ce",
    "m60de961be0b9",
    "m629a01c8555b",
    "m652449832d0c",
@@ -4079,6 +4080,28 @@
      "预印本（未经同行评议）",
      "基础模型",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m607f193da6ce",
+    "title": "CATIG：用于细胞语境感知型CRISPR向导RNA文库设计的网页服务器",
+    "original_title": "CATIG: a web server for context-aware CRISPR guide RNA library design",
+    "summary": "CATIG根据FANTOM5启动子活性谱选择转录起始位点设计CRISPRi/a向导文库，在4000个基因-细胞语境对中89.2%至少返回一个向导、57.4%返回全部四个。回顾性分析显示，落在CAGE支持TSS窗口外的向导与靶基因抑制较弱相关。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777063v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m607f193da6ce",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m607f193da6ce.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 49.8,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "虚拟细胞",
+     "扰动预测"
     ]
    }
   ]
