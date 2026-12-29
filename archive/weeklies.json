@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T10:35:49Z",
+ "updated_at": "2026-12-29T10:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T10:35:49Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 137 条；从当前候选池保留的 137 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T10:40:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 138 条；从当前候选池保留的 138 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 137,
+    "new_items": 138,
     "total_items": 826,
     "selected_items": 20,
     "groups": 8,
@@ -1565,6 +1565,7 @@
    "m185b5f64646a",
    "m1967e12e08c6",
    "m1a0396198894",
+   "m1cf50304410e",
    "m1e64874ec1d7",
    "m1ed9680e56b0",
    "m1ef11d0545cb",
@@ -4594,6 +4595,27 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m1cf50304410e",
+    "title": "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens",
+    "original_title": "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens",
+    "summary": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1cf50304410e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1cf50304410e.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 52.8,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
