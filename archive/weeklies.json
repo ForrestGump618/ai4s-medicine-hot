@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T17:15:22Z",
+ "updated_at": "2026-12-29T17:30:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T17:15:22Z",
+   "generated_at": "2026-12-29T17:30:20Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 383 条；从当前候选池保留的 383 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 383,
@@ -8446,9 +8446,9 @@
    },
    {
     "id": "m381892e4b2ec",
-    "title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment.",
+    "title": "SSRA-MDA：通过结构-语义表示对齐预测微生物-疾病关联的多视图深度学习框架",
     "original_title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment.",
-    "summary": "We propose SSRA-MDA, a structural-semantic representation alignment framework for MDA prediction.",
+    "summary": "研究提出SSRA-MDA框架，整合NCBI Taxonomy和MeSH语义知识与异质关联网络结构，通过多视图学习和对比对齐预测微生物-疾病关联。在HMDAD和Disbiome基准数据集上，SSRA-MDA总体表现最佳。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252562/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m381892e4b2ec",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m381892e4b2ec.html",
@@ -9718,9 +9718,9 @@
    },
    {
     "id": "m541c137ecdcb",
-    "title": "Deep Learning Approach to Predict Platinum-Associated Acute Kidney Injury and Acute Kidney Disease: Longitudinal Study to Monitor Nephrotoxicity.",
+    "title": "深度学习预测铂类相关急性肾损伤和急性肾病：监测肾毒性的纵向研究",
     "original_title": "Deep Learning Approach to Predict Platinum-Associated Acute Kidney Injury and Acute Kidney Disease: Longitudinal Study to Monitor Nephrotoxicity.",
-    "summary": "The high-performing LSTM model predicted AKI and AKD simultaneously, providing active surveillance for patients undergoing platinum-based chemotherapy.",
+    "summary": "研究利用多中心纵向电子健康记录开发并外部验证深度学习模型，预测癌症患者铂类相关急性肾损伤（AKI）和急性肾病（AKD）。LSTM模型预测AKI的AUPRC为0.775、AUROC为0.939，在年龄和性别亚组中表现公平。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252757/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m541c137ecdcb",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m541c137ecdcb.html",
@@ -9740,9 +9740,9 @@
    },
    {
     "id": "m4ac7306aeac2",
-    "title": "Engagement Patterns in Adapt2Quit: Machine Learning-Based Smoking Cessation Among Socioeconomically Disadvantaged and Racially Diverse Populations.",
+    "title": "Adapt2Quit参与模式：基于机器学习的戒烟干预在社会经济弱势及种族多样人群中的应用",
     "original_title": "Engagement Patterns in Adapt2Quit: Machine Learning-Based Smoking Cessation Among Socioeconomically Disadvantaged and Racially Diverse Populations.",
-    "summary": "Adapt2Quit maintained engagement across socioeconomic levels, suggesting text-based, adaptive interventions can overcome common barriers.",
+    "summary": "Adapt2Quit随机试验分析378名干预参与者，参与者六个月接收80条信息并评分，平均评分56%，参与度从第1月70%降至第6月38%。黑人和西班牙裔参与者参与度低于白人和非西班牙裔，教育、经济压力或吸烟强度无差异，戒烟资源和社会经济主题信息参与度较高。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252990/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4ac7306aeac2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4ac7306aeac2.html",
@@ -9762,9 +9762,9 @@
    },
    {
     "id": "m5d75581a64e4",
-    "title": "Physical Activity and Exercise Are Not Associated With Reported Falls in Community-Dwelling Older Adults Using Clinically Accessible Tools: A Machine Learning Approach.",
+    "title": "体力活动与锻炼与社区老年人报告跌倒无关：基于临床可及工具的机器学习研究",
     "original_title": "Physical Activity and Exercise Are Not Associated With Reported Falls in Community-Dwelling Older Adults Using Clinically Accessible Tools: A Machine Learning Approach.",
-    "summary": "Neither total PA, including exercise, nor separating PA from exercise were associated with reported falls in the last year.",
+    "summary": "横断面研究在社区老年中心开展，采用机器学习分析自我报告每周体力活动、锻炼分钟数及临床可及测评与过去一年跌倒的关联。结果显示，体力活动和锻炼与社区老年人报告跌倒无关。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252976/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5d75581a64e4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5d75581a64e4.html",
@@ -9784,9 +9784,9 @@
    },
    {
     "id": "mdddefceeae1b",
-    "title": "T-cell activation and BMP4-Gremlin dysregulation indicate disease severity in acute myocarditis.",
+    "title": "T细胞激活和BMP4-Gremlin失调提示急性心肌炎的疾病严重程度",
     "original_title": "T-cell activation and BMP4-Gremlin dysregulation indicate disease severity in acute myocarditis.",
-    "summary": "These findings highlight a systemic T cell activation signature as a key driver of AM.",
+    "summary": "研究对两个独立队列的103例急性心肌炎患者进行血清分析，整合细胞因子、趋化因子及临床标志物，发现以T细胞激活和成纤维细胞因子（HGF、BMP4、GREM1/2）失调为特征的两种免疫临床表型。机器学习识别CXCL10、GREM2和LVEF可区分表型，提示这些失调反映疾病严重程度。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43251701/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdddefceeae1b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdddefceeae1b.html",
