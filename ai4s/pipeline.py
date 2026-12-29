@@ -23,6 +23,7 @@ from .scoring import (
     has_primary_research_signal, is_low_value_title, is_medical, is_non_research_item, is_non_research_title, in_research_scope, venue_tier,
 )
 from .sources import ADAPTERS, SOURCE_CATALOG
+from .sources.journal_recovery import recover_journals
 from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
 
 SOURCE_PRIORITY = {
@@ -95,6 +96,7 @@ def source_ref(item: dict[str, Any]) -> dict[str, Any]:
         "source": item.get("source"), "source_name": item.get("source_name"),
         "external_id": item.get("external_id"), "url": item.get("url"), "type": item.get("item_type"),
         "doi": item.get("doi"), "published_at": item.get("published_at"),
+        "retrieved_via": item.get("retrieved_via"),
     }
 
 
@@ -246,6 +248,9 @@ def fetch_all(now: datetime, *, max_workers: int = 8, verbose: bool = True, prev
                 if prev.get("status") == "degraded":
                     until_probe = parse_iso(prev.get("quarantine_until"))
                     due = True if not until_probe or until_probe <= now else False
+                elif not last_attempt and adapter.source_id.startswith(("jmir_", "crossref_")):
+                    # First refresh after enabling these 11 curated sources.
+                    due = True
                 elif last_attempt:
                     due = (now - last_attempt).total_seconds() >= max(0, interval * 60 - 300)
                 else:
@@ -301,6 +306,10 @@ def fetch_all(now: datetime, *, max_workers: int = 8, verbose: bool = True, prev
                 if verbose:
                     tag = "[degraded]" if degraded else "[!!]"
                     print(f"  {tag} {adapter.source_id}: {detail[:240]}" + (f" (retry after {quarantine_until})" if degraded else ""), flush=True)
+    fallback_rows = recover_journals(now, run_info, previous_by_id)
+    raw.extend(fallback_rows)
+    if verbose and fallback_rows:
+        print(f"  [fallback] Europe PMC: {len(fallback_rows)} journal candidates", flush=True)
     return raw, run_info
 
 
@@ -314,6 +323,8 @@ def _source_health(run_info: dict[str, dict[str, Any]], previous: dict[str, Any]
         ok = info["status"] == "ok"
         health.append({
             **meta, "status": info["status"], "fetched": info["fetched"], "count": info["fetched"],
+            "fallback": info.get("fallback"),
+            "last_result_count": prev.get("last_result_count", prev.get("fetched")) if info.get("skipped") else info["fetched"],
             "duration_ms": info["duration_ms"], "error": "" if ok else info["error"],
             "consecutive_failures": 0 if ok else int(info.get("consecutive_failures", prev.get("consecutive_failures") or 0)),
             "quarantine_until": "" if ok else (info.get("quarantine_until") or prev.get("quarantine_until") or ""),
@@ -569,6 +580,11 @@ def build_snapshot(
         "sources": len(ADAPTERS), "sources_ok": sum(1 for s in health if s["status"] == "ok"),
         "sources_pending": sum(1 for s in health if s["status"] == "pending"),
         "sources_degraded": sum(1 for s in health if s["status"] == "degraded"),
+        "sources_fallback": sum(1 for s in health if (s.get("fallback") or {}).get("status") in ("ok", "empty")),
+        "sources_fallback_empty": sum(1 for s in health if (s.get("fallback") or {}).get("status") == "empty"),
+        "sources_fallback_partial": sum(1 for s in health if (s.get("fallback") or {}).get("status") == "partial"),
+        "sources_unavailable": sum(1 for s in health if s["status"] in ("degraded", "error")
+                                   and (s.get("fallback") or {}).get("status") not in ("ok", "empty", "partial")),
         "sources_with_data": sum(1 for s in health if s.get("retained", 0) > 0),
         "excluded_low_signal": excluded_low_signal,
         "digests": len(archive), "trials": sum(1 for x in enriched if x.get("item_type") == "trial"),

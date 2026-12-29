@@ -2590,3 +2590,7 @@ body .spotlight-grid > .spotlight-card:is(.lead,.compact):is(:hover,:focus-withi
 @media (max-width: 350px) {
   body .mobile-brand-text em { display: none; }
 }
+.source-list .source-card p { white-space: normal; line-height: 1.65; overflow-wrap: anywhere; display: block; }
+.source-list .source-card-name { overflow-wrap: anywhere; }
+.source-list .source-card-count b { color: var(--data); }
+.source-list .source-card.has-warning .source-card-count b { color: var(--accent-ink); }

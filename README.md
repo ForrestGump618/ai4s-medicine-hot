@@ -12,6 +12,7 @@
 ## 功能概览
 
 - **198 个采集入口**。使用 PubMed、Europe PMC、OpenAlex、Crossref 等索引，期刊订阅、预印本、试验注册和机构动态。Crossref 按 12 本期刊的 ISSN 分组补充在线发表记录，另有 8 个 JMIR 直接订阅。入口数不等于当次在线数或独立研究数，实时状态见“方法与信源”。检索窗口与翻页次数有界。
+- **期刊后备检索**。45 本期刊使用公开 ISSN 对照表，直接订阅异常时按 [Europe PMC](https://europepmc.org/RestfulWebService) 索引分批检索近 21 天的题名与摘要。每批最多 9 本、200 条，最多 2 批并发，主源独立重试。明确标出后备有效零命中、窗口截断和失败，索引记录与直接订阅不会重复计作研究。
 - **研究追踪**。在“研究追踪”页或方向详情选择方向，本机记录起始快照与已读时间。可筛选新增论文、预印本和试验登记，点击“全部标为已读”更新阅读进度。
 - **版本溯源**。详情页按 [Crossref 登记关系](https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/relationships/) 和 [bioRxiv / medRxiv](https://api.biorxiv.org/) 元数据提供版本链接。未登记的关系可能遗漏，不以同名猜测正式发表。
 - **3 个板块、12 个研究方向**：发现与实验、临床诊疗与监测、证据与健康系统；每个板块 4 个方向。

@@ -837,7 +837,7 @@
       const tr = trackOf(item.topic_id);
       return `<a class="hot-mini-row" href="${hashForItem(item.id)}" style="${trackVars(tr)}"><span class="rank">${pad2(i + 1)}</span><span class="hot-mini-body"><span class="hot-mini-title" lang="${item.title_zh ? 'zh-CN' : 'en'}">${esc(item.title_zh || item.title)}</span><span class="hot-mini-meta"><span>${esc(tr.short)}</span><span class="dot"></span><span>${esc(item.venue || '')}</span><span class="dot"></span><span class="heat-pill">热度 ${Math.round(Number(item.heat) || 0)}</span></span></span></a>`;
     }).join('');
-    const sourceRows = sources.slice(0, 6).map((s) => `<div class="source-pulse-row"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><span class="source-pulse-name">${esc(shortSourceName(s.name))}</span><span class="source-pulse-count">${s.status === 'ok' ? `${num(s.count)} 条` : '待恢复'}</span></div>`).join('');
+    const sourceRows = sources.slice(0, 6).map((s) => `<div class="source-pulse-row"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><span class="source-pulse-name">${esc(shortSourceName(s.name))}</span><span class="source-pulse-count">${s.status === 'ok' ? `${num(s.count)} 条` : sourceState(s).label}</span></div>`).join('');
     const rightRail = `<aside class="right-rail" aria-label="今日速览">
       <section class="rail-card">
         <div class="rail-head"><div class="rail-title"><span class="flame">${icon('hot', 16)}</span>实时热榜</div><a class="rail-link" href="#/hot">完整榜单${icon('chevronRight', 12)}</a></div>
@@ -1192,14 +1192,34 @@
     return `<div class="all-layout view-enter">${header}<div class="feed-summary-line"><span>共 ${saved.length} 条 · 最近收藏在前</span><span>保存在本机</span></div><div class="feed-list">${saved.map(feedCard).join('')}</div></div>`;
   }
 
+  function sourceState(source) {
+    if (source.status === 'ok') {
+      const count = source.last_result_count;
+      return {label: '主源正常', text: count == null ? '主源正常' : count ? `主源最近采到 ${num(count)} 条候选` : '主源检索成功，窗口内零命中'};
+    }
+    if (source.status === 'pending') return {label: '待首采', text: '等待首次采集'};
+    const back = source.fallback;
+    if (!back) return {label: '待恢复', text: '主源异常，历史记录仍保留'};
+    const provider = `${back.provider} · ISSN ${back.issn}`;
+    const count = num(back.fetched || 0);
+    const label = {ok: '后备可用', empty: '后备零命中', partial: '部分结果', error: '均待恢复'}[back.status] || '待恢复';
+    const result = {ok: `后备检索 ${count} 条候选`, empty: '后备检索成功，窗口内零命中',
+      partial: `后备达到查询上限，已取 ${count} 条候选`, error: '后备检索失败'}[back.status] || '待重试';
+    return {label, text: `主源异常，${result} · ${provider} · ${formatDateTime(back.checked_at)}`};
+  }
+
   function renderAbout() {
     const meta = state.meta, stats = meta.stats, tracks = meta.tracks || [];
     const health = meta.source_health || [];
     const sourcesHtml = health.map((s) => {
       const ok = s.status === 'ok';
       const degraded = s.status === 'degraded'; const pending = s.status === 'pending';
-      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)}${ok ? (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : pending ? ' · 待首次采集（交错排队，自动纳入轮询）' : degraded ? ' · 临时降级，保留历史记录并自动重试' + (s.last_success_at ? ` · 最近成功 ${esc(formatDateTime(s.last_success_at))}` : '') : ' · ' + esc(s.error || '未知错误')}`;
-      return `<div class="source-card${ok || pending ? '' : degraded ? ' has-warning' : ' has-error'}" title="${esc(metaLine)}"><span class="source-dot${ok || pending ? '' : degraded ? ' warn' : ' err'}"></span><div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${metaLine}</p></div><div class="source-card-count"><b>${ok ? num(s.count) : '—'}</b>${ok ? '条相关记录' : '待恢复'}</div></div>`;
+      const check = sourceState(s);
+      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)} · ${esc(check.text)}${s.last_success_at ? ' · 主源最近成功 ' + esc(formatDateTime(s.last_success_at)) : ''}`;
+      return `<div class="source-card${ok || pending ? '' : degraded ? ' has-warning' : ' has-error'}" title="${metaLine}">
+        <span class="source-dot${ok || pending ? '' : degraded ? ' warn' : ' err'}"></span>
+        <div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div>
+        <p>${metaLine}</p></div><div class="source-card-count"><b>${esc(check.label)}</b>在库 ${num(s.count)} 条</div></div>`;
     }).join('');
     const layersHtml = (meta.layers || []).map((l) => `<div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>${esc(l.num)} ${esc(l.name)}</div><p>${tracks.filter((t) => t.layer === l.id).sort((a, b) => a.num.localeCompare(b.num)).map((t) => esc(t.name)).join(' · ')}</p></div>`).join('');
     const apiCards = [
@@ -1209,7 +1229,7 @@
       ['长期研究目录', './data/research-history.json', 'data/research-history.json'],
     ].map(([title, href, path]) => `<a class="api-link-card" href="${href}" target="_blank" rel="noopener noreferrer"><strong>${title}</strong><code>${path}</code></a>`).join('');
     return `<div class="view-enter">
-      <section class="about-hero"><span class="kicker"></span><h1>关于这个索引</h1><p>AI4S Medicine 汇总公开期刊论文、预印本、临床试验注册与机构动态，按研究方向整理医学与临床研究中的 AI 进展。每条记录保留原始链接与标识。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.topics_covered)}/12</b>方向活跃</span><span class="about-stat"><b>${num(stats.sources_ok)}/${num(stats.sources)}</b>信源在线</span><span class="about-stat"><b>v${esc(meta.site.version || '1.0.0')}</b></span></div></section>
+      <section class="about-hero"><span class="kicker"></span><h1>关于这个索引</h1><p>AI4S Medicine 汇总公开期刊论文、预印本、临床试验注册与机构动态，按研究方向整理医学与临床研究中的 AI 进展。每条记录保留原始链接与标识。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.topics_covered)}/12</b>方向活跃</span><span class="about-stat"><b>${num(stats.sources_ok)}/${num(stats.sources)}</b>主源正常</span><span class="about-stat"><b>v${esc(meta.site.version || '1.0.0')}</b></span></div></section>
       <div class="about-grid">
         <div>
           <section class="prose-card"><h2>${icon('compass', 18)}内容组织</h2><p>按研究问题和证据阶段划分 3 个板块、12 个方向。每条记录只有一个主方向；方法标签跨方向保留。</p><div class="factor-grid">${layersHtml}</div></section>
@@ -1217,7 +1237,7 @@
           <section class="prose-card" style="margin-top:16px"><h2>${icon('refresh', 18)}更新机制</h2><ul><li>GitHub Actions 约每 5 分钟拉取公开来源；部分来源异常时合并线上已有记录。</li><li>浏览器每分钟检查数据版本。仅内容变化时静默更新；详情阅读、输入或已滚动时不重绘当前页面。</li><li>每日简报只收录达到门槛的记录，数量不足时不补齐；无新收录时回看近 72 小时并明确标注。</li></ul></section>
         </div>
         <div>
-          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)} 正常 · ${num(stats.sources_pending || 0)} 待采集 · ${num(stats.sources_degraded || 0)} 降级 / ${num(stats.sources)} 信源</small></h2><p>每个来源独立重试与失败隔离，单一接口异常不阻塞其他记录。抓取的是近期有界窗口，并非全量系统综述检索。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可在列表内滚动">${sourcesHtml}</div></section>
+          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)} 主源正常 · ${num(stats.sources_fallback || 0)} 后备可用 · ${num(stats.sources_fallback_partial || 0)} 部分结果 · ${num(stats.sources_pending || 0)} 待采集 · ${num(stats.sources_unavailable ?? stats.sources_degraded)} 待恢复</small></h2><p>${num(stats.sources_degraded || 0)} 个主源异常。部分期刊按 ISSN 改用 Europe PMC 检索近 21 天的候选，其中 ${num(stats.sources_fallback_empty || 0)} 个后备入口查询成功但没有命中。候选经过筛选和去重才会入库。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可在列表内滚动">${sourcesHtml}</div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('code', 18)}开放数据</h2><p>只读静态 JSON、XML 与 Markdown，无需 API Key。</p><div class="api-grid">${apiCards}</div><div class="endpoint-list"><div class="endpoint"><code>feed.xml</code><span>综合 RSS。</span></div><div class="endpoint"><code>feeds/&lt;方向&gt;.xml</code><span>12 个方向 RSS。</span></div><div class="endpoint"><code>data/digests/YYYY-MM-DD.json</code><span>按日归档的简报。</span></div><div class="endpoint"><code>data/research-history.json</code><span>长期研究目录（紧凑元数据）。</span></div></div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('shield', 18)}使用边界</h2><ul><li>科研信息工具，不构成医疗建议。</li><li>预印本未经同行评议；在研登记不代表疗效；新闻动态以原始发布为准。</li><li>方向标签由规则生成，可能有误判；结论摘录直接取自摘要。</li><li>标题、摘要与元数据版权属于原作者与出版方；本站不转载全文。</li></ul></section>
         </div>
@@ -1246,6 +1266,9 @@
       ...(item.openness && item.openness.length ? [`<div class="meta-cell"><small>开放资源（摘要 / 元数据）</small><p>${item.openness.map((x) => esc(x)).join('；')}</p></div>`] : []),
       ...(item.diseases && item.diseases.length ? [`<div class="meta-cell"><small>疾病 / 条件</small><p>${item.diseases.map((x) => esc(x)).join('、')}</p></div>`] : []),
     ].concat(ids.map(([label, value, href]) => `<div class="meta-cell"><small>${esc(label)}</small><a href="${esc(safeUrl(href))}" target="_blank" rel="noopener noreferrer">${esc(value)}</a></div>`));
+    if (item.retrieved_via === 'europepmc') {
+      metaCells.push(`<div class="meta-cell"><small>收录渠道</small><p>Europe PMC 期刊后备索引</p></div>`);
+    }
     if (item.source_count > 1) {
       const sources = (item.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.source_name || s.source)}</a>`).join(' · ');
       metaCells.push(`<div class="meta-cell"><small>收录平台（${item.source_count} 个，仅用于溯源）</small><p>${sources}</p></div>`);

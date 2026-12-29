@@ -99,6 +99,7 @@ def run(browser, url, width, options):
         if not page.evaluate("document.body.scrollWidth <= innerWidth"):
             print(page.evaluate("""() => [...document.querySelectorAll('body *')].filter(x=>x.getBoundingClientRect().right>innerWidth+1).slice(0,12).map(x=>[x.className,x.getBoundingClientRect().right])"""))
             raise AssertionError(path)
+    assert page.locator(".source-card-count").first.inner_text().strip()
     assert not errors, errors
     print(width, "network/theme/tracking/persistence/unread/detail/search/routes passed", flush=True)
     page.close()

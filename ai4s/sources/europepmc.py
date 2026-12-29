@@ -29,6 +29,11 @@ class EuropePMCAdapter(BaseAdapter):
         params = {"query": query, "format": "json", "pageSize": 35, "sort": "P_PDATE_D desc", "resultType": "core"}
         # make_session handles transport/HTTP retries once for all adapters.
         data = self.get_json(session, API, params=params, timeout=(8, 25))
+        return self.records(data, now)[:32]
+
+    def records(self, data: dict[str, Any], now: datetime) -> list[dict[str, Any]]:
+        if not isinstance(data.get("hitCount"), int) or not isinstance((data.get("resultList") or {}).get("result"), list):
+            raise ValueError("Europe PMC 文献响应格式异常")
         out: list[dict[str, Any]] = []
         for raw in (data.get("resultList") or {}).get("result") or []:
             title = clean_text(raw.get("title")).rstrip(".")
@@ -54,7 +59,8 @@ class EuropePMCAdapter(BaseAdapter):
             pubtypes = [clean_text(p.get("name") if isinstance(p, dict) else p) for p in pubtypes_raw]
             pubtypes = [p for p in pubtypes if p]
             is_preprint = source.upper() == "PPR" or any("preprint" in p.lower() for p in pubtypes)
-            journal = ((raw.get("journalInfo") or {}).get("journal") or {}).get("title") or (raw.get("bookOrReportDetails") or {}).get("publisher") or ""
+            journal_info = (raw.get("journalInfo") or {}).get("journal") or {}
+            journal = journal_info.get("title") or (raw.get("bookOrReportDetails") or {}).get("publisher") or ""
             journal = clean_text(journal)
             authors = [clean_text(a.strip().rstrip(".")) for a in str(raw.get("authorString") or "").split(",") if clean_text(a)]
             if source.upper() == "PPR":
@@ -72,8 +78,8 @@ class EuropePMCAdapter(BaseAdapter):
                 "title": title, "abstract": abstract, "authors": authors[:24], "venue": venue,
                 "published_at": iso(published), "url": url, "doi": doi, "pmid": pmid,
                 "meta": {k: v for k, v in {
-                    "journal": journal, "publication_types": pubtypes[:4], "pmid": pmid, "pmcid": pmcid,
+                    "journal": journal, "issn": [i for i in (journal_info.get("essn"), journal_info.get("issn")) if i], "publication_types": pubtypes[:4], "pmid": pmid, "pmcid": pmcid,
                     "europepmc_source": source, "europepmc_id": epmc_id,
                 }.items() if v not in (None, "", [])},
             })
-        return out[:32]
+        return out

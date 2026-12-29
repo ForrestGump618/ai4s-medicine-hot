@@ -11,6 +11,7 @@ from ai4s.publish import publish
 from ai4s.scoring import extract_methods, in_research_scope
 from ai4s.sources import ADAPTERS
 from ai4s.sources.crossref import CrossrefAdapter
+from ai4s.sources.journal_recovery import JOURNAL_IDS, recover_journals
 from ai4s.sources.preprints import PreprintAdapter
 from tests.fixtures import sample_raw_items
 
@@ -102,3 +103,41 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(len(read("index")["items"]), len(library["items"]))
             self.assertTrue(all("abstract" not in item and "quality_dimensions" not in item for item in preview["items"]))
             self.assertEqual(sum(map(len, preview["recent"].values())), len(data["items"]))
+
+    def test_failed_feeds_keep_primary_status_and_skip_recent_fallback(self):
+        info = {"nature_main": {"status": "degraded", "skipped": True},
+                "science_main": {"status": "ok"}, "nature_ni": {"status": "degraded"}}
+        grouped = {"nature_main": [{"id": "article"}], "nature_ni": []}
+        with patch("ai4s.sources.journal_recovery._query", return_value=(grouped, True)) as fetch:
+            self.assertEqual(recover_journals(self.now, info, {}), [{"id": "article"}])
+            self.assertEqual(info["nature_main"]["status"], "degraded")
+            self.assertEqual(info["nature_main"]["fallback"]["status"], "ok")
+            self.assertEqual(info["nature_ni"]["fallback"]["status"], "empty")
+            self.assertNotIn("fallback", info["science_main"])
+            self.assertFalse(recover_journals(self.now, info, info))
+            self.assertEqual(fetch.call_count, 1)
+
+    def test_index_failure_is_not_zero_hits(self):
+        info = {"nature_main": {"status": "degraded"}}
+        with patch("ai4s.sources.journal_recovery._query", side_effect=TimeoutError):
+            self.assertFalse(recover_journals(self.now, info, {}))
+        self.assertEqual(info["nature_main"]["fallback"]["status"], "error")
+        with patch("ai4s.sources.journal_recovery._query", return_value=({}, False)):
+            self.assertFalse(recover_journals(self.now, info, {}))
+        self.assertEqual(info["nature_main"]["fallback"]["status"], "partial")
+
+    def test_issn_mapping_and_attribution_require_exact_id(self):
+        self.assertEqual(len(JOURNAL_IDS), len(set(JOURNAL_IDS.values())))
+        self.assertTrue(set(JOURNAL_IDS).issubset({a.source_id for a in ADAPTERS}))
+        info = {"nature_medicine": {"status": "degraded"}}
+        article = {"title": "Machine learning for clinical diagnosis", "id": "123", "source": "MED",
+                   "firstPublicationDate": "2026-12-26",
+                   "journalInfo": {"journal": {"title": "Nature medicine", "essn": "1546-170X"}}}
+        other = {**article, "id": "456", "journalInfo": {"journal": {"title": "Nature medicine", "essn": "other"}}}
+        with patch("ai4s.sources.journal_recovery.requests.get") as request:
+            request.return_value.json.return_value = {"hitCount": 2, "resultList": {"result": [article, other]}}
+            rows = recover_journals(self.now, info, {})
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["source"], "nature_medicine")
+        self.assertEqual(rows[0]["retrieved_via"], "europepmc")
+        self.assertEqual(rows[0]["meta"]["europepmc_id"], "123")

@@ -178,6 +178,12 @@ def main() -> int:
         translate_and_attach(data, archive_dir)
     except Exception as exc:
         print(f"[ai4s] translation skipped: {type(exc).__name__}", flush=True)
+    # Include material availability changes in the public version, even when
+    # an index returns a valid empty window and no paper IDs have changed.
+    availability = [(row["id"], row["status"], (row.get("fallback") or {}).get("status"))
+                    for row in data.get("health", [])]
+    signature = hashlib.sha1(json.dumps(availability).encode("utf-8")).hexdigest()[:8]
+    data["meta"]["site"]["data_version"] += "-" + signature
     publish(data, dist_dir, archive_dir=archive_dir)
     if not args.offline_fixture:
         snapshot_path = state_dir / "inventory-snapshot.json.gz"
@@ -201,7 +207,7 @@ def main() -> int:
             # pending -> ok during staggered catalog warm-up is routine health
             # bookkeeping; only degraded / error transitions need a state commit.
             state = "degraded" if raw_status in ("degraded", "error") else "healthy"
-            out[str(s.get("id"))] = [state, int(s.get("consecutive_failures") or 0), s.get("quarantine_until") or ""]
+            out[str(s.get("id"))] = [state, (s.get("fallback") or {}).get("status"), int(s.get("consecutive_failures") or 0), s.get("quarantine_until") or ""]
         return out
     previous_sources = previous_health.get("sources", []) if isinstance(previous_health, dict) else []
     health_changed = health_signature(data.get("health")) != health_signature(previous_sources)
