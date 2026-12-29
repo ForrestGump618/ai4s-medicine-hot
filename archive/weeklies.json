@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T17:00:16Z",
+ "updated_at": "2026-12-29T17:05:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T17:00:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 354 条；从当前候选池保留的 354 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T17:05:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 356 条；从当前候选池保留的 356 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 354,
+    "new_items": 356,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 151
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -1637,6 +1637,7 @@
    "m3e7e00e0f590",
    "m3f9cbd1d2f22",
    "m403fcf6561a9",
+   "m4068ec885c69",
    "m40afbdc06806",
    "m4147fe3e2c32",
    "m42378108423d",
@@ -1848,6 +1849,7 @@
    "mdc4670976ea7",
    "mdd2b07c2ef8d",
    "mddaafaa79bb0",
+   "mdeba40d05c2f",
    "mdef250313abc",
    "mdf1e256a60bf",
    "mdfef47ee9f54",
@@ -9156,9 +9158,9 @@
    },
    {
     "id": "m69dc4cda3071",
-    "title": "Distinct Mitochondrial Population Reprogramming Underlies MASLD Progression",
+    "title": "线粒体亚群差异性重编程驱动MASLD进展",
     "original_title": "Distinct Mitochondrial Population Reprogramming Underlies MASLD Progression",
-    "summary": "We found that two mitochondrial subpopulations in hepatocytes, cytosolic mitochondria (CM), specialized for oxidative and catabolic metabolism, and peridroplet mitochondria (PDM), responsible for reductive anabolic processes, respond differently to disease pr…",
+    "summary": "研究用深度学习细胞器蛋白质组学构建小鼠MASLD进展时空图谱，跨物种比较发现线粒体重编程与功能障碍是保守的早期特征。肝细胞胞质线粒体与脂滴周线粒体反应不同：纤维化时后者转向还原性TCA循环，将谷氨酰胺导向脂质前体，提示其为疾病相关细胞器生态位。",
     "url": "https://doi.org/10.64898/2026.12.23.776399",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m69dc4cda3071",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m69dc4cda3071.html",
@@ -9177,9 +9179,9 @@
    },
    {
     "id": "mf67cc283e270",
-    "title": "Structural basis for PI3KC3-C1-WIPI2 Positive Feedback in Autophagy",
+    "title": "自噬中PI3KC3-C1-WIPI2正反馈的结构基础",
     "original_title": "Structural basis for PI3KC3-C1-WIPI2 Positive Feedback in Autophagy",
-    "summary": "Autophagy initiation has been proposed to proceed through a series of self-reinforcing positive feedback loops involving the PI3KC3-C1 lipid kinase complex, the PI3P-binding WIPI proteins, and other factors.",
+    "summary": "研究结合AlphaFold建模、分子动力学模拟、诱变和体外重构，揭示ATG14第232–250位残基对接WIPI2 β-螺旋桨第2、3叶片的结构基础。关键保守残基突变可阻断PI3KC3-C1与WIPI2d正反馈，并损害饥饿诱导自噬流及OA或DFP诱导的线粒体自噬。",
     "url": "https://doi.org/10.64898/2026.12.23.776503",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf67cc283e270",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf67cc283e270.html",
@@ -9198,9 +9200,9 @@
    },
    {
     "id": "mbbe85d3d59f2",
-    "title": "Integrated CryoEM and Solid-State NMR Structure of a Disease-Relevant Alpha-Synuclein Fibril",
+    "title": "疾病相关α-突触核蛋白纤维的冷冻电镜与固态NMR整合结构",
     "original_title": "Integrated CryoEM and Solid-State NMR Structure of a Disease-Relevant Alpha-Synuclein Fibril",
-    "summary": "Parkinson Disease, Lewy Body Dementia, and Multiple System Atrophy are neurodegenerative diseases characterized by the formation of inclusion bodies in the brain containing fibrillar assemblies of the protein alpha-synuclein (Asyn).",
+    "summary": "研究用冷冻电镜与固态核磁共振整合解析常见体外制备条件下α-突触核蛋白纤维的高分辨率结构，揭示与帕金森病等相关的病理结构基序。该结构还显示一个PET显像配体先导化合物的位点特异性结合，为成像配体开发提供依据。",
     "url": "https://doi.org/10.64898/2026.12.23.772711",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbbe85d3d59f2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbbe85d3d59f2.html",
@@ -9219,9 +9221,9 @@
    },
    {
     "id": "med9f5f9eff7d",
-    "title": "Predictable fold retention reveals biophysical constraints on protein evolution across 332 yeast species",
+    "title": "可预测的折叠保留揭示332种酵母蛋白进化的生物物理约束",
     "original_title": "Predictable fold retention reveals biophysical constraints on protein evolution across 332 yeast species",
-    "summary": "Sequence divergence obscures remote protein relationships, but how well sequence-defined families capture structural diversity across yeast evolution remains poorly understood.",
+    "summary": "研究构建覆盖332种酵母、近200万蛋白的结构感知比较基因组框架，发现序列一致性下降时折叠仍保留，并提出序列校正折叠保留指标SAFR。机器学习可用9项蛋白属性预测SAFR（R²=0.63），且低SAFR蛋白富集于大分子结合与转录调控，高SAFR蛋白富集于催化和跨膜转运。",
     "url": "https://doi.org/10.64898/2026.12.24.776557",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med9f5f9eff7d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med9f5f9eff7d.html",
@@ -9240,9 +9242,9 @@
    },
    {
     "id": "md282cbd1786f",
-    "title": "Predicting Motor Outcome After Stroke: Utility and Limits of Corticospinal Tract Biomarkers",
+    "title": "预测卒中后运动结局：皮质脊髓束生物标志物的效用与局限",
     "original_title": "Predicting Motor Outcome After Stroke: Utility and Limits of Corticospinal Tract Biomarkers",
-    "summary": "Corticospinal tract (CST) damage is a major cause of motor deficits and has repeatedly been shown to be associated with motor outcome after stroke.",
+    "summary": "研究在127例急性缺血性卒中患者中纵向比较6种常规皮质脊髓束损伤指标与基于临床MRI的体素级机器学习，预测入院及3个月后运动功能。常规指标虽与结局相关但泛化预测差，机器学习改善基线与基础运动结局预测并显示任务特异性损伤模式；超越基线后常规指标无增益，机器学习仅略有提升。",
     "url": "https://doi.org/10.64898/2026.06.16.26355795",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md282cbd1786f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md282cbd1786f.html",
@@ -9261,9 +9263,9 @@
    },
    {
     "id": "md82f79e5cabd",
-    "title": "A framework for post deployment fairness auditing in AI-based clinical decision support systems",
+    "title": "AI临床决策支持系统部署后公平性审计框架",
     "original_title": "A framework for post deployment fairness auditing in AI-based clinical decision support systems",
-    "summary": "To develop and evaluate a fairness audit approach for monitoring subgroup performance disparities in clinical decision support models after deployment.",
+    "summary": "该研究开发并评估一种部署后公平性审计方法，用于监测临床决策支持模型的亚组性能差异。对脓毒症预测和心脏增大检测模型的模拟样本审计均发现性能差异，涉及年龄、性别、种族和保险状态等亚组。",
     "url": "https://doi.org/10.64898/2026.12.27.26371567",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md82f79e5cabd",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md82f79e5cabd.html",
@@ -9282,9 +9284,9 @@
    },
    {
     "id": "m888dc03fed3d",
-    "title": "Prognostic validation of the AI-based Stratipath Breast medical device in a North American case series",
+    "title": "AI医疗器械Stratipath Breast在北美病例系列中的预后验证",
     "original_title": "Prognostic validation of the AI-based Stratipath Breast medical device in a North American case series",
-    "summary": "In this US case series of ER+/HER2- early breast cancer, Stratipath Breast risk category was associated with recurrence independently of routine clinicopathological factors.",
+    "summary": "这项回顾性研究在362例ER+/HER2-乳腺癌患者中评估AI医疗器械Stratipath Breast的预后性能，并与Oncotype DX比较。中位随访8.4年，Stratipath Breast高低风险组无复发生存间期存在显著差异。",
     "url": "https://doi.org/10.64898/2026.12.27.26371343",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m888dc03fed3d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m888dc03fed3d.html",
@@ -9303,9 +9305,9 @@
    },
    {
     "id": "m7af6d62755f9",
-    "title": "Artificial Intelligence-Based Modeling to Aid in the Identification of Genetic Conditions in Infants with Congenital Heart Disease",
+    "title": "基于人工智能建模辅助识别先天性心脏病婴儿的遗传病",
     "original_title": "Artificial Intelligence-Based Modeling to Aid in the Identification of Genetic Conditions in Infants with Congenital Heart Disease",
-    "summary": "Genetic conditions are common in congenital heart disease and affect care, but are often missed or diagnosed late.",
+    "summary": "该回顾性单中心队列研究纳入1566名先天性心脏病患儿，评估逻辑回归和多模态融合网络利用常规临床数据筛选可能遗传病的效果。仅用超声心动图就诊输入时，逻辑回归平衡top-3准确率为0.842，后续数据未显著提升；融合模型对未纳入训练的遗传病区分更优。",
     "url": "https://doi.org/10.64898/2026.10.12.26365328",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7af6d62755f9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7af6d62755f9.html",
@@ -9324,9 +9326,9 @@
    },
    {
     "id": "m7e35e6d95c64",
-    "title": "Parkinson's disease in Central Asia and the South Caucasus: biobank and genome-wide association study",
+    "title": "中亚与南高加索帕金森病：生物样本库与全基因组关联研究",
     "original_title": "Parkinson's disease in Central Asia and the South Caucasus: biobank and genome-wide association study",
-    "summary": "A European-derived polygenic score was associated with Parkinson's disease in the two largest ancestry groups (odds ratio per standard deviation 1.50-1.53) and modestly improved discrimination (area under the curve 0.765 to 0.790).",
+    "summary": "该病例对照全基因组关联研究在中亚和南高加索建立帕金森病生物样本库，描述人群遗传结构、识别常见风险变异并检验欧洲来源发现是否可迁移。样本库保存超过1.1万人的血液或DNA等样本，研究对7168名基因分型病例对照参与者开展多种关联分析。",
     "url": "https://doi.org/10.64898/2026.12.27.26371521",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e35e6d95c64",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e35e6d95c64.html",
@@ -9345,9 +9347,9 @@
    },
    {
     "id": "m001edf70b07f",
-    "title": "Predicting epilepsy surgery outcomes using dynamic tractography and intracortical propagation models",
+    "title": "利用动态纤维束成像与皮层内传播模型预测癫痫手术结局",
     "original_title": "Predicting epilepsy surgery outcomes using dynamic tractography and intracortical propagation models",
-    "summary": "Interictal spikes recorded with intracranial EEG help identify resection targets in epilepsy surgery.",
+    "summary": "研究利用动态纤维束成像和皮层内传播建模估计101例耐药性局灶性癫痫患者的棘波来源与传播路径。在先后81例训练、20例评估的时间验证中，检验加入棘波来源切除指标能否改善临床模型对术后无发作的预测。",
     "url": "https://doi.org/10.64898/2026.12.25.26371481",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m001edf70b07f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m001edf70b07f.html",
@@ -9366,9 +9368,9 @@
    },
    {
     "id": "m4df3189aa7d5",
-    "title": "Blood Pressure Variability, Visit Intensity, and Mortality Prediction in Patients with Hypertension",
+    "title": "血压变异性、就诊强度与高血压患者的死亡预测",
     "original_title": "Blood Pressure Variability, Visit Intensity, and Mortality Prediction in Patients with Hypertension",
-    "summary": "Visit-to-visit blood pressure variability (BPV) is associated with cardiovascular events and death.",
+    "summary": "该回顾性队列利用MIMIC-IV中高血压成人的重复门诊血压，以50个候选预测因子（含10项血压变异性指标）预测1年全因死亡，并在2008–2016年训练、2017–2019年验证。XGBoost区分度最佳（AUROC 0.876、AUPRC 0.513），但所有模型Brier评分均劣于仅患病率参考，且就诊强度相关变异性和长期校准仍待评估。",
     "url": "https://doi.org/10.64898/2026.12.26.26371530",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4df3189aa7d5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4df3189aa7d5.html",
@@ -9387,9 +9389,9 @@
    },
    {
     "id": "m8f98fbd36fca",
-    "title": "Bias in phenotype refinement: Revisiting super-normal controls in the era of predicted phenotypes",
+    "title": "表型精细化中的偏倚：预测表型时代重访超正常对照",
     "original_title": "Bias in phenotype refinement: Revisiting super-normal controls in the era of predicted phenotypes",
-    "summary": "Biobanks linked to electronic health records have made genome-wide association studies (GWAS) of psychiatric traits possible at unprecedented scale, but registry diagnoses are noisy, under-recorded and highly comorbid.",
+    "summary": "研究在FinnGen十种精神疾病中比较排除法、机器学习预测表型及二者结合，评估位点发现、外部复制、多基因预测和多效性。模拟显示病例定义良好时排除法以特异性换取效能，但高误分类且性状常见时可抵消误分类；严格排除和机器学习方法发现的位点最多达四倍。",
     "url": "https://doi.org/10.64898/2025.12.14.25342213",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8f98fbd36fca",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8f98fbd36fca.html",
@@ -9445,6 +9447,47 @@
     "tags": [
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mdeba40d05c2f",
+    "title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
+    "original_title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
+    "summary": "New signature treatment offering gives aesthetic providers access to an advanced fractional RF handpiece designed to address surface-level skin concerns with minimal downtime, alongside complementary RF technologies. PARK CITY, Utah, Dec. 29, 2026 /PRNewswire…",
+    "url": "https://www.prnewswire.com/news-releases/powered-by-mrp-introduces-darwin-rfx-featuring-newly-fda-approved-fractional-rf-technology-for-surface-skin-tightening-302975633.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdeba40d05c2f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdeba40d05c2f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T17:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m4068ec885c69",
+    "title": "上海市市场监管系统最美服务窗口 | 上海市医疗器械化妆品审评核查中心化妆品审评核查部团队：做好营商“店小二”，当好美妆“沪航者”",
+    "original_title": "上海市市场监管系统最美服务窗口 | 上海市医疗器械化妆品审评核查中心化妆品审评核查部团队：做好营商“店小二”，当好美妆“沪航者”",
+    "summary": "上海市场监管党建 2026-12-29 13:45 上海 上海市医疗器械化妆品审评核查中心化妆品审评核查部（以下简称“化妆品部”）团队作为直接面向企业开展审评和服务的一线部门，紧紧围绕本市化妆品产业发展需求，深化服务模式创新，以精准务实的举措，做好营商“店小二”，当好美妆“沪航者”。 智赋能，守护企业合规 2026年是新版《化妆品生产质量管理规范》实施后的首轮许可换证年，关乎企业能否持续合规经营。化妆品部推出“沪妆续证护航行动”，依托人工智能体深挖近年来全市化妆品生产企业检查数据，以问题发生频次、风险程度为划分标…",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490918&idx=2&sn=a9f1fcd1f3df2cc78f8622223aceb80d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4068ec885c69",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4068ec885c69.html",
+    "source_name": "微信公众号 · 上海器审",
+    "venue": "微信公众号 · 上海器审",
+    "published_at": "2026-12-29T05:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 48.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "人工智能"
     ]
    }
