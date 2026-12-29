@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T01:10:20Z",
+ "updated_at": "2026-12-29T01:12:03Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T01:10:20Z",
+   "generated_at": "2026-12-29T01:12:03Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 112 条；从当前候选池保留的 112 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 112,
@@ -23,7 +23,7 @@
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -4019,9 +4019,9 @@
    },
    {
     "id": "m4ba176f6c351",
-    "title": "2013血脂大争论的源头？",
+    "title": "2013年血脂大争论的源头？",
     "original_title": "2013血脂大争论的源头？",
-    "summary": "文章指出，ATP IV未发布并非专家意见分歧，而是NHLBI将指南制定移交ACC/AHA的战略调整。IOM新规强调系统证据并优先RCT；因缺乏LDL-C目标头对头试验，2013指南不再设目标，改为按人群推荐他汀强度。",
+    "summary": "文章指出，第四版ATP指南未能问世并非专家意见分歧，而是NHLBI调整职能，将指南制定移交ACC/AHA。2013版指南受IOM新规范影响，强调随机对照证据，因而取消LDL-C目标，改为按人群推荐他汀强度。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530983&idx=2&sn=37eea847e6b33ea33b4b7b4855e00ac1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4ba176f6c351",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4ba176f6c351.html",
