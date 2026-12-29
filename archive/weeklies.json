@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T12:20:19Z",
+ "updated_at": "2026-12-29T12:25:36Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T12:20:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 264 条；从当前候选池保留的 264 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T12:25:36Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 265 条；从当前候选池保留的 265 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 264,
+    "new_items": 265,
     "total_items": 819,
     "selected_items": 20,
     "groups": 8,
@@ -507,7 +507,7 @@
      "event_id": "evt-043e44208604",
      "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
      "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-     "heat": 16.2,
+     "heat": 16.1,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1757,6 +1757,7 @@
    "mba4f05be9017",
    "mbae05b15e643",
    "mbc975d54581f",
+   "mbed8c1da23e2",
    "mc03bdc5b866f",
    "mc1fb69e3247d",
    "mc2e5ea0e8cf1",
@@ -6362,9 +6363,9 @@
    },
    {
     "id": "m363fb0877f6d",
-    "title": "YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention",
+    "title": "YuLan-Hybrid：混合线性与稀疏注意力的MoE语言模型",
     "original_title": "YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention",
-    "summary": "arXiv:2612.43935v1 Announce Type: new Abstract: Pre-training large language models (LLMs) remains computationally demanding, posing significant barriers to research groups with limited access to large-scale computing infrastructure.",
+    "summary": "报告介绍在算力受限下开发的34B参数MoE模型YuLan-Hybrid，每token激活2B参数。模型融合线性与稀疏注意力，支持最长512K上下文，经三阶段由YuLan-Mini转化并约新增1T训练token，在部分数学、代码及智能体评测上具竞争力。",
     "url": "https://arxiv.org/abs/2612.43935",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m363fb0877f6d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m363fb0877f6d.html",
@@ -6383,9 +6384,9 @@
    },
    {
     "id": "m8011c77fa3ca",
-    "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+    "title": "RoPE-Filter：面向长上下文数据选择的长程依赖识别",
     "original_title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
-    "summary": "arXiv:2612.45342v1 Announce Type: new Abstract: Long-context modeling is a core capability of large language models.",
+    "summary": "研究提出频带选择增益FSG，量化RoPE各频带在区分同相对距离被关注键上的贡献，发现低频带在长距离占主导。据此提出RoPE-Filter，通过削弱长程交互中低频贡献并按预测损伤筛选长程依赖更强的文档。",
     "url": "https://arxiv.org/abs/2612.45342",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8011c77fa3ca",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8011c77fa3ca.html",
@@ -6404,9 +6405,9 @@
    },
    {
     "id": "mdef250313abc",
-    "title": "RICA: Retrospectively Informed Credit Attribution for Agentic Reinforcement Learning",
+    "title": "RICA：面向智能体强化学习的回溯信息信用分配",
     "original_title": "RICA: Retrospectively Informed Credit Attribution for Agentic Reinforcement Learning",
-    "summary": "arXiv:2612.42666v1 Announce Type: new Abstract: Agentic reinforcement learning (RL) trains language models through multi-turn interactions, yet sparse trajectory-level rewards offer little guidance on which decisions contributed to the outcome.",
+    "summary": "提出RICA，利用过往成败轨迹学习何时信任局部师生信号，并跨轮次和token分配信用。其通过RetroBank和前向-后向平滑估计轮次信用，CreditLens以局部后验重加权衡量token影响，无需额外标签或采样，在ALFWorld、WebShop、SearchQA上优于GRPO和自蒸馏基线。",
     "url": "https://arxiv.org/abs/2612.42666",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdef250313abc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdef250313abc.html",
@@ -6425,9 +6426,9 @@
    },
    {
     "id": "me6bf92fe51e2",
-    "title": "Face2Blood: A Physiological Foundation Model for Predicting Blood-Related Health Indicators from Face Videos",
+    "title": "Face2Blood：从面部视频预测血液相关健康指标的基础模型",
     "original_title": "Face2Blood: A Physiological Foundation Model for Predicting Blood-Related Health Indicators from Face Videos",
-    "summary": "arXiv:2612.41652v1 Announce Type: cross Abstract: Blood-related health indicators play an important role in assessing the risk of serious diseases, yet their measurement typically requires invasive blood tests or specialized medical equipment.",
+    "summary": "提出生理基础模型Face2Blood，联合处理rPPG信号与面部图像，通过血压感知对比学习和脉搏形态学习学习可迁移表征。研究纳入6.6K人训练、1.8K人下游评估，并引入跨模态生理一致性作为预测置信度。",
     "url": "https://arxiv.org/abs/2612.41652",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6bf92fe51e2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6bf92fe51e2.html",
@@ -6446,9 +6447,9 @@
    },
    {
     "id": "mea3f0e908a49",
-    "title": "Learning Task-Relevant Gaze for Robust Visual Navigation",
+    "title": "学习任务相关注视以实现鲁棒视觉导航",
     "original_title": "Learning Task-Relevant Gaze for Robust Visual Navigation",
-    "summary": "arXiv:2612.42457v1 Announce Type: new Abstract: Behavior cloning (BC) teaches a robot to reproduce expert motion from images without specifying which regions should guide navigation.",
+    "summary": "提出FoveaNav，从专家轨迹学习注视位置：注视策略选择图像区域，导航Transformer重加权跨注意力并保留周边上下文。在850次真实机器人试验中，面对OOD视觉变化时FoveaNav成功率90%-100%，全图行为克隆为0%-38%。",
     "url": "https://arxiv.org/abs/2612.42457",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mea3f0e908a49",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mea3f0e908a49.html",
@@ -6468,9 +6469,9 @@
    },
    {
     "id": "mce47131b2949",
-    "title": "Guidance Does Not Extrapolate: Resolution-Equivariant Guidance for Diffusion Transformers",
+    "title": "引导不外推：面向扩散Transformer的分辨率等变引导",
     "original_title": "Guidance Does Not Extrapolate: Resolution-Equivariant Guidance for Diffusion Transformers",
-    "summary": "arXiv:2612.42348v1 Announce Type: new Abstract: Diffusion transformers can run well beyond their training resolution by adjusting their positional encoding, but classifier-free guidance is left at its training-resolution setting.",
+    "summary": "研究发现无分类器引导权重在超出训练分辨率时不外推：在Lumina-Image 2.0上扫描1K至4K共11800张图像，原生分辨率下最优的引导权重在3K、4K崩溃，最优权重需大四倍且质量仍远低于原生。作者提出免训练的分辨率等变引导（REG），保持原生权重不变，在3K至6K维持29-31 HPS，而普通引导在3K至5K降至22、14、8。",
     "url": "https://arxiv.org/abs/2612.42348",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mce47131b2949",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mce47131b2949.html",
@@ -6490,9 +6491,9 @@
    },
    {
     "id": "m102afb850e94",
-    "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+    "title": "OmniRUA：面向实时全双工机器人使用智能体的统一模型",
     "original_title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
-    "summary": "arXiv:2612.45239v1 Announce Type: new Abstract: Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests.",
+    "summary": "提出OmniRUA统一混合视觉-语言模型，结合词汇锚定语音桥、token门控适配器、中层早退与异步KV回填及O(1)分层记忆。在12项双语音频测试中，27B模型在10dB噪声英文指令上较外部ASR流程高13.7-27.5分；单张RTX 5090上9B模型以27-35Hz监测、57-85ms发出停止指令，六项桌面任务成功率86.7%-100%。",
     "url": "https://arxiv.org/abs/2612.45239",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m102afb850e94",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m102afb850e94.html",
@@ -6512,9 +6513,9 @@
    },
    {
     "id": "m2cfa9c3cd481",
-    "title": "Feedback Bench: Ranking Products by What Their Users Say in Public",
+    "title": "Feedback Bench：依据用户公开发言对产品排名",
     "original_title": "Feedback Bench: Ranking Products by What Their Users Say in Public",
-    "summary": "arXiv:2612.43166v1 Announce Type: new Abstract: Controlled tests and short expert reviews record little of what it is like to pay for a product and depend on it for months, and solicited ratings reach only the users who are asked.",
+    "summary": "提出Feedback Bench，利用公开自然反馈对产品排名，首应用于AI产品，覆盖16周、181万条帖子-产品对，涉及15个编程代理和13个个人代理。用大语言模型按归纳机制编码本标注，仅计作者自用立场，以用户-周为单位计算热度与用户喜爱度两项标准化指标，等权合成Feedback Score并以聚类bootstrap给出区间与排名范围。",
     "url": "https://arxiv.org/abs/2612.43166",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2cfa9c3cd481",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2cfa9c3cd481.html",
@@ -6533,9 +6534,9 @@
    },
    {
     "id": "ma54b7da1d959",
-    "title": "Simulation-Free Variational Inference for Latent Continuous-Time Markov Chains",
+    "title": "潜在连续时间马尔可夫链的无模拟变分推断",
     "original_title": "Simulation-Free Variational Inference for Latent Continuous-Time Markov Chains",
-    "summary": "arXiv:2612.41583v1 Announce Type: new Abstract: Latent continuous-time Markov chains (CTMCs) are a widely-used model class in systems biology, epidemiology, and spatial statistics, but learning them from noisy observations requires inference over unobserved c…",
+    "summary": "提出CTMC Matching，一种无需模拟的变分推断方法，直接参数化潜在连续时间马尔可夫链后验的时间边缘分布。它通过求解凹对偶问题得到KL最优路径测度的显式指数倾斜结构，在精确平滑边缘处恢复平滑后验，并支持神经网络摊销、端到端参数学习及结构化CTMC的可扩展实现，避免优化中模拟潜在轨迹。",
     "url": "https://arxiv.org/abs/2612.41583",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma54b7da1d959",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma54b7da1d959.html",
@@ -6554,9 +6555,9 @@
    },
    {
     "id": "mbc975d54581f",
-    "title": "M5: A Whole Genome Bacterial Encoder at Single Nucleotide Resolution",
+    "title": "M5：单核苷酸分辨率的全基因组细菌编码器",
     "original_title": "M5: A Whole Genome Bacterial Encoder at Single Nucleotide Resolution",
-    "summary": "arXiv:2407.03392v2 Announce Type: replace Abstract: A linear attention mechanism is described to extend the context length of an encoder only transformer, called M5 in this report, to a multi-million single nucleotide resolution foundation model pretrained on…",
+    "summary": "提出线性注意力机制，将仅编码器Transformer M5的上下文长度扩展为基于细菌全基因组预训练、达数百万单核苷酸分辨率的基因组基础模型。该机制在低维键查询嵌入下紧密近似完整二次注意力且实现轻量，M5-small在单张40GB A100上训练至196K、测试至2M核苷酸，并显示随序列延长性能提升及多头注意力近似稳定。",
     "url": "https://arxiv.org/abs/2407.03392",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbc975d54581f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbc975d54581f.html",
@@ -7436,6 +7437,27 @@
     "tags": [
      "生理监测与数字健康",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mbed8c1da23e2",
+    "title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
+    "original_title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
+    "summary": "Traditional methods of assessing cardiovascular disease risk don't always capture the full picture. Measuring the fat enveloping the heart and its arteries can offer another useful layer of insight into cardiometabolic health, but it's not yet a routine part…",
+    "url": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbed8c1da23e2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbed8c1da23e2.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-29T12:20:06Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
