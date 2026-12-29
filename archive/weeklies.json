@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T07:00:43Z",
+ "updated_at": "2026-12-29T07:49:25Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T07:00:43Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 125 条；从当前候选池保留的 125 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T07:49:25Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 126 条；从当前候选池保留的 126 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 125,
-    "total_items": 841,
+    "new_items": 126,
+    "total_items": 842,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1660,6 +1660,7 @@
    "mf03597310d4f",
    "mf2a893c9ba75",
    "mf97600c6f53e",
+   "mff61f5cd003a",
    "t1f5941f7eeca",
    "t26dc19b374f4",
    "t57960738238c",
@@ -4326,6 +4327,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mff61f5cd003a",
+    "title": "一篇20页的硬核论文，怎样变成一支能听懂的短视频？集智斑图「秒懂论文」上线",
+    "original_title": "一篇 20 页的硬核论文，怎样变成一支能听懂的短视频？集智斑图「秒懂论文」上线",
+    "summary": "集智斑图推出「秒懂论文」，可将论文网址转化为含画面、配音和字幕的解读短视频，帮助跨领域快速把握论文核心并传播研究成果。该工具操作简便，支持一键分享及下载视频、字幕和封面图。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739338&idx=2&sn=5b4fcd147c8eb7195fa886f89741cac7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mff61f5cd003a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mff61f5cd003a.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-29T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
