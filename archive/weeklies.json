@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T23:20:39Z",
+ "updated_at": "2026-12-29T23:25:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T23:20:39Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 414 条；从当前候选池保留的 414 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T23:25:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 415 条；从当前候选池保留的 415 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 414,
+    "new_items": 415,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1787,6 +1787,7 @@
    "m8bf9b9c1a6d7",
    "m8c3a71d5f155",
    "m8ccab544d657",
+   "m8d109fc433ba",
    "m8f3a7b36ee50",
    "m8f98fbd36fca",
    "m8fc4b0d3ca3d",
@@ -10797,6 +10798,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m8d109fc433ba",
+    "title": "CCAPP推出合规系统，每年为治疗机构节省11,500美元",
+    "original_title": "CCAPP unveils compliance system saving treatment providers $11,500 annually",
+    "summary": "加州成瘾项目与专业人士联盟（CCAPP）推出雇主合规系统（ECS），这是一个集中管理资质追踪、健康记录和强制培训的数字仪表盘。该系统旨在帮助治疗机构简化合规流程，每年可节省11,500美元。",
+    "url": "https://www.prnewswire.com/news-releases/ccapp-unveils-compliance-system-saving-treatment-providers-11-500-annually-302976127.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8d109fc433ba",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8d109fc433ba.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T23:20:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
