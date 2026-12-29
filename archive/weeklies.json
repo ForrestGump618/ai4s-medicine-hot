@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T12:10:20Z",
+ "updated_at": "2026-12-29T12:15:24Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T12:10:20Z",
+   "generated_at": "2026-12-29T12:15:24Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 264 条；从当前候选池保留的 264 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 264,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 140
    },
    "sections": [
     {
@@ -507,7 +507,7 @@
      "event_id": "evt-043e44208604",
      "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
      "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-     "heat": 16.3,
+     "heat": 16.2,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -5851,9 +5851,9 @@
    },
    {
     "id": "mf7745391577b",
-    "title": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
+    "title": "SteMy：设计支持生物学实验室工作流的智能体AI",
     "original_title": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
-    "summary": "arXiv:2612.45214v1 Announce Type: new Abstract: Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear.",
+    "summary": "研究经10个月嵌入式观察并与八位干细胞研究者共创，识别实验挑战与用户期望，开发出横跨规划、执行与分析五个角色的SteMy智能体生态。对11位研究者的评估显示，故障排查时错误识别时间从2.6降至0.7分钟、工作负荷降为四分之一，但实操流程执行中漏记错误虽消除，可用性却低于基准。",
     "url": "https://arxiv.org/abs/2612.45214",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf7745391577b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf7745391577b.html",
@@ -5872,9 +5872,9 @@
    },
    {
     "id": "m638552db6d90",
-    "title": "NeuroTTT: Bridging Pretraining-Downstream Task Misalignment in EEG Foundation Models",
+    "title": "NeuroTTT：弥合脑电基础模型的预训练与下游任务错位",
     "original_title": "NeuroTTT: Bridging Pretraining-Downstream Task Misalignment in EEG Foundation Models",
-    "summary": "Our approach, which, to our knowledge, is the first to unify domain-tuned self-supervision with test-time training in large-scale EEG foundation models, yields substantially improved robustness and accuracy across diverse BCI tasks (imagined speech, stress de…",
+    "summary": "该研究提出两阶段对齐策略：先以NeuroTTT领域自监督微调将潜表征对齐脑电的频谱、空间与时间特征，无需额外标注；再在推理时结合自监督测试时训练与预测熵最小化动态校准模型。该方法在想象语音、压力检测和运动想象等脑机接口任务上显著提升鲁棒性与准确率。",
     "url": "https://arxiv.org/abs/2509.26301",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m638552db6d90",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m638552db6d90.html",
@@ -5893,9 +5893,9 @@
    },
    {
     "id": "m273582953b3c",
-    "title": "Gamification Is All You Need",
+    "title": "游戏化即全部所需",
     "original_title": "Gamification Is All You Need",
-    "summary": "arXiv:2612.45075v1 Announce Type: new Abstract: We propose a cloud robotics architecture based on a persistent multiplayer world shared by human teachers and AI agents.",
+    "summary": "该架构提出由人类教师与AI智能体共享的持久多人世界，云端维护数字孪生世界模型，超级智能体作为机器人学徒，教师可接管同一化身进行示范或纠正。机器人端连接单元与中央控制单元维持双向同步并实施安全治理，文中报告的证据来自分析与仿真。",
     "url": "https://arxiv.org/abs/2612.45075",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m273582953b3c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m273582953b3c.html",
@@ -5915,9 +5915,9 @@
    },
    {
     "id": "m4bb6947042f1",
-    "title": "Scaling Context in Blood Glucose Prediction with Multi-task Transformers and Unified Clinical Tokenization",
+    "title": "以多任务Transformer和统一临床分词扩展血糖预测上下文",
     "original_title": "Scaling Context in Blood Glucose Prediction with Multi-task Transformers and Unified Clinical Tokenization",
-    "summary": "Our results suggest that effectively leveraging longer context and multi-task learning increases the feasibility and practicality of model deployment in real-world settings.",
+    "summary": "研究提出面向Transformer的新型分词器与多任务目标，通过专门标记机制纳入短期与长期上下文、历史血糖模式及人口学与临床特征，以应对真实世界数据的异质性与缺失。在众包长期连续血糖监测数据上，充分上下文时预测准确性显著优于基线，并具高低血糖事件早期预警能力。",
     "url": "https://arxiv.org/abs/2612.43709",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4bb6947042f1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4bb6947042f1.html",
@@ -5936,9 +5936,9 @@
    },
    {
     "id": "mabd9b55db14e",
-    "title": "InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis",
+    "title": "InquiryDx：诊断状态引导的临床诊断主动证据获取",
     "original_title": "InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis",
-    "summary": "Together, these results show that diagnostic-state-guided inquiry improves both diagnostic quality and evidence-acquisition efficiency under incomplete information.",
+    "summary": "InquiryDx在以病例记录为条件的患者智能体环境中通过针对性提问揭示隐藏证据，先以监督微调学习可靠问诊行为，再用多轮GRPO结合过程与结果奖励优化高效高价值提问。每次问诊后，检索支持且感知增量的多学科诊断团队审核新证据与矛盾，更新排序鉴别诊断与未解缺口。",
     "url": "https://arxiv.org/abs/2612.42580",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabd9b55db14e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabd9b55db14e.html",
@@ -5957,9 +5957,9 @@
    },
    {
     "id": "ma66a2996f580",
-    "title": "CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound",
+    "title": "CS-JEPA：面向标签高效与域鲁棒的盲扫产科超声跨扫查潜在预测自监督",
     "original_title": "CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound",
-    "summary": "arXiv:2612.42631v1 Announce Type: new Abstract: Blind Sweep Obstetric Ultrasound (BSOU) videos combined with Artificial Intelligence (AI) offer a promising approach to expanding access to obstetric imaging in low-resource settings.",
+    "summary": "提出跨扫查JEPA（CS-JEPA），对V-JEPA进行领域适配，利用同一患者不同探头轨迹的多次扫查视频预测共享患者级表征。该自监督目标旨在提升盲扫产科超声的标签效率与域鲁棒性，以应对分布偏移。",
     "url": "https://arxiv.org/abs/2612.42631",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma66a2996f580",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma66a2996f580.html",
@@ -5978,9 +5978,9 @@
    },
    {
     "id": "m271f21a77757",
-    "title": "Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification",
+    "title": "面向白内障分类的病理导向统一参数高效微调",
     "original_title": "Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification",
-    "summary": "arXiv:2612.41752v1 Announce Type: new Abstract: Cataract is a leading cause of blindness and vision impairment worldwide.",
+    "summary": "提出病理导向统一参数高效微调（POU-PEFT），用于AS-OCT图像白内障分类，通过病理感知提示注入块降低提示学习计算成本，并用病理表征增强适配器调整视觉token重要性。在三个AS-OCT白内障数据集上，其分类性能与公平性持续优于最先进的参数高效微调方法。",
     "url": "https://arxiv.org/abs/2612.41752",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m271f21a77757",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m271f21a77757.html",
@@ -6000,9 +6000,9 @@
    },
    {
     "id": "m209884a34ad4",
-    "title": "Natural Image and Video Foundation Models Become Strong and Scalable 3D Medical Segmenters",
+    "title": "自然图像与视频基础模型成为强大且可扩展的3D医学分割器",
     "original_title": "Natural Image and Video Foundation Models Become Strong and Scalable 3D Medical Segmenters",
-    "summary": "arXiv:2612.42442v1 Announce Type: new Abstract: Volumetric medical image segmentation is commonly believed to benefit from large-scale 3D medical pretraining.",
+    "summary": "提出轻量可扩展框架SNIP，直接将冻结的自然图像与视频预训练基础模型适配到3D医学分割，无需大规模3D医学预训练。在CT、MRI和CBCT多数据集上性能可比或优于强3D医学预训练基线，并在Touchstone基准以平均DSC 91.5%排名第一。",
     "url": "https://arxiv.org/abs/2612.42442",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m209884a34ad4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m209884a34ad4.html",
@@ -6021,9 +6021,9 @@
    },
    {
     "id": "me05e6934d840",
-    "title": "$\\Delta$-Learning Evolution for Chemical Discovery",
+    "title": "用于化学发现的Δ学习进化",
     "original_title": "$\\Delta$-Learning Evolution for Chemical Discovery",
-    "summary": "arXiv:2612.43427v1 Announce Type: cross Abstract: Artificial intelligence is rapidly transforming chemical discovery.",
+    "summary": "提出Δ学习进化（ΔLE），将性质校正的机器学习与冲突性质的帕累托优化结合，并以Groebke-Blackburn-Bienaymé三组分反应为案例。在100万可能产物的化学空间中联合优化光吸收与极性，所得产物光吸收更优且更可靠，提示该反应可拓展至光活性分子合成。",
     "url": "https://arxiv.org/abs/2612.43427",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me05e6934d840",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me05e6934d840.html",
@@ -6042,9 +6042,9 @@
    },
    {
     "id": "m594bc088cd86",
-    "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+    "title": "FileMem：以恰当细节层次记住个人文件",
     "original_title": "FileMem: Remembering Personal Files at the Right Level of Detail",
-    "summary": "arXiv:2612.42665v1 Announce Type: cross Abstract: Personal file assistants must find and interpret evidence across documents, images, audio, and video.",
+    "summary": "提出多保真度记忆系统FileMem，针对检索表示与问答所需细节不匹配的“细节层次差距”，按声明类型评估观察证据并必要时检查源区域。在HippoCamp上取得65.6文件F1和61.4%准确率，优于所评估基线，并将无支持声明率从11.7%降至4.9%。",
     "url": "https://arxiv.org/abs/2612.42665",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m594bc088cd86",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m594bc088cd86.html",
@@ -6063,9 +6063,9 @@
    },
    {
     "id": "mf69f76a45eca",
-    "title": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Constraints",
+    "title": "基于潜在Hermite插值的运动学约束AIS轨迹重建",
     "original_title": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Constraints",
-    "summary": "arXiv:2612.44115v1 Announce Type: new Abstract: While deep learning has significantly advanced maritime route optimization and safety, frequent signal interruptions in Automatic Identification System (AIS) data degrade the performance of trajectory-dependent…",
+    "summary": "针对AIS数据中断下插值难以兼顾运动学约束与数据驱动灵活性的问题，提出潜在Hermite插值（LHI）混合框架。实验表明其能准确重建复杂船舶轨迹、严格满足运动学约束并显著降低计算成本。",
     "url": "https://arxiv.org/abs/2612.44115",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf69f76a45eca",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf69f76a45eca.html",
@@ -6084,9 +6084,9 @@
    },
    {
     "id": "m301fdaca3304",
-    "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+    "title": "AlphaBrain 2.0：具有超长记忆与安全控制的类脑具身基础模型",
     "original_title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
-    "summary": "arXiv:2612.45040v1 Announce Type: new Abstract: Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume.",
+    "summary": "现有具身VLA模型受多源轨迹噪声未对齐、语言接口封闭及历史记忆随长度增长等限制。提出AlphaBrain 2.0，结合视觉语言骨干与几何感知流匹配动作专家，并通过统一数据管线、多提示条件和固定大小快权重情节记忆实现超长记忆与安全控制。",
     "url": "https://arxiv.org/abs/2612.45040",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m301fdaca3304",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m301fdaca3304.html",
