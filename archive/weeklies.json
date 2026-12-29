@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T21:20:16Z",
+ "updated_at": "2026-12-29T21:35:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T21:20:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 406 条；从当前候选池保留的 406 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T21:35:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 407 条；从当前候选池保留的 407 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 406,
+    "new_items": 407,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1659,6 +1659,7 @@
    "m4147fe3e2c32",
    "m42378108423d",
    "m4288769eaf49",
+   "m43eec00cfada",
    "m4556ca3d803f",
    "m4697eb1af8ed",
    "m46e21af9256f",
@@ -10613,6 +10614,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-29T21:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m43eec00cfada",
+    "title": "Devonian Health Group公布截至2026年10月31日的第一季度业绩",
+    "original_title": "Devonian Health Group Reports its First Quarter Ended October 31st 2026 Results",
+    "summary": "作为后期临床生物制药公司，Devonian将临床开发作为战略核心，重点推进Thykamine™用于特应性皮炎和放射性皮炎。公司继续寻求其他融资途径，包括潜在的美国融资方案。",
+    "url": "https://www.prnewswire.com/news-releases/devonian-health-group-reports-its-first-quarter-ended-october-31st-2026-results-302976071.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43eec00cfada",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43eec00cfada.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T21:30:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
