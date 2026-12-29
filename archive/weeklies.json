@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:35:15Z",
+ "updated_at": "2026-12-29T16:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:35:15Z",
+   "generated_at": "2026-12-29T16:40:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 337 条；从当前候选池保留的 337 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 337,
@@ -8685,9 +8685,9 @@
    },
    {
     "id": "m42378108423d",
-    "title": "Workload saved by AI triage and rule-out tools: a cross-domain analysis and prevalence-anchored reporting standard",
+    "title": "AI分诊与排除工具节省的工作量：跨领域分析与基于患病率的报告标准",
     "original_title": "Workload saved by AI triage and rule-out tools: a cross-domain analysis and prevalence-anchored reporting standard",
-    "summary": "Abstract AI triage and rule-out tools remove cases from human review but report the resulting offload in incompatible currencies.",
+    "summary": "该研究跨四个临床领域统一五种AI分诊/排除工具的工作量指标，将安全分流与假阴性分流分开报告。安全分流为每处理100例避免19.6–67.9次评估，假阴性分流占所有移除病例0–5.9%，并提出以患病率为锚、配对安全性的报告标准。",
     "url": "https://doi.org/10.1038/s41746-026-03711-1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m42378108423d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m42378108423d.html",
@@ -8707,9 +8707,9 @@
    },
    {
     "id": "m9fcd99ca26e4",
-    "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell",
+    "title": "利用KaleidoCell识别胶质母细胞瘤治疗相关特征",
     "original_title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell",
-    "summary": "Abstract Motivation Gene expression signatures are central to characterizing cell identities, cell states and responses to treatment in single-cell RNA-seq data.",
+    "summary": "研究推出GPU加速的Python框架kaleidoCell，通过共识非负矩阵分解识别跨样本可重复的元程序，并自动生成含标记基因、富集分析和可视化的HTML报告。在帕比司他治疗的胶质母细胞瘤队列中，它解析肿瘤微环境细胞图景及HDAC抑制对恶性细胞状态的重塑，并提示IER3共诱导等新特征。",
     "url": "https://doi.org/10.1093/bioinformatics/btag941",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9fcd99ca26e4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9fcd99ca26e4.html",
@@ -8729,9 +8729,9 @@
    },
    {
     "id": "m32e8c04bb511",
-    "title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation",
+    "title": "Phi-HDB：用于原核启动子强度建模与语法解析的物理信息异质双分支框架",
     "original_title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation",
-    "summary": "Abstract Motivation Promoters are key cis-regulatory elements that govern transcriptional activity in prokaryotes.",
+    "summary": "研究提出物理信息异质双分支框架Phi-HDB，序列分支捕捉连续核苷酸模式与上下文依赖，图分支建模k-mer连接、位置关系及生物物理信息。模型在MBRS-core和trc-variant数据集R²分别为0.5161和0.7638，消融与可解释性分析显示分支互补并将稳定表达相关序列语法信号定位至−10区附近。",
     "url": "https://doi.org/10.1093/bioinformatics/btag949",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m32e8c04bb511",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m32e8c04bb511.html",
