@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:32:45Z",
+ "updated_at": "2026-12-29T16:35:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:32:45Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 335 条；从当前候选池保留的 335 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T16:35:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 337 条；从当前候选池保留的 337 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 335,
-    "total_items": 892,
+    "new_items": 337,
+    "total_items": 894,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
@@ -1775,12 +1775,14 @@
    "mae6e60116454",
    "mae8f348c1a74",
    "maeb4ea31288e",
+   "maeeff3627dd2",
    "mb0242e49aae6",
    "mb09773a68c5b",
    "mb0e86b45b77b",
    "mb1378f806f12",
    "mb36ba36b8b55",
    "mb3ae0a801e6e",
+   "mb3e9b74cdc6d",
    "mb4759d9f4c95",
    "mb501513fcd50",
    "mb6fd787786e0",
@@ -8639,9 +8641,9 @@
    },
    {
     "id": "m37073b75d3ee",
-    "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover",
+    "title": "FastCrossMap：高性能基因组坐标转换工具",
     "original_title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover",
-    "summary": "Abstract Motivation Genome coordinate liftover is a fundamental task in bioinformatics, essential for integrating genomic data across different reference assembly versions.",
+    "summary": "研究开发Rust实现的基因组坐标转换工具FastCrossMap，采用BITS算法、零拷贝解析和流式架构，支持8种常用基因组格式及多线程。相比CrossMap，单线程BED和BAM分别加速10.78倍和12.75倍，BAM内存仅为CrossMap的1/63.20。",
     "url": "https://doi.org/10.1093/bioinformatics/btag953",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37073b75d3ee",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37073b75d3ee.html",
@@ -8661,9 +8663,9 @@
    },
    {
     "id": "m073a3890324f",
-    "title": "Computing the optimal BWT and r-index of very large string collections",
+    "title": "计算超大型字符串集合的最优BWT与r-index",
     "original_title": "Computing the optimal BWT and r-index of very large string collections",
-    "summary": "Abstract Motivation It is known that the exact form of the Burrows-Wheeler Transform (BWT) of a string collection depends, in most implementations, on the input order of the strings in the collection.",
+    "summary": "研究提出首个可保证BWT最小游程数的工具optBWT，结合字符串集合BWT构建算法、SAP数组及Bentley等的最小化排序算法。在真实和模拟数据上，相比输入顺序，r的改善显著且最优BWT计算开销可忽略，使该工具具竞争力。",
     "url": "https://doi.org/10.1093/bioinformatics/btag946",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m073a3890324f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m073a3890324f.html",
@@ -8944,9 +8946,9 @@
    },
    {
     "id": "mf90cc92d0d3e",
-    "title": "Multimodal large language model enables protein function prediction",
+    "title": "多模态大语言模型实现蛋白质功能预测",
     "original_title": "Multimodal large language model enables protein function prediction",
-    "summary": "Predicting the functions of proteins can greatly accelerate biological discovery and applications, where deep learning methods have recently shown great potential.",
+    "summary": "研究提出ProteinChat，以氨基酸序列为输入生成描述蛋白质功能的综合叙述，基于Swiss-Prot逾150万个三元组训练，在统一框架中预测多种功能并支持交互对话。经专家评估和自动指标，其表现优于多种先进基线。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43206546/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf90cc92d0d3e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf90cc92d0d3e.html",
@@ -9025,6 +9027,48 @@
     "tags": [
      "临床推理与决策支持",
      "模型验证研究",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mb3e9b74cdc6d",
+    "title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
+    "original_title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
+    "summary": "ASI启示录 2026-12-29 12:28 北京 新智元报道 12月12日，2026昇腾开源软件大会上，华为副总裁张熙伟说了一句话： 明年，国内大模型参数将从万亿级迈向10万亿级。 更炸裂的在后半句—— 昇腾要撑起这下一代10T级模型的预训练。 翻译一下： 十万亿参数的大模型，要在国产芯片上从头训出来。 同一天，华为轮值董事长徐直军披露了另一个数字： 2026年昇腾发货量突破百万。 DeepSeek、MiniMax、Kimi、智谱GLM、讯飞星火……头部大模型厂商，如今都在昇腾上原生开跑。 一时间，「国芯训国…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb3e9b74cdc6d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb3e9b74cdc6d.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-29T04:28:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "maeeff3627dd2",
+    "title": "OpenAI要开始卖芯片了",
+    "original_title": "OpenAI要开始卖芯片了",
+    "summary": "新智元Eden 2026-12-29 12:28 北京 以下文章来源于：新智元Eden 新智元Eden 新智元旗下，只发超级智能的大事 新智元报道 过去三年，每次你在对话框里看着光标转圈等回复，听到的解释几乎永远只有一句：算力不够，显卡全被抢光了。 就在这几天，英伟达掌门人 黄仁勋 刚放出风声，为严防高端算力外流，下一代Vera Rubin等敏感系统对部分海外区域云拟改走「只租不卖」。 按老黄的原话说：「云厂商没法转卖不属于它的系统。」 结果老黄刚准备把显卡锁进机房改收租金，全世界最缺显卡的头号买主却掉头干了一件…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=2&sn=25605406272f45c1380488ed72a77230",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maeeff3627dd2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maeeff3627dd2.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-29T04:28:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "大语言模型"
     ]
    }
