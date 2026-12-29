@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T03:05:16Z",
+ "updated_at": "2026-12-29T03:13:23Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T03:05:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 115 条；从当前候选池保留的 115 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T03:13:23Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 116 条；从当前候选池保留的 116 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 115,
+    "new_items": 116,
     "total_items": 824,
     "selected_items": 20,
     "groups": 7,
@@ -1645,6 +1645,7 @@
    "md4d540079c56",
    "mdc4670976ea7",
    "mdd2b07c2ef8d",
+   "me44becaade28",
    "mef46aa2f2611",
    "mf0071dcadf58",
    "mf03597310d4f",
@@ -4102,6 +4103,26 @@
      "预印本（未经同行评议）",
      "虚拟细胞",
      "扰动预测"
+    ]
+   },
+   {
+    "id": "me44becaade28",
+    "title": "减肥药能预防失明吗？丹麦试验测试司美格鲁肽对抗青光眼",
+    "original_title": "Can a Weight-Loss Drug Prevent Blindness? Danish Trial Tests Semaglutide Against Glaucoma",
+    "summary": "丹麦一项试验正在测试司美格鲁肽能否预防失明。该研究评估这种减肥药对抗青光眼的作用。",
+    "url": "https://trialsitenews.com/p/trialsitenews/can-a-weight-loss-drug-prevent-blindness-danish-trial-tests-semaglutide-against-glaucoma-0ed4ac2b",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me44becaade28",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me44becaade28.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-29T03:06:04Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
