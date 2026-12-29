@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:15:38Z",
+ "updated_at": "2026-12-29T18:30:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:15:38Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 394 条；从当前候选池保留的 394 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T18:30:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 395 条；从当前候选池保留的 395 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 394,
+    "new_items": 395,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -215,6 +215,28 @@
      "name": "医学影像与计算病理",
      "items": [
       {
+       "id": "m624c4befc773",
+       "title": "机械通气患者胸部X光序列预测氧合分级转变：可解释机器学习的放射组学特征分析",
+       "original_title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning",
+       "summary": "该回顾性单中心研究纳入机械通气超过48小时的ICU患者，利用仰卧前后位胸片提取放射组学特征，结合可解释机器学习预测氧合分级（PF比值）的临床意义转变。研究还分析哪些特征和肺区对预测贡献最大。",
+       "url": "https://medinform.jmir.org/2026/1/e107425/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m624c4befc773",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m624c4befc773.html",
+       "source_name": "JMIR Medical Informatics",
+       "venue": "JMIR Medical Informatics",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 89.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "外部验证研究",
+        "深度学习",
+        "机器学习"
+       ]
+      },
+      {
        "id": "m1f9de5d3ca51",
        "title": "GAS-MIL：用于数字病理图像分析基础模型集成的分组聚合选择多示例学习",
        "original_title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
@@ -277,28 +299,6 @@
         "医学影像与计算病理",
         "荟萃分析",
         "大语言模型"
-       ]
-      },
-      {
-       "id": "t8ab87718282d",
-       "title": "THERM-PAD：AI辅助红外热成像用于外周动脉疾病检测、血管体区灌注评估和血运重建后监测",
-       "original_title": "THERM-PAD: Artificial Intelligence-Assisted Infrared Thermography for Peripheral Artery Disease Detection, Angiosome-Based Perfusion Assessment, and Post-Revascularization Monitoring",
-       "summary": "THERM-PAD为多中心观察性非随机临床研究，评估AI辅助红外热成像在疑似或确诊外周动脉疾病及严重肢体缺血患者中的诊断与监测能力。计划至少纳入600名成人，包括至少400例确诊PAD或CLI患者和200例无PAD/CLI者，并采集下肢红外热图像。",
-       "url": "https://clinicaltrials.gov/study/NCT08009365",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t8ab87718282d",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t8ab87718282d.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "Acibadem City Clinic",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "trial",
-       "score": 80.0,
-       "score_label": "临床试验",
-       "tags": [
-        "医学影像与计算病理",
-        "在研临床试验登记",
-        "深度学习",
-        "机器学习"
        ]
       }
      ]
@@ -1703,6 +1703,7 @@
    "m60de961be0b9",
    "m611800550629",
    "m62487e8c3cf9",
+   "m624c4befc773",
    "m62745959865f",
    "m629a01c8555b",
    "m6326cdae47ec",
@@ -8813,9 +8814,9 @@
    },
    {
     "id": "m13e16eea5096",
-    "title": "Clinically-grounded agentic AI for lung cancer care",
+    "title": "有临床依据的智能体AI用于肺癌诊疗",
     "original_title": "Clinically-grounded agentic AI for lung cancer care",
-    "summary": "Abstract Lung cancer (LC) remains the leading cancer-related mortality cause worldwide.",
+    "summary": "文章指出肺癌仍是全球癌症相关死亡首因，其诊疗分散于多学科、异步数据和孤立工具。作者提出路径感知的智能体临床智能框架，由协调智能体维护纵向患者状态并调度领域智能体，并明确证据、治理与实施要求。",
     "url": "https://doi.org/10.1038/s41746-026-03470-z",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m13e16eea5096",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m13e16eea5096.html",
@@ -10356,6 +10357,28 @@
      "药物发现与药理",
      "公开新闻 / 机构动态",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m624c4befc773",
+    "title": "机械通气患者胸部X光序列预测氧合分级转变：可解释机器学习的放射组学特征分析",
+    "original_title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning",
+    "summary": "该回顾性单中心研究纳入机械通气超过48小时的ICU患者，利用仰卧前后位胸片提取放射组学特征，结合可解释机器学习预测氧合分级（PF比值）的临床意义转变。研究还分析哪些特征和肺区对预测贡献最大。",
+    "url": "https://medinform.jmir.org/2026/1/e107425/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m624c4befc773",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m624c4befc773.html",
+    "source_name": "JMIR Medical Informatics",
+    "venue": "JMIR Medical Informatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 89.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "深度学习",
+     "机器学习"
     ]
    }
   ]
