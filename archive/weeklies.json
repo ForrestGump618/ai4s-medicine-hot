@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T17:10:21Z",
+ "updated_at": "2026-12-29T17:15:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T17:10:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 381 条；从当前候选池保留的 381 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T17:15:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 383 条；从当前候选池保留的 383 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 381,
+    "new_items": 383,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 152
+    "sources_ok": 151
    },
    "sections": [
     {
@@ -1674,6 +1674,7 @@
    "m57b88adce8c8",
    "m5887887e2fc8",
    "m594bc088cd86",
+   "m599b424e4789",
    "m59c8371cc7f3",
    "m5a02d61a7219",
    "m5ab223c0292e",
@@ -1727,6 +1728,7 @@
    "m7aad55ca249d",
    "m7af6d62755f9",
    "m7b0010a77361",
+   "m7b24f1b8f4df",
    "m7b2f26834dbe",
    "m7c22999029f1",
    "m7c568e44bf96",
@@ -8422,9 +8424,9 @@
    },
    {
     "id": "mb0242e49aae6",
-    "title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices.",
+    "title": "通过嵌入相似性矩阵数据平滑改进蛋白质远程同源比对",
     "original_title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices.",
-    "summary": "In this study, we present SEBA (Smoothed Embedding-Based Alignment), an unsupervised sequence-only framework designed to refine residue-level similarity estimation for remote homology alignment.",
+    "summary": "研究提出仅基于序列的无监督框架SEBA，通过双向Z分数归一化与重复的比对感知对角平滑细化嵌入相似性矩阵。多基准评估显示其改善残基比对性能并保持对结构相似性的敏感性。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252561/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb0242e49aae6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb0242e49aae6.html",
@@ -9628,9 +9630,9 @@
    },
    {
     "id": "mf5be9d77d1d3",
-    "title": "LLM and blockchain-based solution for superior clinical decision support systems.",
+    "title": "基于大语言模型与区块链的优质临床决策支持系统解决方案",
     "original_title": "LLM and blockchain-based solution for superior clinical decision support systems.",
-    "summary": "Our findings show a flexible approach that can strengthen decision support across diverse healthcare domains.",
+    "summary": "研究将区块链智能合约与大语言模型结合，构建安全、可解释且个性化的临床决策支持系统。系统从链上检索并解读患者信息，可生成个体化医疗建议、检测不当诊疗并提升数据可追溯性与透明度。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252440/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf5be9d77d1d3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf5be9d77d1d3.html",
@@ -9650,9 +9652,9 @@
    },
    {
     "id": "mcdfdbd096d51",
-    "title": "Machine-Learning-Guided Design of Host-Guest Nanotherapeutics for Ultrasound-Programmable Drug Delivery in Pain Management.",
+    "title": "机器学习指导设计主客体纳米治疗剂用于超声可编程镇痛药物递送",
     "original_title": "Machine-Learning-Guided Design of Host-Guest Nanotherapeutics for Ultrasound-Programmable Drug Delivery in Pain Management.",
-    "summary": "Hydrogen-bonded organic frameworks (HOFs) are promising nanotherapeutic platforms owing to their high loading capacity, structural programmability, and stimuli-responsive behavior.",
+    "summary": "研究建立可解释机器学习框架，利用药物与氢键有机框架描述符预测主客体载药能力，并筛选约250个临床相关候选物。据此构建具可调声响应性的晶体HOF纳米治疗系统，实现时空精准、外部可编程的药物释放。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253075/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcdfdbd096d51",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcdfdbd096d51.html",
@@ -9672,9 +9674,9 @@
    },
    {
     "id": "m9ed9d56913db",
-    "title": "Machine Learning-Assisted Updating of Population Pharmacokinetic Clearance for Improved Prediction of Vancomycin Exposure in Initial Dosing Design.",
+    "title": "机器学习辅助更新群体药代动力学清除率以改进万古霉素初始给药暴露预测",
     "original_title": "Machine Learning-Assisted Updating of Population Pharmacokinetic Clearance for Improved Prediction of Vancomycin Exposure in Initial Dosing Design.",
-    "summary": "ML-assisted updating of PopPK-derived clearance improved early vancomycin exposure predictions.",
+    "summary": "研究开发并外部验证机器学习辅助的群体药代动力学框架，以改善万古霉素初始给药期间的早期暴露预测。支持向量回归在清除率预测中表现最佳，并较常规方法提升第2天AUC与谷浓度预测。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252995/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9ed9d56913db",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9ed9d56913db.html",
@@ -9694,9 +9696,9 @@
    },
    {
     "id": "m62487e8c3cf9",
-    "title": "Stable isotope tracing and MetaBridge AI agent prediction reveal strain-specific gut microbial conversion of inulin to pentadecanoic acid.",
+    "title": "稳定同位素示踪与MetaBridge AI智能体预测揭示菌株特异性肠道微生物将菊粉转化为十五烷酸",
     "original_title": "Stable isotope tracing and MetaBridge AI agent prediction reveal strain-specific gut microbial conversion of inulin to pentadecanoic acid.",
-    "summary": "Dietary fructans are major substrates for gut microbial metabolism, yet metabolic pathway and bacterial contributors that convert polymeric fructans into bioactive odd-chain fatty acids remain incompletely understood.",
+    "summary": "研究结合稳定同位素分辨代谢组学与AI智能体框架MetaBridge，探究肠道微生物将菊粉转化为十五烷酸（C15:0）的途径。实验证实菊粉来源碳可掺入C15:0，MetaBridge预测出候选菌种及相关蛋白并提示可检验的交叉喂养相互作用。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252617/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m62487e8c3cf9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m62487e8c3cf9.html",
@@ -10063,6 +10065,48 @@
      "临床研究与真实世界证据",
      "同行评议研究",
      "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m7b24f1b8f4df",
+    "title": "AlphaFold confidence thresholds do not transfer across versions in cross-species interaction screens",
+    "original_title": "AlphaFold confidence thresholds do not transfer across versions in cross-species interaction screens",
+    "summary": "AlphaFold (AF)-based cross-species interaction screens typically prioritize candidates using confidence scores (CS), but the comparability of thresholds across AF versions remains unclear.",
+    "url": "https://doi.org/10.1101/2024.09.19.613643",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b24f1b8f4df",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b24f1b8f4df.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m599b424e4789",
+    "title": "X-PAIR: an ultrafast multitask framework for proteome-scale reconstruction of PPI networks and partner-specific interface localisation from sequence",
+    "original_title": "X-PAIR: an ultrafast multitask framework for proteome-scale reconstruction of PPI networks and partner-specific interface localisation from sequence",
+    "summary": "Protein-protein interaction prediction and interface localisation are biologically intertwined but usually treated as separate computational problems.",
+    "url": "https://doi.org/10.64898/2026.07.20.739596",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m599b424e4789",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m599b424e4789.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 52.7,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
      "深度学习"
     ]
    }
