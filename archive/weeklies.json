@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T19:25:40Z",
+ "updated_at": "2026-12-29T20:00:56Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T19:25:40Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 400 条；从当前候选池保留的 400 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T20:00:56Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 403 条；从当前候选池保留的 403 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 400,
+    "new_items": 403,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 149
+    "sources_ok": 151
    },
    "sections": [
     {
@@ -1583,6 +1583,7 @@
    "m0eccbad9782f",
    "m102afb850e94",
    "m1041983dccf0",
+   "m1094880bb419",
    "m11b1537dd106",
    "m124dd9f4cab6",
    "m1332227ddfb1",
@@ -1600,6 +1601,7 @@
    "m185b5f64646a",
    "m1967e12e08c6",
    "m1981d3059649",
+   "m19b53182b8a8",
    "m1a0396198894",
    "m1a3ac211746a",
    "m1cf50304410e",
@@ -1780,6 +1782,7 @@
    "m8f98fbd36fca",
    "m8fc4b0d3ca3d",
    "m914410d098b5",
+   "m926e4ad4b4ad",
    "m92be8ba66fc7",
    "m93a728df2373",
    "m9400563e920e",
@@ -10490,6 +10493,68 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m1094880bb419",
+    "title": "ORGANIZE：众议院筹款委员会调查指器官捐献腐败，使患者与举报人更接近正义",
+    "original_title": "ORGANIZE: Ways & Means Investigation Suggests Organ Donation Corruption, Bringing Patients and Whistleblowers Closer to Justice",
+    "summary": "ORGANIZE呼吁特朗普政府立即启动器官捐献腐败与安全工作组，并加速更换失职且不安全的器官承包机构。众议院筹款委员会同日发布了相关消息。",
+    "url": "https://www.prnewswire.com/news-releases/organize-ways--means-investigation-suggests-organ-donation-corruption-bringing-patients-and-whistleblowers-closer-to-justice-302976050.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1094880bb419",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1094880bb419.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T19:37:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m926e4ad4b4ad",
+    "title": "源自普氏立克次体表面蛋白的重组蛋白：计算机模拟设计、微生物表达及免疫原性与初步血清学评价",
+    "original_title": "Recombinant proteins derived from Rickettsia prowazekii surface proteins : In silico design, microbial expression, and immunogenicity and preliminary serological evaluations",
+    "summary": "研究对基于Sca4的MA1和基于OmpB的MA2重组抗原进行表达、免疫原性及抗体结合反应性评价，以评估其作为血清学诊断候选抗原的潜力。小鼠三剂免疫后检测抗原特异性IgG，并用30份人血清进行初步反应性评估。",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014961",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m926e4ad4b4ad",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m926e4ad4b4ad.html",
+    "source_name": "PLOS Neglected Tropical Diseases",
+    "venue": "PLOS Neglected Tropical Diseases",
+    "published_at": "2026-12-29T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 66.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "队列研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m19b53182b8a8",
+    "title": "中国山东省发热伴血小板减少综合征的空间驱动因素分析与风险区构建",
+    "original_title": "Spatial drivers analysis and risk zone construction of severe fever with thrombocytopenia syndrome in Shandong Province, China",
+    "summary": "研究收集2020—2024年山东省SFTS病例及气候、地理、社会经济和家畜因素，利用地理探测器和机器学习模型筛选驱动因素并预测空间风险分布。结果显示病例数从2020年708例升至2024年1657例，主要集中于4—10月，共16个驱动因素纳入模型分析。",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014930",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19b53182b8a8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19b53182b8a8.html",
+    "source_name": "PLOS Neglected Tropical Diseases",
+    "venue": "PLOS Neglected Tropical Diseases",
+    "published_at": "2026-12-29T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "机器学习"
     ]
    }
   ]
