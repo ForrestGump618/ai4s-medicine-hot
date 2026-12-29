@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T15:55:18Z",
+ "updated_at": "2026-12-29T16:00:26Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T15:55:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 277 条；从当前候选池保留的 277 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T16:00:26Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 279 条；从当前候选池保留的 279 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 277,
-    "total_items": 819,
+    "new_items": 279,
+    "total_items": 820,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 140
+    "sources_ok": 139
    },
    "sections": [
     {
@@ -1575,6 +1575,7 @@
    "m0bc5fc1923d3",
    "m0bcdffc7f66f",
    "m0c050f0867a4",
+   "m0d4a7cc70701",
    "m0dedcb6456c5",
    "m0e7407856f8f",
    "m0eccbad9782f",
@@ -1689,6 +1690,7 @@
    "m7aad55ca249d",
    "m7b0010a77361",
    "m7b2f26834dbe",
+   "m7c22999029f1",
    "m7c568e44bf96",
    "m7da665f0680b",
    "m7e87307aa80b",
@@ -7722,6 +7724,48 @@
      "预印本（未经同行评议）",
      "虚拟细胞",
      "扰动预测"
+    ]
+   },
+   {
+    "id": "m7c22999029f1",
+    "title": "通过自我改进多模态推理在T2T基因组中预测蛋白质功能",
+    "original_title": "Protein function prediction across T2T genomes via self improving multimodal reasoning",
+    "summary": "FARMER结合多模态证据推理与智能体自我改进，用序列、结构、蛋白语言模型和注释证据对GO术语排序。验证平均Fmax由0.580升至0.643，留出蛋白预测优于20个基线（0.598对0.529），并为七个灵长类T2T组装中832/1,878个弱表征蛋白生成功能假设。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776583v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7c22999029f1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7c22999029f1.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m0d4a7cc70701",
+    "title": "成像耦联组学揭示食管腺癌自发微核细胞的免疫逃逸状态",
+    "original_title": "Imaging-coupled omics reveals immune-evasive states of spontaneously micronucleated cells in esophageal adenocarcinoma",
+    "summary": "研究开发机器学习辅助、成像引导的光标记与单细胞组学平台，从患者来源食管腺癌类器官中分离自发微核细胞。整合转录组与功能扰动发现其染色体维持受抑、代谢和生物合成静默、谷氨酸受体代偿上调、抗原呈递降低，并建立2小时自体肿瘤-CD8+T细胞共培养活细胞成像、计算追踪与光标记分离工作流。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777241v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0d4a7cc70701",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0d4a7cc70701.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 49.2,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
