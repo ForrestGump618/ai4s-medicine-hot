@@ -178,7 +178,7 @@
     route: { name: 'loading' }, currentHash: '#/', previousHash: null, returnState: null,
     loading: true, error: null, reloading: false, polling: false, pollTimer: null,
     digestData: null, digestTarget: null, digestLoading: false, digestError: null, digestReq: 0,
-    bookmarks: new Set(), bookmarkOrder: [],
+    bookmarks: new Set(), bookmarkOrder: [], watch: {}, unreadOnly: false, watchLimit: 12,
     filters: {
       homeMode: 'featured', allType: 'all', allSort: 'latest', allTopic: 'all', allLimit: 12,
       topicType: 'all', topicSort: 'latest', topicLimit: 10, layer: 'all'
@@ -236,6 +236,7 @@
     try { localStorage.setItem('ai4s-bookmarks-v1', JSON.stringify(state.bookmarkOrder)); } catch (_) {}
   }
   function currentBookmarkCount() {
+    if (state.preview) return state.bookmarks.size;
     let n = 0;
     for (const id of state.bookmarkOrder) if (state.itemMap.has(id)) n++;
     return n;
@@ -244,12 +245,12 @@
   function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
     const meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#070b14' : '#f2f4f8');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#111111' : '#ffffff');
     syncCommentTheme();
   }
   function toggleTheme() {
     const next = currentTheme() === 'dark' ? 'light' : 'dark';
-    try { localStorage.setItem('ai4s-theme', next); } catch (_) {}
+    try { localStorage.setItem('ai4s-theme', next); localStorage.setItem('shokax-color-scheme', next); } catch (_) {}
     applyTheme(next);
     if (state.meta) updateChrome();
     toast(next === 'dark' ? '已切换至深色外观' : '已切换至浅色外观', next === 'dark' ? 'moon' : 'sun');
@@ -292,7 +293,7 @@
     // heat board. A passing mention of machine learning in a review should not
     // outrank a paper whose main contribution is an AI method.
     const eligible = state.items.filter((i) => i.item_type !== 'news' && i.item_type !== 'repository' && (i.featured || (Number(i.ai_relevance) >= 68 && Number(i.editorial_score) >= 68)));
-    return (eligible.length ? eligible : state.items).slice().sort(byHeat);
+    return eligible.slice().sort(byHeat);
   }
   function pickDiverse(items, n, sorter = byScore) {
     const sorted = items.slice().sort(sorter);
@@ -324,7 +325,11 @@
     if (cached !== null && cached !== undefined) { memCache.set(key, cached); return cached; }
     const response = await fetch(url, { cache: 'default' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json(); memCache.set(key, data); idbSet(key, data);
+    const data = await response.json();
+    if (data?.version && typeof data.version === 'string' && data.version.startsWith('v2-') && data.version !== version) {
+      throw new Error('目录正在更新，请稍后重试');
+    }
+    memCache.set(key, data); idbSet(key, data);
     return data;
   }
   async function ensureDetail(id) {
@@ -383,7 +388,7 @@
   }
   async function fetchSnapshot(meta) {
     const version = String((meta.site && meta.site.data_version) || '');
-    const indexUrl = (meta.storage && meta.storage.index) || './data/index.json';
+    const indexUrl = meta.storage?.library || meta.storage?.index || './data/index.json';
     const [indexData, digests, digest] = await Promise.all([
       fetchVersioned(indexUrl, version), fetchVersioned('./data/digests.json', version), fetchVersioned('./data/digest.json', version)
     ]);
@@ -395,10 +400,15 @@
     const previousVersion = state.meta && state.meta.site && state.meta.site.data_version;
     const nextVersion = meta && meta.site && meta.site.data_version;
     if (previousVersion && previousVersion !== nextVersion) {
+      for (const key of memCache.keys()) {
+        if (!key.endsWith('v=' + encodeURIComponent(nextVersion))) memCache.delete(key);
+      }
       state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
       state.searchExtras = null; state.searchExtrasLoading = false; state.searchExtrasError = '';
       state.hot = null; state.hotLoading = false; state.hotError = '';
     }
+    state.preview = Boolean(payload.preview);
+    state.recent = payload.recent || null;
     state.meta = meta;
     state.items = payload.items;
     state.itemMap = new Map(payload.items.map((item) => [item.id, item]));
@@ -414,13 +424,40 @@
     state.digestError = null;
   }
   async function loadCachedSnapshot() {
+    if (parseHash().name === 'discover') {
+      const cached = await idbGet('ai4s:home');
+      if (cached?.meta?.site && cached.items?.length) {
+        applySnapshot(cached.meta, cached);
+        return true;
+      }
+    }
     const meta = await idbGet('ai4s:meta');
     if (!meta || !meta.site || !meta.site.data_version) return false;
     try { const payload = await fetchSnapshot(meta); applySnapshot(meta, payload); return true; } catch (_) { return false; }
   }
-  async function loadData(bust = false) {
+  let libraryRequest;
+  async function ensureLibrary() {
+    if (!state.preview) return;
+    if (!libraryRequest) {
+      libraryRequest = loadData(false, true).finally(() => { libraryRequest = null; });
+    }
+    return libraryRequest;
+  }
+  async function loadData(bust = false, full = false) {
     if (!state.meta) state.loading = true;
     try {
+      if (!full && parseHash().name === 'discover' && !state.searchOpen) {
+        try {
+          const home = await fetchJSON('./data/home.json');
+          if (home?.preview && home.meta?.site && Array.isArray(home.items) &&
+              parseHash().name === 'discover' && !state.searchOpen) {
+            applySnapshot(home.meta, home);
+            idbSet('ai4s:home', home);
+            cleanupOldCache(home.meta.site.data_version);
+            return;
+          }
+        } catch (_) { /* Older snapshots may lack home.json. */ }
+      }
       const meta = await fetchJSON(bust ? `./data/meta.json?t=${Date.now()}` : './data/meta.json');
       const payload = await fetchSnapshot(meta);
       applySnapshot(meta, payload);
@@ -473,12 +510,16 @@
     if (!state.meta || state.polling || state.reloading || document.hidden) return false;
     state.polling = true;
     try {
-      const meta = await fetchJSON(`./data/meta.json?t=${Date.now()}`);
+      const stamp = await fetchJSON('./data/version.json').catch(() => null);
+      if (stamp?.version && stamp.version === state.meta.site.data_version) return false;
+      const meta = await fetchJSON('./data/meta.json');
       const fresh = meta && meta.site && meta.site.data_version;
       const current = state.meta.site && state.meta.site.data_version;
       if (!fresh || fresh === current) return false;
       const payload = await fetchSnapshot(meta);
       applySnapshot(meta, payload);
+      idbSet('ai4s:meta', meta);
+      cleanupOldCache(fresh);
       if (state.route.name === 'daily') prepareDigestForRoute();
       const typing = document.activeElement && (document.activeElement.matches('input, textarea') || document.activeElement.isContentEditable);
       // Never repaint beneath a reader, an open search sheet, or active typing.
@@ -523,7 +564,7 @@
     const parts = raw.split('?')[0].split('/').filter(Boolean);
     if (!parts.length) return { name: 'discover' };
     const first = parts[0];
-    if (['discover', 'all', 'topics', 'hot', 'bookmarks', 'about'].includes(first) && parts.length === 1) return { name: first === 'discover' ? 'discover' : first };
+    if (['discover', 'all', 'topics', 'hot', 'watch', 'bookmarks', 'about'].includes(first) && parts.length === 1) return { name: first === 'discover' ? 'discover' : first };
     if (first === 'daily') return { name: 'daily', date: /^\d{4}-\d{2}-\d{2}$/.test(parts[1] || '') ? parts[1] : null };
     if (first === 'weekly') return { name: 'weekly', week: /^\d{4}-W\d{2}$/.test(parts[1] || '') ? parts[1] : null };
     if (first === 'topic' && parts[1]) return { name: 'topic', id: parts[1] };
@@ -540,6 +581,17 @@
     const oldHash = state.currentHash || '#/';
     const nextHash = location.hash || '#/';
     const next = parseHash();
+    if (state.preview && next.name !== 'discover') {
+      try { await ensureLibrary(); }
+      catch (_) {
+        if ((location.hash || '#/') === nextHash) {
+          $('#view').innerHTML = errorPage('完整目录加载失败');
+          state.route = next;
+        }
+        return;
+      }
+      if ((location.hash || '#/') !== nextHash) return;
+    }
     if (next.name === 'detail' && next.id !== (state.route.id || null)) {
       if (previousName !== 'detail' || !state.previousHash) state.previousHash = oldHash;
       if (previousName !== 'detail') {
@@ -586,11 +638,11 @@
   function titleForRoute(route) {
     return {
       discover: '首页', all: '全部动态', topics: '研究方向', topic: '方向详情', hot: '热度参考', daily: '每日简报', weekly: '每周周报',
-      bookmarks: '我的收藏', about: '方法与信源', detail: '研究详情', notfound: '未找到页面'
+      watch: '研究追踪', bookmarks: '我的收藏', about: '方法与信源', detail: '研究详情', notfound: '未找到页面'
     }[route.name] || 'AI4S Medicine';
   }
   function navKeyForRoute(route) {
-    return { discover: 'discover', all: 'all', topics: 'topics', topic: 'topics', hot: 'hot', daily: 'daily', weekly: 'weekly', bookmarks: 'bookmarks', about: 'about', detail: '', notfound: '' }[route.name] || '';
+    return { discover: 'discover', all: 'all', topics: 'topics', topic: 'topics', hot: 'hot', daily: 'daily', weekly: 'weekly', watch: 'watch', bookmarks: 'bookmarks', about: 'about', detail: '', notfound: '' }[route.name] || '';
   }
   function updateChrome() {
     if (!state.meta) return;
@@ -618,6 +670,12 @@
       themeBtn.setAttribute('aria-label', label);
       themeBtn.setAttribute('title', label);
     }
+    const alerts = $('#watch-count');
+    if (alerts) {
+      const pending = countUnread();
+      alerts.hidden = !pending;
+      alerts.textContent = String(pending);
+    }
     const count = currentBookmarkCount();
     const badge = $('#bookmark-count');
     if (badge) { badge.hidden = count === 0; badge.textContent = String(count); }
@@ -626,7 +684,7 @@
       const st = state.meta.latest_run && state.meta.latest_run.status;
       updated.textContent = st === 'partial' ? `部分信源待恢复 · ${gen || '最近更新'}`
         : st === 'failed' ? `上游短暂异常 · 显示 ${gen || '最近快照'}`
-        : `最近更新 · ${gen || '刚刚'} · ${num(state.items.length)} 条记录`;
+        : `最近更新 · ${gen || '刚刚'} · ${num(state.meta.stats.total)} 条记录`;
     }
     let pageTitle = `${title} · AI4S Medicine`;
     if (route.name === 'detail') {
@@ -675,7 +733,7 @@
     const cue = translated ? item.summary_zh : finding;
     return `<article class="feed-card" data-href="${href}" style="${trackVars(track)}">
       <div class="feed-main">
-        <div class="feed-top">${topicTag(track)}<span class="type-badge">${icon(typeIcon(item), 12)}${typeLabel(item)}</span>${trendBadge(item)}${item.featured ? '<span class="type-badge" style="color:var(--accent-ink)">精选</span>' : ''}</div>
+        <div class="feed-top">${topicTag(track)}<span class="type-badge">${icon(typeIcon(item), 12)}${typeLabel(item)}</span>${trendBadge(item)}${isUnread(item) ? '<span class="watch-new">追踪新增</span>' : ''}${item.featured ? '<span class="type-badge" style="color:var(--accent-ink)">精选</span>' : ''}</div>
         <a class="feed-title" href="${href}" data-item-link="1"${translated ? ` title="${esc(item.title)}"` : ''} lang="${translated ? 'zh-CN' : 'en'}">${esc(title)}</a>
         ${cue ? `<div class="feed-finding"><span class="finding-label">${translated ? '中文速读' : '结论摘录'}</span><span lang="${translated ? 'zh-CN' : 'en'}">${esc(cue)}</span></div>` : ''}
         <div class="feed-abstract-wrap"><button class="feed-abstract-toggle" type="button" data-action="card-abstract" data-id="${esc(item.id)}" aria-expanded="false">${icon('book', 12)}原文摘要</button><div class="feed-abstract" hidden></div></div>
@@ -683,7 +741,7 @@
           <span class="meta-item venue" title="${esc(item.venue || '')}">${icon('building', 12)}${esc(item.venue || item.source_name || '')}</span>
           <span class="meta-item">${icon('clock', 12)}${timeAgo(item.published_at)}</span>
           ${authors ? `<span class="meta-item authors">${esc(authors)}</span>` : ''}
-          ${item.source_count > 1 ? `<span class="meta-item">${icon('layers', 12)}${item.source_count} 源印证</span>` : ''}
+          ${item.source_count > 1 ? `<span class="meta-item">${icon('layers', 12)}${item.source_count} 个收录平台</span>` : ''}
           <span class="meta-item">${esc(item.study_type || typeLabel(item))}</span>
         </div>
       </div>
@@ -721,13 +779,13 @@
     const meta = state.meta, stats = meta.stats, items = state.items, dp = state.digest || {};
     const allTracks = meta.tracks || [];
     const featured = items.filter((i) => i.featured);
-    const spotlightPool = featured.length ? featured : items;
+    const spotlightPool = featured;
     const recentBuzz = (a, b) => ((Number(b.heat) || 0) + (Number(b.editorial_score) || 0) * 0.15) - ((Number(a.heat) || 0) + (Number(a.editorial_score) || 0) * 0.15) || byScore(a, b);
     const spotlights = pickDiverse(spotlightPool, 5, recentBuzz);
-    const mode = state.filters.homeMode;
-    let feedPool = mode === 'featured' && featured.length ? featured : items;
-    let feed = feedPool.slice().sort(mode === 'featured' ? byScore : byLatest).slice(0, 6);
-    if (!feed.length) feed = items.slice(0, 6);
+    const mode = !featured.length ? 'all' : state.filters.homeMode;
+    const feedPool = mode === 'featured' ? featured : items;
+    const feed = feedPool.slice().sort(mode === 'featured' ? byScore : byLatest).slice(0, 6);
+
     const hot = hotPool().slice(0, 5);
     const sources = (meta.source_health || []).slice().sort((a, b) => (Number(b.count) || 0) - (Number(a.count) || 0));
     const hero = `<section class="hero-card hero-compact" aria-label="站内概览">
@@ -740,7 +798,7 @@
         </div>
         <div class="hero-actions">
           <a class="btn btn-light" href="#/daily">${icon('daily', 16)}今日简报</a>
-          <a class="btn btn-ghost" href="#/topics">研究方向${icon('arrowRight', 16)}</a>
+          <a class="btn btn-ghost watch-link" href="#/watch">研究追踪${countUnread() ? ' · ' + num(countUnread()) + ' 新' : icon('arrowRight', 16)}</a>
         </div>
       </div>
       <div class="hero-footer">
@@ -773,7 +831,7 @@
         </div>
       </div>
       <div class="feed-list">${feed.length ? feed.map(feedCard).join('') : ''}</div>
-      <div class="load-more"><a class="btn btn-secondary btn-sm" href="#/all">查看全部 ${num(items.length)} 条动态${icon('arrowRight', 14)}</a></div>
+      <div class="load-more"><a class="btn btn-secondary btn-sm" href="#/all">查看全部 ${num(stats.total)} 条动态${icon('arrowRight', 14)}</a></div>
     </section>`;
     const hotRows = hot.map((item, i) => {
       const tr = trackOf(item.topic_id);
@@ -871,6 +929,7 @@
       <section class="topic-hero"><span class="topic-hero-watermark" aria-hidden="true">${icon(track.icon)}</span>
         <div class="topic-hero-top"><span class="topic-hero-icon">${icon(track.icon, 25)}</span><span class="topic-hero-num">方向 ${esc(track.num)} · ${esc(layer.name)}</span></div>
         <h1 class="topic-hero-title">${esc(track.name)}</h1><p class="topic-hero-sub">${esc(track.subtitle)}</p><p class="topic-hero-desc">${esc(track.description)}</p>
+        <div class="track-actions">${watchButton(track)} <a href="#/watch">查看追踪列表 →</a></div>
         <div class="topic-hero-stats"><span class="topic-stat"><b>${num(track.count)}</b> 条记录</span><span class="topic-stat"><b>${num(track.featured_count)}</b> 条精选</span><span class="topic-stat">本次新收录 <b>${num(track.today_count)}</b> 条</span>${track.top_ai_method ? `<span class="topic-stat">常见方法 <b>${esc(track.top_ai_method)}</b></span>` : ''}</div>
       </section>
       <h2 class="sr-only">该方向的研究记录</h2>
@@ -1061,6 +1120,71 @@
     return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">当日精选研究记录</p></header>${archive}${body}</div>`;
   }
 
+  // A checkpoint is a snapshot timestamp, not the device clock. Only
+  // research records first seen after that point are considered unread.
+  const WATCH_KEY = 'ai4s-topic-watch-v1';
+  const isResearch = i => ['paper', 'preprint', 'trial'].includes(i.item_type);
+  const isTracked = i => isResearch(i) && Object.hasOwn(state.watch, i.topic_id);
+  const isUnread = i => isTracked(i) && i.first_seen_at > state.watch[i.topic_id];
+  function countUnread() {
+    if (!state.preview) return state.items.filter(isUnread).length;
+    return Object.entries(state.watch).reduce((sum, [id, since]) =>
+      sum + (state.recent?.[id] || []).filter(t => t > since).length, 0);
+  }
+  function loadWatch() {
+    try {
+      const prefs = JSON.parse(localStorage.getItem(WATCH_KEY) || '{}');
+      state.watch = Object.fromEntries(Object.entries(prefs)
+        .filter(([id, value]) => /^[a-z-]+$/.test(id) && typeof value === 'string' && Number.isFinite(Date.parse(value))));
+    } catch (_) { state.watch = {}; }
+  }
+  function watchButton(track) {
+    const active = Object.hasOwn(state.watch, track.id);
+    return `<button class="watch-topic" type="button" data-action="toggle-watch" data-value="${esc(track.id)}" aria-pressed="${active}" title="${active ? '取消追踪' : '开始追踪'}${esc(track.name)}"><span>${active ? '✓' : '+'}</span> ${esc(track.short || track.name)}</button>`;
+  }
+  function renderWatch() {
+    const pool = state.items.filter(isTracked);
+    const unread = pool.filter(isUnread);
+    const matches = (state.unreadOnly ? unread : pool).sort((a, b) => String(b.first_seen_at).localeCompare(String(a.first_seen_at)) || byScore(a, b));
+    const selected = Object.keys(state.watch).length;
+    return `<div class="all-layout view-enter watch-page">
+      <header class="page-header"><h1 class="page-title">研究追踪</h1><p class="page-subtitle">选择研究方向，追踪期刊论文、预印本和试验登记。仅保存在此浏览器。</p></header>
+      <div class="watch-grid" role="group" aria-label="选择追踪方向">${state.meta.tracks.map(watchButton).join('')}</div>
+      <div class="watch-toolbar">
+        <div class="segmented"><button type="button" data-action="show-tracked" aria-pressed="${!state.unreadOnly}" class="seg-btn${state.unreadOnly ? '' : ' active'}">全部 ${pool.length}</button><button type="button" data-action="show-unread" aria-pressed="${state.unreadOnly}" class="seg-btn${state.unreadOnly ? ' active' : ''}">新增 ${unread.length}</button></div>
+        ${unread.length ? '<button class="btn btn-secondary btn-sm" type="button" data-action="watch-read">全部标为已读</button>' : ''}
+      </div>
+      <p class="watch-note" role="status">${selected ? '已追踪 ' + selected + ' 个方向，按首次收录时间排序。新增只统计开始追踪或标为已读后收录的记录。' : '请在上方选择一个或多个方向，再次点击即可取消。'}</p>
+      <div class="feed-list">${matches.slice(0, state.watchLimit).map(feedCard).join('')}</div>
+      ${matches.length > state.watchLimit ? '<div class="load-more"><button class="btn btn-secondary" type="button" data-action="watch-more">查看更多</button></div>' : ''}
+      ${selected && !matches.length ? '<p class="watch-note">当前暂无符合条件的记录。</p>' : ''}
+    </div>`;
+  }
+  function watchAction(action, value) {
+    const stamp = state.meta.site.generated_at;
+    if (action === 'watch-more') {
+      state.watchLimit += 12;
+      return renderMore(action);
+    }
+    if (action === 'show-tracked' || action === 'show-unread') {
+      state.unreadOnly = action === 'show-unread';
+    } else {
+      if (action === 'toggle-watch' && state.trackMap[value]) {
+        if (Object.hasOwn(state.watch, value)) delete state.watch[value];
+        else state.watch[value] = stamp;
+        state.unreadOnly = false;
+      } else if (action === 'watch-read') {
+        for (const key of Object.keys(state.watch)) state.watch[key] = stamp;
+      }
+      try { localStorage.setItem(WATCH_KEY, JSON.stringify(state.watch)); }
+      catch (_) { toast('浏览器存储已关闭，追踪仅在本页有效', 'info'); }
+    }
+    state.watchLimit = 12;
+    render({ silent: true });
+    const selector = `[data-action="${action}"]` + (value ? `[data-value="${value}"]` : '');
+    ($(selector) || $('[data-action="show-unread"]'))?.focus({preventScroll: true});
+  }
+
   function renderBookmarks() {
     const saved = state.bookmarkOrder.map((id) => state.itemMap.get(id)).filter(Boolean);
     const header = `<header class="page-header"><span class="kicker">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">已收藏 ${saved.length} 条 · 仅本机</p></header>`;
@@ -1089,7 +1213,7 @@
       <div class="about-grid">
         <div>
           <section class="prose-card"><h2>${icon('compass', 18)}内容组织</h2><p>按研究问题和证据阶段划分 3 个板块、12 个方向。每条记录只有一个主方向；方法标签跨方向保留。</p><div class="factor-grid">${layersHtml}</div></section>
-          <section class="prose-card" style="margin-top:16px"><h2>${icon('target', 18)}筛选与排序</h2><div class="factor-grid"><div class="factor-card"><div class="f-head"><span>${icon('sparkles', 13)}</span>主题相关性</div><p>AI 方法词、医学语境与方向领域词加权匹配；标题命中权重更高。</p></div><div class="factor-card"><div class="f-head"><span>${icon('shield', 13)}</span>证据线索</div><p>区分期刊论文、预印本、在研试验与新闻动态，并参考研究设计。评论、更正与低信号综述不进入精选。</p></div><div class="factor-card"><div class="f-head"><span>${icon('clock', 13)}</span>时效</div><p>精选限近 10 天论文；热度按 24 小时半衰期衰减。</p></div><div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>研究身份</div><p>按 DOI、PMID、arXiv、NCT 与规范化标题合并。索引重复仅用于溯源，不计入热度或独立证据。</p></div></div><p style="font-size:11.5px;color:var(--text-3)">编辑评分 = 0.60 × 主题相关性 + 0.40 × 证据线索；只用于站内排序。</p></section>
+          <section class="prose-card" style="margin-top:16px"><h2>${icon('target', 18)}筛选与排序</h2><div class="factor-grid"><div class="factor-card"><div class="f-head"><span>${icon('sparkles', 13)}</span>主题相关性</div><p>AI 方法词、医学语境与方向领域词加权匹配；标题命中权重更高。</p></div><div class="factor-card"><div class="f-head"><span>${icon('shield', 13)}</span>证据线索</div><p>区分期刊论文、预印本、在研试验与新闻动态，并参考研究设计。评论、更正与低信号综述不进入精选。</p></div><div class="factor-card"><div class="f-head"><span>${icon('clock', 13)}</span>时效</div><p>精选候选为近 10 天的论文与近 5 天的预印本。站内热度每 24 小时折半。</p></div><div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>研究身份</div><p>优先核对 DOI、PMID、arXiv 与 NCT。冲突标识分开保留，版本关系按来源登记展示。多个索引收录同一论文只计一次。</p></div></div><p style="font-size:11.5px;color:var(--text-3)">编辑评分 = 0.60 × 主题相关性 + 0.40 × 证据线索；只用于站内排序。</p></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('refresh', 18)}更新机制</h2><ul><li>GitHub Actions 约每 5 分钟拉取公开来源；部分来源异常时合并线上已有记录。</li><li>浏览器每分钟检查数据版本。仅内容变化时静默更新；详情阅读、输入或已滚动时不重绘当前页面。</li><li>每日简报只收录达到门槛的记录，数量不足时不补齐；无新收录时回看近 72 小时并明确标注。</li></ul></section>
         </div>
         <div>
@@ -1126,12 +1250,23 @@
       const sources = (item.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.source_name || s.source)}</a>`).join(' · ');
       metaCells.push(`<div class="meta-cell"><small>收录平台（${item.source_count} 个，仅用于溯源）</small><p>${sources}</p></div>`);
     }
+    for (const link of item.related_versions || []) {
+      const record = state.items.find(other => other.id !== item.id && other.doi === link.doi);
+      const label = link.type === 'paper' ? '期刊版本' : '预印本';
+      const url = record ? hashForItem(record.id) : 'https://doi.org/' + link.doi;
+      metaCells.push(`<div class="meta-cell"><small>关联${label} · ${esc(link.source || '来源元数据')}</small><a href="${esc(url)}">${esc(record?.title_zh || record?.title || link.doi)}</a></div>`);
+    }
     const tri = (label, value) => {
       const v = Math.max(0, Math.min(100, Number(value) || 0));
       return `<div class="score-box"><small>${label}</small><strong>${Math.round(v)}</strong><div class="bar-track"><span class="bar-fill" style="width:${v}%"></span></div></div>`;
     };
       const tags = Array.from(new Set([...(item.topics || []), ...(item.tags || [])].filter((t) => t && t !== track.name))).slice(0, 12).map((t) => `<span class="tag">${esc(t)}</span>`).join('');
-    const related = state.items.filter((i) => i.topic_id === item.topic_id && i.id !== item.id).sort(byLatest).slice(0, 3);
+    const tagsInCommon = new Set([...(item.tags || []), ...(item.diseases || [])]);
+    const relatedScore = row => (row.topic_id === item.topic_id ? 4 : 0)
+      + (row.diseases || []).filter(t => tagsInCommon.has(t)).length * 3
+      + (row.tags || []).slice(2).filter(t => tagsInCommon.has(t)).length;
+    const related = state.items.filter(i => i.id !== item.id && isResearch(i) && relatedScore(i) >= 4)
+      .sort((a, b) => relatedScore(b) - relatedScore(a) || byScore(a, b)).slice(0, 3);
     const abstractText = localLikeName(item.abstract || '');
     const hasZh = Boolean(item.title_zh || item.summary_zh);
     const showZh = hasZh && state.detailLang !== 'en';
@@ -1186,6 +1321,7 @@
       case 'hot': html = renderHot(); break;
       case 'daily': html = renderDaily(); break;
       case 'weekly': html = renderWeekly(); break;
+      case 'watch': html = renderWatch(); break;
       case 'bookmarks': html = renderBookmarks(); break;
       case 'about': html = renderAbout(); break;
       case 'detail': html = renderDetail(state.route); break;
@@ -1205,6 +1341,7 @@
     view.setAttribute('aria-busy', 'false');
     updateChrome();
     initRails(view);
+    revealCards(view, silent);
     setupComments(view);
   }
 
@@ -1254,6 +1391,22 @@
   /* ============================================================
      Direction rail: edge hover auto-pan + accessible controls
      ============================================================ */
+  let revealObserver;
+  function revealCards(root, silent) {
+    revealObserver?.disconnect();
+    if (silent || !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    revealObserver = new IntersectionObserver(entries => {
+      let order = 0;
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        const card = entry.target;
+        revealObserver.unobserve(card);
+        card.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'translateY(0)' }],
+          { duration: 480, delay: Math.min(order++, 4) * 55, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' });
+      }
+    }, {rootMargin: '45px 0px'});
+    root.querySelectorAll('.spotlight-card, .rail-card, .track-card, .feed-card, .story-hot-card, .digest-row, .weekly-card').forEach(el => revealObserver.observe(el));
+  }
   const railUpdaters = [];
   let railResizeTimer = 0;
   function initRails(root) {
@@ -1351,6 +1504,7 @@
     if (state.searchExtras || state.searchExtrasLoading) return;
     state.searchExtrasLoading = true; state.searchExtrasError = '';
     try {
+      await ensureLibrary();
       const url = state.meta?.storage?.search || './data/search.json';
       const data = await fetchVersioned(url, state.meta?.site?.data_version || '');
       state.searchExtras = data.extras || {}; searchCache = new WeakMap();
@@ -1381,7 +1535,7 @@
     if (!input || !results || !meta) return;
     const query = state.searchQuery.trim();
     if (clear) clear.hidden = !query;
-    if (!state.searchExtras) {
+    if (query && !state.searchExtras) {
       if (state.searchExtrasError) {
         meta.textContent = '搜索索引暂时没有加载成功';
         results.innerHTML = `<div class="search-empty"><div class="empty-icon">${icon('search', 22)}</div><strong>搜索索引加载失败</strong><p>${esc(state.searchExtrasError)}</p><button class="btn btn-secondary btn-sm" type="button" data-action="retry-search-extras">重试</button></div>`;
@@ -1393,15 +1547,19 @@
       return;
     }
     if (!query) {
-      meta.textContent = `在 ${num(state.items.length)} 条记录中搜索`;
+      meta.textContent = `在 ${num(state.meta.stats.total)} 条记录中搜索`;
       results.innerHTML = `<div class="search-empty"><div class="empty-icon">${icon('search', 22)}</div><strong>搜索</strong><p>题名、摘要、期刊、作者或方向。</p><div class="search-suggestions">${SEARCH_SUGGESTIONS.map((s) => `<button type="button" class="search-suggestion" data-search-suggestion="${esc(s)}">${esc(s)}</button>`).join('')}</div></div>`;
       return;
     }
-    const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
+    const term = query.toLowerCase().replace(/^(?:(?:https?:\/\/(?:dx\.)?doi\.org\/)|(?:doi|pmid|arxiv)\s*:\s*)/i, '');
+    const tokens = term.split(/\s+/).filter(Boolean);
+    if (!tokens.length) { results.textContent = '请补充标识符'; return; }
     const matches = [];
     for (const item of state.items) {
       const idx = searchIndexFor(item);
-      let ok = true, score = 0;
+      const ids = [item.doi, item.pmid, item.nct_id, item.arxiv_id];
+      if (ids.some(id => id && String(id).toLowerCase() === term)) { matches.push([1000, item]); continue; }
+      let ok = true, score = String(item.title).toLowerCase() === term ? 60 : 0;
       for (const token of tokens) {
         let tokenHit = false;
         if (idx.title.includes(token)) { tokenHit = true; score += 12; }
@@ -1439,7 +1597,7 @@
     if (frame) frame.inert = true;
     input.value = state.searchQuery || '';
     renderSearchResults();
-    if (!state.searchExtras && !state.searchExtrasLoading && !state.searchExtrasError) loadSearchExtras();
+
     setTimeout(() => { input.focus(); input.select(); }, 40);
   }
   function closeSearch(restoreFocus = true) {
@@ -1542,6 +1700,7 @@
   }
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
+    if (['watch-more', 'show-unread', 'show-tracked', 'watch-read', 'toggle-watch'].includes(action)) return watchAction(action, value);
     if (action === 'rail-scroll') return;
     if (action === 'calendar-month' && /^\d{4}-\d{2}$/.test(el.dataset.month || '')) {
       state.calendarMonth = el.dataset.month;
@@ -1583,11 +1742,11 @@
     if (action === 'set-all-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.allType = value; f.allLimit = 12; render(); return; }
     if (action === 'set-all-sort' && ['latest', 'heat'].includes(value)) { f.allSort = value; render(); return; }
     if (action === 'set-all-topic') { f.allTopic = value === 'all' || state.trackMap[value] ? value : 'all'; f.allLimit = 12; render(); return; }
-    if (action === 'load-more-all') { f.allLimit = Math.min(f.allLimit + 12, 500); renderMore('load-more-all'); return; }
+    if (action === 'load-more-all') { f.allLimit += 12; renderMore('load-more-all'); return; }
     if (action === 'reset-all-filters') { f.allType = 'all'; f.allTopic = 'all'; f.allSort = 'latest'; f.allLimit = 12; render(); return; }
     if (action === 'set-topic-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.topicType = value; f.topicLimit = 10; render(); return; }
     if (action === 'set-topic-sort' && ['latest', 'heat'].includes(value)) { f.topicSort = value; render(); return; }
-    if (action === 'load-more-topic') { f.topicLimit = Math.min(f.topicLimit + 10, 500); renderMore('load-more-topic'); return; }
+    if (action === 'load-more-topic') { f.topicLimit += 10; renderMore('load-more-topic'); return; }
     if (action === 'reset-topic-filter') { f.topicType = 'all'; f.topicLimit = 10; render(); return; }
     if (action === 'set-layer') { f.layer = value === 'all' || layerOf(value).id ? value : 'all'; render(); return; }
   }
@@ -1667,6 +1826,7 @@
     window.addEventListener('storage', (event) => {
       if (event.key === 'ai4s-bookmarks-v1') {
         loadBookmarks();
+    loadWatch();
         if (state.meta) { updateChrome(); render({ silent: true }); }
       }
     });
@@ -1674,6 +1834,7 @@
 
   async function init() {
     loadBookmarks();
+    loadWatch();
     applyTheme(currentTheme());
     bindEvents();
     let shownCached = false;
@@ -1704,7 +1865,7 @@
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
     if (state.route.name === 'weekly') loadWeeklyForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=20'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=21'); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and
@@ -1733,7 +1894,11 @@
 })();
 
 /* Daily unique-browser visitors (Beijing day). Full-site UV/PV come from Busuanzi. */
-(function initDailyVisitorCounter() {
+function initDailyVisitorCounter() {
+  const script = document.createElement('script');
+  script.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+  script.async = true;
+  document.head.append(script);
   const el = document.getElementById('abacus_daily_uv'); if (!el) return;
   const siteKey = 'ai4s';
   const ns = 'forrestgump618-ai4s-medicine-hot';
@@ -1760,7 +1925,11 @@
       try { localStorage.setItem(localKey, today); } catch (_) {}
     }
   }).catch(() => {}).finally(() => { if (timer) clearTimeout(timer); });
-})();
+}
+window.addEventListener('load', () => {
+  if ('requestIdleCallback' in window) requestIdleCallback(initDailyVisitorCounter, {timeout: 3000});
+  else setTimeout(initDailyVisitorCounter, 1000);
+}, { once: true });
 
 /* Keep large Busuanzi counts readable and hide the placeholder once values arrive. */
 (function syncSiteCounterFormatting() {
@@ -1771,7 +1940,7 @@
     for (const el of [uv, pv]) {
       if (!el) continue;
       const raw = (el.textContent || '').trim();
-      if (/^\d+$/.test(raw)) el.textContent = Number(raw).toLocaleString('en-US');
+      if (/^\d+$/.test(raw) && raw.length > 3) el.textContent = Number(raw).toLocaleString('en-US');
     }
     const ready = (uv && (uv.textContent || '').trim()) || (pv && (pv.textContent || '').trim());
     if (ready) document.querySelectorAll('.site-visit-panel .visit-fallback').forEach((el) => { el.style.display = 'none'; });

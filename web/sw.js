@@ -1,6 +1,6 @@
 /* Network-first tiny service worker: fresh Pages snapshots when online,
    a readable cached copy when offline. All routes are hash routes. */
-const CACHE = 'ai4s-medicine-v20';
+const CACHE = 'ai4s-medicine-v21';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -8,7 +8,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const key of await caches.keys()) if (key !== CACHE) await caches.delete(key);
+    for (const key of await caches.keys()) if (key.startsWith('ai4s-medicine-') && key !== CACHE) await caches.delete(key);
     await self.clients.claim();
   })());
 });

@@ -91,7 +91,7 @@ def _identifiers(item: dict[str, Any]) -> dict[str, str]:
     if re.fullmatch(r"NCT\d{8}", nct):
         out["nct"] = nct
     arxiv = str(item.get("arxiv_id") or "").strip().lower()
-    m = re.search(r"(?:arxiv[:./\s]|abs/|pdf/)(\d{4}\.\d{4,5})", arxiv + " " + str(item.get("url") or "").lower())
+    m = re.search(r"(?:^|arxiv[:./\s]|abs/|pdf/)(\d{4}\.\d{4,5})", arxiv + " " + str(item.get("url") or "").lower())
     if m:
         out["arxiv"] = m.group(1)
     repo_url = str(item.get("url") or "") + " " + str((item.get("meta") or {}).get("homepage") or "")
@@ -165,6 +165,10 @@ def _quality(item: dict[str, Any], site: str) -> float:
 
 
 def _match(row_a: dict[str, Any], row_b: dict[str, Any]) -> str | None:
+    for key in ("doi", "pmid", "arxiv"):
+        a_id, b_id = row_a["id_map"].get(key), row_b["id_map"].get(key)
+        if a_id and b_id and a_id != b_id:
+            return None
     if row_a["ids"] & row_b["ids"]:
         return "identifier"
     a, b = row_a["tokens"], row_b["tokens"]

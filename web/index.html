@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#eaf2ff">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="AI4S Medicine：汇总公开期刊、预印本、在研临床试验与机构动态，按 12 个研究方向整理医学与临床研究中的 AI 进展。">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -18,16 +18,16 @@
   <meta property="og:site_name" content="AI4S Medicine">
   <meta name="twitter:card" content="summary">
   <link rel="alternate" type="application/rss+xml" title="AI4S Medicine RSS" href="./feed.xml">
-  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AI4S Medicine","alternateName":"医学 AI 研究索引","url":"https://forrestgump618.github.io/ai4s-medicine-hot/","description":"汇总公开期刊、预印本、在研临床试验与机构动态，按研究方向整理医学与临床研究中的 AI 进展。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"AI4S Medicine","url":"https://forrestgump618.github.io/ai4s-medicine-hot/"}}</script>
   <style>.weekly-top-link{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.72);color:var(--text-2);font-size:11.5px;font-weight:650;text-decoration:none;white-space:nowrap}.weekly-top-link:hover{color:var(--accent);border-color:var(--line-strong)}.visit-counter{display:flex;flex-wrap:wrap;align-items:center;gap:3px 9px;margin-top:8px;color:var(--text-3);font-size:10px;line-height:1.6}.visit-counter b{color:var(--text);font-variant-numeric:tabular-nums}.visit-fallback{opacity:.72}body:has(#busuanzi_value_site_pv:not(:empty)) .visit-fallback{display:none}</style>
   <meta property="og:type" content="website">
   <title>AI4S Medicine · 医学 AI 研究索引</title>
-  <link rel="stylesheet" href="./assets/app.css?v=20261218a">
+  <link rel="stylesheet" href="./assets/app.css?v=20261230a">
   <link rel="manifest" href="./manifest.webmanifest?v=20261215p">
   <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
-  <script src="./assets/theme-init.js?v=20261215p"></script>
+  <script src="./assets/theme-init.js?v=20261230a"></script>
 </head>
 <body>
   <button class="skip-link" type="button" data-action="focus-main">跳到正文</button>
@@ -83,6 +83,10 @@
           <span>每周周报</span>
         </a>
         <div class="nav-caption nav-caption-second">我的</div>
+        <a class="side-link" href="#/watch" data-nav="watch">
+          <span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 12 20 4"/></svg></span>
+          <span>研究追踪</span><span class="nav-count" id="watch-count" hidden></span>
+        </a>
         <a class="side-link" href="#/bookmarks" data-nav="bookmarks">
           <span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-4-6 4V5.5a1 1 0 0 1 1-1Z"/></svg></span>
           <span>我的收藏</span>
@@ -238,10 +242,10 @@
       var prefetched={};
       function prefetch(href){ if(prefetched[href]) return; prefetched[href]=true; var link=document.createElement('link'); link.rel='prefetch'; link.as='document'; link.href=href; document.head.appendChild(link); }
       root.querySelectorAll('a.network-link').forEach(function(a){ a.addEventListener('pointerenter',function(){ prefetch(a.href); }); a.addEventListener('focus',function(){ prefetch(a.href); }); a.addEventListener('click',function(){ close(false); }); });
-      btn.addEventListener('pointerenter',function(){ root.querySelectorAll('a.network-link').forEach(function(a){ prefetch(a.href); }); });
+
       window.addEventListener('pageshow',function(){ closeTimer=null; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); menu.hidden=true; });
     })();
   </script>
-  <script src="./assets/app.js?v=20261218a" defer></script>
+  <script src="./assets/app.js?v=20261230a" defer></script>
 </body>
 </html>

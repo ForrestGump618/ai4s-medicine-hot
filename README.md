@@ -11,7 +11,9 @@
 
 ## 功能概览
 
-- **82 个公开来源**：PubMed、medRxiv、bioRxiv、arXiv、ClinicalTrials.gov、OpenAlex、Europe PMC、Nature Medicine、Nature Biotechnology、npj Digital Medicine、Nature Biomedical Engineering、Nature Machine Intelligence、世界卫生组织新闻、美国 FDA 新闻稿、Medical Xpress、STAT News、GitHub 精选生物医学 AI 开源项目（21 个经人工筛选的仓库）、Microsoft Research 博客、Hugging Face 博客、OpenAI 新闻、Google DeepMind 博客、Google Research 博客、Berkeley AI Research 博客、量子位 QbitAI、Ars Technica AI、The Verge AI、TechCrunch AI、The Decoder、Science News、AIHOT 公开示范的全部 18 个 RSS（含 NVIDIA、AWS ML、GitHub AI、Mistral、MIT Technology Review、Simon Willison、Import AI、Latent Space）、OpenAlex 高水平会议论文。GitHub 仓库与机构新闻作为独立内容类型展示，不进入研究精选与简报，也不伪装成论文证据。
+- **198 个采集入口**。使用 PubMed、Europe PMC、OpenAlex、Crossref 等索引，期刊订阅、预印本、试验注册和机构动态。Crossref 按 12 本期刊的 ISSN 分组补充在线发表记录，另有 8 个 JMIR 直接订阅。入口数不等于当次在线数或独立研究数，实时状态见“方法与信源”。检索窗口与翻页次数有界。
+- **研究追踪**。在“研究追踪”页或方向详情选择方向，本机记录起始快照与已读时间。可筛选新增论文、预印本和试验登记，点击“全部标为已读”更新阅读进度。
+- **版本溯源**。详情页按 [Crossref 登记关系](https://www.crossref.org/documentation/schema-library/markup-guide-metadata-segments/relationships/) 和 [bioRxiv / medRxiv](https://api.biorxiv.org/) 元数据提供版本链接。未登记的关系可能遗漏，不以同名猜测正式发表。
 - **3 个板块、12 个研究方向**：发现与实验、临床诊疗与监测、证据与健康系统；每个板块 4 个方向。
 - **内容分层**：研究层只保留有原始方法/结果的同行评议论文、达到门槛的预印本与干预性在研试验；新闻观点、教育/护理调查、小规模 pilot、低价值综述、更正/撤稿声明与数据存储平台记录不进入发布快照。普通期刊中的常规回顾性 ML 应用需具备前沿 AI 方法或更强研究设计，系统综述仅在顶级/高影响力专科期刊保留。资讯层、开源项目与中水平来源按较宽的相关性门槛独立展示，并继续排除融资/订阅等商业噪声；它们不会进入研究精选、每日简报或热度榜。
 - **规则精选与证据合并**：主题相关性、证据线索与时效性；DOI、PMID、arXiv、NCT 与规范化标题合并同一记录；数据库/索引重复只保留来源，不计为独立证据或热度。
@@ -20,7 +22,7 @@
 - **长期研究目录**：`data/research-history.json` 保留曾收录研究的紧凑元数据，不随滚动新闻窗口或快照容量被清除。
 - **研究级去重**：DOI、PMID、arXiv、NCT 与作者/年份标题相似度联合去重；数据存储平台记录不会被标为同行评议论文。
 - **搜索与收藏**：`⌘/Ctrl + K` 或 `/` 打开搜索面板，可按题名、摘要、方向、期刊、方法检索；收藏仅保存在当前浏览器。
-- **蓝色半透明 iOS 玻璃界面**：系统字体、浮动玻璃侧栏、玻璃顶栏与底部导航、通透分组卡片、渐变光感 Hero、右侧速览栏、深色模式、PWA 安装与离线壳；不使用第三方 UI 框架。
+- **Echo 站点网络**。共用主站配色、日夜偏好与交互动效。首页只读取 data/home.json。浏览器每分钟检查 data/version.json，切换到完整目录后再读取列表，全文搜索与摘要按需加载。
 - **无干扰刷新**：后台约每 5 分钟拉取公开来源；浏览器每分钟检查一次数据版本，仅内容变化时才静默替换，不重载页面、不出现白屏/消失动画；阅读详情、滚动超过 160px 或正在输入时只更新内存快照，下一次导航生效。
 
 ## 研究方向（3 × 4）
@@ -51,7 +53,7 @@
 ## 架构
 
 ```text
-82 个公开来源（并行、各自重试与失败隔离；覆盖顶刊/专科期刊、高水平会议、预印本、试验、精选 GitHub、研究博客、国内外 AI/医疗/科技资讯）
+198 个采集入口（并行、各自重试与失败隔离；覆盖顶刊/专科期刊、高水平会议、预印本、试验、精选 GitHub、研究博客、国内外 AI/医疗/科技资讯）
         │
         ▼
 scripts/refresh.py（Python 3.12 + requests）
@@ -82,8 +84,8 @@ GitHub Actions（约每 5 分钟）→ 有新材料变化才部署 GitHub Pages
 | [ai4s/digest.py](ai4s/digest.py) | 每日简报生成 |
 | [ai4s/publish.py](ai4s/publish.py) | JSON、RSS、`llms.txt`、sitemap 与静态发布 |
 | [scripts/refresh.py](scripts/refresh.py) | 刷新入口（`--offline-fixture` 可离线演示） |
-| [web/](web/) | 原生 HTML/CSS/JS 前端（蓝色 iOS 玻璃风格）与 PWA 资源 |
-| [tests/test_core.py](tests/test_core.py) | 22 项单元测试 |
+| [web/](web/) | 原生 HTML/CSS/JS 前端（Echo 黑白与珊瑚红）与 PWA 资源 |
+| [tests/test_core.py](tests/test_core.py) | 核心单元测试 |
 | [.github/workflows/refresh.yml](.github/workflows/refresh.yml) | 定时采集、条件提交与条件部署 |
 | [docs/taxonomy.md](docs/taxonomy.md) | 方向体系设计原则与边界 |
 | [docs/architecture.md](docs/architecture.md) | 数据流、评分、刷新、部署与 QA |

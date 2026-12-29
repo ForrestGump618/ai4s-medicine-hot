@@ -70,6 +70,8 @@ def content_version(items: list[dict[str, Any]], digest: dict[str, Any] | None =
                 hashlib.sha1((x.get("summary_zh") or "").encode("utf-8")).hexdigest()[:8],
                 x.get("published_at"), x.get("first_seen_at"), bool(x.get("featured")),
                 x.get("editorial_score"), x.get("topic_id"), x.get("source_count"),
+                x.get("doi"), x.get("pmid"), x.get("url"), x.get("related_versions"),
+                [(ref.get("source"), ref.get("url")) for ref in x.get("sources") or []],
                 hashlib.sha1((x.get("abstract") or "").encode("utf-8")).hexdigest()[:8],
             ]
             for x in items

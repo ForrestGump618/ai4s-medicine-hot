@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+from collections import Counter, defaultdict
 import json
 import re
 import time
@@ -15,15 +16,17 @@ from .config import (
     BEIJING, SITE_NAME, SITE_SHORT, SITE_URL, TAGLINE, VERSION, compact_time, content_version, day_str, hours_since, iso,
     local_dt, now_utc, parse_iso, read_json, write_json,
 )
+from .hotscore import _identifiers, _normalize_doi
 from .digest import build_digest, digest_index
 from .scoring import (
     DATA_REPOSITORY_HOSTS, PREPRINT_HOSTS, enrich_item, has_ai, has_clinical_anchor, has_frontier_ai, is_broad_low_value_review,
-    has_primary_research_signal, is_low_value_title, is_medical, is_non_research_item, is_non_research_title, venue_tier,
+    has_primary_research_signal, is_low_value_title, is_medical, is_non_research_item, is_non_research_title, in_research_scope, venue_tier,
 )
 from .sources import ADAPTERS, SOURCE_CATALOG
 from .taxonomy import LAYERS, TRACK_BY_ID, TRACKS
 
 SOURCE_PRIORITY = {
+    "crossref_clinical": 85, "crossref_informatics": 85, "crossref_nature": 85,
     "pubmed": 100, "nature_medicine": 96, "nature_biotech": 95, "npj_digital_medicine": 94,
     "nature_biomedical_engineering": 95, "nature_machine_intelligence": 95,
     "europepmc": 92, "openalex": 86, "fda_press": 91, "who_news": 88, "statnews": 80, "medicalxpress": 76,
@@ -91,106 +94,131 @@ def source_ref(item: dict[str, Any]) -> dict[str, Any]:
     return {
         "source": item.get("source"), "source_name": item.get("source_name"),
         "external_id": item.get("external_id"), "url": item.get("url"), "type": item.get("item_type"),
+        "doi": item.get("doi"), "published_at": item.get("published_at"),
     }
+
+
+def _author(item: dict[str, Any]) -> str:
+    author = str((item.get("authors") or [""])[0]).strip().lower()
+    if "," in author:
+        author = author.split(",")[0]
+    parts = author.split()
+    if not parts:
+        return ""
+    return parts[0] if len(parts[-1].rstrip(".")) == 1 else parts[-1]
+
+
+def _versions(item: dict[str, Any]) -> list[dict[str, str]]:
+    """Keep DOI relations deposited by the source, independent of hot ranking."""
+    meta = item.get("meta") or {}
+    links = list(item.get("related_versions") or [])
+    if meta.get("published_doi"):
+        links.append({"type": "paper", "doi": meta["published_doi"], "source": item.get("source")})
+    for doi in meta.get("preprint_dois") or []:
+        links.append({"type": "preprint", "doi": doi, "source": item.get("source")})
+    unique = {}
+    for link in links:
+        doi = _normalize_doi(link.get("doi"))
+        if re.fullmatch(r"10\.\d{4,9}/[^\s]+", doi) and doi != item.get("doi"):
+            unique[doi] = {**link, "doi": doi}
+    return [unique[k] for k in sorted(unique)]
 
 
 def merge_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     entries: dict[str, dict[str, Any]] = {}
-    aliases: dict[str, str] = {}
-    author_year_blocks: dict[tuple[str, str], list[str]] = {}
-    for raw in raw_items:
+    aliases = defaultdict(list)
+    # Keep previously public IDs stable and resolve richer records first,
+    # irrespective of the order in which concurrent fetches finished.
+    ordered = sorted(raw_items, key=lambda x: (
+        not bool(x.get("id")), -SOURCE_PRIORITY.get(x.get("source"), 50),
+        x.get("source") or "", str(x.get("external_id") or x.get("url") or ""),
+    ))
+    for raw in ordered:
         if not raw.get("title") or not raw.get("url"):
             continue
-        if is_non_research_title(raw.get("title") or "") or is_non_research_item(raw):
+        if is_non_research_title(raw["title"]) or is_non_research_item(raw):
             continue
         item = dict(raw)
-        venue_low = str(item.get("venue") or "").lower()
-        url_low = str(item.get("url") or "").lower()
-        # Zenodo/Figshare/Dryad/OSF are data or document repositories, not
-        # journals. Never present their records as peer-reviewed papers.
-        if any(host in venue_low or host in url_low for host in DATA_REPOSITORY_HOSTS):
+        venue_url = f"{item.get('venue') or ''} {item['url']}".lower()
+        if any(host in venue_url for host in DATA_REPOSITORY_HOSTS):
             continue
-        if item.get("item_type") == "paper" and any(host in venue_low or host in url_low for host in PREPRINT_HOSTS):
+        if item.get("item_type") == "paper" and any(host in venue_url for host in PREPRINT_HOSTS):
             item["item_type"] = "preprint"
-            meta = dict(item.get("meta") or {})
-            meta["publication_types"] = []
-            item["meta"] = meta
+            item["meta"] = {**(item.get("meta") or {}), "publication_types": []}
         item["abstract"] = item.get("abstract") or ""
         item["authors"] = item.get("authors") or []
         item["meta"] = item.get("meta") or {}
-        item["source_count"] = 1
-        item["sources"] = [source_ref(item)]
-        priority = SOURCE_PRIORITY.get(item.get("source", ""), 50)
-        item["_priority"] = priority
-        if item.get("item_type") == "trial":
-            key = "trial:" + str(item.get("external_id") or item.get("nct_id") or "")
-            iid = aliases.get(key) or make_id(key, "t")
-            aliases[key] = iid
+        kind = item.get("item_type")
+        ids = _identifiers(item)
+        if item.get("doi"):
+            item["doi"] = ids.get("doi")
+        if ids.get("arxiv"):
+            item["arxiv_id"] = ids["arxiv"]
+        if ids.get("pmid"):
+            item["pmid"] = ids["pmid"]
+        if kind == "trial":
+            item["nct_id"] = ids.get("nct") or str(item.get("external_id") or item["url"]).upper()
+            key = "trial:" + item["nct_id"]
+            candidate_keys = [key]
             item["title_hash"] = ""
         else:
             th = title_digest(item["title"])
-            doi = (item.get("doi") or "").lower()
-            keys = [f"t:{th}"] + ([f"d:{doi}"] if doi else [])
-            if item.get("pmid"):
-                keys.append(f"p:{item['pmid']}")
-            if item.get("arxiv_id"):
-                keys.append(f"a:{item['arxiv_id']}")
-            iid = next((aliases[k] for k in keys if k in aliases), None)
-            if not iid:
-                # Near-duplicate fallback catches a preprint/published pair
-                # whose title changed slightly. Prefer matching against a block
-                # of the same first-author surname and publication year.
-                first_author = ""
-                if item.get("authors"):
-                    first_author = re.sub(r"[^a-z]", "", str(item["authors"][0]).lower().split()[-1]) if str(item["authors"][0]).strip() else ""
-                year = str(item.get("published_at") or "")[:4]
-                norm_title = normalise_title(item["title"])
-                for candidate_id in author_year_blocks.get((first_author, year), []):
-                    if first_author and candidate_id in entries:
-                        ratio = SequenceMatcher(None, norm_title, normalise_title(entries[candidate_id]["title"])).ratio()
-                        if ratio >= 0.94:
-                            iid = candidate_id
-                            break
-                if not iid:
-                    iid = make_id("t:" + th, "m")
-                    blocks = author_year_blocks.setdefault((first_author, year), [])
-                    blocks.append(iid)
-            for k in keys:
-                aliases[k] = iid
             item["title_hash"] = th
+            key = "t:" + th
+            candidate_keys = []
+            if kind in {"preprint", "paper"}:
+                candidate_keys = [f"{k}:{ids[k]}" for k in ("doi", "pmid", "arxiv") if ids.get(k)]
+            candidate_keys += [f"{kind}-url:{item['url']}", f"{kind}-{key}"]
+            year = str(item.get("published_at") or "")[:4]
+            author = _author(item)
+            if author and year and kind in {"preprint", "paper"}:
+                candidate_keys.append(f"author:{kind}:{year}:{author}")
+        iid = None
+        for alias in candidate_keys:
+            for candidate in aliases.get(alias, []):
+                other = entries[candidate]
+                if any(item.get(k) and other.get(k) and item[k] != other[k]
+                       for k in ("doi", "pmid", "arxiv_id", "nct_id")):
+                    continue
+                if alias.startswith("author:"):
+                    a, b = normalise_title(item["title"]), normalise_title(other["title"])
+                    if min(len(a), len(b)) < 45 or re.findall(r"\d+", a) != re.findall(r"\d+", b):
+                        continue
+                    if SequenceMatcher(None, a, b).ratio() < 0.96:
+                        continue
+                iid = candidate
+                break
+            if iid:
+                break
+        if not iid:
+            iid = item.get("id") or make_id(key, "t" if kind == "trial" else "m")
+            if iid in entries:
+                iid = make_id(f"{kind}:{key}:{candidate_keys[0]}:{item['url']}")
+        for alias in candidate_keys:
+            if iid not in aliases[alias]:
+                aliases[alias].append(iid)
         item["id"] = iid
-        if iid not in entries:
-            entries[iid] = item
-            continue
-        existing = entries[iid]
-        combined = list(existing.get("sources") or [])
-        seen_sources = {(s.get("source"), s.get("external_id")) for s in combined}
-        for src in item["sources"]:
-            key = (src.get("source"), src.get("external_id"))
-            if key not in seen_sources:
-                combined.append(src)
-                seen_sources.add(key)
-        promote = priority > int(existing.get("_priority") or 0)
-        if priority == int(existing.get("_priority") or 0) and len(item.get("abstract") or "") > len(existing.get("abstract") or ""):
-            promote = True
-        if promote:
-            preserved_id = iid
-            new_primary = dict(item)
-            for k in ("doi", "pmid", "arxiv_id", "nct_id"):
-                if not new_primary.get(k) and existing.get(k):
-                    new_primary[k] = existing[k]
-            new_primary["sources"] = combined
-            new_primary["source_count"] = len(combined)
-            new_primary["id"] = preserved_id
-            entries[iid] = new_primary
-        else:
-            existing["sources"] = combined
-            existing["source_count"] = len(combined)
-            for k in ("doi", "pmid", "arxiv_id", "nct_id"):
-                if not existing.get(k) and item.get(k):
-                    existing[k] = item[k]
-            if not existing.get("abstract") and item.get("abstract"):
-                existing["abstract"] = item["abstract"]
+        prev = entries.get(iid) or {}
+        item["_priority"] = SOURCE_PRIORITY.get(item.get("source"), 50)
+        # Prefer published records, then trusted indexes, then newest revisions.
+        def rank(row):
+            revision = str((row.get("meta") or {}).get("version") or 0)
+            return (row.get("item_type") == "paper", row.get("_priority", 0),
+                    row.get("published_at") or "", int(revision) if revision.isdigit() else 0,
+                    len(row.get("abstract") or ""))
+        primary, extra = (item, prev) if rank(item) >= rank(prev) else (prev, item)
+        for field in ("doi", "pmid", "arxiv_id", "nct_id", "abstract", "authors"):
+            if not primary.get(field) and extra.get(field):
+                primary[field] = extra[field]
+        refs = {}
+        for src in [*(prev.get("sources") or []), *(raw.get("sources") or []), source_ref(item)]:
+            ref_key = (src.get("source"), src.get("external_id") or src.get("url"))
+            refs[ref_key] = src
+        primary["sources"] = sorted(refs.values(), key=lambda r: (r.get("source") or "", str(r.get("external_id") or "")))
+        primary["source_count"] = len(refs)
+        primary["related_versions"] = _versions({**primary, "related_versions": [
+            *_versions(prev), *_versions(item)]})
+        entries[iid] = primary
     return list(entries.values())
 
 
@@ -204,7 +232,7 @@ def fetch_all(now: datetime, *, max_workers: int = 8, verbose: bool = True, prev
         until = parse_iso(prev.get("quarantine_until"))
         if until and until > now:
             run_info[adapter.source_id] = {
-                "status": "degraded", "fetched": 0, "error": prev.get("error") or "temporarily degraded; auto-retry scheduled",
+                "status": "degraded", "skipped": True, "fetched": 0, "error": prev.get("error") or "temporarily degraded; auto-retry scheduled",
                 "duration_ms": 0, "consecutive_failures": int(prev.get("consecutive_failures") or 1),
                 "quarantine_until": iso(until),
             }
@@ -290,7 +318,7 @@ def _source_health(run_info: dict[str, dict[str, Any]], previous: dict[str, Any]
             "consecutive_failures": 0 if ok else int(info.get("consecutive_failures", prev.get("consecutive_failures") or 0)),
             "quarantine_until": "" if ok else (info.get("quarantine_until") or prev.get("quarantine_until") or ""),
             "last_attempt_at": prev.get("last_attempt_at") if info.get("skipped") else now_s,
-            "last_success_at": now_s if ok else prev.get("last_success_at"),
+            "last_success_at": now_s if ok and not info.get("skipped") else prev.get("last_success_at"),
         })
     return health
 
@@ -361,7 +389,7 @@ def build_snapshot(
     raw_items = [x for x in raw_items if not is_blocked_item(x)]
     run_info = run_info or {}
     merge_t0 = time.monotonic()
-    merged = merge_items(raw_items)
+    merged = merge_items([x for x in raw_items if in_research_scope(x)])
     seen_old: dict[str, Any] = previous_seen.get("items", {}) if isinstance(previous_seen, dict) else {}
     enriched: list[dict[str, Any]] = []
     for item in merged:
@@ -392,7 +420,7 @@ def build_snapshot(
         else:
             days = 180 if x.get("item_type") == "trial" else 75
         return (now - dt) <= timedelta(days=days) and dt <= now + timedelta(days=2)
-    enriched = [x for x in enriched if _within_retention(x)][:900]
+    enriched = [x for x in enriched if _within_retention(x)]
     before_signal_filter = len(enriched)
     def _admitted(x: dict[str, Any]) -> bool:
         tc = float(x.get("topic_confidence") or 0)
@@ -478,9 +506,13 @@ def build_snapshot(
         return False
     enriched = [x for x in enriched if _admitted(x)]
     excluded_low_signal = before_signal_filter - len(enriched)
+    enriched = enriched[:900]
     health = _source_health(run_info, previous_health, now)
+    counts = Counter()
+    for x in enriched:
+        counts.update({x.get("source"), *(src.get("source") for src in x.get("sources") or [])})
     for s in health:
-        retained = sum(1 for x in enriched if any(src.get("source") == s["id"] for src in x.get("sources") or []) or x.get("source") == s["id"])
+        retained = counts[s["id"]]
         s["retained"] = retained
         s["fetched"] = s.get("fetched", s.get("count", 0))
         s["count"] = retained
@@ -496,10 +528,10 @@ def build_snapshot(
         for meta in SOURCE_CATALOG.values()
         if run_info.get(meta["id"], {}).get("status") == "degraded"
     ]
-    ok_count = sum(1 for info in run_info.values() if info.get("status") == "ok")
+    ok_count = sum(1 for info in run_info.values() if info.get("status") == "ok" and not info.get("skipped"))
     # Per-source failures are isolated as "degraded" (retained via carry-forward
     # and retried after cooldown). The run only fails when no source succeeded.
-    status = "ok" if ok_count > 0 and not errors else ("partial" if ok_count > 0 else "failed")
+    status = "ok" if ok_count > 0 and not errors and not degraded else ("partial" if ok_count > 0 else "failed")
     # If every source failed, preserve any already-published records in the
     # calling layer's output instead of blanking the site. build_snapshot
     # itself is pure; refresh.py enforces the publication safety check.

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from .crossref import CrossrefAdapter, JOURNALS
 from .arxiv import ArxivAdapter
 from .clinicaltrials import ClinicalTrialsAdapter
 from .europepmc import EuropePMCAdapter
@@ -168,6 +169,24 @@ for _row in _WECHAT_FEEDS:
     SOURCE_LEVELS[_row[0]] = "科技公司公众号" if _row[4] else "医学健康 / 监管公众号"
 for _row in _INDUSTRY_FEEDS:
     SOURCE_LEVELS[_row[0]] = _row[4]
+# JMIR first-party feeds and independent DOI-index coverage. The scheduler
+# staggers requests. A failed journal feed still has its own health entry.
+for _host, _title in {
+    "www": "Journal of Medical Internet Research", "ai": "JMIR AI",
+    "medinform": "JMIR Medical Informatics", "mhealth": "JMIR mHealth and uHealth",
+    "mental": "JMIR Mental Health", "cancer": "JMIR Cancer",
+    "humanfactors": "JMIR Human Factors", "publichealth": "JMIR Public Health and Surveillance",
+}.items():
+    _home = f"https://{_host}.jmir.org/"
+    _feed = NatureAdapter("jmir_" + _host, _title, _home + "feed/rss", homepage=_home)
+    _feed.interval_minutes = 120
+    ADAPTERS.append(_feed)
+    SOURCE_LEVELS[_feed.source_id] = "数字医学期刊"
+for _group in JOURNALS:
+    _feed = CrossrefAdapter(_group)
+    ADAPTERS.append(_feed)
+    SOURCE_LEVELS[_feed.source_id] = "期刊元数据索引"
+
 SOURCE_CATALOG = {}
 for _adapter in ADAPTERS:
     _meta = _adapter.describe()

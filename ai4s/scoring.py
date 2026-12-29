@@ -59,6 +59,29 @@ CHINESE_MEDICAL_CONTEXT = re.compile(
     r"医学|医疗|医药|医院|临床|患者|疾病|诊断|治疗|药物|药理|生物|生命|基因|基因组|蛋白|蛋白质|细胞|免疫|肿瘤|癌症|神经|脑|健康|科研|研究|科学|论文|实验|化学|分子|疫苗|微生物|组学|测序|影像|病理|公共卫生|流行病|生物医学|生命科学|医疗器械|体外诊断|临床研究"
 )
 
+# “variant”, “sequence”, “neuron” and “cellular” by themselves match
+# unrelated work on model variants, token sequences and mobile networks.
+_ARXIV_SUBJECT = re.compile(
+    r"\b(?:biomed\w*|clinical|medical|medicine|health(?:care)?|patients?|clinicians?|hospitals?|"
+    r"radiolog\w*|oncolog\w*|cancer\w*|tumou?rs?|disease\w*|diabetes|sepsis|disorders?|"
+    r"histopatholog\w*|pathology|radiotherap\w*|ophthalm\w*|retinal|echocardiogra\w*|"
+    r"mri|fmri|ecg|eeg|ultrasound|ct scans?|x-rays?|cardiac|cardiovasc\w*|"
+    r"brain|neuroimag\w*|neuroscien\w*|alzheimer\w*|dementia|parkinson\w*|"
+    r"bioinformatics|biology|biological|genom\w*|genetic\w*|genes?|transcriptom\w*|proteom\w*|"
+    r"single[- ]cell|cell types?|dna|rna|proteins?|peptides?|antibod\w*|"
+    r"molecules?|molecular|drug\w*|pharmac\w*|biomarkers?|therapeutic\w*|"
+    r"tissues?|immun\w*|infections?|epidemiolog\w*|mortality|ehr|physiolog\w*)\b", re.I,
+)
+
+
+def in_research_scope(item: dict[str, Any]) -> bool:
+    """Apply the same domain check to direct and syndicated arXiv records."""
+    if not str(item.get("source") or "").startswith("arxiv"):
+        return True
+    text = f"{item.get('title') or ''}\n{item.get('abstract') or ''}"
+    return bool(_ARXIV_SUBJECT.search(text)) and has_ai(text)
+
+
 COMMENTARY_TYPES = {"editorial", "comment", "letter", "news", "published erratum", "expression of concern", "retraction of publication"}
 
 METHODS: list[tuple[str, re.Pattern[str]]] = [
@@ -78,7 +101,7 @@ METHODS: list[tuple[str, re.Pattern[str]]] = [
     ("计算机视觉", re.compile(r"\bcomputer vision\b", re.I)),
     ("迁移学习", re.compile(r"\btransfer learning\b", re.I)),
     ("自然语言处理", re.compile(r"\bnatural language processing\b|\bnlp\b", re.I)),
-    ("自动机器学习", re.compile(r"\bdeep learning\b|\bmachine learning\b", re.I)),
+    ("自动机器学习", re.compile(r"\b(?:automl|automated machine learning)\b", re.I)),
     ("虚拟细胞", re.compile(r"\bvirtual cells?\b", re.I)),
     ("单细胞组学", re.compile(r"\bsingle[- ]cell\b|\bscrna[- ]?seq\b", re.I)),
     ("扰动预测", re.compile(r"\bperturb[- ]?seq\b|\bcellular perturb\w*\b|\bperturbation prediction\b", re.I)),
@@ -98,6 +121,8 @@ LANDMARK_JOURNALS = [
     "nat commun", "sci transl med", "sci adv", "cell genom", "cell rep med", "nejm",
 ]
 HIGH_SPECIALTY_JOURNALS = [
+    "nejm ai", "radiology artificial intelligence", "journal of biomedical informatics",
+    "ieee transactions on medical imaging", "journal of medical internet research",
     "npj digital medicine", "npj digital health", "npj digit med",
     "radiology", "circulation", "european heart journal", "jacc", "gut", "gastroenterology", "hepatology",
     "journal of clinical oncology", "annals of oncology", "jama oncology", "jama internal medicine",

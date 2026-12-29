@@ -13,6 +13,7 @@ class PreprintAdapter(BaseAdapter):
 
     def __init__(self, server: str):
         self.server = server
+        self.interval_minutes = 30
         self.source_id = server
         self.homepage = f"https://www.{server}.org/"
         self.item_type = "preprint"
@@ -20,11 +21,24 @@ class PreprintAdapter(BaseAdapter):
 
     def collect(self, session, now: datetime) -> list[dict[str, Any]]:
         end = now.astimezone(timezone.utc).date() - timedelta(days=0)
-        start = end - timedelta(days=3)
-        url = f"https://api.biorxiv.org/details/{self.server}/{start.isoformat()}/{end.isoformat()}/0"
-        data = self.get_json(session, url, timeout=(10, 45))
+        # Offset 0 is usually the oldest slice of a date range. Walk the
+        # newest pages first and bound the work per refresh on a busy day.
+        start = end - timedelta(days=2)
+        url = f"https://api.biorxiv.org/details/{self.server}/{start.isoformat()}/{end.isoformat()}/"
+        data = self.get_json(session, url + "0", timeout=(8, 20))
+        rows = list(data.get("collection") or [])
+        info = (data.get("messages") or [{}])[0]
+        if info.get("status", "ok") not in ("ok", "no posts found"):
+            raise ValueError("预印本服务器返回异常状态")
+        total = int(info.get("total") or len(rows))
+        if rows and total > len(rows):
+            step = len(rows)
+            last_offset = ((total - 1) // step) * step
+            for offset in range(last_offset, max(0, last_offset - 5 * step), -step):
+                page = self.get_json(session, url + str(offset), timeout=(8, 20))
+                rows.extend(page.get("collection") or [])
         found: list[tuple[int, str, dict[str, Any]]] = []
-        for raw in data.get("collection") or []:
+        for raw in rows:
             title = clean_text(raw.get("title"))
             abstract = clean_multiline(raw.get("abstract"))
             doi = clean_text(raw.get("doi")).lower()
@@ -58,6 +72,7 @@ class PreprintAdapter(BaseAdapter):
                 "doi": doi,
                 "meta": {
                     "category": raw.get("category"), "version": version,
+                    "published_doi": clean_text(raw.get("published")).lower() if str(raw.get("published")).startswith("10.") else "",
                     "corresponding_author": raw.get("author_corresponding"),
                     "corresponding_institution": raw.get("author_corresponding_institution"),
                     "license": raw.get("license"), "record_type": raw.get("type"), "server": raw.get("server"),

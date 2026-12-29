@@ -24,6 +24,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from ai4s.config import SITE_URL, now_utc, read_json, write_json
+from ai4s.scoring import in_research_scope
 from ai4s.pipeline import build_snapshot, fetch_all, is_blocked_item, load_digest_archive, save_state_and_archive
 from ai4s.publish import load_previous_site, publish
 from ai4s.snapshot_store import is_suspicious_shrink, load_snapshot, save_snapshot
@@ -82,8 +83,7 @@ def main() -> int:
                     ir = requests.get(live_base + "data/items.json", params={"v": lv, "t": int(time.time())}, timeout=20)
                     if not ir.ok:
                         print(f"[ai4s] carry-forward live skipped: HTTP {ir.status_code}; using durable snapshot", flush=True)
-                    elif isinstance(ir.json(), list):
-                        raw_live = ir.json()
+                    elif isinstance(raw_live := ir.json(), list):
                         blocked_ids.update(str(x.get("id")) for x in raw_live if is_blocked_item(x))
                         old = [x for x in raw_live if not is_blocked_item(x)]
                         carry_items.extend(old)
@@ -163,10 +163,14 @@ def main() -> int:
                 data["meta"]["latest_run"]["status"] = "failed"
                 data["meta"]["stale_fallback"] = True
 
-        if is_suspicious_shrink(len(snapshot_items), len(data["items"])):
-            min_expected = max(1, int(len(snapshot_items) * 0.85))
+        # Compare like with like when migrating old, general-purpose arXiv feeds.
+        eligible_count = sum(in_research_scope(x) for x in snapshot_items)
+        if eligible_count < len(snapshot_items):
+            print(f"[ai4s] existing out-of-scope arXiv records: {len(snapshot_items) - eligible_count}")
+        if is_suspicious_shrink(eligible_count, len(data["items"])):
+            min_expected = max(1, int(eligible_count * 0.85))
             raise RuntimeError(
-                f"[ai4s] inventory shrink guard: candidate={len(data['items'])} previous={len(snapshot_items)} "
+                f"[ai4s] inventory shrink guard: candidate={len(data['items'])} previous eligible={eligible_count} "
                 f"(min_expected={min_expected}); refusing to publish a partial snapshot"
             )
 

@@ -127,6 +127,25 @@ def sitemap_xml(now: datetime) -> str:
     return "\n".join(lines) + "\n"
 
 
+def home_snapshot(meta: dict[str, Any], items: list[dict[str, Any]], digest: dict[str, Any]) -> dict[str, Any]:
+    """Only the cards needed for both home modes, plus local watch counters."""
+    featured = [i for i in items if i.get("featured")]
+    eligible = [i for i in items if i.get("item_type") not in ("news", "repository") and
+                (i.get("featured") or (i.get("ai_relevance", 0) >= 68 and i.get("editorial_score", 0) >= 68))]
+    hot = sorted(eligible, key=lambda x: (x.get("heat", 0), x.get("editorial_score", 0)), reverse=True)[:5]
+    needed = {i["id"] for i in items[:6] + featured + hot}
+    recent: dict[str, list[str]] = {}
+    for row in items:
+        if row.get("item_type") in ("paper", "preprint", "trial") and row.get("first_seen_at"):
+            recent.setdefault(row["topic_id"], []).append(row["first_seen_at"])
+    health = sorted(meta.get("source_health", []), key=lambda x: x.get("count", 0), reverse=True)
+    summary = {k: meta[k] for k in ("site", "stats", "tracks", "storage")}
+    summary["latest_run"] = {"status": meta["latest_run"]["status"]}
+    summary["source_health"] = health[:8]
+    return {"meta": summary, "digest": {k: digest.get(k) for k in ("headline", "date_label", "overview")},
+            "items": [i for i in items if i["id"] in needed], "recent": recent, "preview": True}
+
+
 def publish(data: dict[str, Any], dist_dir: Path, archive_dir: Path | None = None) -> None:
     now: datetime = data["now"]
     meta = data["meta"]
@@ -165,10 +184,19 @@ def publish(data: dict[str, Any], dist_dir: Path, archive_dir: Path | None = Non
     for bucket, mapping in abstract_buckets.items():
         write_json(data_dir / "abstracts" / f"{bucket}.json", mapping)
     write_json(data_dir / "index.json", {"version": version, "items": compact_items})
+    # Keep v2 index.json compatible for external consumers. The UI uses only
+    # list fields, fetching score explanations and provenance on demand.
+    fields = ("id", "title", "title_zh", "summary_zh", "item_type", "authors", "venue", "url", "source_name",
+              "topic_id", "first_seen_at", "published_at", "trend", "source_count", "study_type", "featured",
+              "heat", "editorial_score", "ai_relevance", "key_finding", "tags", "diseases", "doi", "pmid",
+              "nct_id", "arxiv_id", "related_versions")
+    library = [{k: x[k] for k in fields if x.get(k) not in (None, "", [])} for x in items]
+    write_json(data_dir / "library.json", {"version": version, "items": library})
+    write_json(data_dir / "version.json", {"version": version})
     write_json(data_dir / "search.json", {"version": version, "extras": search_extras})
     write_json(data_dir / "hot.json", {"version": version, **hot})
     meta.setdefault("storage", {}).update({
-        "format": "v2", "index": "./data/index.json", "details_base": "./data/details",
+        "format": "v2", "library": "./data/library.json", "index": "./data/index.json", "details_base": "./data/details",
         "abstracts_base": "./data/abstracts", "search": "./data/search.json", "hot": "./data/hot.json",
         "events": "./data/hot.json", "event_model": "research-event/v1", "protocol_version": "mednote-v2",
     })
@@ -200,7 +228,8 @@ def publish(data: dict[str, Any], dist_dir: Path, archive_dir: Path | None = Non
         f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8"
     )
     publish_extras(site_key="ai4s", dist_dir=dist_dir, site_url=SITE_URL, items=items, meta=meta, now=now, hot=hot, archive_dir=archive_dir, write_feed=False)
-    write_json(data_dir / "meta.json", meta, indent=1)
+    write_json(data_dir / "meta.json", meta)
+    write_json(data_dir / "home.json", home_snapshot(meta, library, digest))
     (dist_dir / ".nojekyll").write_text("", encoding="utf-8")
 
 

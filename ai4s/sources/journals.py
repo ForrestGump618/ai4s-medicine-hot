@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+from html import unescape
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -58,6 +59,8 @@ class NatureAdapter(BaseAdapter):
         # Strip control characters that are not legal in XML 1.0 before parsing.
         xml = "".join(ch for ch in xml if ch in "\t\n\r" or ord(ch) >= 32)
         root = ET.fromstring(xml)
+        if local(root.tag) not in {"rss", "rdf", "feed"}:
+            raise ValueError("订阅端点没有返回 RSS 或 Atom")
         results: list[dict[str, Any]] = []
         for el in root.iter():
             if local(el.tag) not in ("item", "entry"):
@@ -78,7 +81,7 @@ class NatureAdapter(BaseAdapter):
             if not title or not link:
                 continue
             raw_content = next((v for k, vals in fields.items() if k == "encoded" for v in vals), "")
-            summary = clean_text(" ".join(fields.get("description", []) + fields.get("summary", [])))
+            summary = clean_text(unescape(" ".join(fields.get("description", []) + fields.get("summary", []) + fields.get("content", []))))
             content_text = clean_text(raw_content)
             if "Published online:" in content_text[:220]:
                 # Drop the leading journal/date/DOI boilerplate paragraph.
@@ -107,10 +110,10 @@ class NatureAdapter(BaseAdapter):
             published = parse_feed_date(date_raw)
             if not published:
                 continue
-            if self.item_type == "news" and (now - published).days > self.max_age_days:
+            if (now - published).days > self.max_age_days or (published - now).days >= 2:
                 continue
             doi = first(fields, ["doi"]) or ""
-            if not doi:
+            if not doi and self.item_type != "news":
                 m = re.search(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+", raw_content)
                 doi = m.group(0).rstrip(".,)") if m else ""
             authors = [clean_text(a) for a in fields.get("creator", []) + fields.get("author", []) if clean_text(a)]
