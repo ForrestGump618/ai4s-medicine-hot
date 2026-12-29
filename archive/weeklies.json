@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T13:25:20Z",
+ "updated_at": "2026-12-29T13:35:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T13:25:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 266 条；从当前候选池保留的 266 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T13:35:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 268 条；从当前候选池保留的 268 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 266,
+    "new_items": 268,
     "total_items": 819,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 139
+    "sources_ok": 140
    },
    "sections": [
     {
@@ -507,7 +507,7 @@
      "event_id": "evt-043e44208604",
      "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
      "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-     "heat": 15.7,
+     "heat": 15.6,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1616,6 +1616,7 @@
    "m36ee3bb7fc30",
    "m382de6e7817d",
    "m3931d62a8e70",
+   "m3da5eeca5066",
    "m3dfa2627223a",
    "m3e514bc37efd",
    "m3e7e00e0f590",
@@ -1802,6 +1803,7 @@
    "me8bac622e125",
    "mea3f0e908a49",
    "meeef004edabd",
+   "mef3048f6ba2f",
    "mef46aa2f2611",
    "mf0071dcadf58",
    "mf03597310d4f",
@@ -7480,6 +7482,46 @@
      "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3da5eeca5066",
+    "title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
+    "original_title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
+    "summary": "The first and only SCS to give physicians automatic, objective, daily visibility to physical activity data without requiring wearable devices or manual activity tracking LAKE OSWEGO, Ore., Dec. 29, 2026 /PRNewswire/ -- BIOTRONIK Neuro today announced U.S. Foo…",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-biotronik-neuros-prospera-rm-a-spinal-cord-stimulator-scs-with-automatic-daily-activity-monitoring-302975541.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3da5eeca5066",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3da5eeca5066.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T13:31:00Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 45.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mef3048f6ba2f",
+    "title": "FibroBiologics Announces Voluntary Transition of Common Stock to OTC Market",
+    "original_title": "FibroBiologics Announces Voluntary Transition of Common Stock to OTC Market",
+    "summary": "Strategic move aligned with management team's focus on clinical trial execution and pipeline advancement HOUSTON, Dec. 29, 2026 /PRNewswire/ -- FibroBiologics, Inc. (formerly Nasdaq: FBLG) (\"FibroBiologics\" or the \"Company\"), a clinical-stage biotechnology co…",
+    "url": "https://www.prnewswire.com/news-releases/fibrobiologics-announces-voluntary-transition-of-common-stock-to-otc-market-302975583.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mef3048f6ba2f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mef3048f6ba2f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T13:30:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
