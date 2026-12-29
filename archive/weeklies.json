@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T10:40:17Z",
+ "updated_at": "2026-12-29T10:45:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T10:40:17Z",
+   "generated_at": "2026-12-29T10:45:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 138 条；从当前候选池保留的 138 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 138,
@@ -4599,9 +4599,9 @@
    },
    {
     "id": "m1cf50304410e",
-    "title": "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens",
+    "title": "系统性旁观抑制对CRISPRi筛选的基因层面解读提出挑战",
     "original_title": "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens",
-    "summary": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes.",
+    "summary": "八套单细胞CRISPRi数据显示，dCas9-KRAB的旁观抑制可超出1 kb并与靶向敲低共变，1 kb内平均33%–68%、10–20 kb为6%–12%、20–50 kb仍可检测。近四分之一靶标1 kb内有其他注释基因，更常被列为命中且差异基因与邻近扰动重叠；作者提出评估框架，46.2%命中条目至少符合一项潜在混杂标准，提示需审慎解读但未证实误归因。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1cf50304410e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1cf50304410e.html",
