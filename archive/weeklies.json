@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T17:45:19Z",
+ "updated_at": "2026-12-29T17:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T17:45:19Z",
+   "generated_at": "2026-12-29T17:50:20Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 391 条；从当前候选池保留的 391 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 391,
@@ -406,9 +406,9 @@
      "items": [
       {
        "id": "mb826b83221d6",
-       "title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+       "title": "谨慎乐观但准备不足：英国公共卫生专家对生成式AI使用、能力与担忧的横断面调查",
        "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
-       "summary": "by Elliott Roy-Highley, Youssof Oskrochi, Karol Basta, Samantha Field, Alisha Davies Artificial intelligence (AI) is rapidly integrating into health-influencing systems.",
+       "summary": "该横断面调查于2024年12月至2025年3月调查英国公共卫生学院成员和UKHSA人员对生成式AI的职业使用、能力和担忧。结果显示职业使用率中等（42%–53%）、多为非正式且由个人驱动，总体概念知晓较高但技术与机器学习知识很低，呈“谨慎乐观”但“准备不足”。",
        "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
@@ -10061,9 +10061,9 @@
    },
    {
     "id": "m6d6ffc351642",
-    "title": "Bandelet transform-augmented vision transformer with BiGRU for poultry disease detection from audio vocalization signals.",
+    "title": "Bandelet变换增强视觉Transformer联合BiGRU用于家禽发声信号疾病检测",
     "original_title": "Bandelet transform-augmented vision transformer with BiGRU for poultry disease detection from audio vocalization signals.",
-    "summary": "Early detection of poultry diseases is essential for improving animal welfare, reducing economic losses, and enabling timely intervention in precision livestock farming (PLF).",
+    "summary": "提出结合Bandelet变换增强层与AST-BiGRU混合架构的家禽疾病检测框架，利用几何感知频谱增强并融合全局时频表征与时间依赖。在两个公开数据集和两种二分类标签映射下评估，PVSDEDD准确率达99.40%，另一数据集为93.56%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250328/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6d6ffc351642",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6d6ffc351642.html",
@@ -10209,9 +10209,9 @@
    },
    {
     "id": "mefd72f7c788e",
-    "title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
+    "title": "观察过程特征与脓毒症死亡预测中更大的域偏移相关：基于MIMIC-IV和eICU-CRD的跨数据库评估",
     "original_title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
-    "summary": "Externally, performance dropped more for more complex physiologic representations, and adding measurement counts was associated with larger domain shift (logistic-regression AUROC change, −0.039 versus −0.059 with counts).",
+    "summary": "该回顾性队列研究基于MIMIC-IV（30,218例）和eICU-CRD（31,403例）成人ICU脓毒症患者，构建院内死亡预测模型并比较七种生理变量汇总策略及是否加入测量次数等观察过程特征。结果显示加入测量次数可改善内部区分度，但观察过程特征与跨数据库预测中更大的域偏移相关。",
     "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001372",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mefd72f7c788e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mefd72f7c788e.html",
@@ -10230,9 +10230,9 @@
    },
    {
     "id": "mb826b83221d6",
-    "title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+    "title": "谨慎乐观但准备不足：英国公共卫生专家对生成式AI使用、能力与担忧的横断面调查",
     "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
-    "summary": "by Elliott Roy-Highley, Youssof Oskrochi, Karol Basta, Samantha Field, Alisha Davies Artificial intelligence (AI) is rapidly integrating into health-influencing systems.",
+    "summary": "该横断面调查于2024年12月至2025年3月调查英国公共卫生学院成员和UKHSA人员对生成式AI的职业使用、能力和担忧。结果显示职业使用率中等（42%–53%）、多为非正式且由个人驱动，总体概念知晓较高但技术与机器学习知识很低，呈“谨慎乐观”但“准备不足”。",
     "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
@@ -10252,9 +10252,9 @@
    },
    {
     "id": "m3db09752a5f4",
-    "title": "Evaluation of manual and artificial intelligence-based p16/Ki-67 dual-stain testing for triage of HPV-positive women compared with cytology: A prospective cohort study",
+    "title": "人工与人工智能p16/Ki-67双染检测用于HPV阳性女性分流：与细胞学比较的前瞻性队列研究",
     "original_title": "Evaluation of manual and artificial intelligence-based p16/Ki-67 dual-stain testing for triage of HPV-positive women compared with cytology: A prospective cohort study",
-    "summary": "by Line Winther Gustafson, Mette Tranberg, Megan Clarke, Pia Nørgaard, Rikke Brøndum, Karen Omann Binderup, Anna Emilie Atterdag Krarup, Ellen Cunningham Ogilby, Bernd Lahrmann, Niels Grabe, Nicolas Wentzensen Background Triage of high-risk human papilloma vi…",
+    "summary": "前瞻性纳入2959名30–59岁HPV筛查阳性女性，比较人工与AI（Cytoreader）判读p16/Ki67双染和细胞学检测CIN3+的分流性能。并评估AI判读DS的操作特征，以推动HPV筛查项目中分流的标准化与规模化。",
     "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005309",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3db09752a5f4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3db09752a5f4.html",
