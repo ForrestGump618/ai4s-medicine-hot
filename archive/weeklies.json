@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T09:30:21Z",
+ "updated_at": "2026-12-29T09:35:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T09:30:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 133 条；从当前候选池保留的 133 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T09:35:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 136 条；从当前候选池保留的 136 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 133,
+    "new_items": 136,
     "total_items": 826,
     "selected_items": 20,
     "groups": 7,
@@ -281,6 +281,76 @@
      ]
     },
     {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m5c7cd346e4aa",
+       "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
+       "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
+       "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "ChemMedChem",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 76.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m24a31cee5157",
+       "title": "ViroBind：面向病毒的冷启动化合物-蛋白相互作用建模用于靶点中心抗病毒候选优先级排序",
+       "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+       "summary": "ViroBind整合多视角分子描述符、蛋白语言模型、病毒域适应、灰标签弱监督和靶点中心排序，用于新病毒靶点候选化合物优先级评估。严格支架簇冷蛋白划分下平均AUROC为0.769、AUPRC为0.775、Precision@10为0.499；外部验证AUROC为0.918。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 75.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "外部验证研究",
+        "Journal Article",
+        "蛋白质语言模型"
+       ]
+      },
+      {
+       "id": "m403fcf6561a9",
+       "title": "A社无底线！白嫖开源工具后封作者，AlphaFold2作者质疑Claude泄密",
+       "original_title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+       "summary": "Anthropic被指免费使用学者开源工具Foldseek等并申请专利，却封禁AlphaFold2合著者Martin Steinegger的基础科研提问，其科研白名单申请也久未获批。该学者宣布实验室弃用Claude，事件进一步助推“DeClaude”讨论。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=2&sn=7775b45f5209b874d0b720afea8a9a47",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m403fcf6561a9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m403fcf6561a9.html",
+       "source_name": "微信公众号 · 量子位",
+       "venue": "微信公众号 · 量子位",
+       "published_at": "2026-12-29T04:31:00Z",
+       "group": "分子与药物设计",
+       "type": "news",
+       "score": 69.5,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "分子与药物设计",
+        "公开新闻 / 机构动态",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -396,77 +466,6 @@
         "横断面研究",
         "Journal Article",
         "深度学习"
-       ]
-      },
-      {
-       "id": "md3c635d95873",
-       "title": "术前患者报告结局非线性影响股骨髋臼撞击综合征髋关节镜术后临床显著结局达标轨迹：机器学习生存分析",
-       "original_title": "Preoperative Patient-Reported Outcomes Exert a Nonlinear Influence on Trajectories of Clinically Significant Outcome Achievement After Hip Arthroscopy for Femoroacetabular Impingement Syndrome: A Machine Learning Survival Analysis.",
-       "summary": "本研究利用随机生存森林对1231例股骨髋臼撞击综合征患者髋关节镜术后临床显著结局达标进行个体化时间预测，并识别延迟或欠佳达标的预测因素。术后MCID、SCB和PASS达标率分别为87.0%、56.3%和61.1%，平均达标时间约105、137和129天，术前患者报告结局呈非线性影响。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43243596/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3c635d95873",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3c635d95873.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Arthroscopy",
-       "published_at": "2026-12-27T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 69.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "外部验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "m5c7cd346e4aa",
-       "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
-       "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
-       "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "ChemMedChem",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 76.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "m24a31cee5157",
-       "title": "ViroBind：面向病毒的冷启动化合物-蛋白相互作用建模用于靶点中心抗病毒候选优先级排序",
-       "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
-       "summary": "ViroBind整合多视角分子描述符、蛋白语言模型、病毒域适应、灰标签弱监督和靶点中心排序，用于新病毒靶点候选化合物优先级评估。严格支架簇冷蛋白划分下平均AUROC为0.769、AUPRC为0.775、Precision@10为0.499；外部验证AUROC为0.918。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Inf Model",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 75.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "外部验证研究",
-        "Journal Article",
-        "蛋白质语言模型"
        ]
       }
      ]
@@ -1574,6 +1573,7 @@
    "m34f7b46d48ca",
    "m36ee3bb7fc30",
    "m3dfa2627223a",
+   "m403fcf6561a9",
    "m4697eb1af8ed",
    "m4746670a61e3",
    "m48bd6b8d04aa",
@@ -1588,6 +1588,7 @@
    "m50511fb41252",
    "m56829d58e992",
    "m57b88adce8c8",
+   "m5887887e2fc8",
    "m5a02d61a7219",
    "m5ab223c0292e",
    "m5c7cd346e4aa",
@@ -1638,6 +1639,7 @@
    "maaca262d8aca",
    "mab51648727b0",
    "mb1378f806f12",
+   "mb36ba36b8b55",
    "mb3ae0a801e6e",
    "mb6fd787786e0",
    "mb7db6f01091c",
@@ -4502,6 +4504,69 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m403fcf6561a9",
+    "title": "A社无底线！白嫖开源工具后封作者，AlphaFold2作者质疑Claude泄密",
+    "original_title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+    "summary": "Anthropic被指免费使用学者开源工具Foldseek等并申请专利，却封禁AlphaFold2合著者Martin Steinegger的基础科研提问，其科研白名单申请也久未获批。该学者宣布实验室弃用Claude，事件进一步助推“DeClaude”讨论。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=2&sn=7775b45f5209b874d0b720afea8a9a47",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m403fcf6561a9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m403fcf6561a9.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-29T04:31:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 69.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m5887887e2fc8",
+    "title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
+    "original_title": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
+    "summary": "UC Berkeley华人博士生王彦仁团队开源世界模型驱动机器人训练框架MimicNow，大幅降低人形机器人全身运动追踪训练成本。单张RTX 5090约15分钟可训练追踪129,514段动作的策略，已有开发者用M5 Pro芯片MacBook完成训练。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=3&sn=914e1550c71b79163c4130fb1260abdd",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5887887e2fc8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5887887e2fc8.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-29T04:31:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 61.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mb36ba36b8b55",
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "original_title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "summary": "Sand.ai开源旗舰视频生成模型MAGI-2的模型权重及推理代码，支持全模态参考、原生音画同步生成和多镜头调度。该模型拥有4820亿参数，发布时在Artificial Analysis图生视频带音频盲测榜登顶，开源首日获多个社区及产业伙伴适配支持。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=1&sn=ce6a6cc814c2c989744e39899d6bcab0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb36ba36b8b55",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb36ba36b8b55.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-29T04:31:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
