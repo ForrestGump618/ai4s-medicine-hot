@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:35:22Z",
+ "updated_at": "2026-12-29T18:55:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:35:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 398 条；从当前候选池保留的 398 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T18:55:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 399 条；从当前候选池保留的 399 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 398,
+    "new_items": 399,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1765,6 +1765,7 @@
    "m84731efc3ff7",
    "m855a93df8688",
    "m85a042b2a5d4",
+   "m85d50c725be3",
    "m863f6188d3a0",
    "m86a6455f47b8",
    "m86f4b0460beb",
@@ -10446,6 +10447,27 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m85d50c725be3",
+    "title": "正确性信号助力AI驱动科学的可扩展人工验证",
+    "original_title": "Correctness signals enable scalable human verification for AI-driven science",
+    "summary": "研究提出信号引导审核框架，利用四种易计算的正确性信号按出错可能性对LLM输出排序，将人工复核集中于最可能出错的部分。在一项长新冠系统综述各阶段中评估10个模型，按信号排序后约半数摘要即涵盖大部分错误，复核工作量可减半。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774295v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85d50c725be3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85d50c725be3.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 73.8,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
