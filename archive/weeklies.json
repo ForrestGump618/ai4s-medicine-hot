@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T13:50:15Z",
+ "updated_at": "2026-12-29T14:10:23Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T13:50:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 270 条；从当前候选池保留的 270 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T14:10:23Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 271 条；从当前候选池保留的 271 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 270,
-    "total_items": 818,
+    "new_items": 271,
+    "total_items": 835,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 140
+    "sources_ok": 139
    },
    "sections": [
     {
@@ -117,6 +117,99 @@
      ]
     },
     {
+     "name": "基因组、单细胞与多组学",
+     "items": [
+      {
+       "id": "me8573ebfc4af",
+       "title": "基于单细胞转录组学的患者分类可解释预测建模",
+       "original_title": "Interpretable Predictive Modeling for Patient Classification From Single-Cell Transcriptomics.",
+       "summary": "介绍singleDeep端到端深度学习框架，用于从单细胞转录组数据预测样本表型并分析基因贡献。以11例干燥综合征患者和14例健康对照为例，描述数据准备、各细胞群神经网络训练、模型评估及基因重要性评分。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249539/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8573ebfc4af",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8573ebfc4af.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Bio Protoc",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 88.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "外部验证研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "m0c050f0867a4",
+       "title": "整合单细胞转录组与加权基因共表达网络分析识别间质性膀胱炎的T细胞相关诊断标志物及药物重定位候选物",
+       "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+       "summary": "该研究整合单细胞与批量转录组、WGCNA和机器学习，分析间质性膀胱炎/膀胱疼痛综合征膀胱组织，构建10基因诊断模型（AUC 0.865）并筛选关键基因和候选药物。T细胞亚群分析显示关键基因沿伪时间动态表达，计算机基因扰动提示EPS15和NCK1等与白细胞聚集及炎症信号相关。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "PLoS One",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 83.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m0bcdffc7f66f",
+       "title": "stGPTNet：微调基础模型实现空间转录组学可迁移空间域识别",
+       "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+       "summary": "stGPTNet将预训练转录组基础模型与空间图建模结合，支持监督式空间域识别及样本和平台间空间注释迁移。模型在标注有限场景中表现提升，并可实现人源预训练表征向小鼠组织的跨物种迁移。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Bioinformatics",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 75.7,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "同行评议研究",
+        "Journal Article",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "m50511fb41252",
+       "title": "单细胞与空间组学时代的慢性鼻窦炎细胞生态图谱",
+       "original_title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
+       "summary": "该文献计量分析纳入截至2026年7月的77篇慢性鼻窦炎单细胞与空间组学研究，2024年后发文占79.2%，中国通讯作者51篇、美国16篇。证据含30项组学原创高维研究、12项组学辅助临床或实验研究、25项公共数据整合分析及10篇综述或方法学文献。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249304/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50511fb41252",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50511fb41252.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Inflamm Res",
+       "published_at": "2026-12-23T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 72.4,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "前瞻性队列研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      }
+     ]
+    },
+    {
      "name": "临床研究与真实世界证据",
      "items": [
       {
@@ -181,147 +274,6 @@
        "tags": [
         "临床研究与真实世界证据",
         "外部验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "医学影像与计算病理",
-     "items": [
-      {
-       "id": "t8ab87718282d",
-       "title": "THERM-PAD：AI辅助红外热成像用于外周动脉疾病检测、血管体区灌注评估和血运重建后监测",
-       "original_title": "THERM-PAD: Artificial Intelligence-Assisted Infrared Thermography for Peripheral Artery Disease Detection, Angiosome-Based Perfusion Assessment, and Post-Revascularization Monitoring",
-       "summary": "THERM-PAD为多中心观察性非随机临床研究，评估AI辅助红外热成像在疑似或确诊外周动脉疾病及严重肢体缺血患者中的诊断与监测能力。计划至少纳入600名成人，包括至少400例确诊PAD或CLI患者和200例无PAD/CLI者，并采集下肢红外热图像。",
-       "url": "https://clinicaltrials.gov/study/NCT08009365",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t8ab87718282d",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t8ab87718282d.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "Acibadem City Clinic",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "trial",
-       "score": 80.0,
-       "score_label": "临床试验",
-       "tags": [
-        "医学影像与计算病理",
-        "在研临床试验登记",
-        "深度学习",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "md5fcce5f6850",
-       "title": "面向空间基因表达预测的高效组织病理表征学习",
-       "original_title": "Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction",
-       "summary": "ePathST 是从 11 亿参数 H-Optimus-0 蒸馏的 339 万参数 ConvNeXt V2-Atto 学生模型，并结合尺度感知 PNA 图神经网络整合多尺度组织上下文。在 HEST-1K 上平均 PCC 为 0.3687，以 215 倍更小参数量和 533 倍更少计算量保留近 94% 的最先进病理基础模型性能。",
-       "url": "https://arxiv.org/abs/2612.43776",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md5fcce5f6850",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md5fcce5f6850.html",
-       "source_name": "arXiv q-bio.QM",
-       "venue": "arXiv q-bio.QM",
-       "published_at": "2026-12-29T05:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "preprint",
-       "score": 71.3,
-       "score_label": "预印本",
-       "tags": [
-        "医学影像与计算病理",
-        "预印本（未经同行评议）",
-        "基础模型",
-        "图神经网络"
-       ]
-      },
-      {
-       "id": "t26dc19b374f4",
-       "title": "AI辅助超声评估双胎妊娠",
-       "original_title": "Assessment of Twin Gestation With AI-Assisted Ultrasound",
-       "summary": "本研究旨在评估AI超声工具检测双胎妊娠及估算双胎孕周的诊断准确性。研究纳入700名孕14周前入组并随访至分娩的孕妇（350例双胎、350例单胎），以孕早期头臀长或IVF确定孕周、专家超声和分娩核实双胎。",
-       "url": "https://clinicaltrials.gov/study/NCT08012602",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t26dc19b374f4",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t26dc19b374f4.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "University of North Carolina, Chapel Hill",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "trial",
-       "score": 71.3,
-       "score_label": "临床试验",
-       "tags": [
-        "医学影像与计算病理",
-        "在研临床试验登记",
-        "人工智能"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "基因组、单细胞与多组学",
-     "items": [
-      {
-       "id": "m0c050f0867a4",
-       "title": "整合单细胞转录组与加权基因共表达网络分析识别间质性膀胱炎的T细胞相关诊断标志物及药物重定位候选物",
-       "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
-       "summary": "该研究整合单细胞与批量转录组、WGCNA和机器学习，分析间质性膀胱炎/膀胱疼痛综合征膀胱组织，构建10基因诊断模型（AUC 0.865）并筛选关键基因和候选药物。T细胞亚群分析显示关键基因沿伪时间动态表达，计算机基因扰动提示EPS15和NCK1等与白细胞聚集及炎症信号相关。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "PLoS One",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 83.3,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "外部验证研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "m0bcdffc7f66f",
-       "title": "stGPTNet：微调基础模型实现空间转录组学可迁移空间域识别",
-       "original_title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
-       "summary": "stGPTNet将预训练转录组基础模型与空间图建模结合，支持监督式空间域识别及样本和平台间空间注释迁移。模型在标注有限场景中表现提升，并可实现人源预训练表征向小鼠组织的跨物种迁移。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43245065/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0bcdffc7f66f",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0bcdffc7f66f.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Bioinformatics",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 75.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "同行评议研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      },
-      {
-       "id": "m50511fb41252",
-       "title": "单细胞与空间组学时代的慢性鼻窦炎细胞生态图谱",
-       "original_title": "Mapping the Cellular Ecosystem of Chronic Rhinosinusitis in the Single-Cell and Spatial Omics Era.",
-       "summary": "该文献计量分析纳入截至2026年7月的77篇慢性鼻窦炎单细胞与空间组学研究，2024年后发文占79.2%，中国通讯作者51篇、美国16篇。证据含30项组学原创高维研究、12项组学辅助临床或实验研究、25项公共数据整合分析及10篇综述或方法学文献。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43249304/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50511fb41252",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50511fb41252.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Inflamm Res",
-       "published_at": "2026-12-23T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 72.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "前瞻性队列研究",
         "Journal Article",
         "机器学习"
        ]
@@ -449,6 +401,55 @@
      ]
     },
     {
+     "name": "医学影像与计算病理",
+     "items": [
+      {
+       "id": "t8ab87718282d",
+       "title": "THERM-PAD：AI辅助红外热成像用于外周动脉疾病检测、血管体区灌注评估和血运重建后监测",
+       "original_title": "THERM-PAD: Artificial Intelligence-Assisted Infrared Thermography for Peripheral Artery Disease Detection, Angiosome-Based Perfusion Assessment, and Post-Revascularization Monitoring",
+       "summary": "THERM-PAD为多中心观察性非随机临床研究，评估AI辅助红外热成像在疑似或确诊外周动脉疾病及严重肢体缺血患者中的诊断与监测能力。计划至少纳入600名成人，包括至少400例确诊PAD或CLI患者和200例无PAD/CLI者，并采集下肢红外热图像。",
+       "url": "https://clinicaltrials.gov/study/NCT08009365",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t8ab87718282d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t8ab87718282d.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Acibadem City Clinic",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "trial",
+       "score": 80.0,
+       "score_label": "临床试验",
+       "tags": [
+        "医学影像与计算病理",
+        "在研临床试验登记",
+        "深度学习",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "md5fcce5f6850",
+       "title": "面向空间基因表达预测的高效组织病理表征学习",
+       "original_title": "Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction",
+       "summary": "ePathST 是从 11 亿参数 H-Optimus-0 蒸馏的 339 万参数 ConvNeXt V2-Atto 学生模型，并结合尺度感知 PNA 图神经网络整合多尺度组织上下文。在 HEST-1K 上平均 PCC 为 0.3687，以 215 倍更小参数量和 533 倍更少计算量保留近 94% 的最先进病理基础模型性能。",
+       "url": "https://arxiv.org/abs/2612.43776",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md5fcce5f6850",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md5fcce5f6850.html",
+       "source_name": "arXiv q-bio.QM",
+       "venue": "arXiv q-bio.QM",
+       "published_at": "2026-12-29T05:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "preprint",
+       "score": 71.3,
+       "score_label": "预印本",
+       "tags": [
+        "医学影像与计算病理",
+        "预印本（未经同行评议）",
+        "基础模型",
+        "图神经网络"
+       ]
+      }
+     ]
+    },
+    {
      "name": "生理监测与数字健康",
      "items": [
       {
@@ -507,7 +508,7 @@
      "event_id": "evt-043e44208604",
      "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
      "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-     "heat": 15.5,
+     "heat": 15.3,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1802,6 +1803,7 @@
    "me6772a8bd796",
    "me6bf92fe51e2",
    "me6e3e50de443",
+   "me8573ebfc4af",
    "me8bac622e125",
    "mea3f0e908a49",
    "meeef004edabd",
@@ -7565,6 +7567,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me8573ebfc4af",
+    "title": "基于单细胞转录组学的患者分类可解释预测建模",
+    "original_title": "Interpretable Predictive Modeling for Patient Classification From Single-Cell Transcriptomics.",
+    "summary": "介绍singleDeep端到端深度学习框架，用于从单细胞转录组数据预测样本表型并分析基因贡献。以11例干燥综合征患者和14例健康对照为例，描述数据准备、各细胞群神经网络训练、模型评估及基因重要性评分。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249539/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8573ebfc4af",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8573ebfc4af.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Bio Protoc",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 88.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
