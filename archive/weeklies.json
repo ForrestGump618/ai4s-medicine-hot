@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T17:35:18Z",
+ "updated_at": "2026-12-29T17:40:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T17:35:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 383 条；从当前候选池保留的 383 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T17:40:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 391 条；从当前候选池保留的 391 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 383,
+    "new_items": 391,
     "total_items": 900,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 9,
     "events": 0,
     "sources_total": 198,
     "sources_ok": 151
@@ -375,55 +375,6 @@
      ]
     },
     {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "m5183ee64d674",
-       "title": "人工智能预测缺铁性贫血风险",
-       "original_title": "AI prediction of risk of iron deficiency anaemia.",
-       "summary": "基于美国All of Us电子健康记录开展回顾性匹配病例对照研究，在v8数据构建医学知识库与预测模型，不重新估计直接应用于v9参与者。v8与v9队列的AUC分别为0.718与0.719，固定阈值下敏感度76%–78%、特异度55%–57%，显示无需模型更新即可保持稳定判别性能。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43251204/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5183ee64d674",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5183ee64d674.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "BMJ Health Care Inform",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 82.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "回顾性研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "mebf2386aaf65",
-       "title": "面向不同蛋白可及性的自监督血浆蛋白组表征用于前瞻性疾病预测",
-       "original_title": "Self-supervised plasma proteomic representations for prospective disease prediction across varying protein availability",
-       "summary": "开发自监督蛋白token Transformer，将观测蛋白映射为固定维表征，缺失蛋白可省略而非插补；用UKB-PPP 53,014人数据预训练并评估疾病预测。144种疾病中，全蛋白覆盖中位AUC为0.679，部分覆盖不重训为0.637，仅重训疾病模型升至0.673。",
-       "url": "https://doi.org/10.1142/9789819843022_0033",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mebf2386aaf65",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mebf2386aaf65.html",
-       "source_name": "高水平会议论文（OpenAlex）",
-       "venue": "Pacific Symposium on Biocomputing (PSB)",
-       "published_at": "2026-11-26T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 79.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "前瞻性队列研究",
-        "Conference Paper",
-        "神经网络"
-       ]
-      }
-     ]
-    },
-    {
      "name": "分子与药物设计",
      "items": [
       {
@@ -451,6 +402,33 @@
      ]
     },
     {
+     "name": "卫生系统与健康政策",
+     "items": [
+      {
+       "id": "mb826b83221d6",
+       "title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+       "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+       "summary": "by Elliott Roy-Highley, Youssof Oskrochi, Karol Basta, Samantha Field, Alisha Davies Artificial intelligence (AI) is rapidly integrating into health-influencing systems.",
+       "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
+       "source_name": "PLOS Digital Health",
+       "venue": "PLOS Digital Health",
+       "published_at": "2026-12-14T14:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "卫生系统与健康政策",
+        "横断面研究",
+        "生成式模型",
+        "机器学习"
+       ]
+      }
+     ]
+    },
+    {
      "name": "生理监测与数字健康",
      "items": [
       {
@@ -473,6 +451,33 @@
         "外部验证研究",
         "Journal Article",
         "基础模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "m5183ee64d674",
+       "title": "人工智能预测缺铁性贫血风险",
+       "original_title": "AI prediction of risk of iron deficiency anaemia.",
+       "summary": "基于美国All of Us电子健康记录开展回顾性匹配病例对照研究，在v8数据构建医学知识库与预测模型，不重新估计直接应用于v9参与者。v8与v9队列的AUC分别为0.718与0.719，固定阈值下敏感度76%–78%、特异度55%–57%，显示无需模型更新即可保持稳定判别性能。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43251204/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5183ee64d674",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5183ee64d674.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "BMJ Health Care Inform",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 82.7,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "回顾性研究",
+        "Journal Article",
+        "人工智能"
        ]
       }
      ]
@@ -1562,6 +1567,7 @@
    "m07103ef20c93",
    "m073a3890324f",
    "m07e12a690cbd",
+   "m08e231a5f4c0",
    "m09b31e411bda",
    "m09d04c1c6d19",
    "m0a52bf851845",
@@ -1588,6 +1594,7 @@
    "m14b4583e7b5b",
    "m1567b952e1b4",
    "m159c76011a17",
+   "m1797f0fc6784",
    "m17d3f5e20418",
    "m185b5f64646a",
    "m1967e12e08c6",
@@ -1634,6 +1641,7 @@
    "m3c38228ded11",
    "m3c9873f80e39",
    "m3da5eeca5066",
+   "m3db09752a5f4",
    "m3dfa2627223a",
    "m3e514bc37efd",
    "m3e7e00e0f590",
@@ -1686,10 +1694,12 @@
    "m5ddde42928e8",
    "m5dee9c2b39c3",
    "m5dfa72385fe1",
+   "m5f0d685d6eb3",
    "m5f923e75ca0b",
    "m6058c7148128",
    "m607f193da6ce",
    "m60de961be0b9",
+   "m611800550629",
    "m62487e8c3cf9",
    "m62745959865f",
    "m629a01c8555b",
@@ -1813,6 +1823,7 @@
    "mb3ae0a801e6e",
    "mb3e9b74cdc6d",
    "mb4088e90f158",
+   "mb42c319299c8",
    "mb4759d9f4c95",
    "mb501513fcd50",
    "mb6fd787786e0",
@@ -1820,6 +1831,7 @@
    "mb7755fa91069",
    "mb7ba61d42296",
    "mb7db6f01091c",
+   "mb826b83221d6",
    "mb8e6bfaefa22",
    "mb9c4a77c44b8",
    "mba4f05be9017",
@@ -1902,6 +1914,7 @@
    "meeef004edabd",
    "mef3048f6ba2f",
    "mef46aa2f2611",
+   "mefd72f7c788e",
    "mf0071dcadf58",
    "mf03597310d4f",
    "mf09daa29b22d",
@@ -10108,6 +10121,175 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mb42c319299c8",
+    "title": "Chikungunya and dengue virus infections among patients with acute febrile illness in Buhigwe district, Western Tanzania",
+    "original_title": "Chikungunya and dengue virus infections among patients with acute febrile illness in Buhigwe district, Western Tanzania",
+    "summary": "Conclusion This study demonstrates a substantial burden of RDT-based acute DENV infection and a lower but clinically relevant burden of recent CHIKV infection among patients with acute febrile illness in Buhigwe district.",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014937",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb42c319299c8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb42c319299c8.html",
+    "source_name": "PLOS Neglected Tropical Diseases",
+    "venue": "PLOS Neglected Tropical Diseases",
+    "published_at": "2026-12-28T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "横断面研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m1797f0fc6784",
+    "title": "Three-stage computer-vision pipeline for ovarian carcinoma diagnosis from transvaginal ultrasound in postmenopausal women",
+    "original_title": "Three-stage computer-vision pipeline for ovarian carcinoma diagnosis from transvaginal ultrasound in postmenopausal women",
+    "summary": "by Omer Aviv, Amit Brilant, Oshrit Hoffer, Omer Vetcher, Shai Yitzhak, Nagham Ghanayem, Ofer Markovitch, Ofer Hadar Ovarian cancer is the eighth most common and the most lethal gynaecological malignancy in women worldwide.",
+    "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001890",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1797f0fc6784",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1797f0fc6784.html",
+    "source_name": "PLOS Digital Health",
+    "venue": "PLOS Digital Health",
+    "published_at": "2026-12-22T14:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 66.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m611800550629",
+    "title": "Borrelia burgdorferi bb0164 encodes a Na + /Ca 2+ antiporter homolog with a novel role in Mn 2+ homeostasis and infectivity",
+    "original_title": "Borrelia burgdorferi bb0164 encodes a Na + /Ca 2+ antiporter homolog with a novel role in Mn 2+ homeostasis and infectivity",
+    "summary": "Hyde Borrelia burgdorferi , the Lyme disease causative agent, relies on trace metals for motility, growth, and virulence in the absence of metal transport homologues encoded in the genome.",
+    "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014385",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m611800550629",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m611800550629.html",
+    "source_name": "PLOS Pathogens",
+    "venue": "PLOS Pathogens",
+    "published_at": "2026-12-22T14:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 63.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m08e231a5f4c0",
+    "title": "Factors associated with length of hospital stay after first antivenom administration and a simple risk score in snakebite patients: A retrospective cohort study of 569 cases",
+    "original_title": "Factors associated with length of hospital stay after first antivenom administration and a simple risk score in snakebite patients: A retrospective cohort study of 569 cases",
+    "summary": "by Ke Chen, Jun Liang, Zhiyu Cao, Yushan Tang, Zanfeng Cao, Xi Liu, Zuopeng Zhang Background Snakebite envenoming is a neglected tropical disease with substantial morbidity and mortality.",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014944",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m08e231a5f4c0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m08e231a5f4c0.html",
+    "source_name": "PLOS Neglected Tropical Diseases",
+    "venue": "PLOS Neglected Tropical Diseases",
+    "published_at": "2026-12-18T14:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 69.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "外部验证研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mefd72f7c788e",
+    "title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
+    "original_title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
+    "summary": "Externally, performance dropped more for more complex physiologic representations, and adding measurement counts was associated with larger domain shift (logistic-regression AUROC change, −0.039 versus −0.059 with counts).",
+    "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001372",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mefd72f7c788e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mefd72f7c788e.html",
+    "source_name": "PLOS Digital Health",
+    "venue": "PLOS Digital Health",
+    "published_at": "2026-12-17T14:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 64.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "外部验证研究",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mb826b83221d6",
+    "title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+    "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+    "summary": "by Elliott Roy-Highley, Youssof Oskrochi, Karol Basta, Samantha Field, Alisha Davies Artificial intelligence (AI) is rapidly integrating into health-influencing systems.",
+    "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
+    "source_name": "PLOS Digital Health",
+    "venue": "PLOS Digital Health",
+    "published_at": "2026-12-14T14:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "横断面研究",
+     "生成式模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m3db09752a5f4",
+    "title": "Evaluation of manual and artificial intelligence-based p16/Ki-67 dual-stain testing for triage of HPV-positive women compared with cytology: A prospective cohort study",
+    "original_title": "Evaluation of manual and artificial intelligence-based p16/Ki-67 dual-stain testing for triage of HPV-positive women compared with cytology: A prospective cohort study",
+    "summary": "by Line Winther Gustafson, Mette Tranberg, Megan Clarke, Pia Nørgaard, Rikke Brøndum, Karen Omann Binderup, Anna Emilie Atterdag Krarup, Ellen Cunningham Ogilby, Bernd Lahrmann, Niels Grabe, Nicolas Wentzensen Background Triage of high-risk human papilloma vi…",
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005309",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3db09752a5f4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3db09752a5f4.html",
+    "source_name": "PLOS Medicine",
+    "venue": "PLOS Medicine",
+    "published_at": "2026-12-08T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 81.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "外部验证研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5f0d685d6eb3",
+    "title": "Identifying genetic regulations on immune cell type proportions and their impacts on autoimmune diseases",
+    "original_title": "Identifying genetic regulations on immune cell type proportions and their impacts on autoimmune diseases",
+    "summary": "Together, our results demonstrate that cell type proportions observed in scRNA-seq can reveal regulatory loci and offer insights into how genetic variations regulate immune cell type proportions to affect disease risk.",
+    "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5f0d685d6eb3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5f0d685d6eb3.html",
+    "source_name": "PLOS Genetics",
+    "venue": "PLOS Genetics",
+    "published_at": "2026-12-03T14:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 60.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "队列研究",
+     "单细胞组学"
     ]
    }
   ]
