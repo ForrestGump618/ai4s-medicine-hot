@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T03:40:16Z",
+ "updated_at": "2026-12-29T03:54:52Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T03:40:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 118 条；从当前候选池保留的 118 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T03:54:52Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 120 条；从当前候选池保留的 120 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 118,
-    "total_items": 825,
+    "new_items": 120,
+    "total_items": 826,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1595,6 +1595,7 @@
    "m6b9eec7eb4c8",
    "m6d257743b6e5",
    "m70ca6b802870",
+   "m71a38686481e",
    "m71e48a36b733",
    "m7393471523d9",
    "m73f1199b9f5e",
@@ -1602,6 +1603,7 @@
    "m7b0010a77361",
    "m7b2f26834dbe",
    "m7f27f2e4ec7b",
+   "m7f2e5fb25fc3",
    "m81179b8ef97e",
    "m811a835566aa",
    "m84731efc3ff7",
@@ -4168,6 +4170,50 @@
      "预印本（未经同行评议）",
      "蛋白质语言模型",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m71a38686481e",
+    "title": "基于深度学习的从头肽段测序可从常规串联质谱中区分异亮氨酸与亮氨酸",
+    "original_title": "Deep learning-based de novo peptide sequencing enables discrimination of isoleucine and leucine from conventional tandem mass spectra",
+    "summary": "研究将基于Transformer的Casanovo测序模型改造为分别预测亮氨酸与异亮氨酸，在序列相似度受控测试集上AUC达0.823（仅用序列的分类器为0.552），从头测序中亮/异亮氨酸平均精度由0.671升至0.830。谱图扰动实验与系统碎片离子分析提示局部骨架断裂强度的细微差异是判别信息来源；应用于四种独立表征的单克隆抗体时，模型正确判定了其可变区中88%的覆盖亮/异亮氨酸位点。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776900v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71a38686481e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71a38686481e.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 65.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m7f2e5fb25fc3",
+    "title": "基于Transformer蛋白嵌入与集成学习的结合亲和力预测",
+    "original_title": "Enhanced Binding Affinity Prediction via Transformer-Based Protein Embeddings and Ensemble Learning",
+    "summary": "该研究提出一种混合集成学习架构，用ProtT5蛋白序列嵌入和2048位Morgan分子指纹分别表征蛋白与配体，在Devis数据集基准上随机森林回归器表现最佳（MSE=0.5678、R²=0.6062、MAE=0.3246、Pearson相关系数=0.7787）。作者称该融合蛋白序列嵌入与离线冻结随机森林回归的方法较传统随机森林和SVR模型精度与可解释性更优，且输入要求更低。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777000v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7f2e5fb25fc3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7f2e5fb25fc3.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "神经网络"
     ]
    }
   ]
