@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T11:55:19Z",
+ "updated_at": "2026-12-29T12:00:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T11:55:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 262 条；从当前候选池保留的 262 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T12:00:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 263 条；从当前候选池保留的 263 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 262,
+    "new_items": 263,
     "total_items": 817,
     "selected_items": 20,
     "groups": 8,
@@ -507,7 +507,7 @@
      "event_id": "evt-043e44208604",
      "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
      "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-     "heat": 16.4,
+     "heat": 16.3,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1780,6 +1780,7 @@
    "md3c635d95873",
    "md44132e0e86c",
    "md4d540079c56",
+   "md5c01ecfc0bb",
    "md5fcce5f6850",
    "md8cbefa42875",
    "mdc4670976ea7",
@@ -5165,9 +5166,9 @@
    },
    {
     "id": "me29b56e7a35f",
-    "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+    "title": "基于大语言模型的多级集成学习用于非酒精性脂肪性肝病系统文献筛选：Bagging与元学习框架",
     "original_title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
-    "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive.",
+    "summary": "研究构建非酒精性脂肪性肝病系统综述的999条记录基准，提出并评估结合多提示词Bagging与元学习的LLM集成框架MLBE-LLM。多提示词Bagging提升精确率、特异度、F1和F2并降低工作量68.9%–77.5%；多LLM聚合召回率达0.950，元学习提升精确率与特异度但降低召回，AdaBoost的F1和F2最高。",
     "url": "https://arxiv.org/abs/2612.41563",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me29b56e7a35f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me29b56e7a35f.html",
@@ -5187,9 +5188,9 @@
    },
    {
     "id": "mb8e6bfaefa22",
-    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "title": "LARGE-TRE：通过大语言模型微调与遗传编程实现基于行为树的机器人任务规划",
     "original_title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
-    "summary": "The results show that LARGE-TRE generates higher-fitness task plans within seconds, whereas the baseline methods require up to several hundred seconds.",
+    "summary": "提出LARGE-TRE框架，结合大语言模型与遗传编程，从自然语言指令生成行为树机器人任务计划，并自动完成生成、评估、改进、高适应度计划收集及LLM微调。仿真移动操作任务显示其可在数秒内生成较高适应度计划，基线需数百秒；微调后能泛化至更复杂未见场景并在不确定条件下可靠运行，生成计划已在物理仿真中成功执行。",
     "url": "https://arxiv.org/abs/2612.45266",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8e6bfaefa22",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8e6bfaefa22.html",
@@ -5208,9 +5209,9 @@
    },
    {
     "id": "m9c9dc6cd7dad",
-    "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
+    "title": "大语言模型赋能的协同进化模型合并用于神经车辆路径求解器",
     "original_title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
-    "summary": "arXiv:2612.43551v1 Announce Type: new Abstract: Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities…",
+    "summary": "针对多任务车辆路径问题神经组合优化中专业化与泛化难平衡，提出LLM赋能的协同进化模型合并框架CEMM，协同进化合并算法与源模型。CEMM用LLM生成合并程序并按任务边际贡献选择，维持双角色种群；在五个VRP变体和两个骨干上优于多任务学习、模型合并基线及部分专用专家，集成推理可进一步提升。",
     "url": "https://arxiv.org/abs/2612.43551",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c9dc6cd7dad",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c9dc6cd7dad.html",
@@ -5250,9 +5251,9 @@
    },
    {
     "id": "m5c1952bf7c9e",
-    "title": "Local Equilibrium Adaptation of Foundation Models for MRI Reconstruction",
+    "title": "用于MRI重建的基础模型局部均衡自适应",
     "original_title": "Local Equilibrium Adaptation of Foundation Models for MRI Reconstruction",
-    "summary": "arXiv:2612.39993v2 Announce Type: replace Abstract: Medical foundation models (FMs) offer access to rich visual representations learned from multimodal datasets substantially larger than raw k-space datasets typically available to build MRI reconstruction mod…",
+    "summary": "提出LEAF-MRI物理感知适配框架，在冻结基础模型各解码阶段建立局部均衡，将学习修正限制于阶段成像算子的零空间，使重建状态随适配器传播并逐步纳入更多k空间数据。通过将迭代图像细化与预训练表征传播解耦，该框架仅需一次前向传播即可计算多个局部均衡。",
     "url": "https://arxiv.org/abs/2612.39993",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c1952bf7c9e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c1952bf7c9e.html",
@@ -5271,9 +5272,9 @@
    },
    {
     "id": "me6772a8bd796",
-    "title": "Machine Learning for Type 2 Diabetes Classification using Free-Living Continuous Glucose Monitoring",
+    "title": "利用自由生活连续血糖监测的2型糖尿病机器学习分类",
     "original_title": "Machine Learning for Type 2 Diabetes Classification using Free-Living Continuous Glucose Monitoring",
-    "summary": "arXiv:2612.43702v1 Announce Type: new Abstract: Continuous glucose monitoring (CGM) captures glucose dynamics during daily activities, offering an opportunity for diabetes classification outside the laboratory.",
+    "summary": "研究将CNN与可微逻辑网络结合，基于自由生活CGM记录分类2型糖尿病，并在法国/阿尔及利亚和美国外部队列验证。CNN内部及两外部队列准确率为92.9%、87.7%、90.5%，外部灵敏度62.5%和66.7%、特异度97.2%和100%；仅用高于范围时间的简化DLN准确率相近。",
     "url": "https://arxiv.org/abs/2612.43702",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6772a8bd796",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6772a8bd796.html",
@@ -5293,9 +5294,9 @@
    },
    {
     "id": "m87ce55ccae2a",
-    "title": "From Favor to Influence: Reciprocity in LLM Decision-Making",
+    "title": "从恩惠到影响：LLM决策中的互惠性",
     "original_title": "From Favor to Influence: Reciprocity in LLM Decision-Making",
-    "summary": "arXiv:2612.43661v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly used in extended interactions and multiagent settings, where they exchange information, provide advice, and jointly make decisions.",
+    "summary": "研究12个LLM的互惠性，复现社会科学经典范式，8/12模型表现出显著恩惠偏倚。多智能体中发现受惠智能体建议使修正减少14.3个百分点、有害切换增加8.2个百分点，并在安全、医疗和招聘任务中可引导决策向有益或有害方向。",
     "url": "https://arxiv.org/abs/2612.43661",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m87ce55ccae2a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m87ce55ccae2a.html",
@@ -5314,9 +5315,9 @@
    },
    {
     "id": "mb0e86b45b77b",
-    "title": "Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series",
+    "title": "时间序列基础模型的有限相对精度：近乎确定性序列诊断",
     "original_title": "Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series",
-    "summary": "arXiv:2612.44540v1 Announce Type: cross Abstract: The easiest series to forecast should be those that are almost completely determined by their past.",
+    "summary": "研究发现，18个公开基础模型和自训练Transformer在近乎确定的自回归序列上常出现可避免误差大于噪声，而Burg方法几乎不失败。无训练拟合短线性滤波并逆转后可将公开模型失败率降至1-27%，且基于模拟序列测得的精度可预测滤波何时改善首步。",
     "url": "https://arxiv.org/abs/2612.44540",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb0e86b45b77b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb0e86b45b77b.html",
@@ -5336,9 +5337,9 @@
    },
    {
     "id": "m53cb7d460dec",
-    "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+    "title": "这个智能体应走向何方？面向LLM智能体执行的路径导向测试",
     "original_title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
-    "summary": "arXiv:2612.44623v1 Announce Type: new Abstract: Path-directed testing for large language model (LLM) agents is an essential yet unmet need.",
+    "summary": "提出AgentGo，首个面向指令遵循LLM智能体的路径导向测试框架，通过编译智能体控制流图并用Z3求解分支守卫合成用户提示。在269条指令、4,808次运行中，宏目标产出率提高30.2%，发现2.07倍智能体故障并暴露727次故障运行，56.5%执行违规发生在对齐路径上。",
     "url": "https://arxiv.org/abs/2612.44623",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m53cb7d460dec",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m53cb7d460dec.html",
@@ -5358,9 +5359,9 @@
    },
    {
     "id": "m382de6e7817d",
-    "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+    "title": "抑制还是重定位？面向大语言模型遗忘的安全锚定重定位",
     "original_title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
-    "summary": "arXiv:2612.44629v1 Announce Type: new Abstract: Large language model unlearning seeks to remove unwanted knowledge without costly retraining.",
+    "summary": "研究指出主流大语言模型遗忘方法依赖抑制，但被抑制的概率质量会流向模型原top-k偏好，仍可能泄露遗忘知识，根源在于softmax归一化。为此提出安全锚定重定位（SAR），在token级显式迁移概率质量，并用类InfoNCE损失将其锚定到参考锚点，理论与实验验证其有效性。",
     "url": "https://arxiv.org/abs/2612.44629",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m382de6e7817d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m382de6e7817d.html",
@@ -5379,9 +5380,9 @@
    },
    {
     "id": "mcb68d9cf7dfa",
-    "title": "Ask to Learn: Query-Based Collaborative Reinforcement Learning",
+    "title": "提问以学习：基于查询的协作强化学习",
     "original_title": "Ask to Learn: Query-Based Collaborative Reinforcement Learning",
-    "summary": "arXiv:2610.27606v4 Announce Type: replace Abstract: Offline reinforcement learning is fundamentally limited by the coverage of the available data, while collecting additional trajectories through online exploration may be costly, unsafe, or infeasible.",
+    "summary": "离线强化学习受数据覆盖范围限制，本文研究在不直接与环境交互的情况下，通过自适应查询状态-时间对获取协作者提供的信息。针对有限时域表格问题，给出识别ε-最优策略所需额外查询的信息论下界和局部二次近似，并提出查询复杂度接近该基准的自适应查询分配算法，在合成环境、半合成药物反应及LLM智能体出租车导航任务中开展实验。",
     "url": "https://arxiv.org/abs/2610.27606",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb68d9cf7dfa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb68d9cf7dfa.html",
@@ -7394,6 +7395,26 @@
      "药物发现与药理",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "md5c01ecfc0bb",
+    "title": "Trump Signs Landmark Veterans LawâCould Some Vaccine-Injured Veterans Finally Benefit?",
+    "original_title": "Trump Signs Landmark Veterans LawâCould Some Vaccine-Injured Veterans Finally Benefit?",
+    "summary": "Trump Signs Landmark Veterans LawâCould Some Vaccine-Injured Veterans Finally Benefit?",
+    "url": "https://trialsitenews.com/p/trialsitenews/trump-signs-landmark-veterans-lawcould-some-vaccine-injured-veterans-finally-benefit-58b5b55c",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md5c01ecfc0bb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md5c01ecfc0bb.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-29T12:00:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
