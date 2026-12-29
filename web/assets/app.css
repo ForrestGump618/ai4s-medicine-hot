@@ -2577,6 +2577,10 @@ body .nav-count[hidden] { display: none; }
   .hero-card.hero-compact { padding-block: 20px; }
 }
 body .filter-panel { border: 0; padding: 0; }
+body .filter-panel .toolbar-group { min-width: 0; max-width: 100%; }
+@media (max-width: 374px) {
+  body .filter-panel .seg-btn { padding-inline: 8px; }
+}
 body .filter-panel .filter-row-topics { border-top: 0; padding-top: 2px !important; }
 body .about-grid .factor-grid > .factor-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 body .source-list .source-card { content-visibility: auto; contain-intrinsic-block-size: auto 58px; }

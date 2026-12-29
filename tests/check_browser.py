@@ -96,6 +96,12 @@ def run(browser, url, width, options):
                            ("weekly", ".weekly-page"), ("hot", ".hot-page"), ("about", ".source-card")):
         page.goto(url + "#/" + path)
         page.wait_for_selector(selector)
+        if path == "all" and width == 390:
+            page.set_viewport_size({"width": 320, "height": 768})
+            page.locator('[data-action="set-all-type"][data-value="paper"]').click()
+            page.locator('[data-action="set-all-sort"][data-value="heat"]').click()
+            assert page.evaluate("document.body.scrollWidth <= innerWidth"), "320px filter overflow"
+            page.set_viewport_size({"width": width, "height": 880})
         if not page.evaluate("document.body.scrollWidth <= innerWidth"):
             print(page.evaluate("""() => [...document.querySelectorAll('body *')].filter(x=>x.getBoundingClientRect().right>innerWidth+1).slice(0,12).map(x=>[x.className,x.getBoundingClientRect().right])"""))
             raise AssertionError(path)
