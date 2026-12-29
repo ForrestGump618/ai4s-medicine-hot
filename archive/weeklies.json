@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T23:15:15Z",
+ "updated_at": "2026-12-29T23:20:39Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T23:15:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 413 条；从当前候选池保留的 413 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T23:20:39Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 414 条；从当前候选池保留的 414 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 413,
+    "new_items": 414,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1950,6 +1950,7 @@
    "mf6f165291885",
    "mf7745391577b",
    "mf836df550fb9",
+   "mf8e14efeba6c",
    "mf90cc92d0d3e",
    "mf97600c6f53e",
    "mfcb9babb2811",
@@ -10775,6 +10776,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mf8e14efeba6c",
+    "title": "企业部署 AI 必须处理好的模型后训练，零基础教程来了！",
+    "original_title": "企业落地 AI 绕不开的模型后训练，保姆教程来了！",
+    "summary": "文章以团队AI资讯筛选为例，展示如何用Agnes Harness的后训练功能在云端微调开源小模型：2,885条数据、13分钟训练，含盲测共花4.78元，七分类准确率从53.36%升至87.63%。文中另给出业务数据准备五步法，并推荐企业以SFT+LoRA组合起步。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732095&idx=1&sn=095b0107be28da599c1c99453e612929",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf8e14efeba6c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf8e14efeba6c.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-29T14:35:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
