@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T22:45:53Z",
+ "updated_at": "2026-12-29T22:55:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T22:45:53Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 412 条；从当前候选池保留的 412 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T22:55:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 413 条；从当前候选池保留的 413 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 412,
+    "new_items": 413,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1781,6 +1781,7 @@
    "m86a6455f47b8",
    "m86f4b0460beb",
    "m879b107b65da",
+   "m87badce76561",
    "m87ce55ccae2a",
    "m888dc03fed3d",
    "m8bf9b9c1a6d7",
@@ -10753,6 +10754,27 @@
      "精准诊断与生物标志物",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m87badce76561",
+    "title": "用于跨癌种联合分子状态推断的上下文变换器框架",
+    "original_title": "A contextual transformer framework for joint molecular state inference across cancers",
+    "summary": "研究提出上下文Transformer框架，整合RNA表达、配对参考与患者测量以推断未测蛋白信号的联合分布；在21种癌症5777例中验证，1172例评估中准确性与联合似然优于三种基线。患者磷酸化蛋白测量可改善预测，目标癌种未纳入训练时参考获益更大；独立乳腺癌队列中尺度对齐后测量改善预测，监督输出适配提升联合似然。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774854v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m87badce76561",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m87badce76561.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 54.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
