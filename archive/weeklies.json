@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T12:05:18Z",
+ "updated_at": "2026-12-29T12:10:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T12:05:18Z",
+   "generated_at": "2026-12-29T12:10:20Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 264 条；从当前候选池保留的 264 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 264,
-    "total_items": 817,
+    "total_items": 819,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -5639,9 +5639,9 @@
    },
    {
     "id": "m4288769eaf49",
-    "title": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+    "title": "使用潜在流匹配训练的扩散Transformer从ECG生成PCG",
     "original_title": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
-    "summary": "arXiv:2612.41938v1 Announce Type: new Abstract: Electrocardiography (ECG) and phonocardiography (PCG) provide complementary insights into cardiac electromechanical coupling; however, the acquisition of high-fidelity, synchronized multimodal datasets is often…",
+    "summary": "研究提出以ECG为条件合成PCG波形的生成框架，用VAE将PCG压缩至潜在时间空间，扩散Transformer经整流流匹配建模其速度场，并通过自适应层归一化引入ECG条件。在EPHNOGRAM数据集上，最佳配置的谱相干度和包络相关系数优于既往LSTM结果，但波形SNR不及。",
     "url": "https://arxiv.org/abs/2612.41938",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4288769eaf49",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4288769eaf49.html",
@@ -5661,9 +5661,9 @@
    },
    {
     "id": "m674a64df4605",
-    "title": "Actuator Digital Twins for High-Speed Robot Trajectory Optimization",
+    "title": "用于高速机器人轨迹优化的执行器数字孪生",
     "original_title": "Actuator Digital Twins for High-Speed Robot Trajectory Optimization",
-    "summary": "arXiv:2612.42644v1 Announce Type: new Abstract: We optimize integer joint position commands offline to improve tracking on the first execution of a timed robot trajectory.",
+    "summary": "研究通过离线优化整数关节位置指令，利用耦合驱动位置、速度、电流环与应变波传动双编码器反馈的执行器数字孪生，提升定时机器人轨迹首次执行的跟踪精度。六轴机器人实验中，优化使空间均方根跟踪误差由0.9740降至0.0831毫米，降幅91.5%，并验证了峰值力矩需求预测。",
     "url": "https://arxiv.org/abs/2612.42644",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m674a64df4605",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m674a64df4605.html",
@@ -5682,9 +5682,9 @@
    },
    {
     "id": "maa7023d2acd8",
-    "title": "Analysis of Quantized and Efficiently Adapted Protein Language Models",
+    "title": "量化与高效适配蛋白质语言模型的分析",
     "original_title": "Analysis of Quantized and Efficiently Adapted Protein Language Models",
-    "summary": "arXiv:2610.00665v2 Announce Type: replace-cross Abstract: Background: Protein language models (PLMs) are used for sequence generation and property prediction, but their size makes fine-tuning and deployment expensive.",
+    "summary": "研究评估4比特量化和QLoRA在ESM-2、ESMC、ProtBERT、ProtT5、Ankh、Ankh3及Profluent-E1上的表现，多数模型-任务组合保留90-97%的全微调性能，GPU显存节省平均64%。bf16 LoRA与QLoRA分别恢复97.2%和97.1%的性能，提示性能损失主要源自低秩适配而非4比特量化。",
     "url": "https://arxiv.org/abs/2610.00665",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maa7023d2acd8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maa7023d2acd8.html",
@@ -5703,9 +5703,9 @@
    },
    {
     "id": "m5dee9c2b39c3",
-    "title": "Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding",
+    "title": "乳腺成像中的量子机器学习：振幅编码的比较基准与资源估算",
     "original_title": "Quantum machine learning for breast imaging: comparative benchmarks and resource estimates for amplitude encoding",
-    "summary": "arXiv:2612.06503v2 Announce Type: replace Abstract: Whether quantum machine learning brings a useful inductive bias to breast imaging is an open question, and the cost of loading images into circuits is rarely quantified.",
+    "summary": "研究在三个乳腺成像任务上精确模拟变分量子头并与匹配经典头比较，未检测到量子模型在AUROC上的优势，部分差异仅为描述性未检验均值。研究还将振幅编码电路转译至超导后端模型并拟合深度规律，外推至临床分辨率以估算图像加载成本。",
     "url": "https://arxiv.org/abs/2612.06503",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5dee9c2b39c3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5dee9c2b39c3.html",
@@ -5724,9 +5724,9 @@
    },
    {
     "id": "m1981d3059649",
-    "title": "Virtual Theranostic Trials: From Exploratory In Silico Evaluations to Prospective Precision Radiopharmaceutical Therapies",
+    "title": "虚拟诊疗试验：从探索性计算机评估到前瞻性精准放射性药物治疗",
     "original_title": "Virtual Theranostic Trials: From Exploratory In Silico Evaluations to Prospective Precision Radiopharmaceutical Therapies",
-    "summary": "arXiv:2602.10570v4 Announce Type: replace Abstract: Radiopharmaceutical therapies (RPTs) are expanding rapidly, but clinical evidence generation is limited by operational constraints and heterogeneity in radiopharmaceutical delivery, absorbed dose, and biolog…",
+    "summary": "文章将虚拟诊疗试验形式化为诊疗一体化特异性新方法学，以计算模拟对应临床试验来补充证据生成，并整合纵向定量影像与机制模型模拟替代治疗策略、预测疗效与毒性。提出涵盖探索性模拟、临床试验设计优化、患者特异性预测的前瞻性观察评估及干预性评估的四阶段转化框架。",
     "url": "https://arxiv.org/abs/2602.10570",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1981d3059649",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1981d3059649.html",
@@ -5745,9 +5745,9 @@
    },
    {
     "id": "mb4759d9f4c95",
-    "title": "Evaluating Large-Scale EEG Foundation Models: UBM, MIND-EEG, OmniEEG, and DenoLEM on the EEG-FM-Compass Benchmark",
+    "title": "大规模脑电基础模型评估：UBM、MIND-EEG、OmniEEG与DenoLEM在EEG-FM-Compass基准上的比较",
     "original_title": "Evaluating Large-Scale EEG Foundation Models: UBM, MIND-EEG, OmniEEG, and DenoLEM on the EEG-FM-Compass Benchmark",
-    "summary": "arXiv:2612.20103v5 Announce Type: replace-cross Abstract: Electroencephalography (EEG) foundation models aim to transfer across acquisition systems and task paradigms with little or no subject-specific calibration.",
+    "summary": "该研究在EEG-FM-Compass上系统比较UBM、MIND-EEG、OmniEEG和DenoLEM，覆盖13个数据集、9类范式及跨被试与少样本设置。20个基础模型中UBM-Base、OmniEEG、DenoLEM、MIND-EEG-Large总平均排名前四；全部28种方法中OmniEEG居首，且OmniEEG领先跨被试、UBM-Base领先少样本。",
     "url": "https://arxiv.org/abs/2612.20103",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4759d9f4c95",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4759d9f4c95.html",
@@ -5766,9 +5766,9 @@
    },
    {
     "id": "md18f83c84a9d",
-    "title": "Physics-Based Actuator Digital Twins for Predicting Joint Motion and Drive Current Across Payloads",
+    "title": "基于物理的执行器数字孪生：预测不同负载下的关节运动与驱动电流",
     "original_title": "Physics-Based Actuator Digital Twins for Predicting Joint Motion and Drive Current Across Payloads",
-    "summary": "arXiv:2612.42625v1 Announce Type: new Abstract: Changing a robot's payload alters both the motion of its joints and the current drawn by its drives, even when the position commands remain identical.",
+    "summary": "研究构建基于物理的执行器数字孪生，用整数位置指令预测关节运动与驱动电流，并以六轴机械臂柔性多体模型耦合六个执行器模型。留出动作中位置和电流预测误差为5.36计数（64.3 μrad）与0.382 A；加入4.236 kg末端组件后，位置误差由13.61降至6.77计数，电流误差由1.464降至0.471 A。",
     "url": "https://arxiv.org/abs/2612.42625",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md18f83c84a9d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md18f83c84a9d.html",
@@ -5787,9 +5787,9 @@
    },
    {
     "id": "me2258c868232",
-    "title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
+    "title": "面向单域抗体的序列原生基础模型：表征与设计",
     "original_title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
-    "summary": "arXiv:2612.44950v1 Announce Type: new Abstract: Single-domain antibodies combine compact molecular architectures with remarkable functional diversity, yet the principles governing the development of foundation models for these molecules remain poorly understo…",
+    "summary": "研究构建含约1.38亿条独特单域抗体序列的DualHCAb-138M，并开发300M、600M、6B参数的VHHlex编码器及检索增强的VHHlex-RAR-600M。三款单序列VHHlex在20项任务的VHHCompass基准上均优于14个公开基线，领域特化在60组匹配模型-任务比较中的50组提升表现，但仅6项任务随模型增大单调改善。",
     "url": "https://arxiv.org/abs/2612.44950",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me2258c868232",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me2258c868232.html",
@@ -5809,9 +5809,9 @@
    },
    {
     "id": "m62745959865f",
-    "title": "Efficient Physiological Prior-Driven Label Refinement for Cross-Subject EEG Emotion Recognition",
+    "title": "高效生理先验驱动的标签精炼用于跨被试脑电情绪识别",
     "original_title": "Efficient Physiological Prior-Driven Label Refinement for Cross-Subject EEG Emotion Recognition",
-    "summary": "arXiv:2607.15566v3 Announce Type: replace Abstract: Electroencephalography (EEG)-based emotion recognition captures affective neural signals with high temporal precision, but cross-subject variability and label noise remain critical challenges to its practica…",
+    "summary": "研究提出即插即用、免调参的PhyDA框架，结合神经生理先验与数据驱动标签精炼：PhyNQ利用频谱斜率生成被试特异噪声评分，DALR据此作为污染比例驱动无需额外训练的标签精炼。在DEAP、SEED、SEED-IV三个数据集和七种骨干架构的严格留一被试交叉验证中，PhyDA持续显著优于通用方法等对照。",
     "url": "https://arxiv.org/abs/2607.15566",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m62745959865f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m62745959865f.html",
@@ -5830,9 +5830,9 @@
    },
    {
     "id": "ma57067bb191b",
-    "title": "Measuring molecular recoverability in pathology foundation models",
+    "title": "衡量病理基础模型中的分子可恢复性",
     "original_title": "Measuring molecular recoverability in pathology foundation models",
-    "summary": "arXiv:2612.43722v1 Announce Type: new Abstract: Benchmarks compare pathology foundation models by the performance of classifiers trained on their embeddings.",
+    "summary": "研究提出PathMI框架，以稀疏自适应、基于边缘似然的方式操作性测量特定病理表征中的分子可恢复性，区分已表征、增量和可用可恢复性。对693例TCGA患者、3种分子状态、4个模型和192种配置的分析显示，可恢复性随分析表征变化，且许多模型差异相对测量变异性较小。",
     "url": "https://arxiv.org/abs/2612.43722",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma57067bb191b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma57067bb191b.html",
