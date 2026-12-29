@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:30:20Z",
+ "updated_at": "2026-12-29T18:35:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:30:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 395 条；从当前候选池保留的 395 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T18:35:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 398 条；从当前候选池保留的 398 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 395,
+    "new_items": 398,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 151
+    "sources_ok": 150
    },
    "sections": [
     {
@@ -1620,6 +1620,7 @@
    "m2b7d5f012144",
    "m2bbf2a0f9790",
    "m2cfa9c3cd481",
+   "m2d1734160a52",
    "m2db2b79957a2",
    "m301fdaca3304",
    "m30af4252c3f7",
@@ -1721,6 +1722,7 @@
    "m6b702cd1fc96",
    "m6b8f42863d3f",
    "m6b9eec7eb4c8",
+   "m6bd133ae6cee",
    "m6d1dc9a1d991",
    "m6d257743b6e5",
    "m6d6ffc351642",
@@ -1894,6 +1896,7 @@
    "me0af63c0f316",
    "me1d19e449c41",
    "me2258c868232",
+   "me2271d5277e2",
    "me29b56e7a35f",
    "me44becaade28",
    "me486758ba1de",
@@ -10379,6 +10382,70 @@
      "外部验证研究",
      "深度学习",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m6bd133ae6cee",
+    "title": "从多模态到全模态：Omni-Agent开源，让Claude Code、Codex等SOTA Agent感知任意模态",
+    "original_title": "从多模态到全模态：Omni-Agent开源，让Claude Code、Codex等SOTA Agent感知任意模态",
+    "summary": "开源全模态Agent框架Omni-Agent，可作为插件接入Claude Code、Codex、Cursor等现有SOTA Agent，无需重训基座模型即可补齐全模态感知能力。论文梳理126种模态，在三个GPT模型和七个开源模型上接入后均获提升，最难测试中GPT-6.2-sol配置准确率达96.9%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668855&idx=1&sn=e6bcafcda25e00a0a38ce72eefba7d4c",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6bd133ae6cee",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6bd133ae6cee.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2026-12-29T13:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m2d1734160a52",
+    "title": "减少2级组前列腺癌过度治疗的多模态AI模型",
+    "original_title": "Multimodal AI models for reducing overtreatment of grade group 2 prostate cancer",
+    "summary": "研究提出多模态AI系统，将表格模型预测与标准化临床笔记整合后输入预训练大语言模型，输出调整后的概率。在263例GG2前列腺癌患者队列中，预测一年内干预的AUC为0.86，显著优于XGBoost（0.80）及无临床笔记版本（0.79）。",
+    "url": "https://doi.org/10.64898/2026.12.28.26371631",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2d1734160a52",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2d1734160a52.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 80.1,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "me2271d5277e2",
+    "title": "从疾病易感性到诊断易感性：电子健康记录遗传学的扩展视角",
+    "original_title": "From disease liability to diagnosis liability: an expanded view of electronic health record genetics",
+    "summary": "提出诊断易感性阈值模型，认为诊断同时取决于疾病易感性和可遗传的医疗参与度，其相对贡献由疾病与诊断的一致性决定。利用EHR方法因子分离医疗参与度与共享疾病易感性，并在FinnGen、百万退伍军人计划和BioBank Japan中验证。",
+    "url": "https://doi.org/10.64898/2026.12.28.26371650",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me2271d5277e2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me2271d5277e2.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 57.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
