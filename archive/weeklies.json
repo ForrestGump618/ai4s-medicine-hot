@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T13:35:19Z",
+ "updated_at": "2026-12-29T13:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T13:35:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 268 条；从当前候选池保留的 268 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T13:40:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 269 条；从当前候选池保留的 269 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 268,
+    "new_items": 269,
     "total_items": 819,
     "selected_items": 20,
     "groups": 8,
@@ -1687,6 +1687,7 @@
    "m7b0010a77361",
    "m7b2f26834dbe",
    "m7c568e44bf96",
+   "m7da665f0680b",
    "m7e87307aa80b",
    "m7f27f2e4ec7b",
    "m7f2e5fb25fc3",
@@ -7486,9 +7487,9 @@
    },
    {
     "id": "m3da5eeca5066",
-    "title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
+    "title": "FDA批准BIOTRONIK Neuro的Prospera® RM+脊髓刺激器，可自动每日监测活动",
     "original_title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
-    "summary": "The first and only SCS to give physicians automatic, objective, daily visibility to physical activity data without requiring wearable devices or manual activity tracking LAKE OSWEGO, Ore., Dec. 29, 2026 /PRNewswire/ -- BIOTRONIK Neuro today announced U.S. Foo…",
+    "summary": "FDA批准BIOTRONIK Neuro的Prospera® RM+脊髓刺激器（SCS），这是首个且唯一无需可穿戴设备或手动活动记录、即可自动为医生提供每日客观身体活动数据的SCS。该消息于2026年12月29日发布。",
     "url": "https://www.prnewswire.com/news-releases/fda-approves-biotronik-neuros-prospera-rm-a-spinal-cord-stimulator-scs-with-automatic-daily-activity-monitoring-302975541.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3da5eeca5066",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3da5eeca5066.html",
@@ -7506,9 +7507,9 @@
    },
    {
     "id": "mef3048f6ba2f",
-    "title": "FibroBiologics Announces Voluntary Transition of Common Stock to OTC Market",
+    "title": "FibroBiologics宣布普通股自愿转至OTC市场",
     "original_title": "FibroBiologics Announces Voluntary Transition of Common Stock to OTC Market",
-    "summary": "Strategic move aligned with management team's focus on clinical trial execution and pipeline advancement HOUSTON, Dec. 29, 2026 /PRNewswire/ -- FibroBiologics, Inc. (formerly Nasdaq: FBLG) (\"FibroBiologics\" or the \"Company\"), a clinical-stage biotechnology co…",
+    "summary": "临床阶段生物技术公司FibroBiologics宣布其普通股自愿从纳斯达克转至OTC市场交易，该战略举措与公司聚焦临床试验执行和管线推进相一致。公司称拥有325项以上已授权专利。",
     "url": "https://www.prnewswire.com/news-releases/fibrobiologics-announces-voluntary-transition-of-common-stock-to-otc-market-302975583.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mef3048f6ba2f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mef3048f6ba2f.html",
@@ -7522,6 +7523,27 @@
     "tags": [
      "临床研究与真实世界证据",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m7da665f0680b",
+    "title": "超越胃癌：Signet的SIGX1094显示卵巢癌早期活性，肺癌联合试验获2/3期许可",
+    "original_title": "Beyond Gastric Cancer: Signet's SIGX1094, First Clinical Candidate from Its Organoid+AI Collaboration with XtalPi, Shows Early Ovarian Cancer Activity as Lung Cancer Combination Trial Gains Phase 2/3 Clearance",
+    "summary": "Signet与XtalPi基于类器官+AI合作开发的首个临床候选药SIGX1094，在晚期高级别浆液性卵巢癌患者的1期单药治疗中实现约20%靶病灶缩小及循环肿瘤DNA清除。该药肺癌联合用药的2/3期试验已获许可，使项目超越其最初的弥漫性胃癌研究重点。",
+    "url": "https://www.prnewswire.com/news-releases/beyond-gastric-cancer-signets-sigx1094-first-clinical-candidate-from-its-organoidai-collaboration-with-xtalpi-shows-early-ovarian-cancer-activity-as-lung-cancer-combination-trial-gains-phase-23-clearance-302975838.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7da665f0680b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7da665f0680b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T13:35:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "news",
+    "score": 62.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "精准诊断与生物标志物",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
