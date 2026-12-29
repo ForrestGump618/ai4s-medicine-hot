@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T23:25:16Z",
+ "updated_at": "2026-12-29T23:40:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T23:25:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 415 条；从当前候选池保留的 415 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T23:40:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 416 条；从当前候选池保留的 416 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 415,
+    "new_items": 416,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1746,6 +1746,7 @@
    "m73ddfa1900c8",
    "m73e23d52aa3b",
    "m73f1199b9f5e",
+   "m75050c5ef6d5",
    "m7724cef1dc47",
    "m78303c83c306",
    "m786149b2adcb",
@@ -10817,6 +10818,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m75050c5ef6d5",
+    "title": "新冠疫苗受审视：692例不良事件、心脏并发症与逐渐消退的抗体优势——COV-BOOST补充数据揭示的内容",
+    "original_title": "COVID-19 Shot Under Scrutiny: 692 Adverse Events, Cardiac Complications and a Fading Antibody AdvantageâWhat COV-BOOSTâs Supplemental Data Reveal",
+    "summary": "该报道审视新冠疫苗接种情况，聚焦692例不良事件与心脏并发症。COV-BOOST试验的补充数据还提示，加强免疫的抗体优势可能逐渐消退。",
+    "url": "https://trialsitenews.com/p/trialsitenews/covid-19-shot-under-scrutiny-692-adverse-events-cardiac-complications-and-a-fading-antibody-advantagewhat-cov-boosts-supplemental-data-reveal-97726430",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m75050c5ef6d5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m75050c5ef6d5.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-29T23:40:16Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 45.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
      "公开新闻 / 机构动态"
     ]
    }
