@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T03:54:52Z",
+ "updated_at": "2026-12-29T03:56:04Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T03:54:52Z",
+   "generated_at": "2026-12-29T03:56:04Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 120 条；从当前候选池保留的 120 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 120,
@@ -4174,9 +4174,9 @@
    },
    {
     "id": "m71a38686481e",
-    "title": "基于深度学习的从头肽段测序可从常规串联质谱中区分异亮氨酸与亮氨酸",
+    "title": "深度学习从头肽段测序可从常规串联质谱区分异亮氨酸与亮氨酸",
     "original_title": "Deep learning-based de novo peptide sequencing enables discrimination of isoleucine and leucine from conventional tandem mass spectra",
-    "summary": "研究将基于Transformer的Casanovo测序模型改造为分别预测亮氨酸与异亮氨酸，在序列相似度受控测试集上AUC达0.823（仅用序列的分类器为0.552），从头测序中亮/异亮氨酸平均精度由0.671升至0.830。谱图扰动实验与系统碎片离子分析提示局部骨架断裂强度的细微差异是判别信息来源；应用于四种独立表征的单克隆抗体时，模型正确判定了其可变区中88%的覆盖亮/异亮氨酸位点。",
+    "summary": "亮氨酸与异亮氨酸质量相同，常规串联质谱长期难以区分；作者改造Transformer模型Casanovo分别预测二者，受控测试集AUC为0.823（仅序列分类器0.552），无限制从头测序平均精度由0.671升至0.830。谱图扰动和碎片离子分析提示局部主链碎裂强度差异提供信息，四种单克隆抗体可变区中88%覆盖位点判定正确。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776900v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71a38686481e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71a38686481e.html",
@@ -4196,9 +4196,9 @@
    },
    {
     "id": "m7f2e5fb25fc3",
-    "title": "基于Transformer蛋白嵌入与集成学习的结合亲和力预测",
+    "title": "利用Transformer蛋白嵌入和集成学习提升结合亲和力预测",
     "original_title": "Enhanced Binding Affinity Prediction via Transformer-Based Protein Embeddings and Ensemble Learning",
-    "summary": "该研究提出一种混合集成学习架构，用ProtT5蛋白序列嵌入和2048位Morgan分子指纹分别表征蛋白与配体，在Devis数据集基准上随机森林回归器表现最佳（MSE=0.5678、R²=0.6062、MAE=0.3246、Pearson相关系数=0.7787）。作者称该融合蛋白序列嵌入与离线冻结随机森林回归的方法较传统随机森林和SVR模型精度与可解释性更优，且输入要求更低。",
+    "summary": "研究提出混合集成学习架构，用ProtT5蛋白嵌入和Morgan指纹表征蛋白与配体，预测结合亲和力；在Devis数据集上随机森林回归器表现最佳，MSE=0.5678、R²=0.6062、MAE=0.3246、Pearson=0.7787。该方法结合蛋白序列嵌入与离线冻结随机森林回归，并采用随机搜索调参，较基础随机森林和SVR模型精度更高、可解释性更好且输入要求更简单。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777000v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7f2e5fb25fc3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7f2e5fb25fc3.html",
