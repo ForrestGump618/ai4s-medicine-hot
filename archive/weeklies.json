@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:55:18Z",
+ "updated_at": "2026-12-29T19:00:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:55:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 399 条；从当前候选池保留的 399 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T19:00:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 400 条；从当前候选池保留的 400 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 399,
+    "new_items": 400,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 150
+    "sources_ok": 149
    },
    "sections": [
     {
@@ -1568,6 +1568,7 @@
    "m073a3890324f",
    "m07e12a690cbd",
    "m08e231a5f4c0",
+   "m098d3af5f28a",
    "m09b31e411bda",
    "m09d04c1c6d19",
    "m0a52bf851845",
@@ -10468,6 +10469,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m098d3af5f28a",
+    "title": "COG4与Syntaxin 5间的保守界面是高尔基体内膜转运所必需的",
+    "original_title": "A Conserved Interface Between COG4 and Syntaxin 5 Is Essential for Intra-Golgi Membrane Trafficking",
+    "summary": "研究鉴定出COG4与Qa-SNARE Syntaxin 5之间的功能界面，COG4 C端可与STX5共沉淀，模型显示其MUN-C样亚结构域接触STX5的Ha-Hb环及连接区。破坏该界面会损害糖基化、GS15定位、COG3回收及高尔基体形态，提示COG4-STX5界面将囊泡系留与有效SNARE组装偶联。",
+    "url": "https://doi.org/10.64898/2026.11.19.767949",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m098d3af5f28a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m098d3af5f28a.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
