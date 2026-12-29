@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T10:20:14Z",
+ "updated_at": "2026-12-29T10:25:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T10:20:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 136 条；从当前候选池保留的 136 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T10:25:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 137 条；从当前候选池保留的 137 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 136,
-    "total_items": 825,
+    "new_items": 137,
+    "total_items": 826,
     "selected_items": 20,
-    "groups": 7,
+    "groups": 8,
     "events": 0,
     "sources_total": 187,
     "sources_ok": 144
@@ -281,76 +281,6 @@
      ]
     },
     {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "m5c7cd346e4aa",
-       "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
-       "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
-       "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "ChemMedChem",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 76.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "m24a31cee5157",
-       "title": "ViroBind：面向病毒的冷启动化合物-蛋白相互作用建模用于靶点中心抗病毒候选优先级排序",
-       "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
-       "summary": "ViroBind整合多视角分子描述符、蛋白语言模型、病毒域适应、灰标签弱监督和靶点中心排序，用于新病毒靶点候选化合物优先级评估。严格支架簇冷蛋白划分下平均AUROC为0.769、AUPRC为0.775、Precision@10为0.499；外部验证AUROC为0.918。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Chem Inf Model",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 75.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "外部验证研究",
-        "Journal Article",
-        "蛋白质语言模型"
-       ]
-      },
-      {
-       "id": "m403fcf6561a9",
-       "title": "A社无底线！白嫖开源工具后封作者，AlphaFold2作者质疑Claude泄密",
-       "original_title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-       "summary": "Anthropic被指免费使用学者开源工具Foldseek等并申请专利，却封禁AlphaFold2合著者Martin Steinegger的基础科研提问，其科研白名单申请也久未获批。该学者宣布实验室弃用Claude，事件进一步助推“DeClaude”讨论。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973949&idx=2&sn=7775b45f5209b874d0b720afea8a9a47",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m403fcf6561a9",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m403fcf6561a9.html",
-       "source_name": "微信公众号 · 量子位",
-       "venue": "微信公众号 · 量子位",
-       "published_at": "2026-12-29T04:31:00Z",
-       "group": "分子与药物设计",
-       "type": "news",
-       "score": 69.5,
-       "score_label": "机构/产业动态",
-       "tags": [
-        "分子与药物设计",
-        "公开新闻 / 机构动态",
-        "大语言模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -422,6 +352,55 @@
      ]
     },
     {
+     "name": "分子与药物设计",
+     "items": [
+      {
+       "id": "m5c7cd346e4aa",
+       "title": "机器学习方法预测酪氨酸酶抑制效应的应用",
+       "original_title": "Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.",
+       "summary": "研究构建基于KNIME的机器学习流程，用五种分子指纹与三种算法预测化合物对双孢蘑菇酪氨酸酶的抑制活性，并用分子对接分析活性命中物的结合模式。该模型表现良好，有望与基于结构的方法结合，用于发现新型酪氨酸酶抑制剂。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43242325/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c7cd346e4aa",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c7cd346e4aa.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "ChemMedChem",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 76.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m24a31cee5157",
+       "title": "ViroBind：面向病毒的冷启动化合物-蛋白相互作用建模用于靶点中心抗病毒候选优先级排序",
+       "original_title": "ViroBind: Virus-Oriented Cold-Start Compound-Protein Interaction Modeling for Target-Centered Antiviral Candidate Prioritization.",
+       "summary": "ViroBind整合多视角分子描述符、蛋白语言模型、病毒域适应、灰标签弱监督和靶点中心排序，用于新病毒靶点候选化合物优先级评估。严格支架簇冷蛋白划分下平均AUROC为0.769、AUPRC为0.775、Precision@10为0.499；外部验证AUROC为0.918。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244750/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24a31cee5157",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24a31cee5157.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "分子与药物设计",
+       "type": "paper",
+       "score": 75.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "分子与药物设计",
+        "外部验证研究",
+        "Journal Article",
+        "蛋白质语言模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "疾病管理与治疗决策",
      "items": [
       {
@@ -466,6 +445,32 @@
         "横断面研究",
         "Journal Article",
         "深度学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "m5614c20ecf1f",
+       "title": "大脑AI模型有多像人？自然观看时计算皮层动态选择性与在体EEG趋同",
+       "original_title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
+       "summary": "研究检验Meta TRIBE v2模拟的皮层动态是否与独立EEG趋同：两项研究共69人观看10和8个预告片，基于2152个1秒窗口评估。最明显为视觉运动：17/18个预告片中TRIBE运动-视觉活动与枕区β负相关（合并r=-.215），控制运动能量后仍相关；逐帧视觉变化也追踪早期视觉TRIBE反应和枕区θ。",
+       "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5614c20ecf1f",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5614c20ecf1f.html",
+       "source_name": "bioRxiv · Neuroscience",
+       "venue": "bioRxiv · Neuroscience",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "preprint",
+       "score": 77.2,
+       "score_label": "预印本",
+       "tags": [
+        "生理监测与数字健康",
+        "预印本（未经同行评议）",
+        "基础模型"
        ]
       }
      ]
@@ -1586,6 +1591,7 @@
    "m4e435b5dd554",
    "m4ea5a2605c20",
    "m50511fb41252",
+   "m5614c20ecf1f",
    "m56829d58e992",
    "m57b88adce8c8",
    "m5887887e2fc8",
@@ -4567,6 +4573,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m5614c20ecf1f",
+    "title": "大脑AI模型有多像人？自然观看时计算皮层动态选择性与在体EEG趋同",
+    "original_title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
+    "summary": "研究检验Meta TRIBE v2模拟的皮层动态是否与独立EEG趋同：两项研究共69人观看10和8个预告片，基于2152个1秒窗口评估。最明显为视觉运动：17/18个预告片中TRIBE运动-视觉活动与枕区β负相关（合并r=-.215），控制运动能量后仍相关；逐帧视觉变化也追踪早期视觉TRIBE反应和枕区θ。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5614c20ecf1f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5614c20ecf1f.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 77.2,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
