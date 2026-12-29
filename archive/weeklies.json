@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:25:17Z",
+ "updated_at": "2026-12-29T16:30:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,21 +14,43 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:25:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 305 条；从当前候选池保留的 305 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T16:30:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 326 条；从当前候选池保留的 326 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 305,
-    "total_items": 820,
+    "new_items": 326,
+    "total_items": 852,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 141
+    "sources_ok": 145
    },
    "sections": [
     {
      "name": "临床推理与决策支持",
      "items": [
+      {
+       "id": "m63aa7663098d",
+       "title": "本体驱动的软件工程：利用大语言模型构建工程生物学知识图谱",
+       "original_title": "Ontology-driven software engineering using LLMs for knowledge graphs in engineering biology",
+       "summary": "提出一种本体驱动方法，利用大语言模型为知识图谱创建面向用户的软件库；建立本体到语言框架以系统映射领域术语与图结构，并以最新SBOL标准构建本体、生成sbol-script库。",
+       "url": "https://doi.org/10.1093/bioinformatics/btag959",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m63aa7663098d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m63aa7663098d.html",
+       "source_name": "Crossref · 医学信息学与影像",
+       "venue": "Bioinformatics",
+       "published_at": "2026-12-23T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 85.7,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
       {
        "id": "m37f740617d47",
        "title": "发布可信赖人工智能生物信息学工具的十条快速建议",
@@ -90,27 +112,6 @@
         "临床推理与决策支持",
         "模型验证研究",
         "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m02c7b1e8d5e1",
-       "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
-       "original_title": "Clinical prediction models written by a large language model without patient data: a frozen evaluation in the International Stroke Trial",
-       "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-       "url": "https://arxiv.org/abs/2612.42073",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m02c7b1e8d5e1",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m02c7b1e8d5e1.html",
-       "source_name": "arXiv cs.LG",
-       "venue": "arXiv cs.LG",
-       "published_at": "2026-12-29T05:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "preprint",
-       "score": 77.2,
-       "score_label": "预印本",
-       "tags": [
-        "临床推理与决策支持",
-        "预印本（未经同行评议）",
         "大语言模型"
        ]
       }
@@ -210,6 +211,77 @@
      ]
     },
     {
+     "name": "基因组、单细胞与多组学",
+     "items": [
+      {
+       "id": "me8573ebfc4af",
+       "title": "基于单细胞转录组学的患者分类可解释预测建模",
+       "original_title": "Interpretable Predictive Modeling for Patient Classification From Single-Cell Transcriptomics.",
+       "summary": "介绍singleDeep端到端深度学习框架，用于从单细胞转录组数据预测样本表型并分析基因贡献。以11例干燥综合征患者和14例健康对照为例，描述数据准备、各细胞群神经网络训练、模型评估及基因重要性评分。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249539/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8573ebfc4af",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8573ebfc4af.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Bio Protoc",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 88.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "外部验证研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "m0c050f0867a4",
+       "title": "整合单细胞转录组与加权基因共表达网络分析识别间质性膀胱炎的T细胞相关诊断标志物及药物重定位候选物",
+       "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
+       "summary": "该研究整合单细胞与批量转录组、WGCNA和机器学习，分析间质性膀胱炎/膀胱疼痛综合征膀胱组织，构建10基因诊断模型（AUC 0.865）并筛选关键基因和候选药物。T细胞亚群分析显示关键基因沿伪时间动态表达，计算机基因扰动提示EPS15和NCK1等与白细胞聚集及炎症信号相关。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "PLoS One",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 83.3,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "外部验证研究",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "mc960d3de49e6",
+       "title": "以单细胞转录组为条件生成抗原特异性功能T细胞受体",
+       "original_title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome",
+       "summary": "提出生成模型TCR-GACGen，以基因表达谱和抗原特异性为条件生成TCR候选；采用门控注意力衔接连续表达谱与离散TCR序列，并用双向解码器和句法平滑提升多样性、减少分布偏差。",
+       "url": "https://doi.org/10.1093/bioinformatics/btag950",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc960d3de49e6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc960d3de49e6.html",
+       "source_name": "Crossref · 医学信息学与影像",
+       "venue": "Bioinformatics",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 82.5,
+       "score_label": "编辑精选",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "同行评议研究",
+        "Journal Article",
+        "生成式模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "疾病管理与治疗决策",
      "items": [
       {
@@ -277,28 +349,6 @@
         "基础模型",
         "图神经网络"
        ]
-      },
-      {
-       "id": "m06318087d79b",
-       "title": "基于分组GOSLON-Yardstick的唇腭裂患者颌面生长分析深度学习模型",
-       "original_title": "Deep Learning in Analysis of Maxillofacial Growth: Model Based on the Grouped GOSLON-Yardstick for Patients With Cleft Lip and Palate.",
-       "summary": "横断面研究使用589张单侧唇腭裂口内扫描图像开发并验证CNN模型，按分组GOSLON Yardstick指数分类。VGG16表现最佳，准确率0.90、F1分数0.89；与两名正畸专家评估的kappa系数为0.983。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244867/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06318087d79b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06318087d79b.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Cleft Palate Craniofac J",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 76.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "横断面研究",
-        "Journal Article",
-        "深度学习"
-       ]
       }
      ]
     },
@@ -346,55 +396,6 @@
         "医学影像与计算病理",
         "在研临床试验登记",
         "深度学习",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "基因组、单细胞与多组学",
-     "items": [
-      {
-       "id": "me8573ebfc4af",
-       "title": "基于单细胞转录组学的患者分类可解释预测建模",
-       "original_title": "Interpretable Predictive Modeling for Patient Classification From Single-Cell Transcriptomics.",
-       "summary": "介绍singleDeep端到端深度学习框架，用于从单细胞转录组数据预测样本表型并分析基因贡献。以11例干燥综合征患者和14例健康对照为例，描述数据准备、各细胞群神经网络训练、模型评估及基因重要性评分。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43249539/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8573ebfc4af",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8573ebfc4af.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Bio Protoc",
-       "published_at": "2026-12-20T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 88.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "外部验证研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "m0c050f0867a4",
-       "title": "整合单细胞转录组与加权基因共表达网络分析识别间质性膀胱炎的T细胞相关诊断标志物及药物重定位候选物",
-       "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
-       "summary": "该研究整合单细胞与批量转录组、WGCNA和机器学习，分析间质性膀胱炎/膀胱疼痛综合征膀胱组织，构建10基因诊断模型（AUC 0.865）并筛选关键基因和候选药物。T细胞亚群分析显示关键基因沿伪时间动态表达，计算机基因扰动提示EPS15和NCK1等与白细胞聚集及炎症信号相关。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "PLoS One",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 83.3,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "外部验证研究",
-        "Journal Article",
         "机器学习"
        ]
       }
@@ -1557,6 +1558,7 @@
    "m06cacd55f3d7",
    "m06dc9c7d9ca4",
    "m07103ef20c93",
+   "m073a3890324f",
    "m07e12a690cbd",
    "m09b31e411bda",
    "m09d04c1c6d19",
@@ -1576,6 +1578,7 @@
    "m135a38ca9f94",
    "m135fa2321a67",
    "m139f11610848",
+   "m13e16eea5096",
    "m142c45d3687e",
    "m14b4583e7b5b",
    "m159c76011a17",
@@ -1606,14 +1609,18 @@
    "m30af4252c3f7",
    "m31e518c45010",
    "m32c4c52907bd",
+   "m32e8c04bb511",
    "m335e97d878fb",
    "m336a754e3a43",
+   "m3465f38650ba",
    "m34f7b46d48ca",
    "m35c8814901d8",
    "m363fb0877f6d",
    "m368087bd9e23",
    "m36ee3bb7fc30",
+   "m37073b75d3ee",
    "m37f740617d47",
+   "m381892e4b2ec",
    "m382de6e7817d",
    "m3931d62a8e70",
    "m3c9873f80e39",
@@ -1625,6 +1632,7 @@
    "m403fcf6561a9",
    "m40afbdc06806",
    "m4147fe3e2c32",
+   "m42378108423d",
    "m4288769eaf49",
    "m4697eb1af8ed",
    "m4746670a61e3",
@@ -1643,12 +1651,15 @@
    "m4f31a1f3d2c5",
    "m50511fb41252",
    "m53cb7d460dec",
+   "m54721e25daf0",
+   "m55a2f96c2009",
    "m5614c20ecf1f",
    "m56829d58e992",
    "m569bb9a10401",
    "m57b88adce8c8",
    "m5887887e2fc8",
    "m594bc088cd86",
+   "m59c8371cc7f3",
    "m5a02d61a7219",
    "m5ab223c0292e",
    "m5c1952bf7c9e",
@@ -1656,14 +1667,17 @@
    "m5c7cd346e4aa",
    "m5ddde42928e8",
    "m5dee9c2b39c3",
+   "m5dfa72385fe1",
    "m5f923e75ca0b",
    "m6058c7148128",
    "m607f193da6ce",
    "m60de961be0b9",
    "m62745959865f",
    "m629a01c8555b",
+   "m6326cdae47ec",
    "m6381925c6cee",
    "m638552db6d90",
+   "m63aa7663098d",
    "m652449832d0c",
    "m66b7e142ae3e",
    "m66b9e90ff966",
@@ -1672,6 +1686,7 @@
    "m6a4ce9c84f8d",
    "m6ac66d9dcf2a",
    "m6b702cd1fc96",
+   "m6b8f42863d3f",
    "m6b9eec7eb4c8",
    "m6d1dc9a1d991",
    "m6d257743b6e5",
@@ -1692,6 +1707,7 @@
    "m7b2f26834dbe",
    "m7c22999029f1",
    "m7c568e44bf96",
+   "m7d3716353c49",
    "m7da665f0680b",
    "m7e87307aa80b",
    "m7f27f2e4ec7b",
@@ -1709,6 +1725,7 @@
    "m85a042b2a5d4",
    "m863f6188d3a0",
    "m86a6455f47b8",
+   "m86f4b0460beb",
    "m879b107b65da",
    "m87ce55ccae2a",
    "m8bf9b9c1a6d7",
@@ -1731,6 +1748,7 @@
    "m9ec9cabcd427",
    "m9ed4fd3308e5",
    "m9f1577529820",
+   "m9fcd99ca26e4",
    "ma11c95e31b84",
    "ma1d837d5649e",
    "ma209b3863fd0",
@@ -1751,6 +1769,7 @@
    "mae6e60116454",
    "mae8f348c1a74",
    "maeb4ea31288e",
+   "mb0242e49aae6",
    "mb09773a68c5b",
    "mb0e86b45b77b",
    "mb1378f806f12",
@@ -1780,9 +1799,11 @@
    "mc6fbd4fc5538",
    "mc82c89de5df0",
    "mc9386d730815",
+   "mc960d3de49e6",
    "mc97d50bfd8ab",
    "mcb408916cd47",
    "mcb68d9cf7dfa",
+   "mcc2b29ad65db",
    "mcc9bfc1bac40",
    "mce47131b2949",
    "mcec95783f1e5",
@@ -1837,6 +1858,7 @@
    "mf69f76a45eca",
    "mf6f165291885",
    "mf7745391577b",
+   "mf836df550fb9",
    "mf97600c6f53e",
    "mfcb9babb2811",
    "mfd30ae441b46",
@@ -8340,6 +8362,467 @@
      "外部验证研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mb0242e49aae6",
+    "title": "通过嵌入相似矩阵数据平滑改进蛋白质远程同源比对",
+    "original_title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices",
+    "summary": "提出无监督、仅序列框架SEBA，结合双向Z分数归一化与重复的比对感知对角平滑来精化嵌入残基相似矩阵；多基准评估显示其提升残基比对性能并保持对结构相似性的敏感性。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag977",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb0242e49aae6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb0242e49aae6.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 73.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m381892e4b2ec",
+    "title": "SSRA-MDA：通过结构-语义表示对齐预测微生物-疾病关联的多视图深度学习框架",
+    "original_title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment",
+    "summary": "提出SSRA-MDA框架，整合NCBI Taxonomy与MeSH语义知识及异质关联网络的结构模式；通过多视图学习与对比对齐模块提升微生物-疾病关联预测，在HMDAD和Disbiome基准上表现最佳。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag975",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m381892e4b2ec",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m381892e4b2ec.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 68.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m86f4b0460beb",
+    "title": "便携式微单倍型对象与工具",
+    "original_title": "The Portable Microhaplotype Object and Tools",
+    "summary": "提出PMO标准化格式，以JSON为默认表示高效无损存储具明确起止位置的定相靶向测序数据及元数据；开发pmotools-python和网页应用便于创建、验证与导出，并用疟原虫、按蚊、大肠杆菌和金黄色葡萄球菌数据展示适用性。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag958",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m86f4b0460beb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m86f4b0460beb.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "paper",
+    "score": 66.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m63aa7663098d",
+    "title": "本体驱动的软件工程：利用大语言模型构建工程生物学知识图谱",
+    "original_title": "Ontology-driven software engineering using LLMs for knowledge graphs in engineering biology",
+    "summary": "提出一种本体驱动方法，利用大语言模型为知识图谱创建面向用户的软件库；建立本体到语言框架以系统映射领域术语与图结构，并以最新SBOL标准构建本体、生成sbol-script库。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag959",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m63aa7663098d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m63aa7663098d.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 85.7,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mf836df550fb9",
+    "title": "OptimJV3：用于无损基因组序列压缩的JARVIS3参数遗传优化",
+    "original_title": "OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression",
+    "summary": "研究提出开源框架OptimJV3，利用遗传算法优化JARVIS3结合有限上下文与重复模型的配置，以提升压缩效率并可兼顾运行时间。在八个基因组数据集上，七个案例的压缩效果优于最佳JARVIS3预设，平均增益0.795%、最高2.469%，并降低压缩时间和峰值内存。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag938",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf836df550fb9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf836df550fb9.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 69.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mcc2b29ad65db",
+    "title": "HOPES+ AI共情代理在云南少数民族HIV感染女性中的可用性与可接受性：单次试点混合方法评估",
+    "original_title": "Usability and Acceptability of the HOPES+ AI Empathy Agent Among Ethnic Minority Women Living With HIV in Yunnan: Single-Session Pilot Mixed Methods Evaluation",
+    "summary": "该试点采用混合方法评估仅支持普通话的HOPES+ AI共情代理在云南少数民族HIV感染女性中的可用性和可接受性。研究还识别操作障碍与功能优化需求，为面向该人群的本地化AI心理健康干预设计提供依据。",
+    "url": "https://mhealth.jmir.org/2026/1/e101669/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcc2b29ad65db",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcc2b29ad65db.html",
+    "source_name": "JMIR mHealth and uHealth",
+    "venue": "JMIR mHealth and uHealth",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5dfa72385fe1",
+    "title": "ModkitOpt：从纳米孔测序中准确识别RNA修饰位点",
+    "original_title": "ModkitOpt: Accurate RNA modification site calling from nanopore sequencing",
+    "summary": "ModkitOpt是一个利用正交验证修饰位点系统优化modkit过滤阈值和化学计量截断值的流程，可提高多种修饰类型的位点识别准确性。研究还报告了m6A和pseU的最佳位点识别参数，并给出应用ModkitOpt的实用建议。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag964",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5dfa72385fe1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5dfa72385fe1.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 63.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m54721e25daf0",
+    "title": "FusStatGRA-MLoc：异构生物信息多级融合与统计增强门控残差注意力网络用于miRNA亚细胞定位预测",
+    "original_title": "FusStatGRA-MLoc: Multi-level fusion of heterogeneous biological information and statistically-enhanced gated residual attention network for miRNA subcellular localization prediction",
+    "summary": "研究提出多标签框架FusStatGRA-MLoc，融合多条miRNA相关网络的相似性及共定位和序列表征的统计增强特征，并用残差注意力图表示学习捕捉高阶依赖。在七种亚细胞定位上平均AUC为0.9164、AUPR为0.8028，消融和案例研究支持各组件及预测定位的生物学相关性。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag957",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m54721e25daf0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m54721e25daf0.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 63.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6326cdae47ec",
+    "title": "面向空间转录组学的accumap计算阵列重建",
+    "original_title": "Computational array reconstruction with accumap for spatial transcriptomics",
+    "summary": "研究提出accumap，通过拟合珠间转移的泊松模型并加入珠均匀沉积密度和接触珠方向各向同性两个物理约束来重建无光学空间转录组珠阵列，无需成像或校准数据。在校准模拟和唯一有成像真值的实验数据集上，它较UMAP降低中位定位误差并改善空间聚类与邻域恢复。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag947",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6326cdae47ec",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6326cdae47ec.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 62.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "空间组学"
+    ]
+   },
+   {
+    "id": "mc960d3de49e6",
+    "title": "以单细胞转录组为条件生成抗原特异性功能T细胞受体",
+    "original_title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome",
+    "summary": "提出生成模型TCR-GACGen，以基因表达谱和抗原特异性为条件生成TCR候选；采用门控注意力衔接连续表达谱与离散TCR序列，并用双向解码器和句法平滑提升多样性、减少分布偏差。",
+    "url": "https://doi.org/10.1093/bioinformatics/btag950",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc960d3de49e6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc960d3de49e6.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 82.5,
+    "score_label": "编辑精选",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m55a2f96c2009",
+    "title": "A Weighted Estimation Approach to Correct for Imperfect Mutation Detection Due to Intra-tumor Heterogeneity in Tumor Sequencing",
+    "original_title": "A Weighted Estimation Approach to Correct for Imperfect Mutation Detection Due to Intra-tumor Heterogeneity in Tumor Sequencing",
+    "summary": "Abstract Motivation Somatic mutations in sequenced tumors are often detected with imperfect sensitivity.",
+    "url": "https://doi.org/10.1093/bioinformatics/btag945",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m55a2f96c2009",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m55a2f96c2009.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 63.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m59c8371cc7f3",
+    "title": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification",
+    "original_title": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification",
+    "summary": "Abstract Functional MRI (fMRI)-based classification is limited by manually designed network connections and incomplete integration of complementary brain representations.",
+    "url": "https://doi.org/10.1038/s41746-026-03521-5",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m59c8371cc7f3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m59c8371cc7f3.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 63.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m37073b75d3ee",
+    "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover",
+    "original_title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover",
+    "summary": "Abstract Motivation Genome coordinate liftover is a fundamental task in bioinformatics, essential for integrating genomic data across different reference assembly versions.",
+    "url": "https://doi.org/10.1093/bioinformatics/btag953",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37073b75d3ee",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37073b75d3ee.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 63.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m073a3890324f",
+    "title": "Computing the optimal BWT and r-index of very large string collections",
+    "original_title": "Computing the optimal BWT and r-index of very large string collections",
+    "summary": "Abstract Motivation It is known that the exact form of the Burrows-Wheeler Transform (BWT) of a string collection depends, in most implementations, on the input order of the strings in the collection.",
+    "url": "https://doi.org/10.1093/bioinformatics/btag946",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m073a3890324f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m073a3890324f.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-17T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 63.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m42378108423d",
+    "title": "Workload saved by AI triage and rule-out tools: a cross-domain analysis and prevalence-anchored reporting standard",
+    "original_title": "Workload saved by AI triage and rule-out tools: a cross-domain analysis and prevalence-anchored reporting standard",
+    "summary": "Abstract AI triage and rule-out tools remove cases from human review but report the resulting offload in incompatible currencies.",
+    "url": "https://doi.org/10.1038/s41746-026-03711-1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m42378108423d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m42378108423d.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 72.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m9fcd99ca26e4",
+    "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell",
+    "original_title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell",
+    "summary": "Abstract Motivation Gene expression signatures are central to characterizing cell identities, cell states and responses to treatment in single-cell RNA-seq data.",
+    "url": "https://doi.org/10.1093/bioinformatics/btag941",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9fcd99ca26e4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9fcd99ca26e4.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 63.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "队列研究",
+     "Journal Article",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m32e8c04bb511",
+    "title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation",
+    "original_title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation",
+    "summary": "Abstract Motivation Promoters are key cis-regulatory elements that govern transcriptional activity in prokaryotes.",
+    "url": "https://doi.org/10.1093/bioinformatics/btag949",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m32e8c04bb511",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m32e8c04bb511.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 63.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m13e16eea5096",
+    "title": "Clinically-grounded agentic AI for lung cancer care",
+    "original_title": "Clinically-grounded agentic AI for lung cancer care",
+    "summary": "Abstract Lung cancer (LC) remains the leading cancer-related mortality cause worldwide.",
+    "url": "https://doi.org/10.1038/s41746-026-03470-z",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m13e16eea5096",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m13e16eea5096.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-15T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 73.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6b8f42863d3f",
+    "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data",
+    "original_title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data",
+    "summary": "The results demonstrate that our Bayesian approach consistently achieves high aggregate Hi-C contact enrichment across cell lines and protein factors.",
+    "url": "https://doi.org/10.1093/bioinformatics/btag939",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b8f42863d3f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b8f42863d3f.html",
+    "source_name": "Crossref · 医学信息学与影像",
+    "venue": "Bioinformatics",
+    "published_at": "2026-12-15T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 63.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m7d3716353c49",
+    "title": "A machine learning-based pipeline to decode typical and dyslexic adult readers using fMRI data",
+    "original_title": "A machine learning-based pipeline to decode typical and dyslexic adult readers using fMRI data",
+    "summary": "Our results demonstrate that multivariate models can reliably capture the distributed neural differences associated with dyslexia, while also highlighting the risks of overinterpreting accuracy in small samples.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219662/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7d3716353c49",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7d3716353c49.html",
+    "source_name": "Europe PMC 文献索引",
+    "venue": "Neuroimage. Reports",
+    "published_at": "2026-12-11T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 67.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "research-article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m3465f38650ba",
+    "title": "A leakage-controlled Cardiometabolic-Lipid Burden Score (CMLBS) for MAFLD risk prediction using NHANES data",
+    "original_title": "A leakage-controlled Cardiometabolic-Lipid Burden Score (CMLBS) for MAFLD risk prediction using NHANES data",
+    "summary": "Although CMLBS improved prediction over routine covariates, waist-only comparisons indicated that much of the predictive information was associated with waist circumference.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219661/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3465f38650ba",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3465f38650ba.html",
+    "source_name": "Europe PMC 文献索引",
+    "venue": "MethodsX",
+    "published_at": "2026-12-10T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 63.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "队列研究",
+     "research-article",
+     "机器学习"
     ]
    }
   ]
