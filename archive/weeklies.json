@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T01:50:17Z",
+ "updated_at": "2026-12-29T01:55:29Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T01:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 112 条；从当前候选池保留的 112 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T01:55:29Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 113 条；从当前候选池保留的 113 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 112,
-    "total_items": 823,
+    "new_items": 113,
+    "total_items": 824,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 145
+    "sources_ok": 144
    },
    "sections": [
     {
@@ -1554,6 +1554,7 @@
    "m1041983dccf0",
    "m1332227ddfb1",
    "m139f11610848",
+   "m14b4583e7b5b",
    "m159c76011a17",
    "m185b5f64646a",
    "m1967e12e08c6",
@@ -4028,6 +4029,26 @@
     "source_name": "微信公众号 · 胡大一大夫",
     "venue": "微信公众号 · 胡大一大夫",
     "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m14b4583e7b5b",
+    "title": "IASO Bio全球拓展：沙特食品药品监督管理局批准伊基奥仑赛注射液（FUCASO）",
+    "original_title": "IASO Bio's Global Expansion: Saudi Arabia | Saudi Food and Drug Authority (SFDA) Approves Equecabtagene Autoleucel Injection (FUCASO)",
+    "summary": "IASO Bio宣布沙特食品药品监督管理局（SFDA）已批准伊基奥仑赛注射液（FUCASO），公司业务拓展至沙特阿拉伯。IASO Bio是一家商业化阶段的生物制药公司，专注于血液系统疾病新型细胞疗法和生物制剂的发现、开发、生产及商业化。",
+    "url": "https://www.prnewswire.com/news-releases/iaso-bios-global-expansion-saudi-arabia--saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso-302975612.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m14b4583e7b5b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m14b4583e7b5b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T01:53:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
