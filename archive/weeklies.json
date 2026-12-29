@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T08:50:32Z",
+ "updated_at": "2026-12-29T09:30:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T08:50:32Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 131 条；从当前候选池保留的 131 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T09:30:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 133 条；从当前候选池保留的 133 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 131,
+    "new_items": 133,
     "total_items": 826,
     "selected_items": 20,
     "groups": 7,
@@ -73,6 +73,27 @@
        ]
       },
       {
+       "id": "m00cd585945f1",
+       "title": "STAT+：2026年医疗AI迅猛发展，研究人员如何以证据回应",
+       "original_title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+       "summary": "2026年，人工智能尤其是生成式AI在医学领域迅速普及，患者和医生都在使用聊天机器人，促使医疗系统寻求既便捷又连接真实诊疗的安全方案。STAT邀请近20位临床AI专家提名本年度最重要的学术论文，并探讨这些研究的实际影响及是否被过度宣传。",
+       "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m00cd585945f1",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m00cd585945f1.html",
+       "source_name": "STAT News",
+       "venue": "STAT News",
+       "published_at": "2026-12-29T09:30:00Z",
+       "group": "临床推理与决策支持",
+       "type": "news",
+       "score": 76.4,
+       "score_label": "机构/产业动态",
+       "tags": [
+        "临床推理与决策支持",
+        "公开新闻 / 机构动态",
+        "生成式模型"
+       ]
+      },
+      {
        "id": "m1a0396198894",
        "title": "可解释二维CNN用于血清拉曼光谱肺癌诊断",
        "original_title": "Interpretable 2D-CNN for lung cancer diagnosis using serum Raman spectroscopy.",
@@ -92,27 +113,6 @@
         "同行评议研究",
         "Journal Article",
         "深度学习"
-       ]
-      },
-      {
-       "id": "t61ac70b15927",
-       "title": "ACCESS 2：人工智能用于儿童糖尿病眼底检查研究2",
-       "original_title": "ACCESS 2: AI for pediatriC diabetiC Eye examS Study 2",
-       "summary": "本研究旨在确定在诊疗现场使用自主人工智能软件的非散瞳眼底相机能否提高接受糖尿病视网膜病变筛查的服务不足糖尿病青少年比例。同时评估该自主AI系统从糖尿病青少年视网膜图像中检测糖尿病视网膜病变的诊断准确性。",
-       "url": "https://clinicaltrials.gov/study/NCT05463289",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t61ac70b15927",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t61ac70b15927.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "Johns Hopkins University",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "trial",
-       "score": 69.9,
-       "score_label": "临床试验",
-       "tags": [
-        "临床推理与决策支持",
-        "在研临床试验登记",
-        "人工智能"
        ]
       }
      ]
@@ -1541,6 +1541,7 @@
  "state": {
   "week_id": "2026-W53",
   "seen_ids": [
+   "m00cd585945f1",
    "m01169c44ea26",
    "m0297c80b29aa",
    "m06318087d79b",
@@ -1602,6 +1603,7 @@
    "m71e48a36b733",
    "m7393471523d9",
    "m73f1199b9f5e",
+   "m7724cef1dc47",
    "m78303c83c306",
    "m7b0010a77361",
    "m7b2f26834dbe",
@@ -4459,6 +4461,47 @@
      "智能实验与科研智能体",
      "预印本（未经同行评议）",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "m00cd585945f1",
+    "title": "STAT+：2026年医疗AI迅猛发展，研究人员如何以证据回应",
+    "original_title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+    "summary": "2026年，人工智能尤其是生成式AI在医学领域迅速普及，患者和医生都在使用聊天机器人，促使医疗系统寻求既便捷又连接真实诊疗的安全方案。STAT邀请近20位临床AI专家提名本年度最重要的学术论文，并探讨这些研究的实际影响及是否被过度宣传。",
+    "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m00cd585945f1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m00cd585945f1.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-29T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 76.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m7724cef1dc47",
+    "title": "观点：我们教会美国人戒烟，也能用同样方法应对毒品",
+    "original_title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+    "summary": "作者认为，仅靠逮捕和查获无法解决毒品危机，持久进展需要在使用毒品开始前就进行预防。预防始于让年轻人掌握事实信息，而除了公共服务宣传和学校项目，年轻人也会从他们信任和敬佩的人那里得出自己的结论。",
+    "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7724cef1dc47",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7724cef1dc47.html",
+    "source_name": "STAT · First Opinion",
+    "venue": "STAT · First Opinion",
+    "published_at": "2026-12-29T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
