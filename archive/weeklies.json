@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T00:50:16Z",
+ "updated_at": "2026-12-29T01:05:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T00:50:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 111 条；从当前候选池保留的 111 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T01:05:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 112 条；从当前候选池保留的 112 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 111,
+    "new_items": 112,
     "total_items": 824,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 142
+    "sources_ok": 143
    },
    "sections": [
     {
@@ -1574,6 +1574,7 @@
    "m4746670a61e3",
    "m48bd6b8d04aa",
    "m4a3689b7b9d2",
+   "m4ba176f6c351",
    "m4c0b1ccd2b1f",
    "m4c6987fd51dd",
    "m4e435b5dd554",
@@ -4014,6 +4015,26 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m4ba176f6c351",
+    "title": "2013血脂大争论的源头？",
+    "original_title": "2013血脂大争论的源头？",
+    "summary": "文章指出，ATP IV未发布并非专家意见分歧，而是NHLBI将指南制定移交ACC/AHA的战略调整。IOM新规强调系统证据并优先RCT；因缺乏LDL-C目标头对头试验，2013指南不再设目标，改为按人群推荐他汀强度。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530983&idx=2&sn=37eea847e6b33ea33b4b7b4855e00ac1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4ba176f6c351",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4ba176f6c351.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
