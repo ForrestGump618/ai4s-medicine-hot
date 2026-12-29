@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T12:30:21Z",
+ "updated_at": "2026-12-29T12:55:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T12:30:21Z",
+   "generated_at": "2026-12-29T12:55:21Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 265 条；从当前候选池保留的 265 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 265,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 1,
     "sources_total": 187,
-    "sources_ok": 140
+    "sources_ok": 139
    },
    "sections": [
     {
@@ -507,7 +507,7 @@
      "event_id": "evt-043e44208604",
      "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
      "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-     "heat": 16.1,
+     "heat": 15.9,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -6683,9 +6683,9 @@
    },
    {
     "id": "ma209b3863fd0",
-    "title": "CellGemma-E4B degrades its baseline input on cross-cell drug responses",
+    "title": "CellGemma-E4B在跨细胞药物反应上削弱其基线输入",
     "original_title": "CellGemma-E4B degrades its baseline input on cross-cell drug responses",
-    "summary": "arXiv:2612.44078v1 Announce Type: new Abstract: Perturbation foundation models aim to predict how individual cellular states respond to targeted drugs, yet standard evaluation metrics such as Pearson {\\Delta} conflate average drug effects across cell lines wi…",
+    "summary": "在MIX-Seq与PRISM外部基准上，CellGemma-E4B虽能按平均MAPK抑制排序药物，但跨细胞残差相关输出比自身未扰动基线输入差8.9倍，零样本仅捕获生物重复上限不到10%。冻结表征保留细胞生物学却在生成边界崩塌2.7倍，源于仅激活样本微调、Pearson Δ收缩和零表达裁剪；正则化线性读出可恢复8.5倍。",
     "url": "https://arxiv.org/abs/2612.44078",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma209b3863fd0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma209b3863fd0.html",
@@ -6705,9 +6705,9 @@
    },
    {
     "id": "m6381925c6cee",
-    "title": "Sparse Autoencoders Reveal Temporally Stable Medical Semantics During Diffusion Recovery",
+    "title": "稀疏自编码器揭示扩散恢复过程中时间稳定的医学语义",
     "original_title": "Sparse Autoencoders Reveal Temporally Stable Medical Semantics During Diffusion Recovery",
-    "summary": "arXiv:2612.42127v1 Announce Type: new Abstract: Sparse Autoencoders (SAEs) decompose neural activations into reusable sparse directions, but diffusion activations shift sharply across denoising timesteps.",
+    "summary": "提出分段DoD-SAE，以尺度归一化的相邻轨迹状态偏差残差替代原始隐藏状态重建，不改变SAE结构且不增加可训练参数。在三项肝脏MRI基准上，该方法提升跨时间步IoU、语义引导一致性和下游类别信号保留，并在MVTec AD与ImageNet-64上显示增益可迁移至潜扩散和Transformer去噪器。",
     "url": "https://arxiv.org/abs/2612.42127",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6381925c6cee",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6381925c6cee.html",
@@ -6726,9 +6726,9 @@
    },
    {
     "id": "m9997cdcfa22c",
-    "title": "VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models",
+    "title": "VLA-Precision：面向视觉-语言-动作模型高效真实在线强化学习的非对称协同自举",
     "original_title": "VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models",
-    "summary": "arXiv:2609.04355v4 Announce Type: replace-cross Abstract: Pretrained vision-language-action (VLA) models enable broad manipulation but remain unreliable in tasks demanding precision and repeatability.",
+    "summary": "针对真实在线强化学习中价值信号不可靠导致策略漂移、以及大VLA计算开销限制吞吐的问题，提出VLA-Precision框架，包含非对称协同自举ACoB算法与ACoB-Stream架构。ACoB跨时间尺度协同早期行为学习与全局回报/局部偏好校准，ACoB-Stream通过不变状态解耦和按需流式处理实现最高10.9倍吞吐与计算效率提升。",
     "url": "https://arxiv.org/abs/2609.04355",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9997cdcfa22c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9997cdcfa22c.html",
@@ -6747,9 +6747,9 @@
    },
    {
     "id": "m17d3f5e20418",
-    "title": "From Treatment Effect Estimation to Actionable Policies: A Framework for Real-World Observational Data",
+    "title": "从治疗效应估计到可执行策略：面向真实世界观察性数据的框架",
     "original_title": "From Treatment Effect Estimation to Actionable Policies: A Framework for Real-World Observational Data",
-    "summary": "arXiv:2612.42624v1 Announce Type: new Abstract: Treatment effect estimation from observational data presents fundamental challenges for real-world deployment, as the absence of ground-truth counterfactuals precludes standard supervised learning evaluation and…",
+    "summary": "提出决策导向框架，在无真实反事实下对候选治疗效应模型做面向策略的定量评估，并通过人群效应估计、亚组识别和政策影响评估将预测转化为可执行建议。框架用大语言模型层以结构化提示执行规则治理，限制解释于预计算量和判定并自动审计忠实性；在经济学与医疗政策两个真实用例及半合成数据上验证。",
     "url": "https://arxiv.org/abs/2612.42624",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m17d3f5e20418",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m17d3f5e20418.html",
@@ -6769,9 +6769,9 @@
    },
    {
     "id": "m7e87307aa80b",
-    "title": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
+    "title": "DSpine2：以混合线性-稀疏上下文和逐层传播扩展推测解码",
     "original_title": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
-    "summary": "arXiv:2612.42290v1 Announce Type: new Abstract: Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding.",
+    "summary": "针对混合基础模型中稀疏/窗口注意力缓存与循环线性状态给并行块推测解码带来的记忆与协调瓶颈，提出DSpine2，结合双路径记忆与Token Spine传递原生嵌入空间的稀疏令牌期望。在Qwen4-35B-A3B、Qwen3.5-9B和GLM-5.3-Flash上，其优于SWA和共享KV基线，在SGLang中实现最高3.65倍端到端解码加速。",
     "url": "https://arxiv.org/abs/2612.42290",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e87307aa80b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e87307aa80b.html",
