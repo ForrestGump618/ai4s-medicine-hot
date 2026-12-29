@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T08:10:43Z",
+ "updated_at": "2026-12-29T08:17:03Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T08:10:43Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 126 条；从当前候选池保留的 126 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T08:17:03Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 131 条；从当前候选池保留的 131 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 126,
-    "total_items": 842,
+    "new_items": 131,
+    "total_items": 828,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1568,6 +1568,7 @@
    "m2bbf2a0f9790",
    "m30af4252c3f7",
    "m31e518c45010",
+   "m32c4c52907bd",
    "m336a754e3a43",
    "m34f7b46d48ca",
    "m36ee3bb7fc30",
@@ -1580,11 +1581,13 @@
    "m4ba176f6c351",
    "m4c0b1ccd2b1f",
    "m4c6987fd51dd",
+   "m4c77abc93ab9",
    "m4e435b5dd554",
    "m4ea5a2605c20",
    "m50511fb41252",
    "m56829d58e992",
    "m57b88adce8c8",
+   "m5a02d61a7219",
    "m5ab223c0292e",
    "m5c7cd346e4aa",
    "m607f193da6ce",
@@ -1633,10 +1636,12 @@
    "maaca262d8aca",
    "mab51648727b0",
    "mb1378f806f12",
+   "mb3ae0a801e6e",
    "mb6fd787786e0",
    "mb7db6f01091c",
    "mb9c4a77c44b8",
    "mba4f05be9017",
+   "mc1fb69e3247d",
    "mc3024cd3e5d2",
    "mc4626c00f20e",
    "mc82c89de5df0",
@@ -4348,6 +4353,112 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m4c77abc93ab9",
+    "title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
+    "original_title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
+    "summary": "Self-evolving AI agents are reshaping scientific discovery by automating hypothesis generation, code synthesis and experimentation, yet remain largely confined to domains with deterministic verifiers or static tool orchestration.",
+    "url": "https://arxiv.org/abs/2612.44748v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c77abc93ab9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c77abc93ab9.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-28T12:23:10Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 51.0,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m32c4c52907bd",
+    "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+    "original_title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+    "summary": "These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+    "url": "https://arxiv.org/abs/2612.44685v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m32c4c52907bd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m32c4c52907bd.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-28T11:33:29Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 65.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "mb3ae0a801e6e",
+    "title": "Theory of Evolutionary Computation: What, Why, and Where To",
+    "original_title": "Theory of Evolutionary Computation: What, Why, and Where To",
+    "summary": "Evolutionary computation is a classical subfield of artificial intelligence that studies evolutionary algorithms (EAs), a class of randomized heuristic optimization algorithms.",
+    "url": "https://arxiv.org/abs/2612.44453v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb3ae0a801e6e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb3ae0a801e6e.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-28T08:19:22Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 51.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质设计"
+    ]
+   },
+   {
+    "id": "mc1fb69e3247d",
+    "title": "Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT",
+    "original_title": "Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT",
+    "summary": "Whole-brain cerebrovascular mapping in living mice through an intact skull remains inaccessible to conventional micro-CT because iodine-enhanced vessels and calcium-rich bone exhibit overlapping attenuation.",
+    "url": "https://arxiv.org/abs/2612.43883v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc1fb69e3247d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc1fb69e3247d.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-27T19:02:11Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 53.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m5a02d61a7219",
+    "title": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
+    "original_title": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
+    "summary": "A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting.",
+    "url": "https://arxiv.org/abs/2612.43443v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5a02d61a7219",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5a02d61a7219.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-27T10:45:58Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 57.3,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "科研智能体"
     ]
    }
   ]
