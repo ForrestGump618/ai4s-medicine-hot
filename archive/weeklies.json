@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T17:50:20Z",
+ "updated_at": "2026-12-29T18:00:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T17:50:20Z",
+   "generated_at": "2026-12-29T18:00:20Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 391 条；从当前候选池保留的 391 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 391,
@@ -9450,9 +9450,9 @@
    },
    {
     "id": "m0c23e14a4923",
-    "title": "Complementary Vascular and Angiogenic Biomarker Pathways in Early- and Late-Onset Severe Preeclampsia: A Prospective Case-Control Comparison of Angiotensinogen/Vasorin and sFlt-1/PlGF",
+    "title": "早发与晚发重度子痫前期中AGT/VASN与sFlt-1/PlGF的互补标志物比较",
     "original_title": "Complementary Vascular and Angiogenic Biomarker Pathways in Early- and Late-Onset Severe Preeclampsia: A Prospective Case-Control Comparison of Angiotensinogen/Vasorin and sFlt-1/PlGF",
-    "summary": "Plasma AGT/VASN provides BMI independent diagnostic accuracy comparable to sFlt-1/PlGF across early and late-onset sPE.",
+    "summary": "这项前瞻性病例对照研究纳入79例单胎妊娠（50例重度子痫前期、29例对照），按<34周和≥34周分层，检测血浆VASN、AGT、sFlt-1和PlGF并比较诊断准确性。研究还评估多标志物机器学习能否提高诊断精度。",
     "url": "https://doi.org/10.64898/2026.12.27.26371550",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c23e14a4923",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c23e14a4923.html",
@@ -9471,9 +9471,9 @@
    },
    {
     "id": "m7a7d23ed974d",
-    "title": "Infant nirsevimab coverage, RSV-B escape, and real-world effectiveness: a global genomic and biophysical modelling study",
+    "title": "婴儿nirsevimab覆盖、RSV-B逃逸与真实世界有效性：全球基因组和生物物理建模研究",
     "original_title": "Infant nirsevimab coverage, RSV-B escape, and real-world effectiveness: a global genomic and biophysical modelling study",
-    "summary": "Background Prefusion F (pre-F) RSV interventions (infant nirsevimab and maternal or older-adult vaccines) rolled out asymmetrically during 2023-2026.",
+    "summary": "研究分析61,089条RSV F基因组，结合双价IgG模型、31国覆盖和26项有效性估计，评估2025-2026年风险。2023年后16,546条RSV-B中，28例达到预测极端nirsevimab阈值者均来自推广国家，且高覆盖下逃逸比值更高；有年龄记录的15例均<2岁。",
     "url": "https://doi.org/10.64898/2026.12.25.26371490",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7a7d23ed974d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7a7d23ed974d.html",
@@ -10083,9 +10083,9 @@
    },
    {
     "id": "m7b24f1b8f4df",
-    "title": "AlphaFold confidence thresholds do not transfer across versions in cross-species interaction screens",
+    "title": "AlphaFold置信度阈值在跨物种互作筛选中不能跨版本迁移",
     "original_title": "AlphaFold confidence thresholds do not transfer across versions in cross-species interaction screens",
-    "summary": "AlphaFold (AF)-based cross-species interaction screens typically prioritize candidates using confidence scores (CS), but the comparability of thresholds across AF versions remains unclear.",
+    "summary": "评估280个人-寄生虫结构域互作，在AF3与三个AF2-Multimer版本中同一CS阈值0.80保留候选数为21至58，仅16/67在四版本均通过。CS受输入组成影响且跨版本不可迁移，但结构模型较一致，版本内CS>0.80可靠指示模型质量。",
     "url": "https://doi.org/10.1101/2024.09.19.613643",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b24f1b8f4df",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b24f1b8f4df.html",
@@ -10104,9 +10104,9 @@
    },
    {
     "id": "m599b424e4789",
-    "title": "X-PAIR: an ultrafast multitask framework for proteome-scale reconstruction of PPI networks and partner-specific interface localisation from sequence",
+    "title": "X-PAIR：从序列超快速多任务重建蛋白互作网络并定位配对特异性界面",
     "original_title": "X-PAIR: an ultrafast multitask framework for proteome-scale reconstruction of PPI networks and partner-specific interface localisation from sequence",
-    "summary": "Protein-protein interaction prediction and interface localisation are biologically intertwined but usually treated as separate computational problems.",
+    "summary": "X-PAIR是轻量多任务深度学习模型，仅从序列联合预测蛋白是否互作及结合残基，在泄漏控制基准上性能不劣于专用方法且界面定位提升明显。它可在约1小时分析100万对蛋白，并筛选约2亿候选对重建秀丽隐杆线虫互作组；跨物种分析显示互作预测受益多物种训练，而界面定位较稳健。",
     "url": "https://doi.org/10.64898/2026.07.20.739596",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m599b424e4789",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m599b424e4789.html",
@@ -10273,9 +10273,9 @@
    },
    {
     "id": "m5f0d685d6eb3",
-    "title": "Identifying genetic regulations on immune cell type proportions and their impacts on autoimmune diseases",
+    "title": "识别免疫细胞类型比例的遗传调控及其对自身免疫病的影响",
     "original_title": "Identifying genetic regulations on immune cell type proportions and their impacts on autoimmune diseases",
-    "summary": "Together, our results demonstrate that cell type proportions observed in scRNA-seq can reveal regulatory loci and offer insights into how genetic variations regulate immune cell type proportions to affect disease risk.",
+    "summary": "研究整合细胞类型比例GWAS与cWAS，用OneK1K单细胞数据识别47个影响8种免疫细胞亚型的全基因组显著位点。基于PRS推断遗传调控比例并关联复杂疾病，发现5个细胞类型-疾病关联：1型糖尿病2个、克罗恩病2个、溃疡性结肠炎1个。",
     "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012072",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5f0d685d6eb3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5f0d685d6eb3.html",
