@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:05:20Z",
+ "updated_at": "2026-12-29T18:10:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:05:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 392 条；从当前候选池保留的 392 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T18:10:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 393 条；从当前候选池保留的 393 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 392,
+    "new_items": 393,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1768,6 +1768,7 @@
    "m87ce55ccae2a",
    "m888dc03fed3d",
    "m8bf9b9c1a6d7",
+   "m8c3a71d5f155",
    "m8ccab544d657",
    "m8f3a7b36ee50",
    "m8f98fbd36fca",
@@ -10311,6 +10312,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8c3a71d5f155",
+    "title": "卒中MRI中的模拟视觉错误信息：视觉语言模型对错误定位线索的易感性",
+    "original_title": "Simulated Visual Misinformation in Stroke MRI: Susceptibility of Vision-Language Models to False Localization Cues",
+    "summary": "该回顾性研究使用120例单侧急性梗死患者的弥散加权成像与ADC图像，测试视觉语言模型在病灶仅部分可见时，对叠加虚假病灶轮廓的定位表现。结果显示，7个模型中有6个仅回答真实大脑半球的正确率下降41.0至86.9个百分点，且校正P<0.001。",
+    "url": "https://doi.org/10.64898/2026.12.28.26371611",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8c3a71d5f155",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8c3a71d5f155.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 60.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "多模态模型"
     ]
    }
   ]
