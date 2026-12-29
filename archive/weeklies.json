@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T10:50:17Z",
+ "updated_at": "2026-12-29T10:55:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T10:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 139 条；从当前候选池保留的 139 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T10:55:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 140 条；从当前候选池保留的 140 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 139,
+    "new_items": 140,
     "total_items": 826,
     "selected_items": 20,
     "groups": 8,
@@ -1676,6 +1676,7 @@
    "mf0071dcadf58",
    "mf03597310d4f",
    "mf2a893c9ba75",
+   "mf52fc0779d9c",
    "mf97600c6f53e",
    "mff61f5cd003a",
    "t1f5941f7eeca",
@@ -4638,6 +4639,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mf52fc0779d9c",
+    "title": "迈向锌蛋白宇宙图谱：130万蛋白质锌结合位点的结构分类",
+    "original_title": "Towards a map of the universe of zinc-proteins: a structural classification of the zinc-binding sites of 1.3 million proteins",
+    "summary": "研究利用预测结构与蛋白语言模型，在1,715个代表性蛋白质组中鉴定约177万个推定锌结合位点（分布于约132万个蛋白），并基于位点嵌入聚类（簇内RMSD中位数0.41 Å）。其中71.4%对应已知锌结合环境、28.6%无既往结构对应；注释扩展至逾90万蛋白，揭示不同演化谱系的基序丰度模式并构建大规模结构图谱。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776396v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf52fc0779d9c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf52fc0779d9c.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 52.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
     ]
    }
   ]
