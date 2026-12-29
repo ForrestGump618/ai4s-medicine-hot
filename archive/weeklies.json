@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:47:00Z",
+ "updated_at": "2026-12-29T16:50:42Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:47:00Z",
+   "generated_at": "2026-12-29T16:50:42Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 354 条；从当前候选池保留的 354 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 354,
@@ -8812,9 +8812,9 @@
    },
    {
     "id": "m7d3716353c49",
-    "title": "A machine learning-based pipeline to decode typical and dyslexic adult readers using fMRI data",
+    "title": "基于机器学习的fMRI流程解码典型与阅读障碍成人读者",
     "original_title": "A machine learning-based pipeline to decode typical and dyslexic adult readers using fMRI data",
-    "summary": "Our results demonstrate that multivariate models can reliably capture the distributed neural differences associated with dyslexia, while also highlighting the risks of overinterpreting accuracy in small samples.",
+    "summary": "教程提出透明、防泄漏的机器学习流程，利用任务态fMRI对成人阅读障碍与非阅读障碍读者分类，强调问题定义、严格验证、多模型系统基准及神经认知导向的ROI特征选择。基于公开数据展示模型性能和可解释性依赖算法、ROI定义与验证策略，并提示小样本中过分解读准确率的风险。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219662/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7d3716353c49",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7d3716353c49.html",
