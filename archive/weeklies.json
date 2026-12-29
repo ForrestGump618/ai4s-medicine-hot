@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:22:50Z",
+ "updated_at": "2026-12-29T16:25:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:22:50Z",
+   "generated_at": "2026-12-29T16:25:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 305 条；从当前候选池保留的 305 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 305,
@@ -214,9 +214,9 @@
      "items": [
       {
        "id": "mebf2386aaf65",
-       "title": "Self-supervised plasma proteomic representations for prospective disease prediction across varying protein availability",
+       "title": "面向不同蛋白可及性的自监督血浆蛋白组表征用于前瞻性疾病预测",
        "original_title": "Self-supervised plasma proteomic representations for prospective disease prediction across varying protein availability",
-       "summary": "Large-scale plasma proteomics offers opportunities to characterize disease susceptibility and improve prospective risk prediction, but transferring proteomic predictors across datasets remains challenging because measured protein sets differ across cohorts, s…",
+       "summary": "开发自监督蛋白token Transformer，将观测蛋白映射为固定维表征，缺失蛋白可省略而非插补；用UKB-PPP 53,014人数据预训练并评估疾病预测。144种疾病中，全蛋白覆盖中位AUC为0.679，部分覆盖不重训为0.637，仅重训疾病模型升至0.673。",
        "url": "https://doi.org/10.1142/9789819843022_0033",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mebf2386aaf65",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mebf2386aaf65.html",
@@ -307,9 +307,9 @@
      "items": [
       {
        "id": "m1f9de5d3ca51",
-       "title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
+       "title": "GAS-MIL：用于数字病理图像分析基础模型集成的分组聚合选择多示例学习",
        "original_title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
-       "summary": "Foundation models (FMs), large neural networks pre-trained on extensive pathology image datasets, are transforming computational pathology, yet selecting the most appropriate FM for a specific diagnostic task remains challenging.",
+       "summary": "研究提出分组聚合选择多示例学习（GAS-MIL）框架，将多个病理基础模型集成并保留互补优势，通过特征对齐和自适应选择自动识别信息性局部特征并生成组织级预测。在覆盖前列腺癌分级、卵巢癌亚型及乳腺癌组织学亚型分类的10,557张全切片图像上评估，GAS-MIL持续表现更优。",
        "url": "https://doi.org/10.1016/j.jpi.2026.100877",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f9de5d3ca51",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f9de5d3ca51.html",
@@ -405,9 +405,9 @@
      "items": [
       {
        "id": "m07103ef20c93",
-       "title": "Detecting low left ventricular ejection fraction from ECG using an interpretable and scalable predictor-driven framework: a model development and validation study.",
+       "title": "基于可解释、可扩展的预测因子驱动框架从心电图检测低左心室射血分数：模型开发与验证研究",
        "original_title": "Detecting low left ventricular ejection fraction from ECG using an interpretable and scalable predictor-driven framework: a model development and validation study.",
-       "summary": "Diagnostic scores of conventional ECG findings from ECG foundation models contain information relevant to the detection of ventricular dysfunction.",
+       "summary": "研究开发并验证一种可解释、可扩展的预测因子驱动框架，利用心电图基础模型衍生的常规心电图诊断评分检测低左心室射血分数。内部测试纳入EchoNext的5442例心电-超声心动图配对，外部测试纳入MIMIC-IV-ECG的16017例，主要结局为心电图后1年内LVEF≤45%。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43249910/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m07103ef20c93",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m07103ef20c93.html",
@@ -8080,9 +8080,9 @@
    },
    {
     "id": "mff112a83f001",
-    "title": "Clinical Measurement Accuracy of an Artificial Intelligence-Assisted Computed Tomography-Based Navigation System for Cup Orientation, Leg-Length Discrepancy, and Offset in Total Hip Arthroplasty.",
+    "title": "人工智能辅助CT导航系统在全髋关节置换术髋臼杯方位、双下肢长度差及偏心距测量中的临床准确性",
     "original_title": "Clinical Measurement Accuracy of an Artificial Intelligence-Assisted Computed Tomography-Based Navigation System for Cup Orientation, Leg-Length Discrepancy, and Offset in Total Hip Arthroplasty.",
-    "summary": "The AI-assisted CT-based navigation system demonstrated clinically acceptable intraoperative measurement accuracy for cup orientation, LLD, and offset compared with postoperative CT-based measurements.",
+    "summary": "本研究回顾性评估人工智能辅助CT导航系统在全髋关节置换术中测量髋臼杯方位、下肢长度差和偏心距的准确性及术前规划时间。共纳入105例髋关节置换，规划平均11.86分钟；髋臼倾斜角和前倾角平均绝对误差约1.7°—1.8°，长度差和偏心距误差约2.3—2.4毫米，绝大多数在预设阈值内。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43248933/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mff112a83f001",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mff112a83f001.html",
@@ -8102,9 +8102,9 @@
    },
    {
     "id": "m368087bd9e23",
-    "title": "Effect of repeatability and longitudinal information on MR-derived image feature selection pipelines in locally advanced cervical cancer.",
+    "title": "可重复性与纵向信息对局部晚期宫颈癌MR影像特征筛选流程的影响",
     "original_title": "Effect of repeatability and longitudinal information on MR-derived image feature selection pipelines in locally advanced cervical cancer.",
-    "summary": "Unsupervised feature selection using longitudinal information yields different results from baseline intraclass correlation coefficient methods, although the clinical relevance of the retained features remains unvalidated.",
+    "summary": "研究纳入10例局部晚期宫颈癌患者，在放疗第1、3、5周各行两次间隔20分钟的T2加权MRI，由两名专家勾画大体肿瘤体积和临床靶区，提取107个影像组学特征。基线可重复性用配对扫描组内相关系数评估，纵向特征行为用线性混合效应模型分析；多数特征可重复，两种方法共同选出少量特征。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43249345/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m368087bd9e23",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m368087bd9e23.html",
@@ -8124,9 +8124,9 @@
    },
    {
     "id": "m1f9de5d3ca51",
-    "title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
+    "title": "GAS-MIL：用于数字病理图像分析基础模型集成的分组聚合选择多示例学习",
     "original_title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
-    "summary": "Foundation models (FMs), large neural networks pre-trained on extensive pathology image datasets, are transforming computational pathology, yet selecting the most appropriate FM for a specific diagnostic task remains challenging.",
+    "summary": "研究提出分组聚合选择多示例学习（GAS-MIL）框架，将多个病理基础模型集成并保留互补优势，通过特征对齐和自适应选择自动识别信息性局部特征并生成组织级预测。在覆盖前列腺癌分级、卵巢癌亚型及乳腺癌组织学亚型分类的10,557张全切片图像上评估，GAS-MIL持续表现更优。",
     "url": "https://doi.org/10.1016/j.jpi.2026.100877",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f9de5d3ca51",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f9de5d3ca51.html",
@@ -8146,9 +8146,9 @@
    },
    {
     "id": "m2b7d5f012144",
-    "title": "Benchmarking pathology foundation models for non-neoplastic pathology in the placenta",
+    "title": "胎盘非肿瘤性病理中病理基础模型的基准测试",
     "original_title": "Benchmarking pathology foundation models for non-neoplastic pathology in the placenta",
-    "summary": "Machine learning (ML) applications within diagnostic histopathology have been extremely successful.",
+    "summary": "研究针对胎盘这一非肿瘤性病理场景构建基准，包括孕周估计、正常组织分类、脐带和胎膜炎症识别及大体病变分类，测试5个病理基础模型和4个非病理模型。各任务最佳模型均为病理基础模型，但其与非病理模型差距有所缩小。",
     "url": "https://doi.org/10.1016/j.cmpbup.2026.100296",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2b7d5f012144",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2b7d5f012144.html",
@@ -8168,9 +8168,9 @@
    },
    {
     "id": "mfcb9babb2811",
-    "title": "A virtual-cell engine for dissecting dynamic gene regulatory network and in silico perturbation",
+    "title": "用于解析动态基因调控网络与计算机模拟扰动的虚拟细胞引擎",
     "original_title": "A virtual-cell engine for dissecting dynamic gene regulatory network and in silico perturbation",
-    "summary": "Resolving how gene regulatory networks (GRNs) change during differentiation remains challenging with single-cell transcriptomic data.",
+    "summary": "提出CellProphet，将动态GRN重建视为逆向预测问题，由Transformer学习TF-靶基因系数并生成时间分辨GRN。在11种方法中，其在7个BEELINE数据集四项指标平均性能最高，识别小鼠胚胎干细胞分化调控因子，并预测Gata1/Spi1扰动后的造血细胞命运变化。",
     "url": "https://doi.org/10.1016/j.crmeth.2026.101696",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfcb9babb2811",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfcb9babb2811.html",
@@ -8190,9 +8190,9 @@
    },
    {
     "id": "m6a4ce9c84f8d",
-    "title": "A Personalized and Explainable Multi-Stage Machine Learning Framework for Early Prediction of Cardiovascular Disease Risk",
+    "title": "个性化可解释多阶段机器学习框架用于心血管病风险早期预测",
     "original_title": "A Personalized and Explainable Multi-Stage Machine Learning Framework for Early Prediction of Cardiovascular Disease Risk",
-    "summary": "Cardiovascular disease (CVD) risk assessment is central to preventive healthcare, yet conventional risk estimation can be limited by static predictor sets, population-specific calibration, incomplete representation of longitudinal health changes, and limited…",
+    "summary": "提出整合人口、临床、实验室、生活方式、用药、家族史和纵向EHR的多阶段机器学习框架，结合透明统计基线、时间感知特征工程和患者级解释。将校准、亚组公平、外部验证、不确定性估计及临床效用作为核心组成，并规定可复现评估方案。",
     "url": "https://doi.org/10.66838/ma.289",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6a4ce9c84f8d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6a4ce9c84f8d.html",
@@ -8212,9 +8212,9 @@
    },
    {
     "id": "mebf2386aaf65",
-    "title": "Self-supervised plasma proteomic representations for prospective disease prediction across varying protein availability",
+    "title": "面向不同蛋白可及性的自监督血浆蛋白组表征用于前瞻性疾病预测",
     "original_title": "Self-supervised plasma proteomic representations for prospective disease prediction across varying protein availability",
-    "summary": "Large-scale plasma proteomics offers opportunities to characterize disease susceptibility and improve prospective risk prediction, but transferring proteomic predictors across datasets remains challenging because measured protein sets differ across cohorts, s…",
+    "summary": "开发自监督蛋白token Transformer，将观测蛋白映射为固定维表征，缺失蛋白可省略而非插补；用UKB-PPP 53,014人数据预训练并评估疾病预测。144种疾病中，全蛋白覆盖中位AUC为0.679，部分覆盖不重训为0.637，仅重训疾病模型升至0.673。",
     "url": "https://doi.org/10.1142/9789819843022_0033",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mebf2386aaf65",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mebf2386aaf65.html",
@@ -8234,9 +8234,9 @@
    },
    {
     "id": "ma7ff7337acfc",
-    "title": "Firefly-Geni: Automated Iteration-Guided Generative Discovery of Thermally Activated Delayed Fluorescence Molecules.",
+    "title": "Firefly-Geni：迭代引导的自动生成式热活化延迟荧光分子发现",
     "original_title": "Firefly-Geni: Automated Iteration-Guided Generative Discovery of Thermally Activated Delayed Fluorescence Molecules.",
-    "summary": "The efficient discovery of thermally activated delayed fluorescence (TADF) molecules remains heavily dependent on expert-driven design rules, while the vast structure-property knowledge accumulated in the literature stays largely fragmented and underutilized.",
+    "summary": "提出自动可解释主动演化框架Firefly-Geni，整合LLM辅助数据提取、多任务性质预测、条件分子生成和理论评估，从文献构建实验性质数据库。在ΔE_ST=0.05 eV、SA=2.5条件下从10万生成分子中识别100个结构新颖候选，其中一个合成候选实验ΔE_ST为0.019 eV。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43248352/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma7ff7337acfc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma7ff7337acfc.html",
@@ -8256,9 +8256,9 @@
    },
    {
     "id": "m07103ef20c93",
-    "title": "Detecting low left ventricular ejection fraction from ECG using an interpretable and scalable predictor-driven framework: a model development and validation study.",
+    "title": "基于可解释、可扩展的预测因子驱动框架从心电图检测低左心室射血分数：模型开发与验证研究",
     "original_title": "Detecting low left ventricular ejection fraction from ECG using an interpretable and scalable predictor-driven framework: a model development and validation study.",
-    "summary": "Diagnostic scores of conventional ECG findings from ECG foundation models contain information relevant to the detection of ventricular dysfunction.",
+    "summary": "研究开发并验证一种可解释、可扩展的预测因子驱动框架，利用心电图基础模型衍生的常规心电图诊断评分检测低左心室射血分数。内部测试纳入EchoNext的5442例心电-超声心动图配对，外部测试纳入MIMIC-IV-ECG的16017例，主要结局为心电图后1年内LVEF≤45%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43249910/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m07103ef20c93",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m07103ef20c93.html",
@@ -8278,9 +8278,9 @@
    },
    {
     "id": "m06cacd55f3d7",
-    "title": "Clinical diagnostic patterns preceding the diagnosis of systemic light chain amyloidosis in patients with monoclonal gammopathy: a longitudinal, retrospective, cohort study.",
+    "title": "单克隆丙种球蛋白病患者系统性轻链淀粉样变性诊断前的临床诊断模式：纵向回顾性队列研究",
     "original_title": "Clinical diagnostic patterns preceding the diagnosis of systemic light chain amyloidosis in patients with monoclonal gammopathy: a longitudinal, retrospective, cohort study.",
-    "summary": "MGUS+ patients developing AL amyloidosis exhibit early warning patterns of clinical diagnoses within electronic health records.",
+    "summary": "该回顾性队列研究利用TriNetX电子健康记录，分析MGUS+患者确诊AL淀粉样变性前的临床诊断模式。在26,482例MGUS+中835例（2%）发生AL淀粉样变性，Medicare的8,871例中466例（5.3%）随后确诊，并评估33类候选诊断。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43249925/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06cacd55f3d7",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06cacd55f3d7.html",
