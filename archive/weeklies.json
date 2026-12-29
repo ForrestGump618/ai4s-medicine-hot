@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T14:40:40Z",
+ "updated_at": "2026-12-29T14:50:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T14:40:40Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 273 条；从当前候选池保留的 273 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T14:50:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 274 条；从当前候选池保留的 274 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 273,
+    "new_items": 274,
     "total_items": 835,
     "selected_items": 20,
     "groups": 8,
@@ -1807,6 +1807,7 @@
    "me8573ebfc4af",
    "me8bac622e125",
    "mea3f0e908a49",
+   "mede05cdb2a7c",
    "meeef004edabd",
    "mef3048f6ba2f",
    "mef46aa2f2611",
@@ -7633,6 +7634,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mede05cdb2a7c",
+    "title": "Claude 被曝安装间谍程序，你的电脑被扒光了",
+    "original_title": "Claude 被曝安装间谍程序，你的电脑被扒光了",
+    "summary": "开发者拆解发现 Claude 桌面端内置加密程序，可远程下发密钥检查设备安全配置、代理端口及键鼠操作频率等。Anthropic 称此举为打击批量养号和账号倒卖，已停止测试并删除程序，但未经同意收集设备数据引发间谍软件质疑。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624638&idx=1&sn=8f6d877b9121a103ebe0d95b3c090d19",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mede05cdb2a7c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mede05cdb2a7c.html",
+    "source_name": "微信公众号 · 夕小瑶科技说",
+    "venue": "微信公众号 · 夕小瑶科技说",
+    "published_at": "2026-12-29T02:46:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
