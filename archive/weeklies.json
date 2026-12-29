@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:30:19Z",
+ "updated_at": "2026-12-29T16:32:45Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,21 +14,86 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:30:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 326 条；从当前候选池保留的 326 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T16:32:45Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 335 条；从当前候选池保留的 335 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 326,
-    "total_items": 852,
+    "new_items": 335,
+    "total_items": 892,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 145
+    "sources_ok": 151
    },
    "sections": [
     {
      "name": "临床推理与决策支持",
      "items": [
+      {
+       "id": "me1d19e449c41",
+       "title": "通用大语言模型用于心理健康支持：在线讨论的混合方法分析",
+       "original_title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions",
+       "summary": "研究分析2022—2024年Reddit心理健康社区3142条帖文评论，考察用户如何描述使用ChatGPT等通用大语言模型获得心理健康支持。通过主题建模与混合主题分析，识别其使用模式及将生成式AI负责任整合入心理保健的启示。",
+       "url": "https://www.jmir.org/article/view/jmir_v28i1e102790",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1d19e449c41",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1d19e449c41.html",
+       "source_name": "Journal of Medical Internet Research",
+       "venue": "Journal of Medical Internet Research",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 92.7,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "大语言模型",
+        "生成式模型"
+       ]
+      },
+      {
+       "id": "mec62541050f6",
+       "title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
+       "original_title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
+       "summary": "Conclusions: This study demonstrates the technical feasibility of integrating transparent, guideline-informed risk stratification, RAG-grounded conversational AI, and geospatial health care navigation within a unified multilingual digital health platform.",
+       "url": "https://cancer.jmir.org/2026/1/e103866/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mec62541050f6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mec62541050f6.html",
+       "source_name": "JMIR Cancer",
+       "venue": "JMIR Cancer",
+       "published_at": "2026-11-06T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 87.8,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "模型验证研究",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "m73e23d52aa3b",
+       "title": "大语言模型心理健康基准：系统范围综述",
+       "original_title": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
+       "summary": "该范围综述遵循JBI与PRISMA-ScR方法，检索多数据库及补充来源，系统梳理公开的大语言模型心理健康基准。研究刻画这些基准的测量内容、构建方式及模型性能评价方法，并由2名评审独立编码48个字段。",
+       "url": "https://www.jmir.org/article/view/jmir_v28i1e108791",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73e23d52aa3b",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73e23d52aa3b.html",
+       "source_name": "Journal of Medical Internet Research",
+       "venue": "Journal of Medical Internet Research",
+       "published_at": "2026-12-24T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 86.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "系统综述",
+        "大语言模型",
+        "机器学习"
+       ]
+      },
       {
        "id": "m63aa7663098d",
        "title": "本体驱动的软件工程：利用大语言模型构建工程生物学知识图谱",
@@ -47,70 +112,6 @@
        "tags": [
         "临床推理与决策支持",
         "同行评议研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m37f740617d47",
-       "title": "发布可信赖人工智能生物信息学工具的十条快速建议",
-       "original_title": "Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence",
-       "summary": "文章指出AI可快速生成科研软件原型，但开发者仍需证明需求、可检验科学主张、生物学有效性、公平基准、局限与持续维护。作者以“计算生物学粗制滥造”形容缺乏需求、有效性、附加值、局限说明或持续性的工具，并提出十条建议。",
-       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37f740617d47",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37f740617d47.html",
-       "source_name": "PLOS Computational Biology",
-       "venue": "PLOS Computational Biology",
-       "published_at": "2026-12-17T14:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 85.3,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床推理与决策支持",
-        "同行评议研究",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "t57960738238c",
-       "title": "利用人工智能改善患者对其前列腺癌诊断的理解",
-       "original_title": "Improving Patient Understanding of Their Prostate Cancer Diagnosis Using AI",
-       "summary": "研究旨在确定ChatGPT（人工智能驱动的聊天机器人）能否帮助患者更好地理解自己的病理结果与前列腺癌诊断。该研究聚焦于AI辅助患者理解诊断信息的潜在作用。",
-       "url": "https://clinicaltrials.gov/study/NCT07040501",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t57960738238c",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t57960738238c.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "Case Comprehensive Cancer Center",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "trial",
-       "score": 80.0,
-       "score_label": "临床试验",
-       "tags": [
-        "临床推理与决策支持",
-        "在研临床试验登记",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m36ee3bb7fc30",
-       "title": "利用开源大语言模型流水线对兽医病理报告进行结构化与检索",
-       "original_title": "Structuring and retrieval of veterinary pathology reports using an open-source large language model pipeline.",
-       "summary": "该开源流水线用本地部署的大语言模型处理单机构28,339例跨物种、跨类型档案病理记录，Llama-3.3-70B为其中98.95%（28,042例）生成可解析的结构化记录。在176例病理医师验证样本的模型比较中Qwen3.6-27B字段级提取准确率最高（86.5% vs LaMa基线67.6%），并结合向量嵌入与LLM相关性重排提供自然语言检索，检索效果经15条难度分级的病理医师判定查询验证。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43244344/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m36ee3bb7fc30",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m36ee3bb7fc30.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Vet Pathol",
-       "published_at": "2026-12-27T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 79.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床推理与决策支持",
-        "模型验证研究",
         "Journal Article",
         "大语言模型"
        ]
@@ -205,6 +206,76 @@
         "临床研究与真实世界证据",
         "外部验证研究",
         "Journal Article",
+        "机器学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "医学影像与计算病理",
+     "items": [
+      {
+       "id": "m1f9de5d3ca51",
+       "title": "GAS-MIL：用于数字病理图像分析基础模型集成的分组聚合选择多示例学习",
+       "original_title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
+       "summary": "研究提出分组聚合选择多示例学习（GAS-MIL）框架，将多个病理基础模型集成并保留互补优势，通过特征对齐和自适应选择自动识别信息性局部特征并生成组织级预测。在覆盖前列腺癌分级、卵巢癌亚型及乳腺癌组织学亚型分类的10,557张全切片图像上评估，GAS-MIL持续表现更优。",
+       "url": "https://doi.org/10.1016/j.jpi.2026.100877",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f9de5d3ca51",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f9de5d3ca51.html",
+       "source_name": "OpenAlex 学术索引",
+       "venue": "Journal of Pathology Informatics",
+       "published_at": "2026-12-01T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 86.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "同行评议研究",
+        "Journal Article",
+        "基础模型"
+       ]
+      },
+      {
+       "id": "m82df886762f9",
+       "title": "大语言模型基于放射学报告诊断肝脏局灶性病变：系统综述与Meta分析",
+       "original_title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis",
+       "summary": "系统检索6个数据库并纳入7项研究，评估大语言模型解读文本放射学报告诊断局灶性肝病变的表现，并与人类读者及辅助流程比较。探索性双变量随机效应Meta分析补充估计肝细胞癌、总体恶性肿瘤及非肝细胞癌恶性肿瘤诊断表现。",
+       "url": "https://www.jmir.org/article/view/jmir_v28i1e104270",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82df886762f9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82df886762f9.html",
+       "source_name": "Journal of Medical Internet Research",
+       "venue": "Journal of Medical Internet Research",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 81.7,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "荟萃分析",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "t8ab87718282d",
+       "title": "THERM-PAD：AI辅助红外热成像用于外周动脉疾病检测、血管体区灌注评估和血运重建后监测",
+       "original_title": "THERM-PAD: Artificial Intelligence-Assisted Infrared Thermography for Peripheral Artery Disease Detection, Angiosome-Based Perfusion Assessment, and Post-Revascularization Monitoring",
+       "summary": "THERM-PAD为多中心观察性非随机临床研究，评估AI辅助红外热成像在疑似或确诊外周动脉疾病及严重肢体缺血患者中的诊断与监测能力。计划至少纳入600名成人，包括至少400例确诊PAD或CLI患者和200例无PAD/CLI者，并采集下肢红外热图像。",
+       "url": "https://clinicaltrials.gov/study/NCT08009365",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t8ab87718282d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t8ab87718282d.html",
+       "source_name": "ClinicalTrials.gov 在研试验",
+       "venue": "Acibadem City Clinic",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "trial",
+       "score": 80.0,
+       "score_label": "临床试验",
+       "tags": [
+        "医学影像与计算病理",
+        "在研临床试验登记",
+        "深度学习",
         "机器学习"
        ]
       }
@@ -353,50 +424,28 @@
      ]
     },
     {
-     "name": "医学影像与计算病理",
+     "name": "分子与药物设计",
      "items": [
       {
-       "id": "m1f9de5d3ca51",
-       "title": "GAS-MIL：用于数字病理图像分析基础模型集成的分组聚合选择多示例学习",
-       "original_title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
-       "summary": "研究提出分组聚合选择多示例学习（GAS-MIL）框架，将多个病理基础模型集成并保留互补优势，通过特征对齐和自适应选择自动识别信息性局部特征并生成组织级预测。在覆盖前列腺癌分级、卵巢癌亚型及乳腺癌组织学亚型分类的10,557张全切片图像上评估，GAS-MIL持续表现更优。",
-       "url": "https://doi.org/10.1016/j.jpi.2026.100877",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f9de5d3ca51",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f9de5d3ca51.html",
-       "source_name": "OpenAlex 学术索引",
-       "venue": "Journal of Pathology Informatics",
-       "published_at": "2026-12-01T00:00:00Z",
-       "group": "医学影像与计算病理",
+       "id": "mda3b5e2c8ae9",
+       "title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
+       "original_title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
+       "summary": "Proteins are the primary executors of biological functions, and Functional Protein Design (FPD) holds immense promise.",
+       "url": "https://doi.org/10.1145/3767308.3835524",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda3b5e2c8ae9",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda3b5e2c8ae9.html",
+       "source_name": "高水平会议论文（OpenAlex）",
+       "venue": "ACM International Conference on Multimedia (ACM MM)",
+       "published_at": "2026-11-09T00:00:00Z",
+       "group": "分子与药物设计",
        "type": "paper",
-       "score": 86.0,
+       "score": 80.4,
        "score_label": "期刊论文",
        "tags": [
-        "医学影像与计算病理",
+        "分子与药物设计",
         "同行评议研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      },
-      {
-       "id": "t8ab87718282d",
-       "title": "THERM-PAD：AI辅助红外热成像用于外周动脉疾病检测、血管体区灌注评估和血运重建后监测",
-       "original_title": "THERM-PAD: Artificial Intelligence-Assisted Infrared Thermography for Peripheral Artery Disease Detection, Angiosome-Based Perfusion Assessment, and Post-Revascularization Monitoring",
-       "summary": "THERM-PAD为多中心观察性非随机临床研究，评估AI辅助红外热成像在疑似或确诊外周动脉疾病及严重肢体缺血患者中的诊断与监测能力。计划至少纳入600名成人，包括至少400例确诊PAD或CLI患者和200例无PAD/CLI者，并采集下肢红外热图像。",
-       "url": "https://clinicaltrials.gov/study/NCT08009365",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/t8ab87718282d",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/t8ab87718282d.html",
-       "source_name": "ClinicalTrials.gov 在研试验",
-       "venue": "Acibadem City Clinic",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "trial",
-       "score": 80.0,
-       "score_label": "临床试验",
-       "tags": [
-        "医学影像与计算病理",
-        "在研临床试验登记",
-        "深度学习",
-        "机器学习"
+        "Conference Paper",
+        "大语言模型"
        ]
       }
      ]
@@ -424,54 +473,6 @@
         "外部验证研究",
         "Journal Article",
         "基础模型"
-       ]
-      },
-      {
-       "id": "m5614c20ecf1f",
-       "title": "大脑AI模型有多像人？自然观看时计算皮层动态选择性与在体EEG趋同",
-       "original_title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
-       "summary": "研究检验Meta TRIBE v2模拟的皮层动态是否与独立EEG趋同：两项研究共69人观看10和8个预告片，基于2152个1秒窗口评估。最明显为视觉运动：17/18个预告片中TRIBE运动-视觉活动与枕区β负相关（合并r=-.215），控制运动能量后仍相关；逐帧视觉变化也追踪早期视觉TRIBE反应和枕区θ。",
-       "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5614c20ecf1f",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5614c20ecf1f.html",
-       "source_name": "bioRxiv · Neuroscience",
-       "venue": "bioRxiv · Neuroscience",
-       "published_at": "2026-12-29T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "preprint",
-       "score": 77.2,
-       "score_label": "预印本",
-       "tags": [
-        "生理监测与数字健康",
-        "预印本（未经同行评议）",
-        "基础模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "分子与药物设计",
-     "items": [
-      {
-       "id": "mda3b5e2c8ae9",
-       "title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
-       "original_title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
-       "summary": "Proteins are the primary executors of biological functions, and Functional Protein Design (FPD) holds immense promise.",
-       "url": "https://doi.org/10.1145/3767308.3835524",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda3b5e2c8ae9",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda3b5e2c8ae9.html",
-       "source_name": "高水平会议论文（OpenAlex）",
-       "venue": "ACM International Conference on Multimedia (ACM MM)",
-       "published_at": "2026-11-09T00:00:00Z",
-       "group": "分子与药物设计",
-       "type": "paper",
-       "score": 80.4,
-       "score_label": "期刊论文",
-       "tags": [
-        "分子与药物设计",
-        "同行评议研究",
-        "Conference Paper",
-        "大语言模型"
        ]
       }
      ]
@@ -1574,6 +1575,7 @@
    "m102afb850e94",
    "m1041983dccf0",
    "m11b1537dd106",
+   "m124dd9f4cab6",
    "m1332227ddfb1",
    "m135a38ca9f94",
    "m135fa2321a67",
@@ -1596,6 +1598,7 @@
    "m209884a34ad4",
    "m21b3fe26255d",
    "m21caaf5e3992",
+   "m234ef5dd8c8a",
    "m24a31cee5157",
    "m269c85309d80",
    "m270df3a91897",
@@ -1623,6 +1626,7 @@
    "m381892e4b2ec",
    "m382de6e7817d",
    "m3931d62a8e70",
+   "m3c38228ded11",
    "m3c9873f80e39",
    "m3da5eeca5066",
    "m3dfa2627223a",
@@ -1698,6 +1702,7 @@
    "m7204cbc36d02",
    "m7393471523d9",
    "m73ddfa1900c8",
+   "m73e23d52aa3b",
    "m73f1199b9f5e",
    "m7724cef1dc47",
    "m78303c83c306",
@@ -1719,6 +1724,7 @@
    "m811a835566aa",
    "m815b8ad694b6",
    "m8271458d2311",
+   "m82df886762f9",
    "m83eae6d6e3eb",
    "m84731efc3ff7",
    "m855a93df8688",
@@ -1830,6 +1836,7 @@
    "mdfef47ee9f54",
    "me05e6934d840",
    "me0af63c0f316",
+   "me1d19e449c41",
    "me2258c868232",
    "me29b56e7a35f",
    "me44becaade28",
@@ -1844,6 +1851,8 @@
    "me904a00ea90f",
    "mea3f0e908a49",
    "mebf2386aaf65",
+   "mec62541050f6",
+   "med441d299861",
    "mede05cdb2a7c",
    "meeef004edabd",
    "mef3048f6ba2f",
@@ -1859,6 +1868,7 @@
    "mf6f165291885",
    "mf7745391577b",
    "mf836df550fb9",
+   "mf90cc92d0d3e",
    "mf97600c6f53e",
    "mfcb9babb2811",
    "mfd30ae441b46",
@@ -8585,9 +8595,9 @@
    },
    {
     "id": "m55a2f96c2009",
-    "title": "A Weighted Estimation Approach to Correct for Imperfect Mutation Detection Due to Intra-tumor Heterogeneity in Tumor Sequencing",
+    "title": "一种加权估计方法用于校正肿瘤测序中因瘤内异质性导致的不完美突变检测",
     "original_title": "A Weighted Estimation Approach to Correct for Imperfect Mutation Detection Due to Intra-tumor Heterogeneity in Tumor Sequencing",
-    "summary": "Abstract Motivation Somatic mutations in sequenced tumors are often detected with imperfect sensitivity.",
+    "summary": "该研究提出加权方法，校正肿瘤测序中因瘤内异质性及技术限制造成突变检测敏感性不完美所带来的频率估计偏倚。该方法假设突变敏感性替代指标仅在检出突变患者中可观测并推导其无条件均值，与未加权方法比较显示偏差更小且I类错误控制更好。",
     "url": "https://doi.org/10.1093/bioinformatics/btag945",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m55a2f96c2009",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m55a2f96c2009.html",
@@ -8607,9 +8617,9 @@
    },
    {
     "id": "m59c8371cc7f3",
-    "title": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification",
+    "title": "BRIEF：受脑启发的网络连接搜索结合广泛时间特征融合提升疾病分类",
     "original_title": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification",
-    "summary": "Abstract Functional MRI (fMRI)-based classification is limited by manually designed network connections and incomplete integration of complementary brain representations.",
+    "summary": "研究提出BRIEF，将Q学习网络连接搜索与Transformer特征融合结合，整合时间序列、静态/动态功能连接及多尺度离散熵，以改进fMRI疾病分类。在精神分裂症（n=1100）和孤独症（n=1522）中准确率达88.0%和74.7%，AUC为91.5%和78.4%，优于28个对照；连接搜索优于等预算随机搜索，注意力模式与既往神经影像发现一致。",
     "url": "https://doi.org/10.1038/s41746-026-03521-5",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m59c8371cc7f3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m59c8371cc7f3.html",
@@ -8823,6 +8833,199 @@
      "队列研究",
      "research-article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "me1d19e449c41",
+    "title": "通用大语言模型用于心理健康支持：在线讨论的混合方法分析",
+    "original_title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions",
+    "summary": "研究分析2022—2024年Reddit心理健康社区3142条帖文评论，考察用户如何描述使用ChatGPT等通用大语言模型获得心理健康支持。通过主题建模与混合主题分析，识别其使用模式及将生成式AI负责任整合入心理保健的启示。",
+    "url": "https://www.jmir.org/article/view/jmir_v28i1e102790",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1d19e449c41",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1d19e449c41.html",
+    "source_name": "Journal of Medical Internet Research",
+    "venue": "Journal of Medical Internet Research",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 92.7,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "大语言模型",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m82df886762f9",
+    "title": "大语言模型基于放射学报告诊断肝脏局灶性病变：系统综述与Meta分析",
+    "original_title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis",
+    "summary": "系统检索6个数据库并纳入7项研究，评估大语言模型解读文本放射学报告诊断局灶性肝病变的表现，并与人类读者及辅助流程比较。探索性双变量随机效应Meta分析补充估计肝细胞癌、总体恶性肿瘤及非肝细胞癌恶性肿瘤诊断表现。",
+    "url": "https://www.jmir.org/article/view/jmir_v28i1e104270",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82df886762f9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82df886762f9.html",
+    "source_name": "Journal of Medical Internet Research",
+    "venue": "Journal of Medical Internet Research",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 81.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "荟萃分析",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m73e23d52aa3b",
+    "title": "大语言模型心理健康基准：系统范围综述",
+    "original_title": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
+    "summary": "该范围综述遵循JBI与PRISMA-ScR方法，检索多数据库及补充来源，系统梳理公开的大语言模型心理健康基准。研究刻画这些基准的测量内容、构建方式及模型性能评价方法，并由2名评审独立编码48个字段。",
+    "url": "https://www.jmir.org/article/view/jmir_v28i1e108791",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73e23d52aa3b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73e23d52aa3b.html",
+    "source_name": "Journal of Medical Internet Research",
+    "venue": "Journal of Medical Internet Research",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 86.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "系统综述",
+     "大语言模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m124dd9f4cab6",
+    "title": "用AI生成个性化巅峰体验靶向早期适应不良图式：一般人群状态性消极性降低的随机盲法研究",
+    "original_title": "Targeting Early Maladaptive Schemas With AI-Generated Personalized Peak Experiences: Randomized, Blinded Study of State-Level Negativity Reduction in a General-Population Sample",
+    "summary": "该随机盲法研究检验AI生成的个性化巅峰情绪刺激克隆能否选择性降低目标消极图式的状态性激活。182名一般人群参与者聆听原始、图式中性克隆或靶向消极/悲观图式的克隆刺激，并比较前后效价、唤醒及图式评分。",
+    "url": "https://ai.jmir.org/2026/1/e57317/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m124dd9f4cab6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m124dd9f4cab6.html",
+    "source_name": "JMIR AI",
+    "venue": "JMIR AI",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 68.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "随机试验",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m234ef5dd8c8a",
+    "title": "中国上海老年人多社会风险评分及行为与社会驱动因素与流感疫苗接种的关联：横断面研究",
+    "original_title": "Associations of Polysocial Risk Scores and Behavioral and Social Drivers With Influenza Vaccination Among Older Adults in Shanghai, China: Cross-Sectional Study",
+    "summary": "该横断面研究分析上海3430名60岁及以上社区老年人，探讨与疫苗接种状态无关的多社会风险评分及行为与社会驱动因素各域与自报流感疫苗接种的关联。研究于2025年7—10月通过7家社区卫生服务中心招募，主要结局为2024—2025季自报接种。",
+    "url": "https://publichealth.jmir.org/2026/1/e98501/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m234ef5dd8c8a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m234ef5dd8c8a.html",
+    "source_name": "JMIR Public Health and Surveillance",
+    "venue": "JMIR Public Health and Surveillance",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 65.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "横断面研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mf90cc92d0d3e",
+    "title": "Multimodal large language model enables protein function prediction",
+    "original_title": "Multimodal large language model enables protein function prediction",
+    "summary": "Predicting the functions of proteins can greatly accelerate biological discovery and applications, where deep learning methods have recently shown great potential.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206546/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf90cc92d0d3e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf90cc92d0d3e.html",
+    "source_name": "Nature structural & molecular biology · Europe PMC",
+    "venue": "Nature structural & molecular biology",
+    "published_at": "2026-12-17T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 85.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "research-article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m3c38228ded11",
+    "title": "Illness Events, Psychosocial Domains, and Meaning Making in Cancer-Related Weibo Posts by Poster Role: Large Language Model–Assisted Content Analysis",
+    "original_title": "Illness Events, Psychosocial Domains, and Meaning Making in Cancer-Related Weibo Posts by Poster Role: Large Language Model–Assisted Content Analysis",
+    "summary": "Public social media provides access to naturally occurring cancer narratives, but aggregating posts across poster roles may obscure differences in the experiences expressed.",
+    "url": "https://cancer.jmir.org/2026/1/e95256/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c38228ded11",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c38228ded11.html",
+    "source_name": "JMIR Cancer",
+    "venue": "JMIR Cancer",
+    "published_at": "2026-12-09T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 72.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "回顾性研究",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "med441d299861",
+    "title": "Error analysis in cryo-EM protein structure models at Protein Data Bank scale",
+    "original_title": "Error analysis in cryo-EM protein structure models at Protein Data Bank scale",
+    "summary": "The increasing use of cryo-electron microscopy (cryo-EM) for protein structure determination has created a strong need for reliable methods to assess model quality.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161381/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med441d299861",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med441d299861.html",
+    "source_name": "Nature structural & molecular biology · Europe PMC",
+    "venue": "Nature structural & molecular biology",
+    "published_at": "2026-12-09T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 65.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "模型验证研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mec62541050f6",
+    "title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
+    "original_title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
+    "summary": "Conclusions: This study demonstrates the technical feasibility of integrating transparent, guideline-informed risk stratification, RAG-grounded conversational AI, and geospatial health care navigation within a unified multilingual digital health platform.",
+    "url": "https://cancer.jmir.org/2026/1/e103866/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mec62541050f6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mec62541050f6.html",
+    "source_name": "JMIR Cancer",
+    "venue": "JMIR Cancer",
+    "published_at": "2026-11-06T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 87.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "大语言模型"
     ]
    }
   ]
