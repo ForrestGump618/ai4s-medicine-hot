@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T22:20:16Z",
+ "updated_at": "2026-12-29T22:45:53Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T22:20:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 411 条；从当前候选池保留的 411 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T22:45:53Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 412 条；从当前候选池保留的 412 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 411,
+    "new_items": 412,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1555,6 +1555,7 @@
    "m001edf70b07f",
    "m00cd585945f1",
    "m01169c44ea26",
+   "m022566f9e15b",
    "m0297c80b29aa",
    "m02c7b1e8d5e1",
    "m0339fd675fa9",
@@ -10731,6 +10732,27 @@
      "预印本（未经同行评议）",
      "生成式模型",
      "空间组学"
+    ]
+   },
+   {
+    "id": "m022566f9e15b",
+    "title": "用于纳秒脉冲电场细胞外囊泡工程的模块化计算框架",
+    "original_title": "A modular computational framework for nanosecond pulsed electric field-enabled extracellular vesicle engineering",
+    "summary": "研究测量nsPEF暴露后粒径分辨的胞外颗粒谱，并建立文献启发的八模块计算框架，将脉冲与膜电动力学、钙信号、修复、囊泡生成、货物、损伤和制造输出相连。模型拟合CD4+细胞0.5、1、3 h（80–380 nm）颗粒数据，以0.5/1 h重拟合预测3 h，并与缓冲液测量及膜通透化、恢复和囊泡释放实验比较。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775203v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m022566f9e15b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m022566f9e15b.html",
+    "source_name": "bioRxiv · Cell Biology",
+    "venue": "bioRxiv · Cell Biology",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "preprint",
+    "score": 62.7,
+    "score_label": "预印本",
+    "tags": [
+     "精准诊断与生物标志物",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
