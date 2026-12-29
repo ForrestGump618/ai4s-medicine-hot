@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T11:50:20Z",
+ "updated_at": "2026-12-29T11:55:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T11:50:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 260 条；从当前候选池保留的 260 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T11:55:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 262 条；从当前候选池保留的 262 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 260,
-    "total_items": 775,
+    "new_items": 262,
+    "total_items": 817,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1749,12 +1749,14 @@
    "mb6fd787786e0",
    "mb7254fcabe2e",
    "mb7755fa91069",
+   "mb7ba61d42296",
    "mb7db6f01091c",
    "mb8e6bfaefa22",
    "mb9c4a77c44b8",
    "mba4f05be9017",
    "mbae05b15e643",
    "mbc975d54581f",
+   "mc03bdc5b866f",
    "mc1fb69e3247d",
    "mc2e5ea0e8cf1",
    "mc3024cd3e5d2",
@@ -5078,9 +5080,9 @@
    },
    {
     "id": "m4147fe3e2c32",
-    "title": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
+    "title": "PhysAdapt：生理自适应语言模型框架",
     "original_title": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
-    "summary": "arXiv:2612.43380v1 Announce Type: cross Abstract: Large language models (LLMs) can communicate with remarkable sophistication, yet have limited direct access to how their communication is experienced.",
+    "summary": "提出PhysAdapt概念与计算框架，利用学习到的生理表征（心理token）指导回应，并从用户反应中获取额外监督。其核心是React与Anticipate两个互补奖励模型，支持自适应回应选择与策略优化，并计划通过实验评估各机制贡献。",
     "url": "https://arxiv.org/abs/2612.43380",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4147fe3e2c32",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4147fe3e2c32.html",
@@ -5099,9 +5101,9 @@
    },
    {
     "id": "me8bac622e125",
-    "title": "GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations",
+    "title": "GridOPA：网络物理电力系统运行的大语言模型智能体",
     "original_title": "GridOPA: A Large Language Model Agent for Cyber-Physical Power System Operations",
-    "summary": "arXiv:2612.44541v1 Announce Type: new Abstract: The rising penetration of converter-interfaced renewables and deepening cyber-physical coupling make power system operations increasingly complex and costly.",
+    "summary": "开发开源网络物理电力系统仿真平台PyCPSim，耦合连续电磁暂态动态与三层异步信息层进行多速率协同仿真。基于此提出LLM智能体GridOPA，可根据工程师目标、约束和允许动作构建或选择算例，自主探索电气与控制修改并验证潮流、模态阻尼和时域稳定性要求。",
     "url": "https://arxiv.org/abs/2612.44541",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8bac622e125",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8bac622e125.html",
@@ -5121,9 +5123,9 @@
    },
    {
     "id": "m5f923e75ca0b",
-    "title": "Validity-Aware Jailbreak Evaluation for Large Language Models",
+    "title": "有效性感知的大语言模型越狱评估",
     "original_title": "Validity-Aware Jailbreak Evaluation for Large Language Models",
-    "summary": "Together, these results show that enforcing correctness substantially reshapes measured robustness: many previously labeled jailbreak successes are reclassified as invalid, and results are stable across the tested search backends and evaluator models.",
+    "summary": "提出SEAV，一个以验证为中心的越狱评估框架，将回应分解为有序步骤并评估有效性与正确性，结合LLM裁判语义解释和检索接地验证。在SD-A上将假阳性率较最强基线降低14.9个百分点，并在四个公开基准中的三个将22.1%–51.0%的先前标记成功样本重分类为无效。",
     "url": "https://arxiv.org/abs/2609.00498",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5f923e75ca0b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5f923e75ca0b.html",
@@ -5142,9 +5144,9 @@
    },
    {
     "id": "m21b3fe26255d",
-    "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+    "title": "格式正确，值错误：诊断大语言模型工具使用中的参数失败",
     "original_title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
-    "summary": "arXiv:2612.41743v1 Announce Type: cross Abstract: Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action.",
+    "summary": "开展参数级诊断研究，区分模式违规与参数值错误：在25个模型中，模式强制几乎消除结构性失败，但参数错误仍大量存在；8个模型的参数级归因显示83%可诊断的模式有效失败含错误值。以Llama-3.1-8B-Instruct为例，值正确性可在生成前预测但跨参数结构泛化差，激活引导提高总体参数准确率但收益来自类型修复，未改善值错误。",
     "url": "https://arxiv.org/abs/2612.41743",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m21b3fe26255d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m21b3fe26255d.html",
@@ -7350,6 +7352,48 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "多模态模型"
+    ]
+   },
+   {
+    "id": "mb7ba61d42296",
+    "title": "A curated atlas of protein binder candidates, assay labels and predicted interfaces",
+    "original_title": "A curated atlas of protein binder candidates, assay labels and predicted interfaces",
+    "summary": "Evaluating and training AI-driven protein binder design models requires standardized experimental benchmarks, yet public datasets frequently conflate disparate assay endpoints, molecular scaffolds, sampling ratios, and cross-release duplicates.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776405v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb7ba61d42296",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb7ba61d42296.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 50.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质设计"
+    ]
+   },
+   {
+    "id": "mc03bdc5b866f",
+    "title": "Topology-guided 3D structure modeling of canonical and non-canonical G-quadruplexes",
+    "original_title": "Topology-guided 3D structure modeling of canonical and non-canonical G-quadruplexes",
+    "summary": "G-quadruplexes (G4s) are non-canonical nucleic-acid structures built from stacks of G-tetrads.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775194v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc03bdc5b866f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc03bdc5b866f.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 49.2,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
