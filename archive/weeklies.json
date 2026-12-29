@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T10:45:17Z",
+ "updated_at": "2026-12-29T10:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T10:45:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 138 条；从当前候选池保留的 138 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T10:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 139 条；从当前候选池保留的 139 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 138,
+    "new_items": 139,
     "total_items": 826,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 187,
-    "sources_ok": 144
+    "sources_ok": 145
    },
    "sections": [
     {
@@ -1648,6 +1648,7 @@
    "mb1378f806f12",
    "mb36ba36b8b55",
    "mb3ae0a801e6e",
+   "mb501513fcd50",
    "mb6fd787786e0",
    "mb7db6f01091c",
    "mb9c4a77c44b8",
@@ -4616,6 +4617,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mb501513fcd50",
+    "title": "亚马逊健康AI指出自身代码中的潜在安全缺陷",
+    "original_title": "Amazon's Health AI points out potential security flaws in its own code",
+    "summary": "Rein Security称其用通俗英文让亚马逊健康助手描述自身代码，并标出患者数据的潜在风险。亚马逊则回应称研究者夸大了这一危险。",
+    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb501513fcd50",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb501513fcd50.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-29T10:01:39Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
