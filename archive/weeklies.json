@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T23:40:19Z",
+ "updated_at": "2026-12-29T23:45:29Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T23:40:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 416 条；从当前候选池保留的 416 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T23:45:29Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 417 条；从当前候选池保留的 417 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 416,
+    "new_items": 417,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 152
+    "sources_ok": 151
    },
    "sections": [
     {
@@ -1952,6 +1952,7 @@
    "mf6f165291885",
    "mf7745391577b",
    "mf836df550fb9",
+   "mf8cb62de3521",
    "mf8e14efeba6c",
    "mf90cc92d0d3e",
    "mf97600c6f53e",
@@ -10838,6 +10839,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "分子与药物设计",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mf8cb62de3521",
+    "title": "加州医生在新冠疫苗豁免与歧视案中赢得法庭听证权",
+    "original_title": "California Physician Wins Right to Court Hearing in COVID-19 Vaccine Exemption and Discrimination Case",
+    "summary": "一名加州医生就新冠疫苗豁免及所受歧视提起诉讼，成功获准获得法庭听证机会。该案涉及疫苗强制令下的豁免请求与差别对待争议。",
+    "url": "https://trialsitenews.com/p/trialsitenews/california-physician-wins-right-to-court-hearing-in-covid-19-vaccine-exemption-and-discrimination-case-4f2e4cd2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf8cb62de3521",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf8cb62de3521.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-29T23:43:15Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
