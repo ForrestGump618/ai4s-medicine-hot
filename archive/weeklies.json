@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T13:20:17Z",
+ "updated_at": "2026-12-29T13:25:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T13:20:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 265 条；从当前候选池保留的 265 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T13:25:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 266 条；从当前候选池保留的 266 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 265,
-    "total_items": 818,
+    "new_items": 266,
+    "total_items": 819,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1696,6 +1696,7 @@
    "m811a835566aa",
    "m815b8ad694b6",
    "m8271458d2311",
+   "m83eae6d6e3eb",
    "m84731efc3ff7",
    "m855a93df8688",
    "m85a042b2a5d4",
@@ -7457,6 +7458,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m83eae6d6e3eb",
+    "title": "全光学生理学揭示门控快速位置野形成的抑制性突触可塑性",
+    "original_title": "All-optical physiology identifies inhibitory synaptic plasticity that gates rapid place field formation",
+    "summary": "该研究用全光学生理学结合电压成像与靶向光遗传激活，在小鼠行为中解析抑制性突触可塑性：激活单个CA1锥体细胞可经内源性大麻素在数秒尺度特异性抑制CCK篮状细胞的抑制性传递。CCK篮状细胞激活会截短平台电位、损害快速位置野形成；该可塑性为后者所必需，并在计算模型中增强并加速突触强化。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776555v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m83eae6d6e3eb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m83eae6d6e3eb.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 55.0,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
      "人工智能"
     ]
    }
