@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T12:00:21Z",
+ "updated_at": "2026-12-29T12:05:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T12:00:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 263 条；从当前候选池保留的 263 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T12:05:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 264 条；从当前候选池保留的 264 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 263,
+    "new_items": 264,
     "total_items": 817,
     "selected_items": 20,
     "groups": 8,
@@ -1643,6 +1643,7 @@
    "m53cb7d460dec",
    "m5614c20ecf1f",
    "m56829d58e992",
+   "m569bb9a10401",
    "m57b88adce8c8",
    "m5887887e2fc8",
    "m594bc088cd86",
@@ -5230,9 +5231,9 @@
    },
    {
     "id": "md8cbefa42875",
-    "title": "TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models",
+    "title": "TableOrder：重新思考大语言模型表格理解中的单元格排序",
     "original_title": "TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models",
-    "summary": "arXiv:2612.44254v1 Announce Type: new Abstract: Tables organize information through two-dimensional row-column structures, whereas large language models (LLMs) process one-dimensional token sequences.",
+    "summary": "研究通过五项表格空间推理任务比较五种线性化排序策略，发现单元格顺序显著影响模型表现，且不同任务偏好各异、无单一顺序始终最优。据此提出TableOrder框架，以结构保持表格分块和稀疏顺序融合注意力构建输入自适应的单元格顺序表示。",
     "url": "https://arxiv.org/abs/2612.44254",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md8cbefa42875",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md8cbefa42875.html",
@@ -5402,9 +5403,9 @@
    },
    {
     "id": "m5ddde42928e8",
-    "title": "Explainable Reinforcement Learning with Continuous Action Control for Automated Prostate Cancer Intensity Modulated Radiotherapy Planning",
+    "title": "用于前列腺癌调强放疗自动计划的可解释强化学习与连续动作控制",
     "original_title": "Explainable Reinforcement Learning with Continuous Action Control for Automated Prostate Cancer Intensity Modulated Radiotherapy Planning",
-    "summary": "These results demonstrate that continuous actions can substantially improve the efficiency of DRL-based treatment planning without compromising plan quality, while the real-time EXAI module provides human planners with transparent interpretation of the agent'…",
+    "summary": "研究提出连续动作actor-critic智能体cACER用于前列腺癌IMRT自动计划，并以积分梯度构建实时可解释AI模块，量化各结构DVH对决策的贡献。单例患者训练后在49例独立患者的245个测试案例中最终计划评分为8.9±0.5（满分9）、97.1%病例达最高分，且规划步数少于离散ACER。",
     "url": "https://arxiv.org/abs/2612.43107",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5ddde42928e8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5ddde42928e8.html",
@@ -5423,9 +5424,9 @@
    },
    {
     "id": "m66b9e90ff966",
-    "title": "Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics",
+    "title": "结合因子化actor与联合critic的协调多机械臂动作分块",
     "original_title": "Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics",
-    "summary": "arXiv:2612.42910v1 Announce Type: new Abstract: Kitting, assembly, and sorting cells place several robot arms in one workspace to raise throughput and save floor space, and every arm must reach its target without collision.",
+    "summary": "提出CC-MAC强化学习控制器：共享流匹配actor依据各臂状态及相互几何生成团队动作分块，由任务、协调与安全critic选出最优；顺序不变critic使臂重标记时选中分块相应置换。仿真到达与抓取放置任务中整队成功率显著高于接收相同集中状态的联合输出actor。",
     "url": "https://arxiv.org/abs/2612.42910",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m66b9e90ff966",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m66b9e90ff966.html",
@@ -5444,9 +5445,9 @@
    },
    {
     "id": "m66b7e142ae3e",
-    "title": "SIRA: Towards Scientific Image Reliable Reasoning Assessment",
+    "title": "SIRA：迈向科学图像可靠推理评估",
     "original_title": "SIRA: Towards Scientific Image Reliable Reasoning Assessment",
-    "summary": "arXiv:2612.42332v1 Announce Type: new Abstract: As multimodal large language models (MLLMs) increasingly support scientific interpretation and research decisions, distinguishing reliable visual evidence from misleading textual claims becomes critical.",
+    "summary": "SIRA是评估文本干扰下科学推理的基准与框架，对固定图-问对构造无关干扰与事实冲突的文本变体并设事实修改的视觉对照，通过识别、验证、推理三项共享视觉事实的任务比较实例级能力。实验显示事实冲突比无关干扰更具破坏性。",
     "url": "https://arxiv.org/abs/2612.42332",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m66b7e142ae3e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m66b7e142ae3e.html",
@@ -5466,9 +5467,9 @@
    },
    {
     "id": "m0339fd675fa9",
-    "title": "Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires",
+    "title": "基于机器学习的荒地-城市交界域火灾建筑损毁概率评估",
     "original_title": "Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires",
-    "summary": "arXiv:2612.42960v1 Announce Type: new Abstract: Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning.",
+    "summary": "研究构建可解释的物理引导机器学习框架，基于CAL FIRE损毁检查记录整合建筑属性、天气与地理空间特征，并提出刻画火焰接触、辐射加热与火星暴露的物理信息特征。模型事件内测试ROC-AUC为0.883，三个留出加州事件为0.784，并用2021年科罗拉多Marshall Fire损毁结构评估泛化性。",
     "url": "https://arxiv.org/abs/2612.42960",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0339fd675fa9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0339fd675fa9.html",
@@ -5487,9 +5488,9 @@
    },
    {
     "id": "m40afbdc06806",
-    "title": "Hierarchical Causal Distillation: Selecting Sufficient Causal Supervision",
+    "title": "层级因果蒸馏：选择充分因果监督",
     "original_title": "Hierarchical Causal Distillation: Selecting Sufficient Causal Supervision",
-    "summary": "arXiv:2612.41933v1 Announce Type: new Abstract: Distilling a large language model (LLM) requires choosing which aspects of its computation a smaller student should preserve.",
+    "summary": "提出层级因果蒸馏，在不同监督组合下训练学生模型以保持教师响应，并用统一因果最小描述长度选择满足干预要求的最短联合描述。在受控Transformer及7个算术和医学任务中，行为、程序与电路监督最接近教师，优于DIITO和Circuit Distillation，仅答案匹配不足。",
     "url": "https://arxiv.org/abs/2612.41933",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m40afbdc06806",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m40afbdc06806.html",
@@ -5509,9 +5510,9 @@
    },
    {
     "id": "m06dc9c7d9ca4",
-    "title": "Beyond the Digits: How Typographic and Caption Cues Displace Numerical Grounding in Vision-Language Models",
+    "title": "超越数字：排版与图注线索如何取代视觉语言模型的数值依据",
     "original_title": "Beyond the Digits: How Typographic and Caption Cues Displace Numerical Grounding in Vision-Language Models",
-    "summary": "arXiv:2612.42750v1 Announce Type: new Abstract: Across various domains such as business, finance, medical, legal, and academia, results are presented through tables or matrices.",
+    "summary": "研究用真实文献表格生成五种受控渲染，改变强调标记但保留全部数值，并测试11个商业视觉语言模型。在基线准确率至少90%的系统中，线索依赖平均为32.5%、最高55.0%；加粗与错误图注叠加最具误导性，部分模型数值依据较强。",
     "url": "https://arxiv.org/abs/2612.42750",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06dc9c7d9ca4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06dc9c7d9ca4.html",
@@ -5530,9 +5531,9 @@
    },
    {
     "id": "m6058c7148128",
-    "title": "MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis",
+    "title": "MotionV2R：LLM辅助的多发性硬化患者功能评估视频临床报告生成",
     "original_title": "MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis",
-    "summary": "arXiv:2612.41711v1 Announce Type: new Abstract: Functional assessments are essential for tracking neurological conditions such as Multiple Sclerosis, where the results are typically summarized as a report with motion descriptions.",
+    "summary": "提出MotionV2R视频到报告框架，以身份引导轨迹分离器在多行走者遮挡下跟踪患者，用临床证据编码器蒸馏专家示范，并由报告生成器结合领域参考。旨在从单目视频实现低成本精准运动分析与可解释临床报告。",
     "url": "https://arxiv.org/abs/2612.41711",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6058c7148128",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6058c7148128.html",
@@ -5552,9 +5553,9 @@
    },
    {
     "id": "mfd30ae441b46",
-    "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+    "title": "Kanon：面向LLM加速器内核的基础设施级递归自我改进",
     "original_title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
-    "summary": "arXiv:2612.41831v1 Announce Type: new Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures.",
+    "summary": "提出Kanon，结合计算与DMA剖析、AI Core流水线计数器和宿主筛选树搜索，合成并调优原生Ascend C内核，再将验证策略沉淀为跨算子、生成器和芯片的知识库。在136个任务上优于CANN，并在Ascend 910B2C、910C和950PR上取得1.56至2.39倍加权加速。",
     "url": "https://arxiv.org/abs/2612.41831",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfd30ae441b46",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfd30ae441b46.html",
@@ -5574,9 +5575,9 @@
    },
    {
     "id": "mf6f165291885",
-    "title": "Deep Generative Models for Physiological Signals: A Systematic Literature Review",
+    "title": "生理信号深度生成模型：系统文献综述",
     "original_title": "Deep Generative Models for Physiological Signals: A Systematic Literature Review",
-    "summary": "arXiv:2307.06162v3 Announce Type: replace-cross Abstract: In this paper, we present a systematic literature review on deep generative models for physiological signals, particularly electrocardiogram (ECG), electroencephalogram (EEG), photoplethysmogram (PPG)…",
+    "summary": "系统综述ECG、EEG、PPG和EMG等生理信号的深度生成模型，梳理最新研究、主要应用与挑战。总结常用评估协议和生理数据库，为模型评估与基准测试提供参考。",
     "url": "https://arxiv.org/abs/2307.06162",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf6f165291885",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf6f165291885.html",
@@ -5595,9 +5596,9 @@
    },
    {
     "id": "maeb4ea31288e",
-    "title": "MC2SleepNet: Multi-modal Cross-masking with Contrastive Learning for Sleep Stage Classification",
+    "title": "MC2SleepNet：结合对比学习与多模态交叉掩码的睡眠分期分类",
     "original_title": "MC2SleepNet: Multi-modal Cross-masking with Contrastive Learning for Sleep Stage Classification",
-    "summary": "These results demonstrate the effective generalization of our proposed network across both small and large datasets.",
+    "summary": "研究提出MC2SleepNet，结合CNN与Transformer，并利用对比学习和交叉掩码实现单通道EEG与频谱图的多模态训练。模型在SleepEDF-78和SHHS数据集上分别达到84.6%和88.6%的准确率，显示跨大小数据集的泛化能力。",
     "url": "https://arxiv.org/abs/2502.17470",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maeb4ea31288e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maeb4ea31288e.html",
@@ -5617,9 +5618,9 @@
    },
    {
     "id": "m5c3299bb4fe2",
-    "title": "Personalised Insulin Adjustment with Reinforcement Learning: A First-in-Human Study in People with Type 1 Diabetes on Multiple Daily Injections",
+    "title": "强化学习个体化胰岛素调整：每日多次注射1型糖尿病患者的首次人体研究",
     "original_title": "Personalised Insulin Adjustment with Reinforcement Learning: A First-in-Human Study in People with Type 1 Diabetes on Multiple Daily Injections",
-    "summary": "arXiv:2612.43715v1 Announce Type: new Abstract: Achieving optimal glucose control remains challenging in people with type 1 diabetes (T1D) treated with multiple daily injections.",
+    "summary": "该单中心首次人体可行性研究评估强化学习系统ABBA用于1型糖尿病每日多次注射患者的个体化胰岛素调整，受试者先接受2周标准治疗，再使用ABBA 2周。16例入组、13例分析；可评估依从性的12例平均依从性70.7%，血糖范围内时间增加1.5个百分点，但变化均无统计学显著性。",
     "url": "https://arxiv.org/abs/2612.43715",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c3299bb4fe2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c3299bb4fe2.html",
@@ -7414,6 +7415,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m569bb9a10401",
+    "title": "Vector Science & Therapeutics Announces FDA 510(k) Submission for VectorMist™ Atomization Catheter",
+    "original_title": "Vector Science & Therapeutics Announces FDA 510(k) Submission for VectorMist™ Atomization Catheter",
+    "summary": "Catheter-based atomization technology designed for liquid delivery during minimally invasive surgical procedures MEQUON, Wis., Dec. 29, 2026 /PRNewswire/ -- Vector Science & Therapeutics, Inc. (VST), a medical device development company, today announced the s…",
+    "url": "https://www.prnewswire.com/news-releases/vector-science--therapeutics-announces-fda-510k-submission-for-vectormist-atomization-catheter-302975374.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m569bb9a10401",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m569bb9a10401.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T12:05:00Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
      "公开新闻 / 机构动态"
     ]
    }
