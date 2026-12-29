@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T15:50:35Z",
+ "updated_at": "2026-12-29T15:55:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T15:50:35Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 276 条；从当前候选池保留的 276 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T15:55:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 277 条；从当前候选池保留的 277 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 276,
+    "new_items": 277,
     "total_items": 819,
     "selected_items": 20,
     "groups": 8,
@@ -1774,6 +1774,7 @@
    "mc6fbd4fc5538",
    "mc82c89de5df0",
    "mc9386d730815",
+   "mc97d50bfd8ab",
    "mcb408916cd47",
    "mcb68d9cf7dfa",
    "mce47131b2949",
@@ -7699,6 +7700,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mc97d50bfd8ab",
+    "title": "为何基于汇总统计的模型在扰动预测中领先：数据异质性与跨情境相似性",
+    "original_title": "Why Summary-Statistic-Based Models Lead in Perturbation Prediction: Data Heterogeneity and Cross-Context Similarity",
+    "summary": "研究分析扰动预测数据的异质性与跨情境相似性，发现跨测序平台共享差异基因极少（平均Jaccard<0.1），引入跨平台数据会降低预测性能。现有模型能较好恢复跨细胞系共享响应（r达0.95），但难以预测细胞系特异残差（偏相关≤0.18）；仅8个可学习参数的相似性迁移方法在13项评估指标上媲美最先进模型。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776748v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc97d50bfd8ab",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc97d50bfd8ab.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 49.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "虚拟细胞",
+     "扰动预测"
     ]
    }
   ]
