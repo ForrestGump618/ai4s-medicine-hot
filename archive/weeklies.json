@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T13:45:22Z",
+ "updated_at": "2026-12-29T13:50:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T13:45:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 269 条；从当前候选池保留的 269 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T13:50:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 270 条；从当前候选池保留的 270 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 269,
-    "total_items": 775,
+    "new_items": 270,
+    "total_items": 818,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
@@ -1616,6 +1616,7 @@
    "m36ee3bb7fc30",
    "m382de6e7817d",
    "m3931d62a8e70",
+   "m3c9873f80e39",
    "m3da5eeca5066",
    "m3dfa2627223a",
    "m3e514bc37efd",
@@ -7544,6 +7545,26 @@
      "精准诊断与生物标志物",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3c9873f80e39",
+    "title": "作为全国青光眼月活动的一部分，预防失明组织提供关于“视力隐形小偷”的新版和更新教育资源",
+    "original_title": "As Part of National Glaucoma Month, Prevent Blindness Offers New and Updated Educational Resources on the \"Silent Thief of Sight\"",
+    "summary": "预防失明组织在全国青光眼月期间向公众提供经专家审核的教育资源，包括新的青光眼患者视频、更新的网站和宣传资料，以及青光眼经济援助项目清单等。该组织将青光眼称为“视力隐形小偷”。",
+    "url": "https://www.prnewswire.com/news-releases/as-part-of-national-glaucoma-month-prevent-blindness-offers-new-and-updated-educational-resources-on-the-silent-thief-of-sight-302975486.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c9873f80e39",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c9873f80e39.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T13:45:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
