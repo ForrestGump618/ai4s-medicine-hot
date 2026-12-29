@@ -23,7 +23,7 @@
   <style>.weekly-top-link{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.72);color:var(--text-2);font-size:11.5px;font-weight:650;text-decoration:none;white-space:nowrap}.weekly-top-link:hover{color:var(--accent);border-color:var(--line-strong)}.visit-counter{display:flex;flex-wrap:wrap;align-items:center;gap:3px 9px;margin-top:8px;color:var(--text-3);font-size:10px;line-height:1.6}.visit-counter b{color:var(--text);font-variant-numeric:tabular-nums}.visit-fallback{opacity:.72}body:has(#busuanzi_value_site_pv:not(:empty)) .visit-fallback{display:none}</style>
   <meta property="og:type" content="website">
   <title>AI4S Medicine · 医学 AI 研究索引</title>
-  <link rel="stylesheet" href="./assets/app.css?v=20261230b">
+  <link rel="stylesheet" href="./assets/app.css?v=20261230c">
   <link rel="manifest" href="./manifest.webmanifest?v=20261215p">
   <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
@@ -110,11 +110,10 @@
         <div class="pulse-top">
           <span class="live-dot"></span>
           <span class="pulse-title">自动更新中</span>
-          <span class="pulse-beta">GitHub Pages</span>
+          <a href="#/about" class="pulse-link">信源状态 <span aria-hidden="true">→</span></a>
         </div>
         <p id="side-updated">正在读取最新数据…</p>
         <div class="pulse-track"><span></span></div>
-        <a href="#/about" class="pulse-link">查看信源状态 <span aria-hidden="true">→</span></a>
       </div>
     </aside>
 
@@ -246,6 +245,6 @@
       window.addEventListener('pageshow',function(){ closeTimer=null; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); menu.hidden=true; });
     })();
   </script>
-  <script src="./assets/app.js?v=20261230b" defer></script>
+  <script src="./assets/app.js?v=20261230c" defer></script>
 </body>
 </html>

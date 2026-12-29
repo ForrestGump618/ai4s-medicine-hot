@@ -146,7 +146,7 @@
       literature_index: '同行评议文献索引', preprint_server: '预印本服务器', trial_registry: '在研临床试验登记',
       journal_feed: '期刊官方 RSS', journal: '期刊', news_feed: '机构 / 媒体新闻源',
       code_repository: 'GitHub 开源代码', institution_blog: '机构研究博客', conference_index: '会议论文索引'
-      , tech_media: 'AI / 科技媒体', health_media: '医疗健康资讯', science_news: '科学资讯', independent_blog: '优秀独立博客'
+      , tech_media: 'AI / 科技媒体', health_media: '医疗健康资讯', science_news: '科学资讯', independent_blog: '独立博客'
       , wechat_mp: '微信公众号（公开 RSS 镜像）'
     }[kind] || '公开信源';
   }
@@ -293,7 +293,7 @@
     // heat board. A passing mention of machine learning in a review should not
     // outrank a paper whose main contribution is an AI method.
     const eligible = state.items.filter((i) => i.item_type !== 'news' && i.item_type !== 'repository' && (i.featured || (Number(i.ai_relevance) >= 68 && Number(i.editorial_score) >= 68)));
-    return eligible.slice().sort(byHeat);
+    return eligible.sort(byHeat);
   }
   function pickDiverse(items, n, sorter = byScore) {
     const sorted = items.slice().sort(sorter);
@@ -709,8 +709,8 @@
   function emptyState(iconName, title, desc, actionHtml = '') {
     return `<div class="empty-state"><div class="empty-icon">${icon(iconName, 28)}</div><p class="empty-title">${esc(title)}</p><p class="empty-desc">${esc(desc)}</p>${actionHtml}</div>`;
   }
-  function sectionHead(kicker, title, subtitle, linkHtml = '') {
-    return `<div class="section-head"><div><span class="kicker">${esc(kicker)}</span><h2 class="section-title">${esc(title)}</h2>${subtitle ? `<p class="section-subtitle">${esc(subtitle)}</p>` : ''}</div>${linkHtml}</div>`;
+  function sectionHead(title, linkHtml) {
+    return `<div class="section-head"><h2 class="section-title">${esc(title)}</h2>${linkHtml}</div>`;
   }
   function localizedInfo(item) {
     const live = item && item.id && state.itemMap ? state.itemMap.get(item.id) : null;
@@ -779,9 +779,9 @@
     const meta = state.meta, stats = meta.stats, items = state.items, dp = state.digest || {};
     const allTracks = meta.tracks || [];
     const featured = items.filter((i) => i.featured);
-    const spotlightPool = featured;
+    const unread = countUnread();
     const recentBuzz = (a, b) => ((Number(b.heat) || 0) + (Number(b.editorial_score) || 0) * 0.15) - ((Number(a.heat) || 0) + (Number(a.editorial_score) || 0) * 0.15) || byScore(a, b);
-    const spotlights = pickDiverse(spotlightPool, 5, recentBuzz);
+    const spotlights = pickDiverse(featured, 5, recentBuzz);
     const mode = !featured.length ? 'all' : state.filters.homeMode;
     const feedPool = mode === 'featured' ? featured : items;
     const feed = feedPool.slice().sort(mode === 'featured' ? byScore : byLatest).slice(0, 6);
@@ -798,22 +798,19 @@
         </div>
         <div class="hero-actions">
           <a class="btn btn-light" href="#/daily">${icon('daily', 16)}今日简报</a>
-          <a class="btn btn-ghost watch-link" href="#/watch">研究追踪${countUnread() ? ' · ' + num(countUnread()) + ' 新' : icon('arrowRight', 16)}</a>
+          <a class="btn btn-ghost watch-link" href="#/watch">研究追踪${unread ? ' · ' + num(unread) + ' 新' : icon('arrowRight', 16)}</a>
         </div>
       </div>
       <div class="hero-footer">
-        <span class="footer-update">${icon('clock', 13)}更新于 ${esc(meta.site.generated_at_local || '')}（北京时间）</span>
-        <span class="separator">·</span>
-        <span class="footer-frequency">${icon('refresh', 13)}后台约每 5 分钟拉取 · 每分钟静默检查更新</span>
-        ${stats.trials ? `<span class="source-count-line footer-trials">${icon('trial', 13)}含 ${num(stats.trials)} 项在研临床试验</span>` : ''}
+        <span class="footer-update">${icon('clock', 13)}更新于 ${esc(meta.site.generated_at_local || '')} · 北京时间</span>
       </div>
     </section>`;
     const spotlightSection = `<section class="section">
-      ${sectionHead('', '精选研究', `通过证据与相关性门槛 · ${num(featured.length || spotlights.length)} 条`, `<a class="section-link" href="#/all">全部动态${icon('arrowRight', 15)}</a>`)}
+      ${sectionHead('精选研究', `<a class="section-link" href="#/all">全部动态${icon('arrowRight', 15)}</a>`)}
       ${spotlights.length ? `<div class="spotlight-grid">${spotlights.map(spotlightCard).join('')}</div>` : emptyState('sparkles', '等待本期精选', '采集器正在等待第一批同时满足相关性与证据门槛的记录。', `<button class="btn btn-primary btn-sm" data-action="reload-data" type="button">${icon('refresh', 14)}刷新数据</button>`)}
     </section>`;
     const topicsSection = `<section class="section">
-      ${sectionHead('', '研究方向', '3 个板块 · 12 个方向', `<a class="section-link" href="#/topics">完整方向列表${icon('arrowRight', 15)}</a>`)}
+      ${sectionHead('研究方向', `<a class="section-link" href="#/topics">全部方向${icon('arrowRight', 15)}</a>`)}
       <div class="rail-shell topic-rail-shell">
         <button class="rail-control rail-prev" data-action="rail-scroll" data-value="-1" type="button" aria-controls="home-topic-rail" aria-label="向左查看更多研究方向" title="向左查看更多" disabled>${icon('chevronRight', 16)}</button>
         <div class="topic-rail" id="home-topic-rail" data-edge-scroll aria-label="研究方向横向列表">${allTracks.map(topicMiniCard).join('')}</div>
@@ -821,10 +818,9 @@
       </div>
     </section>`;
     const feedTitle = mode === 'featured' ? '最新精选' : '最新动态';
-    const feedSub = mode === 'featured' ? '把高分记录放进同一个阅读序列' : '按发表或登记更新时间倒序';
     const homeFeed = `<section class="section">
       <div class="home-feed-head">
-        <div><span class="kicker">${mode === 'featured' ? 'CURATED' : 'LATEST'}</span><h2 class="section-title">${feedTitle}</h2><p class="section-subtitle">${feedSub}</p></div>
+        <h2 class="section-title">${feedTitle}</h2>
         <div class="segmented" role="group" aria-label="首页动态筛选">
           <button class="seg-btn${mode === 'featured' ? ' active' : ''}" data-action="set-home-mode" data-value="featured" type="button" aria-pressed="${mode === 'featured'}">精选</button>
           <button class="seg-btn${mode === 'all' ? ' active' : ''}" data-action="set-home-mode" data-value="all" type="button" aria-pressed="${mode === 'all'}">全部</button>
@@ -835,7 +831,7 @@
     </section>`;
     const hotRows = hot.map((item, i) => {
       const tr = trackOf(item.topic_id);
-      return `<a class="hot-mini-row" href="${hashForItem(item.id)}" style="${trackVars(tr)}"><span class="rank">${pad2(i + 1)}</span><span class="hot-mini-body"><span class="hot-mini-title" lang="${item.title_zh ? 'zh-CN' : 'en'}">${esc(item.title_zh || item.title)}</span><span class="hot-mini-meta"><span>${esc(tr.short)}</span><span class="dot"></span><span>${esc(item.venue || '')}</span><span class="dot"></span><span class="heat-pill">热度 ${Math.round(Number(item.heat) || 0)}</span></span></span></a>`;
+      return `<a class="hot-mini-row" href="${hashForItem(item.id)}" style="${trackVars(tr)}"><span class="rank">${pad2(i + 1)}</span><span class="hot-mini-body"><span class="hot-mini-title" lang="${item.title_zh ? 'zh-CN' : 'en'}">${esc(item.title_zh || item.title)}</span><span class="hot-mini-meta"><span>${esc(tr.short)}</span><span class="dot"></span><span class="venue" title="${esc(item.venue || item.source_name || '')}">${esc(item.venue || item.source_name || '')}</span><span class="dot"></span><span class="heat-pill">热度 ${Math.round(Number(item.heat) || 0)}</span></span></span></a>`;
     }).join('');
     const sourceRows = sources.slice(0, 6).map((s) => `<div class="source-pulse-row"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><span class="source-pulse-name">${esc(shortSourceName(s.name))}</span><span class="source-pulse-count">${s.status === 'ok' ? `${num(s.count)} 条` : sourceState(s).label}</span></div>`).join('');
     const rightRail = `<aside class="right-rail" aria-label="今日速览">
@@ -846,11 +842,10 @@
       <section class="rail-card digest-promo">
         <div class="promo-eyebrow"><span>AI4S MEDICINE · DAILY</span><span class="promo-mark">${icon('daily', 15)}</span></div>
         <h3>${esc(dp.headline || '今日简报生成中')}</h3>
-        <p>${esc(dp.overview || '按规则汇总当日入选研究。')}</p>
         <a href="#/daily"><span>${esc(dp.date_label || '阅读日报')} · 打开简报</span>${icon('arrowRight', 15)}</a>
       </section>
       <section class="rail-card">
-        <div class="rail-head"><div class="rail-title">${icon('pulse', 16)}信源脉搏</div><a class="rail-link" href="#/about">全部信源${icon('chevronRight', 12)}</a></div>
+        <div class="rail-head"><div class="rail-title">${icon('pulse', 16)}信源状态</div><a class="rail-link" href="#/about">全部信源${icon('chevronRight', 12)}</a></div>
         <div class="source-pulse-list">${sourceRows}</div>
       </section>
       <a class="agent-promo" href="./llms.txt" target="_blank" rel="noopener noreferrer"><span class="agent-icon">${icon('code', 18)}</span><span><strong>Agent 可读</strong><span>JSON · RSS · llms.txt</span></span><span class="go">${icon('arrowUpRight', 15)}</span></a>
@@ -866,8 +861,6 @@
     pool.sort(f.allSort === 'heat' ? byHeat : byLatest);
     const total = pool.length;
     const visible = pool.slice(0, f.allLimit);
-    const typeCounts = { all: state.items.length, paper: 0, preprint: 0, trial: 0, news: 0, repository: 0 };
-    for (const i of state.items) if (typeCounts[i.item_type] !== undefined) typeCounts[i.item_type]++;
     const segType = [['all', '全部'], ['paper', '论文'], ['preprint', '预印本'], ['trial', '试验'], ['news', '动态'], ['repository', '项目']].map(([v, l]) => `<button class="seg-btn${f.allType === v ? ' active' : ''}" data-action="set-all-type" data-value="${v}" type="button" aria-pressed="${f.allType === v}">${l}</button>`).join('');
     const segSort = [['latest', '最新'], ['heat', '热度']].map(([v, l]) => `<button class="seg-btn${f.allSort === v ? ' active' : ''}" data-action="set-all-sort" data-value="${v}" type="button" aria-pressed="${f.allSort === v}">${l}</button>`).join('');
     const topicChips = [`<button class="chip${f.allTopic === 'all' ? ' active' : ''}" data-action="set-all-topic" data-value="all" type="button" aria-pressed="${f.allTopic === 'all'}">全部方向<span class="chip-count">${state.items.length}</span></button>`]
@@ -879,9 +872,9 @@
     const list = visible.length ? `<div class="feed-list">${visible.map(feedCard).join('')}</div>` : emptyState('filter', '当前筛选下没有记录', '换个类型或方向。', '<button class="btn btn-secondary btn-sm" type="button" data-action="reset-all-filters">清除筛选</button>');
     const more = visible.length < total ? `<div class="load-more"><button class="btn btn-secondary btn-sm" type="button" data-action="load-more-all">再看 ${Math.min(12, total - visible.length)} 条${icon('chevronDown', 14)}</button></div>` : '';
     return `<div class="all-layout view-enter">
-      <header class="page-header"><span class="kicker">LIBRARY</span><h1 class="page-title">全部动态</h1><p class="page-subtitle">期刊论文、预印本、在研试验与机构动态，共 ${num(state.items.length)} 条。</p></header>
+      <header class="page-header"><h1 class="page-title">全部动态</h1></header>
       ${filters}
-      <div class="feed-summary-line"><span>显示 ${Math.min(visible.length, total)} / ${num(total)} 条${f.allTopic !== 'all' ? ` · ${esc(trackOf(f.allTopic).name)}` : ''}</span><span>${f.allSort === 'heat' ? '按站内热度排序' : '按发表 / 登记更新时间倒序'}</span></div>
+      <div class="feed-summary-line"><span>显示 ${Math.min(visible.length, total)} / ${num(total)} 条${f.allTopic !== 'all' ? ` · ${esc(trackOf(f.allTopic).name)}` : ''}</span></div>
       ${list}${more}
     </div>`;
   }
@@ -905,7 +898,7 @@
       return `<section class="layer-block"><div class="layer-heading"><span class="layer-index">${esc(layer.num)}</span><div><h2 class="layer-title">${esc(layer.name)}</h2><p class="layer-desc">${esc(layer.subtitle)}</p></div></div><div class="track-grid">${cards}</div></section>`;
     }).join('');
     return `<div class="topics-page view-enter">
-      <header class="page-header"><span class="kicker">RESEARCH MAP</span><h1 class="page-title">研究方向</h1><p class="page-subtitle">3 个板块 · 12 个研究方向</p></header>
+      <header class="page-header"><h1 class="page-title">研究方向</h1><p class="page-subtitle">3 个板块 · 12 个研究方向</p></header>
       <div class="chip-scroll layer-chips" role="group" aria-label="按板块筛选">${layerChips}</div>${blocks}
     </div>`;
   }
@@ -934,7 +927,7 @@
       </section>
       <h2 class="sr-only">该方向的研究记录</h2>
       <div class="topic-toolbar"><div class="toolbar-group" role="group" aria-label="按内容类型筛选"><div class="segmented">${segType}</div></div><div class="toolbar-group" role="group" aria-label="排序方式"><div class="segmented">${segSort}</div></div></div>
-      <div class="feed-summary-line"><span>当前显示 ${Math.min(visible.length, filteredTotal)} / ${num(filteredTotal)} 条</span><span>${f.topicSort === 'heat' ? '按 AI4S 热度排序' : '按发表 / 更新日期倒序'}</span></div>
+      <div class="feed-summary-line"><span>当前显示 ${Math.min(visible.length, filteredTotal)} / ${num(filteredTotal)} 条</span></div>
       ${list}${more}
     </div>`;
   }
@@ -955,7 +948,7 @@
     const h = state.hot;
     if (!h) {
       if (!state.hotLoading && !state.hotError) loadHotData();
-      return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE · MULTI-CHANNEL</span><h1 class="page-title">热点聚合</h1></header>${state.hotError ? `<div class="error-state"><h2>热点数据暂时没有抵达</h2><p>${esc(state.hotError)}</p><button class="btn btn-primary btn-sm" type="button" data-action="retry-hot">重试</button></div>` : emptyState('hot', '正在聚合多渠道事件…', '按需加载跨来源故事热度。')}</div>`;
+      return `<div class="hot-page view-enter"><header class="page-header"><h1 class="page-title">热点聚合</h1></header>${state.hotError ? `<div class="error-state"><h2>热点数据暂时没有抵达</h2><p>${esc(state.hotError)}</p><button class="btn btn-primary btn-sm" type="button" data-action="retry-hot">重试</button></div>` : emptyState('hot', '正在聚合多渠道事件…', '按需加载跨来源故事热度。')}</div>`;
     }
     const stats = h.stats || {}; const clusters = h.clusters || [];
     const mix = Object.entries(h.channel_mix || {}).map(([k, v]) => `<span class="story-channel">${esc(k)} · ${num(v)}</span>`).join('');
@@ -970,13 +963,13 @@
       const items = (c.items || []).slice(0, 5).map((it) => `<div class="story-item"><a href="${hashForItem(it.id)}" data-item-link="1"${it.title_zh ? ` title="${esc(it.title)}" lang="zh-CN"` : ` lang="en"`}>${esc(it.title_zh || it.title)}</a><span class="story-item-meta">${esc(it.source_name || '')} · ${esc(it.channel || '')} · ${timeAgo(it.published_at)}</span></div>`).join('');
       const pct = c.trend_pct == null ? '' : `<span class="story-trend ${c.trend_pct >= 0 ? 'up' : 'down'}">${c.trend_pct >= 0 ? '+' : ''}${esc(c.trend_pct)}% / 6h</span>`;
       return `<article class="story-hot-card">
-        <div class="story-hot-head"><div class="story-heat" title="传播热度：48 小时窗口，每个独立来源只计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>传播热度</small></div><div class="story-hot-body"><div class="story-top">${badges}${imp}${upd}<span class="story-stat">${num(c.participant_count)} 个独立来源</span><span class="story-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="story-title">${esc(c.title)}</h2>${c.summary ? `<p class="story-summary">${esc(c.summary)}</p>` : ''}${versions}<div class="story-channels">${channels}</div><div class="story-items">${items}</div><div class="story-actions"><a class="btn btn-secondary btn-sm" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开代表来源</a></div></div></div>
+        <div class="story-hot-head"><div class="story-heat" title="传播热度：48 小时窗口，每个独立来源只计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>传播热度</small></div><div class="story-hot-body"><div class="story-top">${badges}${imp}${upd}<span class="story-stat">${num(c.participant_count)} 个独立来源</span><span class="story-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="story-title">${esc(c.title)}</h2>${c.summary ? `<p class="story-summary">${esc(c.summary)}</p>` : ''}${versions}<div class="story-channels">${channels}</div><div class="story-items">${items}</div><div class="story-actions"><a class="btn btn-secondary btn-sm" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开来源</a></div></div></div>
       </article>`;
     }).join('');
-    return `<div class="hot-page view-enter"><header class="page-header"><span class="kicker">AI4S PULSE · MULTI-CHANNEL AGGREGATION</span><h1 class="page-title">热点聚合</h1></header>
+    return `<div class="hot-page view-enter"><header class="page-header"><h1 class="page-title">热点聚合</h1></header>
       <div class="story-meta-line"><span>48 小时证据窗口 · 24 小时半衰期 · 至少 2 个独立来源</span><span>候选 ${num(stats.candidate_items)} 条 · 聚合事件 ${num(stats.clusters)} 个 · 多渠道事件 ${num(stats.multi_channel_clusters)} 个</span></div>
       ${mix ? `<div class="story-channel-mix"><span class="story-mix-label">本窗口渠道构成</span>${mix}</div>` : ''}
-      ${clusters.length ? `<div class="story-hot-list">${cards}</div>` : emptyState('hot', '当前窗口没有多来源重复事件', '多数研究是单一来源首发；下面保留近 48 小时单条热度速递。至少两个独立来源参与同一事件时才进入上面的聚合榜。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}
+      ${clusters.length ? `<div class="story-hot-list">${cards}</div>` : emptyState('hot', '当前窗口没有多来源重复事件', '下方列出单条记录。', '<a class="btn btn-primary btn-sm" href="#/all">查看全部动态</a>')}
       ${pulse ? `<section class="story-pulse"><div class="section-head"><div><h2 class="section-title">近 48 小时单条热度速递</h2></div></div><div class="story-pulse-list">${pulse}</div></section>` : ''}
       <div class="hot-method-row"><button class="hot-method-trigger" type="button" popovertarget="hot-method-pop" aria-haspopup="dialog">${icon('sparkles', 14)}<span>热度怎么算</span></button></div><div id="hot-method-pop" class="hot-method-pop" popover="auto" aria-label="热度说明"><div class="hot-method-card"><div class="hot-method-head"><b>热度说明</b><button class="hot-method-close" type="button" popovertarget="hot-method-pop" popovertargetaction="hide" aria-label="关闭">×</button></div><p>48 小时窗口 · 24 小时半衰期 · 每个独立来源计一次。</p><p>传播热度与科学重要性分开；版本更新不重复计热。</p></div></div></div>`;
   }
@@ -1049,7 +1042,7 @@
     return `<article class="weekly-card"><div class="weekly-card-meta"><span class="weekly-pill">${esc(it.group || '')}</span><span class="weekly-pill muted">${esc(it.score_label || '')}</span><span>${esc(it.source_name || '')}</span></div><h3><a href="${href}" data-item-link="1">${esc(it.title || '')}</a></h3><p>${esc(it.summary || '')}</p><div class="weekly-card-foot"><span>${esc((it.published_at || '').slice(0, 10))}</span><span class="weekly-card-links"><a href="${href}">阅读</a>${original ? ` · <a href="${esc(original)}" target="_blank" rel="noopener noreferrer">原文 ↗</a>` : ''}</span></div></article>`;
   }
   function renderWeekly() {
-    const header = `<header class="page-header"><span class="kicker">WEEKLY BRIEF</span><h1 class="page-title">每周周报</h1><p class="page-subtitle">每周精选与多来源事件 · 按北京时间周归档</p></header>`;
+    const header = `<header class="page-header"><h1 class="page-title">每周周报</h1><p class="page-subtitle">按北京时间归档</p></header>`;
     if (state.weeklyLoading && !state.weeklyData) return `<div class="weekly-page view-enter">${header}<div class="weekly-stats-row">${Array.from({ length: 4 }, () => '<div class="weekly-stat weekly-skeleton"></div>').join('')}</div><div class="weekly-grid">${Array.from({ length: 3 }, () => '<div class="weekly-card weekly-skeleton"></div>').join('')}</div></div>`;
     if (!state.weeklyData) return `<div class="weekly-page view-enter">${header}<div class="error-state"><div class="empty-icon">${icon('daily', 28)}</div><h2>${esc(state.weeklyError || '暂无周报数据')}</h2><button class="btn btn-primary btn-sm" type="button" data-action="retry-weekly">重试</button></div></div>`;
     const r = state.weeklyData; const weeks = Array.isArray(state.weeklyIndex) && state.weeklyIndex.length ? state.weeklyIndex : [{ week_id: r.week_id, date_range: r.date_range }];
@@ -1111,13 +1104,13 @@
           ${topics ? `<div class="digest-topics">${topics}</div>` : ''}
         </header>
         <div class="digest-divider"></div>
-        ${hasItems ? `<section class="digest-section"><h3 class="digest-section-title"><span class="mark">01</span>今日必读<small>${(d.lead || []).length} 条领读</small></h3><div class="digest-lead">${lead || ''}</div></section>${sections}` : emptyState('daily', '这一期暂无记录', '今日没有新收录，也没有可回看的近期记录。下一次采集后会补齐。')}
+        ${hasItems ? `<section class="digest-section"><h3 class="digest-section-title"><span class="mark">01</span>领读<small>${(d.lead || []).length} 条</small></h3><div class="digest-lead">${lead || ''}</div></section>${sections}` : emptyState('daily', '这一期暂无记录', '今日没有新收录，也没有可回看的近期记录。下一次采集后会补齐。')}
         <div class="digest-analysis"><strong>本期观察</strong><p>${esc(d.analysis || '')}</p></div>
         ${caveats ? `<div class="digest-caveats"><strong>阅读边界</strong><ul>${caveats}</ul></div>` : ''}
         <div class="digest-footmark"><span>${icon('refresh', 12)}生成于 ${esc(d.generated_at_local || '')}（北京时间）</span></div>
       </article>`;
     }
-    return `<div class="daily-page view-enter"><header class="page-header"><span class="kicker">DAILY BRIEF</span><h1 class="page-title">每日简报</h1><p class="page-subtitle">当日精选研究记录</p></header>${archive}${body}</div>`;
+    return `<div class="daily-page view-enter"><header class="page-header"><h1 class="page-title">每日简报</h1></header>${archive}${body}</div>`;
   }
 
   // A checkpoint is a snapshot timestamp, not the device clock. Only
@@ -1127,7 +1120,8 @@
   const isTracked = i => isResearch(i) && Object.hasOwn(state.watch, i.topic_id);
   const isUnread = i => isTracked(i) && i.first_seen_at > state.watch[i.topic_id];
   function countUnread() {
-    if (!state.preview) return state.items.filter(isUnread).length;
+    if (!Object.keys(state.watch).length) return 0;
+    if (!state.preview) return state.items.reduce((n, item) => n + Number(isUnread(item)), 0);
     return Object.entries(state.watch).reduce((sum, [id, since]) =>
       sum + (state.recent?.[id] || []).filter(t => t > since).length, 0);
   }
@@ -1148,13 +1142,13 @@
     const matches = (state.unreadOnly ? unread : pool).sort((a, b) => String(b.first_seen_at).localeCompare(String(a.first_seen_at)) || byScore(a, b));
     const selected = Object.keys(state.watch).length;
     return `<div class="all-layout view-enter watch-page">
-      <header class="page-header"><h1 class="page-title">研究追踪</h1><p class="page-subtitle">选择研究方向，追踪期刊论文、预印本和试验登记。仅保存在此浏览器。</p></header>
+      <header class="page-header"><h1 class="page-title">研究追踪</h1><p class="page-subtitle">论文、预印本、试验登记 · 仅本机</p></header>
       <div class="watch-grid" role="group" aria-label="选择追踪方向">${state.meta.tracks.map(watchButton).join('')}</div>
       <div class="watch-toolbar">
         <div class="segmented"><button type="button" data-action="show-tracked" aria-pressed="${!state.unreadOnly}" class="seg-btn${state.unreadOnly ? '' : ' active'}">全部 ${pool.length}</button><button type="button" data-action="show-unread" aria-pressed="${state.unreadOnly}" class="seg-btn${state.unreadOnly ? ' active' : ''}">新增 ${unread.length}</button></div>
         ${unread.length ? '<button class="btn btn-secondary btn-sm" type="button" data-action="watch-read">全部标为已读</button>' : ''}
       </div>
-      <p class="watch-note" role="status">${selected ? '已追踪 ' + selected + ' 个方向，按首次收录时间排序。新增只统计开始追踪或标为已读后收录的记录。' : '请在上方选择一个或多个方向，再次点击即可取消。'}</p>
+      <p class="watch-note" role="status">${selected ? '已追踪 ' + selected + ' 个方向 · 按收录时间排序' : '点击 ＋ 追踪方向'}</p>
       <div class="feed-list">${matches.slice(0, state.watchLimit).map(feedCard).join('')}</div>
       ${matches.length > state.watchLimit ? '<div class="load-more"><button class="btn btn-secondary" type="button" data-action="watch-more">查看更多</button></div>' : ''}
       ${selected && !matches.length ? '<p class="watch-note">当前暂无符合条件的记录。</p>' : ''}
@@ -1187,15 +1181,15 @@
 
   function renderBookmarks() {
     const saved = state.bookmarkOrder.map((id) => state.itemMap.get(id)).filter(Boolean);
-    const header = `<header class="page-header"><span class="kicker">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">已收藏 ${saved.length} 条 · 仅本机</p></header>`;
+    const header = `<header class="page-header"><h1 class="page-title">我的收藏</h1><p class="page-subtitle">已收藏 ${saved.length} 条 · 仅本机</p></header>`;
     if (!saved.length) return `<div class="all-layout view-enter">${header}${emptyState('bookmark', '还没有收藏', '点击书签会保存在当前浏览器。', '<a class="btn btn-primary btn-sm" href="#/">查看全部动态</a>')}</div>`;
-    return `<div class="all-layout view-enter">${header}<div class="feed-summary-line"><span>共 ${saved.length} 条 · 最近收藏在前</span><span>保存在本机</span></div><div class="feed-list">${saved.map(feedCard).join('')}</div></div>`;
+    return `<div class="all-layout view-enter">${header}<div class="feed-list">${saved.map(feedCard).join('')}</div></div>`;
   }
 
   function sourceState(source) {
     if (source.status === 'ok') {
       const count = source.last_result_count;
-      return {label: '主源正常', text: count == null ? '主源正常' : count ? `主源最近采到 ${num(count)} 条候选` : '主源检索成功，窗口内零命中'};
+      return {label: '主源正常', text: count == null ? '主源正常' : count ? `${num(count)} 条候选` : '窗口内零命中'};
     }
     if (source.status === 'pending') return {label: '待首采', text: '等待首次采集'};
     const back = source.fallback;
@@ -1215,8 +1209,8 @@
       const ok = s.status === 'ok';
       const degraded = s.status === 'degraded'; const pending = s.status === 'pending';
       const check = sourceState(s);
-      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)} · ${esc(check.text)}${s.last_success_at ? ' · 主源最近成功 ' + esc(formatDateTime(s.last_success_at)) : ''}`;
-      return `<div class="source-card${ok || pending ? '' : degraded ? ' has-warning' : ' has-error'}" title="${metaLine}">
+      const metaLine = `${s.level ? esc(s.level) + ' · ' : ''}${sourceKindLabel(s.kind)} · ${esc(check.text)}${s.last_success_at ? ' · 最近成功 ' + esc(formatDateTime(s.last_success_at)) : ''}`;
+      return `<div class="source-card${ok || pending ? '' : degraded ? ' has-warning' : ' has-error'}">
         <span class="source-dot${ok || pending ? '' : degraded ? ' warn' : ' err'}"></span>
         <div class="source-card-main"><div class="source-card-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div>
         <p>${metaLine}</p></div><div class="source-card-count"><b>${esc(check.label)}</b>在库 ${num(s.count)} 条</div></div>`;
@@ -1229,15 +1223,15 @@
       ['长期研究目录', './data/research-history.json', 'data/research-history.json'],
     ].map(([title, href, path]) => `<a class="api-link-card" href="${href}" target="_blank" rel="noopener noreferrer"><strong>${title}</strong><code>${path}</code></a>`).join('');
     return `<div class="view-enter">
-      <section class="about-hero"><span class="kicker"></span><h1>关于这个索引</h1><p>AI4S Medicine 汇总公开期刊论文、预印本、临床试验注册与机构动态，按研究方向整理医学与临床研究中的 AI 进展。每条记录保留原始链接与标识。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.topics_covered)}/12</b>方向活跃</span><span class="about-stat"><b>${num(stats.sources_ok)}/${num(stats.sources)}</b>主源正常</span><span class="about-stat"><b>v${esc(meta.site.version || '1.0.0')}</b></span></div></section>
+      <section class="about-hero"><h1>方法与信源</h1><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.topics_covered)}/12</b>方向活跃</span><span class="about-stat"><b>${num(stats.sources_ok)}/${num(stats.sources)}</b>主源正常</span></div></section>
       <div class="about-grid">
         <div>
-          <section class="prose-card"><h2>${icon('compass', 18)}内容组织</h2><p>按研究问题和证据阶段划分 3 个板块、12 个方向。每条记录只有一个主方向；方法标签跨方向保留。</p><div class="factor-grid">${layersHtml}</div></section>
+          <section class="prose-card"><h2>${icon('compass', 18)}内容组织</h2><p>每条记录归入一个主方向，方法标签可跨方向。</p><div class="factor-grid">${layersHtml}</div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('target', 18)}筛选与排序</h2><div class="factor-grid"><div class="factor-card"><div class="f-head"><span>${icon('sparkles', 13)}</span>主题相关性</div><p>AI 方法词、医学语境与方向领域词加权匹配；标题命中权重更高。</p></div><div class="factor-card"><div class="f-head"><span>${icon('shield', 13)}</span>证据线索</div><p>区分期刊论文、预印本、在研试验与新闻动态，并参考研究设计。评论、更正与低信号综述不进入精选。</p></div><div class="factor-card"><div class="f-head"><span>${icon('clock', 13)}</span>时效</div><p>精选候选为近 10 天的论文与近 5 天的预印本。站内热度每 24 小时折半。</p></div><div class="factor-card"><div class="f-head"><span>${icon('layers', 13)}</span>研究身份</div><p>优先核对 DOI、PMID、arXiv 与 NCT。冲突标识分开保留，版本关系按来源登记展示。多个索引收录同一论文只计一次。</p></div></div><p style="font-size:11.5px;color:var(--text-3)">编辑评分 = 0.60 × 主题相关性 + 0.40 × 证据线索；只用于站内排序。</p></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('refresh', 18)}更新机制</h2><ul><li>GitHub Actions 约每 5 分钟拉取公开来源；部分来源异常时合并线上已有记录。</li><li>浏览器每分钟检查数据版本。仅内容变化时静默更新；详情阅读、输入或已滚动时不重绘当前页面。</li><li>每日简报只收录达到门槛的记录，数量不足时不补齐；无新收录时回看近 72 小时并明确标注。</li></ul></section>
         </div>
         <div>
-          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)} 主源正常 · ${num(stats.sources_fallback || 0)} 后备可用 · ${num(stats.sources_fallback_partial || 0)} 部分结果 · ${num(stats.sources_pending || 0)} 待采集 · ${num(stats.sources_unavailable ?? stats.sources_degraded)} 待恢复</small></h2><p>${num(stats.sources_degraded || 0)} 个主源异常。部分期刊按 ISSN 改用 Europe PMC 检索近 21 天的候选，其中 ${num(stats.sources_fallback_empty || 0)} 个后备入口查询成功但没有命中。候选经过筛选和去重才会入库。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可在列表内滚动">${sourcesHtml}</div></section>
+          <section class="prose-card"><h2>${icon('pulse', 18)}数据来源 <small style="font:500 11px/1.6 var(--font-sans);color:var(--text-3);margin-left:auto">${num(stats.sources_ok)} 主源正常 · ${num(stats.sources_fallback || 0)} 后备可用 · ${num(stats.sources_fallback_partial || 0)} 部分结果 · ${num(stats.sources_pending || 0)} 待采集 · ${num(stats.sources_unavailable ?? stats.sources_degraded)} 待恢复</small></h2><p>Europe PMC 按 ISSN 补查近 21 天，${num(stats.sources_fallback_empty || 0)} 个后备入口零命中。候选经筛选去重后入库。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可在列表内滚动">${sourcesHtml}</div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('code', 18)}开放数据</h2><p>只读静态 JSON、XML 与 Markdown，无需 API Key。</p><div class="api-grid">${apiCards}</div><div class="endpoint-list"><div class="endpoint"><code>feed.xml</code><span>综合 RSS。</span></div><div class="endpoint"><code>feeds/&lt;方向&gt;.xml</code><span>12 个方向 RSS。</span></div><div class="endpoint"><code>data/digests/YYYY-MM-DD.json</code><span>按日归档的简报。</span></div><div class="endpoint"><code>data/research-history.json</code><span>长期研究目录（紧凑元数据）。</span></div></div></section>
           <section class="prose-card" style="margin-top:16px"><h2>${icon('shield', 18)}使用边界</h2><ul><li>科研信息工具，不构成医疗建议。</li><li>预印本未经同行评议；在研登记不代表疗效；新闻动态以原始发布为准。</li><li>方向标签由规则生成，可能有误判；结论摘录直接取自摘要。</li><li>标题、摘要与元数据版权属于原作者与出版方；本站不转载全文。</li></ul></section>
         </div>

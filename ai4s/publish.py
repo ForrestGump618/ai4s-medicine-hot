@@ -139,11 +139,30 @@ def home_snapshot(meta: dict[str, Any], items: list[dict[str, Any]], digest: dic
         if row.get("item_type") in ("paper", "preprint", "trial") and row.get("first_seen_at"):
             recent.setdefault(row["topic_id"], []).append(row["first_seen_at"])
     health = sorted(meta.get("source_health", []), key=lambda x: x.get("count", 0), reverse=True)
-    summary = {k: meta[k] for k in ("site", "stats", "tracks", "storage")}
+    # The home route never renders detail identifiers or long descriptions.
+    # Keep timestamps intact for the local watch checkpoint and offline cache.
+    def project(row: dict[str, Any], keys: tuple[str, ...]) -> dict[str, Any]:
+        return {key: row[key] for key in keys if key in row}
+
+    summary = project(meta, ("site", "stats", "storage"))
     summary["latest_run"] = {"status": meta["latest_run"]["status"]}
-    summary["source_health"] = health[:8]
-    return {"meta": summary, "digest": {k: digest.get(k) for k in ("headline", "date_label", "overview")},
-            "items": [i for i in items if i["id"] in needed], "recent": recent, "preview": True}
+    track_keys = ("id", "num", "name", "short", "icon", "accent", "accent2", "count", "today_count")
+    summary["tracks"] = [project(track, track_keys) for track in meta["tracks"]]
+    source_keys = ("name", "status", "count", "fallback", "last_result_count")
+    summary["source_health"] = [project(source, source_keys) for source in health[:6]]
+    card_keys = ("id", "title", "title_zh", "summary_zh", "item_type", "authors", "venue", "source_name",
+                 "topic_id", "first_seen_at", "published_at", "trend", "source_count", "study_type",
+                 "featured", "heat", "editorial_score", "ai_relevance", "key_finding")
+    cards = []
+    for item in items:
+        if item["id"] not in needed:
+            continue
+        card = project(item, card_keys)
+        if card.get("title_zh") and card.get("summary_zh"):
+            card.pop("key_finding", None)
+        cards.append(card)
+    return {"meta": summary, "digest": project(digest, ("headline", "date_label")),
+            "items": cards, "recent": recent, "preview": True}
 
 
 def publish(data: dict[str, Any], dist_dir: Path, archive_dir: Path | None = None) -> None:

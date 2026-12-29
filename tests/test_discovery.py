@@ -103,6 +103,16 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(len(read("index")["items"]), len(library["items"]))
             self.assertTrue(all("abstract" not in item and "quality_dimensions" not in item for item in preview["items"]))
             self.assertEqual(sum(map(len, preview["recent"].values())), len(data["items"]))
+            self.assertLessEqual(len(preview["meta"]["source_health"]), 6)
+            self.assertTrue(all("description" not in t for t in preview["meta"]["tracks"]))
+            full = {item["id"]: item for item in library["items"]}
+            for card in preview["items"]:
+                self.assertNotIn("url", card)
+                self.assertNotIn("related_versions", card)
+                self.assertEqual(card.get("title"), full[card["id"]]["title"])
+                self.assertEqual(card.get("first_seen_at"), full[card["id"]]["first_seen_at"])
+                if not card.get("summary_zh"):
+                    self.assertEqual(card.get("key_finding"), full[card["id"]].get("key_finding"))
 
     def test_failed_feeds_keep_primary_status_and_skip_recent_fallback(self):
         info = {"nature_main": {"status": "degraded", "skipped": True},

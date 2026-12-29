@@ -7,7 +7,7 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -99,7 +99,35 @@ def run(browser, url, width, options):
         if not page.evaluate("document.body.scrollWidth <= innerWidth"):
             print(page.evaluate("""() => [...document.querySelectorAll('body *')].filter(x=>x.getBoundingClientRect().right>innerWidth+1).slice(0,12).map(x=>[x.className,x.getBoundingClientRect().right])"""))
             raise AssertionError(path)
-    assert page.locator(".source-card-count").first.inner_text().strip()
+    for theme in ("dark", "light"):
+        if page.locator("html").get_attribute("data-theme") != theme:
+            page.locator("#theme-toggle").click()
+        page.wait_for_timeout(550)
+        contrast = page.locator(".about-hero").evaluate("""hero => {
+          function luminance(rgb) {
+            const [r,g,b] = rgb.match(/[0-9.]+/g).slice(0,3).map(component => {
+              const x = Number(component) / 255;
+              return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+            });
+            return .2126*r + .7152*g + .0722*b;
+          }
+          const bg = luminance(getComputedStyle(hero).backgroundColor);
+          return Array.from(hero.querySelectorAll("h1, .about-stat, .about-stat b"), el => {
+            const fg = luminance(getComputedStyle(el).color);
+            return (Math.max(fg,bg) + .05) / (Math.min(fg,bg) + .05);
+          });
+        }""")
+        assert contrast and min(contrast) >= 4.5, (theme, contrast)
+        if options.preview:
+            page.screenshot(path=f"{options.preview}-sources-{theme}-{width}.png")
+    first = page.locator(".source-card-count").first
+    first.scroll_into_view_if_needed()
+    expect(first).to_be_in_viewport()
+    page.wait_for_function("() => document.querySelector('.source-card-count').innerText.trim().length > 0")
+    page.locator(".source-card a").last.scroll_into_view_if_needed()
+    last = page.locator(".source-card-name").last
+    expect(last).to_be_in_viewport()
+    page.wait_for_function("() => document.querySelector('.source-card:last-child .source-card-name').innerText.trim().length > 0")
     assert not errors, errors
     print(width, "network/theme/tracking/persistence/unread/detail/search/routes passed", flush=True)
     page.close()
