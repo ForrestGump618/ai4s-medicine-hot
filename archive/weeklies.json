@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T03:16:02Z",
+ "updated_at": "2026-12-29T03:25:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T03:16:02Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 116 条；从当前候选池保留的 116 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T03:25:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 118 条；从当前候选池保留的 118 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 116,
-    "total_items": 824,
+    "new_items": 118,
+    "total_items": 825,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1575,6 +1575,7 @@
    "m4697eb1af8ed",
    "m4746670a61e3",
    "m48bd6b8d04aa",
+   "m4a1a39a5245e",
    "m4a3689b7b9d2",
    "m4ba176f6c351",
    "m4c0b1ccd2b1f",
@@ -1596,6 +1597,7 @@
    "m70ca6b802870",
    "m71e48a36b733",
    "m7393471523d9",
+   "m73f1199b9f5e",
    "m78303c83c306",
    "m7b0010a77361",
    "m7b2f26834dbe",
@@ -4123,6 +4125,49 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m73f1199b9f5e",
+    "title": "超图引导的复杂结构增强用于精确3D分子生成",
+    "original_title": "Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation",
+    "summary": "针对3D分子生成缺乏高阶化学子结构监督的问题，提出超图引导框架HSA-Mol3D，在流式生成骨干中引入动态超图分支并采用分阶段稳定融合策略。实验在类药分子生成上具竞争力，支架质量及新型高阶骨架分子性质表现突出。",
+    "url": "https://arxiv.org/abs/2612.42142v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73f1199b9f5e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73f1199b9f5e.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-25T13:40:07Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 51.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m4a1a39a5245e",
+    "title": "SPIN-BO：面向新靶点的源引导蛋白质相互作用发现",
+    "original_title": "SPIN-BO: Source-Guided Protein-Protein Interaction Discovery for New Targets",
+    "summary": "针对新互作伙伴完整互作景观绘制成本高的问题，提出源引导贝叶斯优化框架SPIN-BO，以自适应校准源响应均值和源监督蛋白质对表示复用相关伙伴景观。该框架在有限目标检测预算下持续校准源景观贡献、更新不确定性并选择下一变体进行测试。",
+    "url": "https://arxiv.org/abs/2612.42104v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a1a39a5245e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a1a39a5245e.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-25T12:36:25Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "蛋白质设计"
     ]
    }
   ]
