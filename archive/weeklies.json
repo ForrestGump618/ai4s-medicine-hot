@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T12:25:36Z",
+ "updated_at": "2026-12-29T12:30:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T12:25:36Z",
+   "generated_at": "2026-12-29T12:30:21Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 265 条；从当前候选池保留的 265 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 265,
@@ -6577,9 +6577,9 @@
    },
    {
     "id": "m1d563ecc3210",
-    "title": "Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation",
+    "title": "面向提示驱动的放射学报告生成的视觉定位与可解释性",
     "original_title": "Visual Grounding and Explainability for Prompt-Driven Radiology Report Generation",
-    "summary": "Our findings demonstrate that plausible radiological text and valid grounding syntax do not necessarily imply faithful image-specific grounding.",
+    "summary": "研究提出参数高效框架，结合冻结RAD-DINO编码器、空间适配器、4位量化Qwen2.5-3B及LoRA，用于报告生成和视觉定位。在IU X-Ray与PadChest-GR异常子集评估，发现可生成报告和语法有效框，但存在报告生成不足、视觉对齐弱，简单空间先验甚至优于部分CAM方法。",
     "url": "https://arxiv.org/abs/2612.41567",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d563ecc3210",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d563ecc3210.html",
@@ -6598,9 +6598,9 @@
    },
    {
     "id": "m7aad55ca249d",
-    "title": "CellScout: Visual Analytics for Mining Biomarkers in Cell State Discovery",
+    "title": "CellScout：用于挖掘细胞状态发现生物标志物的可视分析",
     "original_title": "CellScout: Visual Analytics for Mining Biomarkers in Cell State Discovery",
-    "summary": "arXiv:2512.03485v2 Announce Type: replace Abstract: Cell state discovery is crucial for understanding biological systems and enhancing medical outcomes.",
+    "summary": "针对细胞状态与生物标志物共发现中降维聚类假设常不成立的问题，设计基于混合专家（MoE）的关联识别算法并开发可视分析系统CellScout。系统帮助生物学家探索和精炼细胞群与候选生物标志物的关联，经专家访谈验证并通过代表性案例展示有效性。",
     "url": "https://arxiv.org/abs/2512.03485",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7aad55ca249d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7aad55ca249d.html",
@@ -6619,9 +6619,9 @@
    },
    {
     "id": "m71766af3756c",
-    "title": "Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction",
+    "title": "面向扩散模型有限角CT重建的列表偏好优化",
     "original_title": "Listwise Preference Optimization for Diffusion Model-based Limited-angle CT Reconstruction",
-    "summary": "arXiv:2612.41621v1 Announce Type: new Abstract: Limited-angle computed tomography (CT) reconstruction is severely ill-posed, and paired reference images are often unavailable for model adaptation.",
+    "summary": "提出LPO-FP，无需配对参考即可适配预训练扩散模型，以投影保真、弱观测频率候选一致性和冻结先验一致性构建奖励并定义偏好。在CT-RATE、LIDC-IDRI和NSCLC-Radiomics模拟90度采集下，流程在五项图像质量指标上均优于预训练骨干，PSNR平均提升0.70至3.13 dB。",
     "url": "https://arxiv.org/abs/2612.41621",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m71766af3756c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m71766af3756c.html",
@@ -6641,9 +6641,9 @@
    },
    {
     "id": "m86a6455f47b8",
-    "title": "EEG-Council: Knowledge-Constrained and Audited Multi-Agent Systems for Trustworthy EEG Analysis",
+    "title": "EEG-Council：面向可信脑电分析的知识约束与审计多智能体系统",
     "original_title": "EEG-Council: Knowledge-Constrained and Audited Multi-Agent Systems for Trustworthy EEG Analysis",
-    "summary": "arXiv:2612.42760v1 Announce Type: new Abstract: EEG analysis has long relied on manual feature and model selection, while pretraining-based routes demand large-scale data and compute.",
+    "summary": "提出可追溯低成本多智能体系统EEG-Council，将人类知识写成规则与候选空间，在冻结预处理和划分下完成分析并做运行与发布审计。九个脑电数据集上无需表征预训练，轻量模型在单CPU上多数任务排名第一或靠前，总体可与大规模预训练基础模型相比，但罕见事件、跨被试迁移及患者异质性强任务仍有差距。",
     "url": "https://arxiv.org/abs/2612.42760",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m86a6455f47b8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m86a6455f47b8.html",
@@ -6662,9 +6662,9 @@
    },
    {
     "id": "mb09773a68c5b",
-    "title": "Modelling the electrophysiological interactions between human pluripotent cell-derived cardiomyocyte grafts and host ventricular tissue",
+    "title": "人多能干细胞衍生心肌细胞移植物与宿主心室组织电生理相互作用的建模",
     "original_title": "Modelling the electrophysiological interactions between human pluripotent cell-derived cardiomyocyte grafts and host ventricular tissue",
-    "summary": "arXiv:2605.01083v3 Announce Type: replace Abstract: Human pluripotent stem cell-derived cardiomyocytes (hPSC-CMs) are a promising therapy for regenerating myocardium after infarction, but their use is limited by graft-related arrhythmias that frequently occur…",
+    "summary": "研究建立计算框架，将移植物-宿主界面建模为具有特定电导的内部边界，以可解释参数系统研究电耦合及移植相关心律失常机制。用有限差分和有限元在心脏建模平台实现，并基于代表性解剖生理配置展示界面电导变化的影响。",
     "url": "https://arxiv.org/abs/2605.01083",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb09773a68c5b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb09773a68c5b.html",
