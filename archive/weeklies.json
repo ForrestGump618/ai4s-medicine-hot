@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T17:30:20Z",
+ "updated_at": "2026-12-29T17:35:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T17:30:20Z",
+   "generated_at": "2026-12-29T17:35:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 383 条；从当前候选池保留的 383 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 383,
@@ -74,9 +74,9 @@
       },
       {
        "id": "me8348477f59f",
-       "title": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
+       "title": "多模态大语言模型在鼻整形规划中的应用：一致性有限且人工智能存在系统性过度推荐",
        "original_title": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
-       "summary": "Multimodal LLMs showed partial concordance with expert rhinoplasty planning but systematically over-recommended surgical candidacy.",
+       "summary": "回顾性纳入50例成人鼻整形咨询，以5名面部整形外科医生形成的专家共识为参照，比较7款多模态大模型在手术适应证判断与术式选择上的表现。模型对适应证的敏感度为100%但特异度仅0.11–0.35，术式选择宏平均F1为0.41–0.46，附临床照片仅带来有限提升，提示存在系统性过度推荐。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43251583/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8348477f59f",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8348477f59f.html",
@@ -379,9 +379,9 @@
      "items": [
       {
        "id": "m5183ee64d674",
-       "title": "AI prediction of risk of iron deficiency anaemia.",
+       "title": "人工智能预测缺铁性贫血风险",
        "original_title": "AI prediction of risk of iron deficiency anaemia.",
-       "summary": "These findings support further cross-country evaluation of medical history-based IDA screening to prioritise confirmatory testing where local data and laboratory capacity are limited.",
+       "summary": "基于美国All of Us电子健康记录开展回顾性匹配病例对照研究，在v8数据构建医学知识库与预测模型，不重新估计直接应用于v9参与者。v8与v9队列的AUC分别为0.718与0.719，固定阈值下敏感度76%–78%、特异度55%–57%，显示无需模型更新即可保持稳定判别性能。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43251204/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5183ee64d674",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5183ee64d674.html",
@@ -9806,9 +9806,9 @@
    },
    {
     "id": "me8348477f59f",
-    "title": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
+    "title": "多模态大语言模型在鼻整形规划中的应用：一致性有限且人工智能存在系统性过度推荐",
     "original_title": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
-    "summary": "Multimodal LLMs showed partial concordance with expert rhinoplasty planning but systematically over-recommended surgical candidacy.",
+    "summary": "回顾性纳入50例成人鼻整形咨询，以5名面部整形外科医生形成的专家共识为参照，比较7款多模态大模型在手术适应证判断与术式选择上的表现。模型对适应证的敏感度为100%但特异度仅0.11–0.35，术式选择宏平均F1为0.41–0.46，附临床照片仅带来有限提升，提示存在系统性过度推荐。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43251583/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8348477f59f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8348477f59f.html",
@@ -9828,9 +9828,9 @@
    },
    {
     "id": "ma0363e1e1b62",
-    "title": "Balancing Clinical Accuracy, Readability, and Understandability of Artificial Intelligence-Generated Breastfeeding Information for Parents and Caretakers of Preterm Infants.",
+    "title": "平衡人工智能生成早产儿母乳喂养信息的临床准确性、可读性与可理解性",
     "original_title": "Balancing Clinical Accuracy, Readability, and Understandability of Artificial Intelligence-Generated Breastfeeding Information for Parents and Caretakers of Preterm Infants.",
-    "summary": "The three LLMs evaluated in January 2026 differed substantially in the clinical quality and presentation of breastfeeding information for parents of preterm infants.",
+    "summary": "研究向3款大语言模型分别提出48个早产儿母乳喂养问题，由3名儿科专家盲法评估临床准确性、信息质量、可理解性、可操作性与可读性。结果显示模型间准确性与信息质量差异显著（ChatGPT与Gemini优于Copilot），但可理解性、可操作性与可读性各有优劣。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43251610/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma0363e1e1b62",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma0363e1e1b62.html",
@@ -9850,9 +9850,9 @@
    },
    {
     "id": "m5183ee64d674",
-    "title": "AI prediction of risk of iron deficiency anaemia.",
+    "title": "人工智能预测缺铁性贫血风险",
     "original_title": "AI prediction of risk of iron deficiency anaemia.",
-    "summary": "These findings support further cross-country evaluation of medical history-based IDA screening to prioritise confirmatory testing where local data and laboratory capacity are limited.",
+    "summary": "基于美国All of Us电子健康记录开展回顾性匹配病例对照研究，在v8数据构建医学知识库与预测模型，不重新估计直接应用于v9参与者。v8与v9队列的AUC分别为0.718与0.719，固定阈值下敏感度76%–78%、特异度55%–57%，显示无需模型更新即可保持稳定判别性能。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43251204/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5183ee64d674",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5183ee64d674.html",
@@ -9872,9 +9872,9 @@
    },
    {
     "id": "me73ccd5d54b9",
-    "title": "Rapid and Reliable Structural Modeling of Adaptive Immune Receptors Using an Optimized AlphaFold3 Workflow.",
+    "title": "应用优化AlphaFold3工作流实现适应性免疫受体的快速可靠结构建模",
     "original_title": "Rapid and Reliable Structural Modeling of Adaptive Immune Receptors Using an Optimized AlphaFold3 Workflow.",
-    "summary": "AlphaFold, a deep-learning-based protein modeling approach, has revolutionized structural biology by generally achieving near-experimental accuracy in protein structure prediction.",
+    "summary": "研究系统分析多序列比对组成、推理阶段数量与推理参数对AlphaFold3预测抗体和T细胞受体结构准确性与计算效率的影响。通过精简UniRef90子集将MSA阶段加速约45倍、推理速度提升至多3.6倍，并给出针对抗体与TCR结构域优化的高精度流程，适用于高通量免疫学研究。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43251930/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me73ccd5d54b9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me73ccd5d54b9.html",
@@ -9894,9 +9894,9 @@
    },
    {
     "id": "m1a3ac211746a",
-    "title": "Experiences of Orthopedic Patients and Family Caregivers Using Large Language Models During the Perioperative Period: A Qualitative Study.",
+    "title": "骨科患者及家属照护者围手术期使用大语言模型的体验：一项质性研究",
     "original_title": "Experiences of Orthopedic Patients and Family Caregivers Using Large Language Models During the Perioperative Period: A Qualitative Study.",
-    "summary": "LLMs may be considered complementary tools that support perioperative education and clinical communication for orthopedic patients and family caregivers; however, they should not replace healthcare professionals.",
+    "summary": "采用目的性抽样招募19名参与者（10例患者与9名家庭照护者），通过面对面半结构化访谈与归纳内容分析，探讨其围手术期使用大语言模型获取健康信息的体验。分析归纳出6个主题（含13个亚主题），涉及理解围手术期过程、信息快速可及、期望未被满足、谨慎建立信任及情绪体验等。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253109/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a3ac211746a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a3ac211746a.html",
