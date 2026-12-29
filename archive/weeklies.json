@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:50:42Z",
+ "updated_at": "2026-12-29T16:52:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:50:42Z",
+   "generated_at": "2026-12-29T16:52:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 354 条；从当前候选池保留的 354 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 354,
@@ -8812,9 +8812,9 @@
    },
    {
     "id": "m7d3716353c49",
-    "title": "基于机器学习的fMRI流程解码典型与阅读障碍成人读者",
+    "title": "机器学习流程基于fMRI数据解码典型与阅读障碍成人读者",
     "original_title": "A machine learning-based pipeline to decode typical and dyslexic adult readers using fMRI data",
-    "summary": "教程提出透明、防泄漏的机器学习流程，利用任务态fMRI对成人阅读障碍与非阅读障碍读者分类，强调问题定义、严格验证、多模型系统基准及神经认知导向的ROI特征选择。基于公开数据展示模型性能和可解释性依赖算法、ROI定义与验证策略，并提示小样本中过分解读准确率的风险。",
+    "summary": "教程提出透明且避免数据泄漏的机器学习流程，用任务态fMRI分类成人阅读障碍与非阅读障碍读者，强调问题定义、严格验证、多模型基准和神经认知导向ROI特征选择。结果表明多变量模型可可靠捕捉阅读障碍相关分布式神经差异，同时警示小样本准确率过度解读风险。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219662/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7d3716353c49",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7d3716353c49.html",
@@ -8834,9 +8834,9 @@
    },
    {
     "id": "m3465f38650ba",
-    "title": "A leakage-controlled Cardiometabolic-Lipid Burden Score (CMLBS) for MAFLD risk prediction using NHANES data",
+    "title": "基于NHANES数据的泄漏控制心血管代谢-脂质负荷评分用于MAFLD风险预测",
     "original_title": "A leakage-controlled Cardiometabolic-Lipid Burden Score (CMLBS) for MAFLD risk prediction using NHANES data",
-    "summary": "Although CMLBS improved prediction over routine covariates, waist-only comparisons indicated that much of the predictive information was associated with waist circumference.",
+    "summary": "研究基于NHANES队列11776人开发整合非HDL/HDL比值、HOMA-IR、腰围、甘油三酯和HbA1c的心血管代谢-脂质负荷评分（CMLBS）。采用严格泄漏控制流程比较七种机器学习算法，XGBoost结合CMLBS与协变量测试AUC为0.881，但仅腰围比较提示预测信息多与腰围相关。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219661/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3465f38650ba",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3465f38650ba.html",
