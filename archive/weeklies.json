@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T05:35:19Z",
+ "updated_at": "2026-12-29T06:04:10Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T05:35:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 123 条；从当前候选池保留的 123 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T06:04:10Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 124 条；从当前候选池保留的 124 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 123,
-    "total_items": 826,
+    "new_items": 124,
+    "total_items": 836,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1624,6 +1624,7 @@
    "m9c7e9964a20f",
    "m9ec9cabcd427",
    "ma11c95e31b84",
+   "ma1d837d5649e",
    "ma27a833954f6",
    "ma67cb63e9424",
    "ma7095aaf8d9d",
@@ -4282,6 +4283,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "ma1d837d5649e",
+    "title": "从面壁智能的三代模型，看懂 Skydive 背后的技术演进！",
+    "original_title": "从面壁智能的三代模型，看懂 Skydive 背后的技术演进！",
+    "summary": "文章从OpenAI的Skydive引出现实交互需求，梳理面壁智能MiniCPM-o 2.6、4.5到5.5三代模型在流式多模态感知、全双工交互与实时工具调用上的技术演进。TECHDAY 2026亮相的MiniCPM-o 5.5将350亿参数全模态模型在iPad本地运行。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma1d837d5649e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma1d837d5649e.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-28T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
