@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T02:15:15Z",
+ "updated_at": "2026-12-29T02:20:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T02:15:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 113 条；从当前候选池保留的 113 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T02:20:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 114 条；从当前候选池保留的 114 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 113,
-    "total_items": 824,
+    "new_items": 114,
+    "total_items": 823,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
@@ -1545,6 +1545,7 @@
    "m0297c80b29aa",
    "m06318087d79b",
    "m069eb2ebea27",
+   "m07e12a690cbd",
    "m09b31e411bda",
    "m0a52bf851845",
    "m0bc5fc1923d3",
@@ -4056,6 +4057,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m07e12a690cbd",
+    "title": "跨物种衰老时钟的权重空间编程：受柏拉图启发的对齐与单细胞基础模型中的帕累托权衡",
+    "original_title": "Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models",
+    "summary": "研究在scGPT和Geneformer中进行权重空间编程，受柏拉图“钥匙”启发对齐同一人类细胞表征并折叠入权重，用果蝇、小鼠和线虫58,236个细胞评估跨物种衰老时钟编辑。在每面板允许1.8个百分点损失时对齐两个年龄方向效果不一；零损失时Geneformer提升1.149–11.845个百分点，而scGPT人类锚定读出总体接近岭回归却在全部9个中年组损失召回。",
+    "url": "https://arxiv.org/abs/2612.41682v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m07e12a690cbd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m07e12a690cbd.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-25T02:58:49Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 57.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "单细胞组学"
     ]
    }
   ]
