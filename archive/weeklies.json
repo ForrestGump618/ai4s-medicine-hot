@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:00:20Z",
+ "updated_at": "2026-12-29T18:05:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:00:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 391 条；从当前候选池保留的 391 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T18:05:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 392 条；从当前候选池保留的 392 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 391,
+    "new_items": 392,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1652,6 +1652,7 @@
    "m4147fe3e2c32",
    "m42378108423d",
    "m4288769eaf49",
+   "m4556ca3d803f",
    "m4697eb1af8ed",
    "m46e21af9256f",
    "m4746670a61e3",
@@ -7665,9 +7666,9 @@
    },
    {
     "id": "m3c9873f80e39",
-    "title": "As Part of National Glaucoma Month, Prevent Blindness Offers New and Updated Educational Resources on the \"Silent Thief of Sight\"",
+    "title": "全国青光眼月之际，Prevent Blindness提供关于“视力无声窃贼”的新版与更新教育资源",
     "original_title": "As Part of National Glaucoma Month, Prevent Blindness Offers New and Updated Educational Resources on the \"Silent Thief of Sight\"",
-    "summary": "- Prevent Blindness provides expert-approved educational resources to the public, including new glaucoma patient videos, a refreshed website and hand-outs, a listing of glaucoma financial assistance programs, and more- CHICAGO, Dec. 29, 2026 /PRNewswire/ -- D…",
+    "summary": "在全国青光眼月期间，Prevent Blindness向公众提供经专家审核的教育资源，包括新的青光眼患者视频、更新的网站和宣传单，以及青光眼经济援助项目清单等。该组织称青光眼为“视力无声窃贼”。",
     "url": "https://www.prnewswire.com/news-releases/as-part-of-national-glaucoma-month-prevent-blindness-offers-new-and-updated-educational-resources-on-the-silent-thief-of-sight-302975486.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c9873f80e39",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c9873f80e39.html",
@@ -7876,9 +7877,9 @@
    },
    {
     "id": "me904a00ea90f",
-    "title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
+    "title": "佛罗里达癌症专家与研究研究所推出首类PET成像，指导个性化乳腺癌治疗规划",
     "original_title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
-    "summary": "First patient receives Cerianna™ PET imaging, with expanded access to advanced diagnostics for recurrent or metastatic breast cancer. FORT MYERS, Fla., Dec. 29, 2026 /PRNewswire/ -- Florida Cancer Specialists & Research Institute, LLC (FCS) is expanding acces…",
+    "summary": "佛罗里达癌症专家与研究研究所扩大先进诊断可及性，首位患者接受Cerianna™ PET成像。该成像用于复发或转移性乳腺癌，以指导个体化治疗规划。",
     "url": "https://www.prnewswire.com/news-releases/florida-cancer-specialists--research-institute-introduces-first-in-class-pet-imaging-to-guide-personalized-breast-cancer-treatment-planning-302975901.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me904a00ea90f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me904a00ea90f.html",
@@ -8045,9 +8046,9 @@
    },
    {
     "id": "m09d04c1c6d19",
-    "title": "Your AI is hungry. Feed it biologics data with the Stuntman Analytics Workcell",
+    "title": "你的AI饿了？用Stuntman Analytics Workcell喂它生物制剂数据",
     "original_title": "Your AI is hungry. Feed it biologics data with the Stuntman Analytics Workcell",
-    "summary": "Explore how integrated biophysical characterization, laboratory automation, and AI-driven workflows support sample-sparing biologics developability screening and candidate selection.",
+    "summary": "文章探讨整合生物物理表征、实验室自动化与AI驱动工作流，以支持节省样品的生物制剂可开发性筛选。相关方法用于生物制剂候选药物的开发性筛选与候选选择。",
     "url": "https://www.the-scientist.com/bust-the-biologics-screening-bottleneck-with-the-ai-developability-workcell-75428",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m09d04c1c6d19",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m09d04c1c6d19.html",
@@ -9093,7 +9094,7 @@
     "id": "mb3e9b74cdc6d",
     "title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
     "original_title": "全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了",
-    "summary": "ASI启示录 2026-12-29 12:28 北京 新智元报道 12月12日，2026昇腾开源软件大会上，华为副总裁张熙伟说了一句话： 明年，国内大模型参数将从万亿级迈向10万亿级。 更炸裂的在后半句—— 昇腾要撑起这下一代10T级模型的预训练。 翻译一下： 十万亿参数的大模型，要在国产芯片上从头训出来。 同一天，华为轮值董事长徐直军披露了另一个数字： 2026年昇腾发货量突破百万。 DeepSeek、MiniMax、Kimi、智谱GLM、讯飞星火……头部大模型厂商，如今都在昇腾上原生开跑。 一时间，「国芯训国…",
+    "summary": "华为称2026年昇腾发货量破百万，明年大模型参数将迈向10万亿级并由昇腾支撑预训练。openPangu团队以“零号客户”身份将训练、推理、强化学习、沙箱平台和算子五份实践报告及代码开源。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb3e9b74cdc6d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb3e9b74cdc6d.html",
@@ -9114,7 +9115,7 @@
     "id": "maeeff3627dd2",
     "title": "OpenAI要开始卖芯片了",
     "original_title": "OpenAI要开始卖芯片了",
-    "summary": "新智元Eden 2026-12-29 12:28 北京 以下文章来源于：新智元Eden 新智元Eden 新智元旗下，只发超级智能的大事 新智元报道 过去三年，每次你在对话框里看着光标转圈等回复，听到的解释几乎永远只有一句：算力不够，显卡全被抢光了。 就在这几天，英伟达掌门人 黄仁勋 刚放出风声，为严防高端算力外流，下一代Vera Rubin等敏感系统对部分海外区域云拟改走「只租不卖」。 按老黄的原话说：「云厂商没法转卖不属于它的系统。」 结果老黄刚准备把显卡锁进机房改收租金，全世界最缺显卡的头号买主却掉头干了一件…",
+    "summary": "据《金融时报》报道，OpenAI计划向第三方出售与博通联合打造的定制AI芯片，以冲刺2027年上半年超1万亿美元估值上市。该芯片Jalapeño面向大模型推理，采用台积电3纳米和6颗HBM4，官方尚未正式公布外售方案。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=2&sn=25605406272f45c1380488ed72a77230",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maeeff3627dd2",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maeeff3627dd2.html",
@@ -9492,9 +9493,9 @@
    },
    {
     "id": "mdeba40d05c2f",
-    "title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
+    "title": "Powered by MRP推出DARWIN™ RFX，采用新获FDA批准的点阵射频技术用于表层皮肤紧致",
     "original_title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
-    "summary": "New signature treatment offering gives aesthetic providers access to an advanced fractional RF handpiece designed to address surface-level skin concerns with minimal downtime, alongside complementary RF technologies. PARK CITY, Utah, Dec. 29, 2026 /PRNewswire…",
+    "summary": "Powered by MRP推出DARWIN™ RFX，提供先进点阵射频手具，针对表层皮肤问题且恢复期短，并搭配互补射频技术。该新特色治疗为医美提供者提供更多选择。",
     "url": "https://www.prnewswire.com/news-releases/powered-by-mrp-introduces-darwin-rfx-featuring-newly-fda-approved-fractional-rf-technology-for-surface-skin-tightening-302975633.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdeba40d05c2f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdeba40d05c2f.html",
@@ -9512,9 +9513,9 @@
    },
    {
     "id": "m4068ec885c69",
-    "title": "上海市市场监管系统最美服务窗口 | 上海市医疗器械化妆品审评核查中心化妆品审评核查部团队：做好营商“店小二”，当好美妆“沪航者”",
+    "title": "上海市市场监管系统最美服务窗口｜上海市医疗器械化妆品审评核查中心化妆品部：做好营商“店小二”，当好美妆“沪航者”",
     "original_title": "上海市市场监管系统最美服务窗口 | 上海市医疗器械化妆品审评核查中心化妆品审评核查部团队：做好营商“店小二”，当好美妆“沪航者”",
-    "summary": "上海市场监管党建 2026-12-29 13:45 上海 上海市医疗器械化妆品审评核查中心化妆品审评核查部（以下简称“化妆品部”）团队作为直接面向企业开展审评和服务的一线部门，紧紧围绕本市化妆品产业发展需求，深化服务模式创新，以精准务实的举措，做好营商“店小二”，当好美妆“沪航者”。 智赋能，守护企业合规 2026年是新版《化妆品生产质量管理规范》实施后的首轮许可换证年，关乎企业能否持续合规经营。化妆品部推出“沪妆续证护航行动”，依托人工智能体深挖近年来全市化妆品生产企业检查数据，以问题发生频次、风险程度为划分标…",
+    "summary": "上海化妆品审评核查部围绕产业需求，推出续证护航、创新帮扶、美妆出海和初创指导等服务。通过人工智能赋能合规治理、精准帮扶新原料注册和编制出海手册，提升服务效能。",
     "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490918&idx=2&sn=a9f1fcd1f3df2cc78f8622223aceb80d",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4068ec885c69",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4068ec885c69.html",
@@ -10290,6 +10291,26 @@
      "基因组、单细胞与多组学",
      "队列研究",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m4556ca3d803f",
+    "title": "器官捐献正义：筹款委员会报告指控腐败并支持HHS成立器官捐献腐败与安全工作组，新泽西应成首案",
+    "original_title": "Organ Donor Justice: Ways & Means Report Alleges Corruption and Backs HHS's Launch for Organ Donation Corruption & Safety Task Force. New Jersey Should Be Its First Case",
+    "summary": "筹款委员会为期两年的调查涉及不安全患者护理、扭曲的经济激励及外国人插队，此前CMS绩效排名和能源与商业委员会报告指出患者安全失误。报道称报告支持HHS成立器官捐献腐败与安全工作组，并认为新泽西应成为首案。",
+    "url": "https://www.prnewswire.com/news-releases/organ-donor-justice-ways--means-report-alleges-corruption-and-backs-hhss-launch-for-organ-donation-corruption--safety-task-force-new-jersey-should-be-its-first-case-302975970.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4556ca3d803f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4556ca3d803f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T17:59:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
