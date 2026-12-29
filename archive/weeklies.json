@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T14:50:21Z",
+ "updated_at": "2026-12-29T14:55:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T14:50:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 274 条；从当前候选池保留的 274 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-29T14:55:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 275 条；从当前候选池保留的 275 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 274,
+    "new_items": 275,
     "total_items": 835,
     "selected_items": 20,
     "groups": 8,
@@ -508,7 +508,7 @@
      "event_id": "evt-043e44208604",
      "title": "大语言模型在无患者数据下撰写临床预测模型：国际卒中试验中的冻结评估",
      "summary": "GPT-6 Astra 仅凭人群、结局与输入变量定义、不接触任何患者数据即写出完整 logistic 预测模型，113 次运行在读取结局前冻结。在 7,578 例后续随机患者中，41 次运行对 6 个月死亡或依赖的平均 C 统计量为 0.788，不劣于 11,707 例早期患者拟合的 0.794，校准良好且可跨 19 个国家组迁移。",
-     "heat": 15.1,
+     "heat": 15.0,
      "importance": 76,
      "participant_count": 2,
      "update_count": 1,
@@ -1576,6 +1576,7 @@
    "m0bcdffc7f66f",
    "m0c050f0867a4",
    "m0dedcb6456c5",
+   "m0e7407856f8f",
    "m0eccbad9782f",
    "m102afb850e94",
    "m1041983dccf0",
@@ -7655,6 +7656,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m0e7407856f8f",
+    "title": "机制模型发现的结构化智能体AI工作流",
+    "original_title": "A Structured Agentic AI Workflow for Mechanistic Model Discovery",
+    "summary": "提出结构化智能体AI工作流，整合领域知识、数学约束与计算优化，用于机制模型构建、参数校准和迭代优化。该流程在Lotka-Volterra及糖酵解基准中恢复模型结构与参数含义，并应用于小鼠流感数据，构建21方程模型复现99个定性动力学签名中的72个。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777204v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e7407856f8f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e7407856f8f.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 59.2,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
