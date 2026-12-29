@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T20:00:56Z",
+ "updated_at": "2026-12-29T20:30:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T20:00:56Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 403 条；从当前候选池保留的 403 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T20:30:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 405 条；从当前候选池保留的 405 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 403,
+    "new_items": 405,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 151
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -237,6 +237,27 @@
        ]
       },
       {
+       "id": "m5605088c8740",
+       "title": "AI用于肺动脉高压无创诊断：系统评价与贝叶斯网络荟萃分析",
+       "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis",
+       "summary": "该系统评价与贝叶斯网络荟萃分析比较常规及AI增强影像无创诊断肺动脉高压的敏感度和特异度。纳入接受右心导管检查的成人研究，联合估计敏感度与特异度并进行排序。",
+       "url": "https://www.jmir.org/article/view/jmir_v28i1e109329",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5605088c8740",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5605088c8740.html",
+       "source_name": "Journal of Medical Internet Research",
+       "venue": "Journal of Medical Internet Research",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 86.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "荟萃分析",
+        "人工智能"
+       ]
+      },
+      {
        "id": "m1f9de5d3ca51",
        "title": "GAS-MIL：用于数字病理图像分析基础模型集成的分组聚合选择多示例学习",
        "original_title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
@@ -278,27 +299,6 @@
         "外部验证研究",
         "Journal Article",
         "放射组学"
-       ]
-      },
-      {
-       "id": "m82df886762f9",
-       "title": "大语言模型基于放射学报告诊断肝脏局灶性病变：系统综述与Meta分析",
-       "original_title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis",
-       "summary": "系统检索6个数据库并纳入7项研究，评估大语言模型解读文本放射学报告诊断局灶性肝病变的表现，并与人类读者及辅助流程比较。探索性双变量随机效应Meta分析补充估计肝细胞癌、总体恶性肿瘤及非肝细胞癌恶性肿瘤诊断表现。",
-       "url": "https://www.jmir.org/article/view/jmir_v28i1e104270",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82df886762f9",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82df886762f9.html",
-       "source_name": "Journal of Medical Internet Research",
-       "venue": "Journal of Medical Internet Research",
-       "published_at": "2026-12-29T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 81.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "荟萃分析",
-        "大语言模型"
        ]
       }
      ]
@@ -1628,6 +1628,7 @@
    "m301fdaca3304",
    "m30af4252c3f7",
    "m31e518c45010",
+   "m32637da075f6",
    "m32c4c52907bd",
    "m32e8c04bb511",
    "m335e97d878fb",
@@ -1682,6 +1683,7 @@
    "m541c137ecdcb",
    "m54721e25daf0",
    "m55a2f96c2009",
+   "m5605088c8740",
    "m5614c20ecf1f",
    "m56829d58e992",
    "m569bb9a10401",
@@ -10555,6 +10557,48 @@
      "临床推理与决策支持",
      "同行评议研究",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m5605088c8740",
+    "title": "AI用于肺动脉高压无创诊断：系统评价与贝叶斯网络荟萃分析",
+    "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis",
+    "summary": "该系统评价与贝叶斯网络荟萃分析比较常规及AI增强影像无创诊断肺动脉高压的敏感度和特异度。纳入接受右心导管检查的成人研究，联合估计敏感度与特异度并进行排序。",
+    "url": "https://www.jmir.org/article/view/jmir_v28i1e109329",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5605088c8740",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5605088c8740.html",
+    "source_name": "Journal of Medical Internet Research",
+    "venue": "Journal of Medical Internet Research",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 86.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "荟萃分析",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m32637da075f6",
+    "title": "比较美国成年人对COVID-19视频中AI虚拟人与真人讲者的评价：随机实验",
+    "original_title": "Comparing US Adult Evaluations of AI Avatars and Human Speakers in COVID-19 Videos: Randomized Experiment",
+    "summary": "随机实验将903名美国成年人分配观看由AI写实虚拟人、AI动画虚拟人或真人讲者传递的两段COVID-19疫苗视频。参与者评价讲者、视频喜爱度、可信度及感知有效性。",
+    "url": "https://ai.jmir.org/2026/1/e111392/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m32637da075f6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m32637da075f6.html",
+    "source_name": "JMIR AI",
+    "venue": "JMIR AI",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 76.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "随机试验",
+     "生成式模型"
     ]
    }
   ]
