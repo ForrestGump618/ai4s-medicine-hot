@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T20:55:37Z",
+ "updated_at": "2026-12-29T21:20:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T20:55:37Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 405 条；从当前候选池保留的 405 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T21:20:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 406 条；从当前候选池保留的 406 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 405,
+    "new_items": 406,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1614,6 +1614,7 @@
    "m21b3fe26255d",
    "m21caaf5e3992",
    "m234ef5dd8c8a",
+   "m24338f1438ef",
    "m24a31cee5157",
    "m269c85309d80",
    "m270df3a91897",
@@ -10599,6 +10600,26 @@
      "卫生系统与健康政策",
      "随机试验",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m24338f1438ef",
+    "title": "Concord Medical公布2026年上半年财务业绩",
+    "original_title": "Concord Medical Reports Financial Results for the First Half of 2026",
+    "summary": "专注于肿瘤医疗服务的Concord Medical Services Holdings（纽交所代码：CCM）公布截至2026年6月30日止六个月的未经审计合并财务业绩。该消息由公司于2026年12月29日在北京发布。",
+    "url": "https://www.prnewswire.com/news-releases/concord-medical-reports-financial-results-for-the-first-half-of-2026-302975943.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24338f1438ef",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24338f1438ef.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T21:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
