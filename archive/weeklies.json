@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T21:35:16Z",
+ "updated_at": "2026-12-29T21:55:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T21:35:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 407 条；从当前候选池保留的 407 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T21:55:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 410 条；从当前候选池保留的 410 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 407,
+    "new_items": 410,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1681,6 +1681,7 @@
    "m4f31a1f3d2c5",
    "m50511fb41252",
    "m5183ee64d674",
+   "m51bc3d842c77",
    "m53cb7d460dec",
    "m541c137ecdcb",
    "m54721e25daf0",
@@ -1766,6 +1767,7 @@
    "m81179b8ef97e",
    "m811a835566aa",
    "m815b8ad694b6",
+   "m8267e1bc92cd",
    "m8271458d2311",
    "m82df886762f9",
    "m83eae6d6e3eb",
@@ -1927,6 +1929,7 @@
    "med441d299861",
    "med9f5f9eff7d",
    "mede05cdb2a7c",
+   "meecc3634fa1b",
    "meeef004edabd",
    "mef3048f6ba2f",
    "mef46aa2f2611",
@@ -10641,6 +10644,70 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m51bc3d842c77",
+    "title": "识别基因组上易获得特定可干预事件的癌症患者的计算框架",
+    "original_title": "A computational framework for identifying cancer patients genomically predisposed to acquire specific actionable events",
+    "summary": "研究基于MSK-CHORD五种实体瘤逾1.5万例原发肿瘤，用癌症进展模型估计患者未来出现尚未检出基因组事件的风险。该风险与转移灶后续改变及亚克隆事件相关，且20个可检验可干预事件中11个的风险与总体临床结局相关。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775209v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m51bc3d842c77",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m51bc3d842c77.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 64.5,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "meecc3634fa1b",
+    "title": "PolyJuice：一种仅需最少实验室改造的细胞药理学具身AI智能体",
+    "original_title": "PolyJuice: an Embodied AI Agent for Cellular Pharmacology with Minimal Laboratory Retrofitting",
+    "summary": "PolyJuice是用于细胞药理学的具身AI智能体，可预测未见细胞类型的药物反应、区分正常与病变组织及发育阶段的药效，并支持跨物种迁移和高通量筛选。它以最少实验室改造执行实验；在白血病细胞中发现美罗培南处理后表观细胞活力意外升高，并经无细胞实验和荧光成像揭示其干扰CCK-8检测。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775009v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meecc3634fa1b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meecc3634fa1b.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 60.5,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m8267e1bc92cd",
+    "title": "FISHi-C：通过整合3D基因组数据实现跨模态填补与增强的统一基础模型",
+    "original_title": "FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data",
+    "summary": "FISHi-C是在逾90个细胞系的360万个测序与成像基因组片段上预训练的多模态基础模型，结合掩码扩散与专家混合架构，填补缺失FISH观测并增强单细胞和批量Hi-C数据。它在低深度临床结直肠癌Hi-C中辅助分析CCAT1-MYC染色质重塑，并在探针缺失逾62%的小鼠皮层FISH中恢复原始数据未检出的染色质拓扑-转录细胞类型关系。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774990v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8267e1bc92cd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8267e1bc92cd.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 58.0,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "生成式模型"
     ]
    }
   ]
