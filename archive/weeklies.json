@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T21:55:20Z",
+ "updated_at": "2026-12-29T22:10:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T21:55:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 410 条；从当前候选池保留的 410 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T22:10:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 411 条；从当前候选池保留的 411 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 410,
+    "new_items": 411,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1700,6 +1700,7 @@
    "m5c1952bf7c9e",
    "m5c3299bb4fe2",
    "m5c7cd346e4aa",
+   "m5ccc630c7d23",
    "m5d42c42e50f8",
    "m5d75581a64e4",
    "m5ddde42928e8",
@@ -10708,6 +10709,28 @@
      "预印本（未经同行评议）",
      "基础模型",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m5ccc630c7d23",
+    "title": "组织学引导的空间转录组学各向异性扩散与有效信号范围建模",
+    "original_title": "Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics",
+    "summary": "研究提出HistoRange框架，整合配准的H&E组织学定义组织域，并从组织学重建配体各向异性扩散几何，用于空间细胞通讯建模。该方法在候选尺度上传播配体并校准信号范围估计；求解误差<1%，模拟中范围误差中位数由1.00–2.38比特降至0.50–0.75比特。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775199v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5ccc630c7d23",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5ccc630c7d23.html",
+    "source_name": "bioRxiv · Systems Biology",
+    "venue": "bioRxiv · Systems Biology",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 53.1,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "空间组学"
     ]
    }
   ]
