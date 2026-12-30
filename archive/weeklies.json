@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T06:00:20Z",
+ "updated_at": "2026-12-30T06:05:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T06:00:20Z",
+   "generated_at": "2026-12-30T06:05:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 512 条；从当前候选池保留的 512 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 512,
@@ -12768,9 +12768,9 @@
    },
    {
     "id": "m55197e431871",
-    "title": "VO$_2$ptic: Continuous VO$_2$ Monitoring via Wearable Multispectral Optical Sensing",
+    "title": "VO₂ptic：基于可穿戴多光谱光学传感的连续VO₂监测",
     "original_title": "VO$_2$ptic: Continuous VO$_2$ Monitoring via Wearable Multispectral Optical Sensing",
-    "summary": "arXiv:2612.46096v1 Announce Type: new Abstract: Continuous volume of oxygen (O$_2$) consumed (VO$_2$) monitoring is important for both medicine and exercise physiology.",
+    "summary": "该研究开发可穿戴多光谱光学传感系统VO₂ptic以连续监测摄氧量，并将手腕波长依赖性光学响应转化为物理信息多光谱表征。采用SVR初估与Resformer时序残差校正的两阶段算法，在11名受试者留一交叉验证中取得R² 0.62、MAE 5.22 mL/kg。",
     "url": "https://arxiv.org/abs/2612.46096",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m55197e431871",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m55197e431871.html",
@@ -12789,9 +12789,9 @@
    },
    {
     "id": "mc5a1d4b0318f",
-    "title": "CORA: Generalizable coronary artery disease assessment and risk stratification from coronary CT angiography using pathology-centric representation learning",
+    "title": "CORA：基于病理中心表征学习的冠状动脉CT血管成像通用冠心病评估与风险分层",
     "original_title": "CORA: Generalizable coronary artery disease assessment and risk stratification from coronary CT angiography using pathology-centric representation learning",
-    "summary": "Our results show that pathology-centric, synthesis-driven pretraining is an effective and scalable strategy for annotation-efficient coronary artery disease assessment from CCTA.",
+    "summary": "研究提出标注高效的CORA模型，通过向无标注CCTA插入合成钙化与非钙化病灶，将预训练重构为异常检测任务，以强化局部病理特征表征。模型在10,138例无标注CCTA上预训练并在九家独立医院数据评估，在斑块表征、狭窄检测和冠脉分割中均表现更优。",
     "url": "https://arxiv.org/abs/2603.24847",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc5a1d4b0318f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc5a1d4b0318f.html",
@@ -12810,9 +12810,9 @@
    },
    {
     "id": "m2a8d96a5c464",
-    "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+    "title": "基于指南的神经符号推理用于可解释子宫内膜癌分期",
     "original_title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
-    "summary": "arXiv:2612.45919v1 Announce Type: new Abstract: The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria.",
+    "summary": "研究提出神经符号方法EndoRetoMaton，从非结构化病理报告分配FIGO 2023分期，结合视觉语言模型转录与本地LLM提取分期相关发现。ERM将LLM与基于FIGO 2023病例知识库的检索自动机耦合，在解码中插值检索分布，使知识可修订且每个token可追溯。",
     "url": "https://arxiv.org/abs/2612.45919",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a8d96a5c464",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a8d96a5c464.html",
@@ -12831,9 +12831,9 @@
    },
    {
     "id": "m94a77f3ff940",
-    "title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
+    "title": "冻结还是适配？MedSAM与小U-Net在未见数据集上的视网膜血管分割",
     "original_title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
-    "summary": "The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task.",
+    "summary": "研究在FIVES上训练冻结编码器MedSAM、LoRA适配MedSAM及4.4百万参数U-Net，并在DRIVE、STARE、CHASE_DB1和HRF上无适配测试。LoRA MedSAM在HRF的clDice略高于带血管性图的U-Net，但仅图像U-Net在其余三个外部数据集平均接近LoRA MedSAM且快约35倍。",
     "url": "https://arxiv.org/abs/2612.46131",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m94a77f3ff940",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m94a77f3ff940.html",
@@ -12853,9 +12853,9 @@
    },
    {
     "id": "m1352ecb5fe23",
-    "title": "TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data",
+    "title": "TACTdiff：面向合成临床数据的类型感知条件时序扩散模型",
     "original_title": "TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data",
-    "summary": "arXiv:2612.46607v1 Announce Type: new Abstract: We introduce TACTdiff, a latent diffusion model that decodes each variable type through a dedicated output head, preserves temporal coherence, and uses group conditioning to generate either full synthetic popula…",
+    "summary": "研究提出潜在扩散模型TACTdiff，通过变量类型专用输出头解码、保持时序一致性，并利用分组条件生成全人群或特定人群合成数据。在三个临床队列和两个非临床数据集上，其Wasserstein距离最低、隐私攻击接近随机，并在脓毒症、低血压和eICU队列中显示下游效用及偏差缓解。",
     "url": "https://arxiv.org/abs/2612.46607",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1352ecb5fe23",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1352ecb5fe23.html",
