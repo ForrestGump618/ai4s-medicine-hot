@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T17:10:19Z",
+ "updated_at": "2026-12-30T17:20:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T17:10:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 598 条；从当前候选池保留的 598 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T17:20:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 600 条；从当前候选池保留的 600 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 598,
+    "new_items": 600,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1842,6 +1842,7 @@
    "m78303c83c306",
    "m786149b2adcb",
    "m78f13baf1d97",
+   "m79d27d2cc742",
    "m7a238a79fad6",
    "m7a7d23ed974d",
    "m7aad55ca249d",
@@ -2053,6 +2054,7 @@
    "md61efcf96574",
    "md82f79e5cabd",
    "md8cbefa42875",
+   "mda1affb10066",
    "mda3b5e2c8ae9",
    "mdad800faa704",
    "mdbe6efc90e17",
@@ -14912,6 +14914,49 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "扰动预测"
+    ]
+   },
+   {
+    "id": "mda1affb10066",
+    "title": "deepSTRF：跨数据集和物种建模听觉神经反应的开源框架",
+    "original_title": "deepSTRF: an open-source framework for modeling auditory neural responses across datasets and species",
+    "summary": "听觉编码模型有助于研究听觉处理，但数据集分散且缺乏跨实验、脑区和物种比较的标准化工具。deepSTRF 是开源 PyTorch 库，统一 13 个公共数据集、6 个物种及从经典 STRF 到卷积、循环、Transformer 和状态空间网络的模型与评估指标。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776977v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda1affb10066",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda1affb10066.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 60.8,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m79d27d2cc742",
+    "title": "读懂手势：编码模型在新手手语者中从英语泛化到美国手语",
+    "original_title": "Reading the signs: Encoding models generalize from English to ASL in novice signers",
+    "summary": "32名不会手语的英语者在三周美国手语入门课前后接受 fMRI；基于大语言模型嵌入与英语聆听神经反应训练的体素编码模型，可预测其对 ASL 句子的神经反应，涉及双侧角回和缘上回。预测准确性随句子翻译准确度变化，首次表明体素编码模型可在新手学习者中跨语言泛化。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773087v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m79d27d2cc742",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m79d27d2cc742.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 57.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
