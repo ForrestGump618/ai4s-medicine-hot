@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T15:00:21Z",
+ "updated_at": "2026-12-30T15:05:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T15:00:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 562 条；从当前候选池保留的 562 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T15:05:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 563 条；从当前候选池保留的 563 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 562,
+    "new_items": 563,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1656,6 +1656,7 @@
    "m32637da075f6",
    "m32c4c52907bd",
    "m32e8c04bb511",
+   "m33508e11e94f",
    "m335e97d878fb",
    "m336a754e3a43",
    "m3375a911f272",
@@ -14096,6 +14097,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m33508e11e94f",
+    "title": "基于多尺度数据的动力学信息可微学习用于癌症自适应联合治疗",
+    "original_title": "Dynamics-informed differentiable learning from multiscale data for adaptive combination therapy in cancer",
+    "summary": "研究构建MultiNeD-DiFCoN多尺度框架，整合神经最优传输与机制建模，从非配对单细胞测序快照和纵向肿瘤体积数据推断治疗条件下的肿瘤-免疫动态。模型扰动分析得出与生存相关的SW-CD8评分；可微反馈控制网络学习个体化给药，在32例虚拟患者中降低最终肿瘤负荷和总用药量，并揭示疗效-剂量权衡。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777110v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m33508e11e94f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m33508e11e94f.html",
+    "source_name": "bioRxiv · Systems Biology",
+    "venue": "bioRxiv · Systems Biology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 46.2,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
