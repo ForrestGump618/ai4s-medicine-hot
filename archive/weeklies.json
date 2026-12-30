@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T10:45:17Z",
+ "updated_at": "2026-12-30T10:50:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T10:45:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 524 条；从当前候选池保留的 524 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T10:50:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 529 条；从当前候选池保留的 529 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 524,
+    "new_items": 529,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -259,6 +259,28 @@
        ]
       },
       {
+       "id": "m0f3ebd9ca54c",
+       "title": "基于Transformer注意力机制的MRI影像组学模型预测肝细胞癌射频消融后早期复发的开发与验证",
+       "original_title": "[Development and validation of a Transformer attention-based MRI radiomics model for predicting early recurrence of hepatocellular carcinoma after radiofrequency ablation].",
+       "summary": "研究评估基于Transformer注意力机制的MRI影像组学模型预测早期肝细胞癌射频消融后2年内早期复发的性能。研究利用钆塞酸二钠增强MRI动脉期和门静脉期特征，经ICC、LASSO筛选及PCA降维后构建Transformer模型，并建立临床与联合模型。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43255061/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f3ebd9ca54c",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f3ebd9ca54c.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Zhonghua Yi Xue Za Zhi",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 89.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "医学影像与计算病理",
+        "外部验证研究",
+        "English Abstract",
+        "神经网络"
+       ]
+      },
+      {
        "id": "m5114a3bbb341",
        "title": "可解释双组学滤波技术预测乳腺癌患者局部区域放射性肺炎",
        "original_title": "An explainable dual radiomic and dosiomic filtering technique for locoregional radiation pneumonitis prediction in breast cancer patients.",
@@ -278,28 +300,6 @@
         "前瞻性多中心研究",
         "Journal Article",
         "放射组学"
-       ]
-      },
-      {
-       "id": "m5605088c8740",
-       "title": "AI用于肺动脉高压无创诊断：系统综述与贝叶斯网络荟萃分析",
-       "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
-       "summary": "该系统综述与贝叶斯网络荟萃分析比较传统影像与AI增强影像（超声心动图、CT/CT肺动脉造影、心血管磁共振、AI胸片及多模态融合）诊断肺动脉高压的敏感度和特异度。研究以右心导管检查为参照，纳入成人诊断数据，并评估验证方法、偏倚风险和证据质量。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43253593/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5605088c8740",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5605088c8740.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Med Internet Res",
-       "published_at": "2026-12-29T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 86.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "荟萃分析",
-        "Journal Article",
-        "人工智能"
        ]
       }
      ]
@@ -1583,6 +1583,7 @@
    "m0e302231735e",
    "m0e7407856f8f",
    "m0eccbad9782f",
+   "m0f3ebd9ca54c",
    "m102afb850e94",
    "m1041983dccf0",
    "m1094880bb419",
@@ -1618,6 +1619,7 @@
    "m1d1fe1ec88c0",
    "m1d563ecc3210",
    "m1d5b0c9fd043",
+   "m1e073504fac4",
    "m1e64874ec1d7",
    "m1ed9680e56b0",
    "m1ef11d0545cb",
@@ -1688,6 +1690,7 @@
    "m4746670a61e3",
    "m478dbde7df48",
    "m48bd6b8d04aa",
+   "m49ba8b6d1f60",
    "m49d241700e23",
    "m4a1a39a5245e",
    "m4a35b018319b",
@@ -1775,6 +1778,7 @@
    "m6b8f42863d3f",
    "m6b9eec7eb4c8",
    "m6bd133ae6cee",
+   "m6bdaa77082a2",
    "m6c7aafd72735",
    "m6d162f9c7523",
    "m6d1dc9a1d991",
@@ -1962,6 +1966,7 @@
    "mcb408916cd47",
    "mcb68d9cf7dfa",
    "mcc06f19f7f18",
+   "mcc0f146e3cfc",
    "mcc2b29ad65db",
    "mcc9bfc1bac40",
    "mcdfdbd096d51",
@@ -13261,6 +13266,116 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m0f3ebd9ca54c",
+    "title": "基于Transformer注意力机制的MRI影像组学模型预测肝细胞癌射频消融后早期复发的开发与验证",
+    "original_title": "[Development and validation of a Transformer attention-based MRI radiomics model for predicting early recurrence of hepatocellular carcinoma after radiofrequency ablation].",
+    "summary": "研究评估基于Transformer注意力机制的MRI影像组学模型预测早期肝细胞癌射频消融后2年内早期复发的性能。研究利用钆塞酸二钠增强MRI动脉期和门静脉期特征，经ICC、LASSO筛选及PCA降维后构建Transformer模型，并建立临床与联合模型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255061/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f3ebd9ca54c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f3ebd9ca54c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Zhonghua Yi Xue Za Zhi",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 89.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "English Abstract",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m6bdaa77082a2",
+    "title": "OneGenome-Rice：水稻基因组基础模型",
+    "original_title": "OneGenome-Rice: A genomic foundation model for rice.",
+    "summary": "研究构建水稻基因组基础模型OGR，基于422个栽培与野生稻基因组预训练，采用1.25B参数MoE Transformer，支持1 Mb单核苷酸分辨率。23项水稻任务中参数较Evo2-7B少82%而总体相当，8项第一、12项前二；品种分类和调控特征预测较强，剪接位点、编码序列识别及跨物种泛化有限。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254957/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6bdaa77082a2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6bdaa77082a2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Mol Plant",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 73.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m1e073504fac4",
+    "title": "医学影像装备技术创新与临床转化的现状与思考",
+    "original_title": "[Current status and reflections on technological innovation and clinical translation of medical imaging equipment].",
+    "summary": "医学影像已从形态成像发展为融合结构、功能、代谢和弹力等多维信息的系统；国内影像装备与AI发展迅速，逾100个影像AI产品获NMPA三类证。但仍面临专用设备不足、AI多局限于单病种单模态单功能、研发与临床需求脱节及转化路径割裂等挑战，文章结合颞骨专用超高分辨率CT全周期实践进行评述。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255054/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1e073504fac4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1e073504fac4.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Zhonghua Yi Xue Za Zhi",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 71.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "English Abstract",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mcc0f146e3cfc",
+    "title": "空间影像组学鉴别弥漫性星形细胞肿瘤与多形性黄色星形细胞瘤：诊断效能及区域基因表达关联",
+    "original_title": "[Spatial radiomics for differentiating diffuse astrocytic tumors from pleomorphic xanthoastrocytomas: diagnostic performance and regional gene expression associations].",
+    "summary": "研究多中心回顾281例WHO 2–3级弥漫性星形细胞肿瘤与多形性黄色星形细胞瘤患者，基于术前增强T1 MRI标准空间配准提取空间特征，构建空间、影像组学和融合模型。采用AUC及Bonferroni校正DeLong检验评价诊断效能，并用SHAP分析特征贡献，结合Allen人脑图谱探索肿瘤分布与区域基因表达的关联。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255063/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcc0f146e3cfc",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcc0f146e3cfc.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Zhonghua Yi Xue Za Zhi",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 70.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "English Abstract",
+     "放射组学"
+    ]
+   },
+   {
+    "id": "m49ba8b6d1f60",
+    "title": "基于机器学习的跨数据集声学咳嗽分析检测慢性呼吸系统疾病",
+    "original_title": "Cross-dataset acoustic cough analysis for chronic respiratory disease detection using machine learning.",
+    "summary": "研究构建跨数据集机器学习框架，通过声学咳嗽分析识别慢性呼吸系统疾病，采用DHC咳嗽分割、Wav2Vec表示和多通道2D CNN，并按受试者划分数据以减少泄漏。模型最佳灵敏度0.93、特异性0.88、平衡准确率0.89、ROC-AUC 0.96、PR-AUC 0.95；多通道2D CNN总体最优，但外部COUGHVID评估性能下降。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255806/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m49ba8b6d1f60",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m49ba8b6d1f60.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Digit Health",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 69.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
