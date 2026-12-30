@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T06:20:30Z",
+ "updated_at": "2026-12-30T06:45:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T06:20:30Z",
+   "generated_at": "2026-12-30T06:45:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 512 条；从当前候选池保留的 512 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 512,
@@ -23,7 +23,7 @@
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 150
+    "sources_ok": 151
    },
    "sections": [
     {
@@ -12387,16 +12387,16 @@
     "id": "m380b7c5ff29f",
     "title": "文本引导蛋白质设计的更强基线",
     "original_title": "Stronger Baselines for Text-Guided Protein Design",
-    "summary": "指出常用评估指标难以区分条件生成与更简单策略：简单检索基线在Mol-Instructions上优于大型生成模型，在CAMEO上表现相当。加入局部优化可进一步提高序列新颖性，同时保持文本-蛋白对齐。",
-    "url": "https://arxiv.org/abs/2612.46659",
+    "summary": "条件蛋白质设计旨在生成满足功能要求的序列，文本引导设计用自然语言指定功能约束。作者指出常用序列-功能对齐分数无法区分条件生成与更简单策略，简单检索基线在Mol-Instructions上优于大型生成模型、在CAMEO上表现相当，并可通过局部优化提升新颖性且保持对齐。",
+    "url": "https://arxiv.org/abs/2612.46659v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m380b7c5ff29f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m380b7c5ff29f.html",
-    "source_name": "arXiv q-bio.BM",
-    "venue": "arXiv q-bio.BM",
-    "published_at": "2026-12-30T05:00:00Z",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-29T14:16:04Z",
     "group": "分子与药物设计",
     "type": "preprint",
-    "score": 60.9,
+    "score": 58.9,
     "score_label": "预印本",
     "tags": [
      "分子与药物设计",
