@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T08:50:17Z",
+ "updated_at": "2026-12-30T09:00:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T08:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 517 条；从当前候选池保留的 517 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T09:00:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 519 条；从当前候选池保留的 519 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 517,
+    "new_items": 519,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1924,6 +1924,7 @@
    "mb7755fa91069",
    "mb7ba61d42296",
    "mb7db6f01091c",
+   "mb8014baaa438",
    "mb826b83221d6",
    "mb8e6bfaefa22",
    "mb9c4a77c44b8",
@@ -2049,6 +2050,7 @@
    "mf8e14efeba6c",
    "mf90cc92d0d3e",
    "mf97600c6f53e",
+   "mfa47ecd3fa10",
    "mfa52a0fd24e4",
    "mfc1be6a312c7",
    "mfcb9babb2811",
@@ -13106,6 +13108,49 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mb8014baaa438",
+    "title": "用生物物理虚拟调控网络进行零样本扰动预测",
+    "original_title": "Zero-shot perturbation forecasting with a biophysical virtual regulatory network",
+    "summary": "PerturboCast将可解释虚拟基因调控网络嵌入三维蛋白折叠扰动预测，无需配对表观组学，并可扩展至数千个间接调控因子。其物理结合排名领先，将未见调控因子响应相关性提升42%，并支持跨谱系泛化与模型无关优先级排序。",
+    "url": "https://doi.org/10.64898/2026.06.05.729520",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8014baaa438",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8014baaa438.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 55.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "虚拟细胞"
+    ]
+   },
+   {
+    "id": "mfa47ecd3fa10",
+    "title": "序列编码的溶剂化调控无序蛋白热致压缩",
+    "original_title": "Sequence-Encoded Solvation Governs the Thermal Compaction of Disordered Proteins",
+    "summary": "研究提出ResponseNet，首个预测内在无序蛋白温度响应并以物理溶剂化项解释的序列模型，输出链尺寸随温度变化的曲线。它在18条实测温度序列中多数正确预测体外压缩，并提升稀疏模拟力场的预测表现。",
+    "url": "https://doi.org/10.64898/2026.12.27.777055",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfa47ecd3fa10",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfa47ecd3fa10.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
     ]
    }
   ]
