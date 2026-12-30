@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T02:20:16Z",
+ "updated_at": "2026-12-30T02:45:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T02:20:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 442 条；从当前候选池保留的 442 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T02:45:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 446 条；从当前候选池保留的 446 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 442,
+    "new_items": 446,
     "total_items": 900,
     "selected_items": 20,
     "groups": 7,
@@ -1552,6 +1552,7 @@
    "m0339fd675fa9",
    "m03520a9c8c8c",
    "m03ad3f659fd5",
+   "m04ae7cb95f8c",
    "m06318087d79b",
    "m069eb2ebea27",
    "m06cacd55f3d7",
@@ -1617,6 +1618,7 @@
    "m270df3a91897",
    "m271f21a77757",
    "m273582953b3c",
+   "m29f18b602ec3",
    "m2a8469994f0d",
    "m2b7d5f012144",
    "m2bbf2a0f9790",
@@ -1773,6 +1775,7 @@
    "m7f2e5fb25fc3",
    "m8011c77fa3ca",
    "m803924ab18b3",
+   "m805983c77376",
    "m806b9eee03fa",
    "m81179b8ef97e",
    "m811a835566aa",
@@ -1910,6 +1913,7 @@
    "md4d540079c56",
    "md5c01ecfc0bb",
    "md5fcce5f6850",
+   "md61efcf96574",
    "md82f79e5cabd",
    "md8cbefa42875",
    "mda3b5e2c8ae9",
@@ -11414,6 +11418,93 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m29f18b602ec3",
+    "title": "用于四肽和五肽性质预测的快速代数均匀设计与数据驱动逆响应双采样",
+    "original_title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
+    "summary": "研究审计并改进一次性均匀设计肽预测流程，指出稀有响应尾部覆盖不足、GenUD扩展性差及Transformer尾部外推受限等瓶颈。提出快速无重复构造器和含D1的扭曲分位数双采样设计，在四肽和五肽数据上以更少模拟降低尾部误差。",
+    "url": "https://arxiv.org/abs/2612.45901v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m29f18b602ec3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m29f18b602ec3.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-29T04:16:43Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 69.7,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "md61efcf96574",
+    "title": "SQUID：结构与量子场信息引导的逆向分子设计器",
+    "original_title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+    "summary": "提出以GFN2-xTB量子力学静电势场为条件的蛋白结合配体生成模型SQUID，使用配体、口袋及相互作用残差三个ESP通道。模型可执行基于配体和结构的骨架跃迁与从头设计，在保留位点恢复参考相互作用场并改变骨架，且场相似性与化学相似性互补。",
+    "url": "https://arxiv.org/abs/2612.45890v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md61efcf96574",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md61efcf96574.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-29T04:08:45Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 51.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m805983c77376",
+    "title": "SALF：面向冷启动蛋白质相互作用预测的相似性感知关联学习框架",
+    "original_title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+    "summary": "针对冷启动蛋白质相互作用预测中难以显式建模未见与已知蛋白相似性的问题，提出SALF框架。该框架用图神经网络自适应聚合多模态知识图谱，并通过相似性引导关联检索引入训练蛋白的交互证据，在两个人类PPI数据集上优于代表性基线。",
+    "url": "https://arxiv.org/abs/2612.45780v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m805983c77376",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m805983c77376.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-29T02:13:17Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "图神经网络",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m04ae7cb95f8c",
+    "title": "用于图生成的简约有界谱扩散模型",
+    "original_title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+    "summary": "提出高效谱图扩散模型ESGD，将移位对称归一化拉普拉斯的离线正交特征向量框架与有界特征值扩散解耦。证明顶点置换不变性、谱信噪比和得分雅可比界，并闭式求解耦合度逆问题，预测精确共价键边界。",
+    "url": "https://arxiv.org/abs/2612.45481v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m04ae7cb95f8c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m04ae7cb95f8c.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-28T19:31:33Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 50.9,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "神经网络"
     ]
    }
   ]
