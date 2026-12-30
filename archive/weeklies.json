@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T19:50:20Z",
+ "updated_at": "2026-12-30T19:55:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T19:50:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 643 条；从当前候选池保留的 643 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T19:55:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 644 条；从当前候选池保留的 644 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 643,
+    "new_items": 644,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -1803,6 +1803,7 @@
    "m5ccc630c7d23",
    "m5d42c42e50f8",
    "m5d75581a64e4",
+   "m5dc325dbde53",
    "m5ddde42928e8",
    "m5dee9c2b39c3",
    "m5dfa72385fe1",
@@ -15949,6 +15950,28 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m5dc325dbde53",
+    "title": "利用多样化数据集改进机器学习模型以检测未见人群中的沙眼",
+    "original_title": "Refinement of a machine learning model for the detection of trachoma in previously unseen populations using diverse datasets",
+    "summary": "研究汇总来自6国3大洲5个数据集、共23,104张眼睑结膜图像（15,103只眼，图像级TF患病率9.81%），训练卷积神经网络检测沙眼性滤泡性炎症。联合训练模型在异质测试集上Cohen’s Kappa为0.716，并通过留一来源建模评估各来源研究中的表现。",
+    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014946",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5dc325dbde53",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5dc325dbde53.html",
+    "source_name": "PLOS Neglected Tropical Diseases",
+    "venue": "PLOS Neglected Tropical Diseases",
+    "published_at": "2026-12-30T14:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 77.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "同行评议研究",
+     "深度学习",
+     "机器学习"
     ]
    }
   ]
