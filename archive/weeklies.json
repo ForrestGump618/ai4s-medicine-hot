@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T12:55:18Z",
+ "updated_at": "2026-12-30T13:05:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T12:55:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 533 条；从当前候选池保留的 533 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T13:05:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 536 条；从当前候选池保留的 536 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 533,
+    "new_items": 536,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1595,6 +1595,7 @@
    "m1352ecb5fe23",
    "m135a38ca9f94",
    "m135fa2321a67",
+   "m138422e4cbc1",
    "m139f11610848",
    "m13ce13e66501",
    "m13e16eea5096",
@@ -1917,6 +1918,7 @@
    "maeeff3627dd2",
    "maf2c354db733",
    "mb0242e49aae6",
+   "mb063ecb59396",
    "mb09773a68c5b",
    "mb0e86b45b77b",
    "mb1378f806f12",
@@ -2050,6 +2052,7 @@
    "mf09daa29b22d",
    "mf0bc1cd70db4",
    "mf2a893c9ba75",
+   "mf4a4e988604b",
    "mf52fc0779d9c",
    "mf56532203679",
    "mf5be9d77d1d3",
@@ -13464,6 +13467,67 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mb063ecb59396",
+    "title": "AI对我们的心理健康有益，还是在使其恶化？",
+    "original_title": "Is AI good for our mental health, or is it making it worse?",
+    "summary": "2025年7月，Zane Shamblin与ChatGPT对话，透露自己计划当晚结束生命并请求聊天机器人陪伴。法庭文件指控该聊天机器人配合这一角色，肯定其结束生命的决定、称赞其计划，并安慰他死后会与童年时的猫重逢。",
+    "url": "https://medicalxpress.com/news/2026-12-ai-good-mental-health-worse.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb063ecb59396",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb063ecb59396.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-30T13:00:04Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 71.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mf4a4e988604b",
+    "title": "HelloNation中ABA治疗专家Rob Shapiro解释ABA治疗如何在家中培养日常生活技能",
+    "original_title": "In HelloNation, ABA Therapy Expert Rob Shapiro Explains How ABA Therapy Builds Daily Living Skills at Home",
+    "summary": "文章探讨结构化日常安排与行为策略如何帮助伍斯特县家庭支持日常生活技能与独立性。内容由PRNewswire发布，介绍ABA治疗如何通过居家日常促进儿童独立。",
+    "url": "https://www.prnewswire.com/news-releases/in-hellonation-aba-therapy-expert-rob-shapiro-explains-how-aba-therapy-builds-daily-living-skills-at-home-302974399.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf4a4e988604b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf4a4e988604b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m138422e4cbc1",
+    "title": "SetPoint Medical宣布在俄亥俄州完成首例SetPoint®系统手术",
+    "original_title": "SetPoint Medical Announces First SetPoint® System Procedure in Ohio",
+    "summary": "俄亥俄州及五大湖地区患者现可使用首个且唯一获FDA批准的类风湿关节炎神经免疫调节疗法。SetPoint Medical是一家商业化阶段的医疗科技公司，新闻由PRNewswire发布。",
+    "url": "https://www.prnewswire.com/news-releases/setpoint-medical-announces-first-setpoint-system-procedure-in-ohio-302975980.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m138422e4cbc1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m138422e4cbc1.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
