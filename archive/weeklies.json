@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T22:30:17Z",
+ "updated_at": "2026-12-30T22:35:37Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T22:30:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 659 条；从当前候选池保留的 659 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T22:35:37Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 669 条；从当前候选池保留的 669 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 659,
+    "new_items": 669,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -119,99 +119,6 @@
      ]
     },
     {
-     "name": "临床研究与真实世界证据",
-     "items": [
-      {
-       "id": "mba4f05be9017",
-       "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
-       "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
-       "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Natl Cancer Inst",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 89.3,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床研究与真实世界证据",
-        "同行评议研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "m0cac6d525906",
-       "title": "使用大语言模型自动从芬兰电子健康记录中检索临床信息",
-       "original_title": "Automating clinical information retrieval from Finnish electronic health records using large language models",
-       "summary": "研究在完全离线条件下测试14个本地开源大语言模型，对183名芬兰乳腺癌患者的电子健康记录进行结构化信息检索（1664个专家标注问答对）。最佳模型Llama-3.1-70B准确率95.3%、语义等价问题一致性97.3%，4位量化基本保持准确率；专科模型未见系统优势。",
-       "url": "https://doi.org/10.1038/s41746-026-03282-1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0cac6d525906",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0cac6d525906.html",
-       "source_name": "Crossref · Nature 医学与技术",
-       "venue": "npj Digital Medicine",
-       "published_at": "2026-12-30T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 88.9,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床研究与真实世界证据",
-        "模型验证研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m6b9eec7eb4c8",
-       "title": "利用电子健康记录临床文档通过自动化机器学习预测急诊入院后住院时长：基于MIMIC-IV数据库的回顾性研究",
-       "original_title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
-       "summary": "该回顾性研究基于MIMIC-IV数据库，利用急诊入院患者的ICD-10编码诊断、临床生物标志物和行政数据，通过自动化机器学习预测住院时长。结果显示最佳模型为树模型与神经网络的加权集成，表明电子健康记录数据与AutoML可用于住院时长预测并辅助医疗决策。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43249918/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b9eec7eb4c8",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b9eec7eb4c8.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Adv Health Inf Sci Pract",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 85.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床研究与真实世界证据",
-        "回顾性研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "mddaafaa79bb0",
-       "title": "评估大型语言模型从电子健康记录提取社会隔离的公平性与泛化性：多站点评估",
-       "original_title": "Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation",
-       "summary": "该多站点评估检验FLAN-T5-Large从非结构化临床文本抽取“社会隔离”指标的泛化性与公平性。研究用3个医疗系统9578份临床笔记的2967个标注跨度微调模型，并以Gemma-2-2B做敏感性分析评估架构相关表现。",
-       "url": "https://mental.jmir.org/2026/1/e99394/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mddaafaa79bb0",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mddaafaa79bb0.html",
-       "source_name": "JMIR Mental Health",
-       "venue": "JMIR Mental Health",
-       "published_at": "2026-12-14T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 85.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床研究与真实世界证据",
-        "模型验证研究",
-        "大语言模型",
-        "神经网络"
-       ]
-      }
-     ]
-    },
-    {
      "name": "医学影像与计算病理",
      "items": [
       {
@@ -300,6 +207,126 @@
         "前瞻性多中心研究",
         "Journal Article",
         "放射组学"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "mb6375090af66",
+       "title": "随机对照试验二次分析中的AI辅助保真度监测：人工审阅AI生成会谈摘要与音频审阅的方法比较",
+       "original_title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.",
+       "summary": "该二次方法比较研究嵌套于一项针对克罗恩病伴失眠成人的CBT-I随机对照试验，评估通用AI工具能否替代音频人工审阅用于干预保真度监测。研究对AI生成的会谈摘要应用访视特异性保真度清单，并与音频审阅会话进行比较。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43258051/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6375090af66",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6375090af66.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 89.4,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "随机对照试验",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "mba4f05be9017",
+       "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
+       "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+       "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Natl Cancer Inst",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 89.3,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "同行评议研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "m0cac6d525906",
+       "title": "使用大语言模型自动从芬兰电子健康记录中检索临床信息",
+       "original_title": "Automating clinical information retrieval from Finnish electronic health records using large language models",
+       "summary": "研究在完全离线条件下测试14个本地开源大语言模型，对183名芬兰乳腺癌患者的电子健康记录进行结构化信息检索（1664个专家标注问答对）。最佳模型Llama-3.1-70B准确率95.3%、语义等价问题一致性97.3%，4位量化基本保持准确率；专科模型未见系统优势。",
+       "url": "https://doi.org/10.1038/s41746-026-03282-1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0cac6d525906",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0cac6d525906.html",
+       "source_name": "Crossref · Nature 医学与技术",
+       "venue": "npj Digital Medicine",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 88.9,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "模型验证研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "卫生系统与健康政策",
+     "items": [
+      {
+       "id": "m8db45c2a3b0a",
+       "title": "评估AI环境记录工具在瑞士精神科诊所的应用——效率、文书质量与治疗联盟：非随机对照试验方案",
+       "original_title": "Evaluating the Use of an AI Ambient Scribe in a Swiss Psychiatric Clinic-Efficiency, Documentation Quality, and Therapeutic Alliance: Protocol for a Nonrandomized Controlled Trial.",
+       "summary": "研究旨在评估AI环境记录工具在瑞士精神科常规照护中对临床医生记录时间、首次精神科评估报告质量及患者感知治疗联盟与共情的影响。采用交错双差分设计的非随机开放标签对照试验，比较干预组使用该工具加通用聊天机器人与常规记录对照组。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43258127/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8db45c2a3b0a",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8db45c2a3b0a.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Res Protoc",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 91.3,
+       "score_label": "编辑精选",
+       "tags": [
+        "卫生系统与健康政策",
+        "随机对照试验",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
+       "id": "mb826b83221d6",
+       "title": "谨慎乐观但准备不足：英国公共卫生专家对生成式AI使用、能力与担忧的横断面调查",
+       "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+       "summary": "该横断面调查于2024年12月至2025年3月调查英国公共卫生学院成员和UKHSA人员对生成式AI的职业使用、能力和担忧。结果显示职业使用率中等（42%–53%）、多为非正式且由个人驱动，总体概念知晓较高但技术与机器学习知识很低，呈“谨慎乐观”但“准备不足”。",
+       "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
+       "source_name": "PLOS Digital Health",
+       "venue": "PLOS Digital Health",
+       "published_at": "2026-12-14T14:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "卫生系统与健康政策",
+        "横断面研究",
+        "生成式模型",
+        "机器学习"
        ]
       }
      ]
@@ -408,33 +435,6 @@
      ]
     },
     {
-     "name": "卫生系统与健康政策",
-     "items": [
-      {
-       "id": "mb826b83221d6",
-       "title": "谨慎乐观但准备不足：英国公共卫生专家对生成式AI使用、能力与担忧的横断面调查",
-       "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
-       "summary": "该横断面调查于2024年12月至2025年3月调查英国公共卫生学院成员和UKHSA人员对生成式AI的职业使用、能力和担忧。结果显示职业使用率中等（42%–53%）、多为非正式且由个人驱动，总体概念知晓较高但技术与机器学习知识很低，呈“谨慎乐观”但“准备不足”。",
-       "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
-       "source_name": "PLOS Digital Health",
-       "venue": "PLOS Digital Health",
-       "published_at": "2026-12-14T14:00:00Z",
-       "group": "卫生系统与健康政策",
-       "type": "paper",
-       "score": 87.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "卫生系统与健康政策",
-        "横断面研究",
-        "生成式模型",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -466,14 +466,14 @@
      "items": [
       {
        "id": "me66927c853f0",
-       "title": "利用专家知识与因果结构学习构建儿科重症监护病房急性脑功能障碍的简约预测模型",
-       "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation",
-       "summary": "研究分析2010-2022年16,949例PICU住院，通过4名临床医生的迭代访谈构建共识有向无环图，并结合因果结构学习算法估计获得性急性脑功能障碍的驱动因素。目标是开发仅用少量生物标志物、性能损失不大的预测模型，以提升透明度和稳健性。",
-       "url": "https://medinform.jmir.org/2026/1/e94523/",
+       "title": "利用专家知识与因果结构学习的儿科重症监护病房急性脑功能障碍简约预测模型：算法开发与验证",
+       "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.",
+       "summary": "研究分析16949例PICU住院，结合临床专家知识与因果结构学习估计获得性急性脑功能障碍的驱动因素，并构建使用有限生物标志物的预测模型。目标是使模型与临床心智模型一致且不显著损失性能。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43258125/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me66927c853f0",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me66927c853f0.html",
-       "source_name": "JMIR Medical Informatics",
-       "venue": "JMIR Medical Informatics",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Med Inform",
        "published_at": "2026-12-30T00:00:00Z",
        "group": "生理监测与数字健康",
        "type": "paper",
@@ -482,6 +482,7 @@
        "tags": [
         "生理监测与数字健康",
         "模型验证研究",
+        "Journal Article",
         "机器学习"
        ]
       }
@@ -1689,6 +1690,7 @@
    "m273582953b3c",
    "m287088c2396f",
    "m287c9e52459c",
+   "m287e2db52af3",
    "m290d63087f52",
    "m29f18b602ec3",
    "m2a8469994f0d",
@@ -1749,8 +1751,10 @@
    "m467f0a2a0baa",
    "m4697eb1af8ed",
    "m46e21af9256f",
+   "m471346ce0f33",
    "m4746670a61e3",
    "m478dbde7df48",
+   "m48351465e072",
    "m48bd6b8d04aa",
    "m49ba8b6d1f60",
    "m49d241700e23",
@@ -1758,6 +1762,7 @@
    "m4a35b018319b",
    "m4a3689b7b9d2",
    "m4ac7306aeac2",
+   "m4adfb23ca248",
    "m4b76fd449447",
    "m4ba176f6c351",
    "m4bb6947042f1",
@@ -1938,6 +1943,7 @@
    "m879b107b65da",
    "m87badce76561",
    "m87ce55ccae2a",
+   "m880ccd7f2db1",
    "m8842401009e9",
    "m888dc03fed3d",
    "m88a0a7502aaa",
@@ -1949,6 +1955,7 @@
    "m8c3a71d5f155",
    "m8ccab544d657",
    "m8d109fc433ba",
+   "m8db45c2a3b0a",
    "m8f3a7b36ee50",
    "m8f98fbd36fca",
    "m8fc4b0d3ca3d",
@@ -1969,6 +1976,7 @@
    "m9962c931f29c",
    "m9997cdcfa22c",
    "m99ab09abb0e0",
+   "m9a221dd7f148",
    "m9a40586a394f",
    "m9b81ad07068b",
    "m9c62593019e3",
@@ -2136,6 +2144,7 @@
    "mdd2b07c2ef8d",
    "mddaafaa79bb0",
    "mdddefceeae1b",
+   "mde1cea75148f",
    "mde50164d3422",
    "mdeba40d05c2f",
    "mdef250313abc",
@@ -2149,6 +2158,7 @@
    "me2271d5277e2",
    "me29b56e7a35f",
    "me38ff2268304",
+   "me3eed1ae51aa",
    "me44becaade28",
    "me486758ba1de",
    "me55b761bf453",
@@ -2179,6 +2189,7 @@
    "mede05cdb2a7c",
    "mee5319653f46",
    "mee545d3733a8",
+   "mee8d56bc256e",
    "meea17ce6b8ff",
    "meecc3634fa1b",
    "meeef004edabd",
@@ -14580,22 +14591,23 @@
    },
    {
     "id": "m3f4c2ba7dc7a",
-    "title": "基层医疗AI辅助胸部X线分诊流程：真实世界试点实施评估",
-    "original_title": "AI-Assisted Chest X-Ray Triage Workflow in Primary Care: Real-World Pilot Implementation Evaluation",
-    "summary": "在新加坡一家公立基层诊所对AI辅助胸片分诊流程（PRIME）开展准实验前后对照实施评估。评估其对临床决策时间及覆盖、采纳和维持等实施结局的影响，并描述流程适配策略。",
-    "url": "https://ai.jmir.org/2026/1/e106556/",
+    "title": "初级保健中AI辅助胸部X线分诊工作流程：真实世界试点实施评估",
+    "original_title": "AI-Assisted Chest X-Ray Triage Workflow in Primary Care: Real-World Pilot Implementation Evaluation.",
+    "summary": "该实施报告描述在新加坡一家公共初级保健诊所常规照护中试点AI辅助胸片分诊流程的策略调整，并评估其缩短临床决策时间及覆盖、采纳和维持等实施结局的效果。研究采用带同期对照的准实验前后设计进行有效性-实施评估。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257659/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3f4c2ba7dc7a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3f4c2ba7dc7a.html",
-    "source_name": "JMIR AI",
+    "source_name": "PubMed 期刊论文",
     "venue": "JMIR AI",
     "published_at": "2026-12-30T00:00:00Z",
     "group": "卫生系统与健康政策",
     "type": "paper",
-    "score": 74.7,
-    "score_label": "期刊论文",
+    "score": 83.0,
+    "score_label": "编辑精选",
     "tags": [
      "卫生系统与健康政策",
      "同行评议研究",
+     "Journal Article",
      "人工智能"
     ]
    },
@@ -15123,14 +15135,14 @@
    },
    {
     "id": "me66927c853f0",
-    "title": "利用专家知识与因果结构学习构建儿科重症监护病房急性脑功能障碍的简约预测模型",
-    "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation",
-    "summary": "研究分析2010-2022年16,949例PICU住院，通过4名临床医生的迭代访谈构建共识有向无环图，并结合因果结构学习算法估计获得性急性脑功能障碍的驱动因素。目标是开发仅用少量生物标志物、性能损失不大的预测模型，以提升透明度和稳健性。",
-    "url": "https://medinform.jmir.org/2026/1/e94523/",
+    "title": "利用专家知识与因果结构学习的儿科重症监护病房急性脑功能障碍简约预测模型：算法开发与验证",
+    "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.",
+    "summary": "研究分析16949例PICU住院，结合临床专家知识与因果结构学习估计获得性急性脑功能障碍的驱动因素，并构建使用有限生物标志物的预测模型。目标是使模型与临床心智模型一致且不显著损失性能。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258125/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me66927c853f0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me66927c853f0.html",
-    "source_name": "JMIR Medical Informatics",
-    "venue": "JMIR Medical Informatics",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Med Inform",
     "published_at": "2026-12-30T00:00:00Z",
     "group": "生理监测与数字健康",
     "type": "paper",
@@ -15139,6 +15151,7 @@
     "tags": [
      "生理监测与数字健康",
      "模型验证研究",
+     "Journal Article",
      "机器学习"
     ]
    },
@@ -15736,23 +15749,23 @@
    {
     "id": "mc6144eccc666",
     "title": "SPIC：通过跨模态流形对齐重建scRNA-seq数据的空间信息",
-    "original_title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
-    "summary": "SPIC是一个深度学习框架，旨在通过与空间转录组数据整合，恢复scRNA-seq数据中单细胞的空间背景。它利用黎曼几何与代数拓扑构建共享非线性流形，并用位置预测神经网络推断精确空间坐标。",
-    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015026",
+    "original_title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment.",
+    "summary": "scRNA-seq虽能解析细胞异质性，但组织解离会丢失空间背景；空间转录组可提供位置信息，却常受通量与分辨率权衡限制。SPIC利用黎曼几何和代数拓扑构建共享非线性流形以整合两类数据，并用位置预测网络从低维嵌入推断单细胞空间坐标，已在模拟和真实数据中基准评估。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257819/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc6144eccc666",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc6144eccc666.html",
-    "source_name": "PLOS Computational Biology",
-    "venue": "PLOS Computational Biology",
-    "published_at": "2026-12-30T14:00:00Z",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS Comput Biol",
+    "published_at": "2026-12-30T00:00:00Z",
     "group": "基因组、单细胞与多组学",
     "type": "paper",
-    "score": 71.0,
+    "score": 81.5,
     "score_label": "期刊论文",
     "tags": [
      "基因组、单细胞与多组学",
      "同行评议研究",
-     "深度学习",
-     "神经网络"
+     "Journal Article",
+     "深度学习"
     ]
    },
    {
@@ -15969,15 +15982,15 @@
    },
    {
     "id": "m5dc325dbde53",
-    "title": "利用多样化数据集改进机器学习模型以检测未见人群中的沙眼",
-    "original_title": "Refinement of a machine learning model for the detection of trachoma in previously unseen populations using diverse datasets",
-    "summary": "研究汇总来自6国3大洲5个数据集、共23,104张眼睑结膜图像（15,103只眼，图像级TF患病率9.81%），训练卷积神经网络检测沙眼性滤泡性炎症。联合训练模型在异质测试集上Cohen’s Kappa为0.716，并通过留一来源建模评估各来源研究中的表现。",
-    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014946",
+    "title": "利用多样数据集改进机器学习模型以检测未见人群中的沙眼",
+    "original_title": "Refinement of a machine learning model for the detection of trachoma in previously unseen populations using diverse datasets.",
+    "summary": "研究汇总六个国家八项原始研究的23,104张眼表图像（15,103只眼，图像级TF患病率9.81%），训练卷积神经网络检测沙眼性滤泡性炎症。合并模型在异质测试集上达到Cohen's Kappa 0.716、AUROC 0.977、敏感度0.659，并另建八个留一来源模型评估跨研究泛化。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257842/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5dc325dbde53",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5dc325dbde53.html",
-    "source_name": "PLOS Neglected Tropical Diseases",
-    "venue": "PLOS Neglected Tropical Diseases",
-    "published_at": "2026-12-30T14:00:00Z",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS Negl Trop Dis",
+    "published_at": "2026-12-30T00:00:00Z",
     "group": "临床研究与真实世界证据",
     "type": "paper",
     "score": 77.0,
@@ -15985,8 +15998,8 @@
     "tags": [
      "临床研究与真实世界证据",
      "同行评议研究",
-     "深度学习",
-     "机器学习"
+     "Journal Article",
+     "深度学习"
     ]
    },
    {
@@ -16013,42 +16026,44 @@
    {
     "id": "mb0d856f0489e",
     "title": "医疗保健中实施AI过程的动机、促进因素、障碍与结局：范围综述",
-    "original_title": "Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review",
-    "summary": "该范围综述综合65项研究，梳理医疗中AI实施与实施科学的交叉，涵盖所用AI技术类型、预期用途及实施过程。研究归纳实施动机与报告结局，并用NASSS框架和AI实施指导分析决定因素、过程要素与框架。",
-    "url": "https://www.jmir.org/article/view/jmir_v28i1e103232",
+    "original_title": "Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review.",
+    "summary": "该范围综述遵循PRISMA-ScR，综合2011年12月至2025年3月间65项研究，梳理医疗AI实施的技术类型、预期用途、实施过程、动机、障碍和结局。采用实施科学框架分析非采纳、放弃及推广可持续性等决定因素。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258128/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb0d856f0489e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb0d856f0489e.html",
-    "source_name": "Journal of Medical Internet Research",
-    "venue": "Journal of Medical Internet Research",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Internet Res",
     "published_at": "2026-12-30T00:00:00Z",
     "group": "卫生系统与健康政策",
     "type": "paper",
-    "score": 82.2,
+    "score": 82.5,
     "score_label": "期刊论文",
     "tags": [
      "卫生系统与健康政策",
      "系统综述",
+     "Journal Article",
      "计算机视觉"
     ]
    },
    {
     "id": "mb6375090af66",
-    "title": "AI辅助保真度监测：随机对照试验二次分析中人工审核AI生成会话摘要与音频审核的方法比较",
-    "original_title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review",
-    "summary": "该二次方法比较研究嵌入CBT-I随机对照试验，评估通用AI工具生成的会话摘要作为人工音频审核替代方案用于保真度监测。研究对前35名参与者的144份AI生成摘要与119次音频审核应用访视特异性保真检查表。",
-    "url": "https://www.jmir.org/article/view/jmir_v28i1e109606",
+    "title": "随机对照试验二次分析中的AI辅助保真度监测：人工审阅AI生成会谈摘要与音频审阅的方法比较",
+    "original_title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.",
+    "summary": "该二次方法比较研究嵌套于一项针对克罗恩病伴失眠成人的CBT-I随机对照试验，评估通用AI工具能否替代音频人工审阅用于干预保真度监测。研究对AI生成的会谈摘要应用访视特异性保真度清单，并与音频审阅会话进行比较。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258051/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6375090af66",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6375090af66.html",
-    "source_name": "Journal of Medical Internet Research",
-    "venue": "Journal of Medical Internet Research",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Internet Res",
     "published_at": "2026-12-30T00:00:00Z",
     "group": "临床研究与真实世界证据",
     "type": "paper",
-    "score": 84.3,
+    "score": 89.4,
     "score_label": "编辑精选",
     "tags": [
      "临床研究与真实世界证据",
      "随机对照试验",
+     "Journal Article",
      "机器学习"
     ]
    },
@@ -16300,6 +16315,224 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8db45c2a3b0a",
+    "title": "评估AI环境记录工具在瑞士精神科诊所的应用——效率、文书质量与治疗联盟：非随机对照试验方案",
+    "original_title": "Evaluating the Use of an AI Ambient Scribe in a Swiss Psychiatric Clinic-Efficiency, Documentation Quality, and Therapeutic Alliance: Protocol for a Nonrandomized Controlled Trial.",
+    "summary": "研究旨在评估AI环境记录工具在瑞士精神科常规照护中对临床医生记录时间、首次精神科评估报告质量及患者感知治疗联盟与共情的影响。采用交错双差分设计的非随机开放标签对照试验，比较干预组使用该工具加通用聊天机器人与常规记录对照组。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258127/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8db45c2a3b0a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8db45c2a3b0a.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Res Protoc",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 91.3,
+    "score_label": "编辑精选",
+    "tags": [
+     "卫生系统与健康政策",
+     "随机对照试验",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m880ccd7f2db1",
+    "title": "NanoVision：基于混合视觉-人工智能实例分割的高通量碳纳米管形态提取",
+    "original_title": "NanoVision: High-Throughput Morphology Extraction of Carbon Nanotubes via Hybrid Vision-AI Instance Segmentation.",
+    "summary": "碳纳米管器件研发依赖高通量AFM形态计量，但密度、取向和成束等形态描述符提取仍是瓶颈。NanoVision结合StarDist片段检测与几何约束合并重建完整碳纳米管，仅用100张AFM图像训练即可泛化不同形态并初步跨采集条件迁移，其取向和线密度分布与人工标注一致，但过度碎片化会使长度分布偏短。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257927/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m880ccd7f2db1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m880ccd7f2db1.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "ACS Appl Mater Interfaces",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 78.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m471346ce0f33",
+    "title": "整合生物信息学、WGCNA和机器学习确定INHBA调控胃癌细胞增殖、迁移及铁死亡相关变化",
+    "original_title": "Integrative bioinformatics, WGCNA, and machine learning identify INHBA as a regulator of GC cell proliferation, migration, and ferroptosis-related changes.",
+    "summary": "胃癌中FOXC1和INHBA异常表达，但其在铁死亡调控中的作用尚不清楚。研究基于GEO转录组数据筛选差异基因并与WGCNA枢纽基因取交集，经LASSO和SVM-RFE确定INHBA，随后验证其表达并开展体外增殖、迁移和Matrigel成网实验。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257979/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m471346ce0f33",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m471346ce0f33.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Neoplasma",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 75.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m4adfb23ca248",
+    "title": "基于Transformer-BiLSTM的边端物联网智能建筑多变量室内空气质量预测",
+    "original_title": "Transformer BiLSTM-based multivariate indoor air quality forecasting for edge IoT smart buildings.",
+    "summary": "研究在沙特吉达八个室内监测点部署定制PCB传感器平台，以30秒间隔采集CO2、温湿度、VOCs/HCHO、NOx指数和颗粒物数据，并经插值、中位数填补和小波Savitzky-Golay去噪处理。框架采用站点划分、仅训练集归一化、PCA特征融合和监督序列生成以避免数据泄漏，Transformer-BiLSTM在预测性能上优于LSTM和BiLSTM，两个代表场景RMSE为2.7445和5.5135，R²为0.999527和0.999470。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257867/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4adfb23ca248",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4adfb23ca248.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 73.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m48351465e072",
+    "title": "改造文档扫描仪采集大规模细胞形态动态数据，赋能机器学习自主发现",
+    "original_title": "Large dataset cell morphology dynamic acquisition via an adapted document scanner for machine learning enabled autonomous discovery.",
+    "summary": "研究改造高分辨率文档扫描仪，构建可在培养箱内大面积连续监测细胞形态的平台，并配自动换液硬件以支持长期培养。以人间充质干细胞向脂肪细胞分化20天为示范，比较经典分割与机器学习神经网络分类，追踪形态变化并初步揭示生长因子浓度偏离标准配方的影响。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257837/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m48351465e072",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m48351465e072.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 71.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m9a221dd7f148",
+    "title": "为阿尔茨海默病风险老年人开发公平的机器学习音乐干预：算法开发与验证先导研究",
+    "original_title": "Developing an Equitable Machine Learning-Based Music Intervention for Older Adults At Risk for Alzheimer Disease: Pilot Algorithm Development and Validation Study.",
+    "summary": "研究开发并初步评估面向痴呆高风险老年人（尤其农村用户）的文化适配机器学习治疗音乐推荐系统，用于个性化情绪音乐模块。第一阶段988名55岁及以上美国居民完成人口学、痴呆风险和歌曲评分调查，并聆听规则算法生成的5首歌曲播放列表，项目为期1年、分两阶段。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258059/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a221dd7f148",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a221dd7f148.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Form Res",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 68.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "2 期临床试验",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m287e2db52af3",
+    "title": "Prognostic Value of Infarct Tissue Morphology After ST-Segment Elevation Myocardial Infarction.",
+    "original_title": "Prognostic Value of Infarct Tissue Morphology After ST-Segment Elevation Myocardial Infarction.",
+    "summary": "In this study, infarct tissue morphology on LGE images provided incremental prognostic information beyond clinical and conventional cardiac MRI variables in an independent validation cohort, suggesting potential utility for refined risk stratification.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257607/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m287e2db52af3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m287e2db52af3.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JAMA Cardiol",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 64.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "队列研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mee8d56bc256e",
+    "title": "How account-level conditions are associated with visibility and interaction efficiency of intangible cultural heritage creators on Bilibili.",
+    "original_title": "How account-level conditions are associated with visibility and interaction efficiency of intangible cultural heritage creators on Bilibili.",
+    "summary": "Research on the dissemination of intangible cultural heritage (ICH) through short videos has largely focused on individual videos.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257903/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mee8d56bc256e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mee8d56bc256e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "me3eed1ae51aa",
+    "title": "Revisiting cancer genomes with T2T-aware somatic variant calling",
+    "original_title": "Revisiting cancer genomes with T2T-aware somatic variant calling",
+    "summary": "A more complete human reference genome could reveal somatic mutations missed in existing cancer sequencing data, but established callers and filters require validation and recalibration for this reference.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774085v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me3eed1ae51aa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me3eed1ae51aa.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 53.0,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mde1cea75148f",
+    "title": "Novel Decorin-CreERT2 Mouse Lines for Lineage Tracing of Aortic Adventitial Fibroblasts",
+    "original_title": "Novel Decorin-CreERT2 Mouse Lines for Lineage Tracing of Aortic Adventitial Fibroblasts",
+    "summary": "Adventitial fibroblasts have been implicated in aortic biology and pathophysiology, but their fate and contributions to aortic aneurysm and dissection remain poorly understood, partly because existing fibroblast-targeting Cre driver lines also label subsets o…",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774851v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mde1cea75148f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mde1cea75148f.html",
+    "source_name": "bioRxiv · Cell Biology",
+    "venue": "bioRxiv · Cell Biology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 46.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
