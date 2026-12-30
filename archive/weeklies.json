@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T19:45:18Z",
+ "updated_at": "2026-12-30T19:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T19:45:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 635 条；从当前候选池保留的 635 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T19:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 643 条；从当前候选池保留的 643 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 635,
+    "new_items": 643,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -1571,6 +1571,7 @@
   "week_id": "2026-W53",
   "seen_ids": [
    "m001edf70b07f",
+   "m004d24273e03",
    "m00cd585945f1",
    "m01169c44ea26",
    "m022566f9e15b",
@@ -1640,6 +1641,8 @@
    "m1567b952e1b4",
    "m159c76011a17",
    "m163d56b390f2",
+   "m1739bef93a7f",
+   "m17958fbcd6a5",
    "m1797f0fc6784",
    "m17d3f5e20418",
    "m185b5f64646a",
@@ -1651,6 +1654,7 @@
    "m19b53182b8a8",
    "m1a0396198894",
    "m1a3ac211746a",
+   "m1aff1535958f",
    "m1cf50304410e",
    "m1d1e55142117",
    "m1d1fe1ec88c0",
@@ -1682,6 +1686,7 @@
    "m271f21a77757",
    "m273582953b3c",
    "m287088c2396f",
+   "m287c9e52459c",
    "m29f18b602ec3",
    "m2a8469994f0d",
    "m2a8d96a5c464",
@@ -1794,6 +1799,7 @@
    "m5c1952bf7c9e",
    "m5c3299bb4fe2",
    "m5c7cd346e4aa",
+   "m5cb82abeae8a",
    "m5ccc630c7d23",
    "m5d42c42e50f8",
    "m5d75581a64e4",
@@ -1981,6 +1987,7 @@
    "ma2581a2306f8",
    "ma27a833954f6",
    "ma32af08cae7b",
+   "ma548b698543b",
    "ma54b7da1d959",
    "ma57067bb191b",
    "ma5b9846f7208",
@@ -2155,6 +2162,7 @@
    "med9f5f9eff7d",
    "mede05cdb2a7c",
    "mee5319653f46",
+   "mee545d3733a8",
    "meea17ce6b8ff",
    "meecc3634fa1b",
    "meeef004edabd",
@@ -15771,6 +15779,176 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m1aff1535958f",
+    "title": "Prot2Prop：结构信息驱动的多任务蛋白质性质预测",
+    "original_title": "Prot2Prop: Structure-informed multitask protein property prediction",
+    "summary": "Prot2Prop基于冻结的ProstT5编码器，结合共享与任务特异适配器，联合预测六种蛋白质可开发性性质。测试集上分类AUROC为0.86–0.98、回归Spearman为0.73–0.86，性能与单任务模型相当。",
+    "url": "https://doi.org/10.64898/2026.06.28.735009",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1aff1535958f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1aff1535958f.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 70.7,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m004d24273e03",
+    "title": "AnnoTuneAgent：本地优先、可选云端升级的可靠细胞类型注释",
+    "original_title": "AnnoTuneAgent: reliable local-first cell-type annotation with selective cloud escalation",
+    "summary": "AnnoTuneAgent以本地微调的Qwen3.5-4B模型和语法约束解码，为单细胞簇直接输出带Cell Ontology编号的标签。通过阈值与marker检查决定命名、弃权或升级，在16个数据集上判定覆盖68.9%、命名簇精确率90.1%。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777346v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m004d24273e03",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m004d24273e03.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 63.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "ma548b698543b",
+    "title": "面向可重复多组学发现的智能体AI系统",
+    "original_title": "An agentic AI system for reproducible multi-omics-based discovery",
+    "summary": "研究开发区间B+树genogrove与AI代理canopy，后者将自然语言问题转为可核查的沙盒程序。在25个肿瘤队列中分析36,250个基因-队列配对，148个远端重排附近高表达关联中109个伴拷贝数增益。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777166v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma548b698543b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma548b698543b.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 59.6,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m17958fbcd6a5",
+    "title": "用Potts混合模型解耦蛋白质替代折叠的共进化信号",
+    "original_title": "Disentangling coevolutionary signals of alternative protein folds with Potts mixture models",
+    "summary": "研究提出Potts混合模型，从多折叠叠加的序列比对中分离耦合信号并按序列对组分的偏好排序。在KaiB与RfaH上，排序聚类可驱动MSA Transformer和AlphaFold2预测相应折叠，包括NMR观测到的瞬态构象。",
+    "url": "https://doi.org/10.64898/2026.12.26.774657",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m17958fbcd6a5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m17958fbcd6a5.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 59.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "mee545d3733a8",
+    "title": "迈向单次检测的基因组分析用于乳腺癌联合风险分层",
+    "original_title": "Toward single-assay genomic profiling for combined breast cancer risk stratification",
+    "summary": "研究比较低覆盖全基因组测序、混合基因组-外显子组测序和靶向自适应采样长读测序，用于同时评估多基因风险评分与BRCA1/2、PALB2致病变异。各平台PRS位点可检出率高且分类一致，长读与BGE检出所有已知致病变异，并在UK Biobank及新加坡队列评估跨人群分层信号。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371426",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mee545d3733a8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mee545d3733a8.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 56.7,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m287c9e52459c",
+    "title": "比较NMDA受体建模将GRIN2C与发育性及癫痫性脑病联系起来",
+    "original_title": "Comparative NMDA receptor modelling links GRIN2C to developmental and epileptic encephalopathy",
+    "summary": "比较建模评估GRIN1/2A/2B/2C/2D错义变异，排除GRIN2C训练后评分，显示M3和S1-M1结构域受约束。4个GRIN2C新发变异中p.Ala641Pro评分最高，破坏预测M3氢键、降低表面表达，并降低电流与激动剂EC50、加速MK-801阻断。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371470",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m287c9e52459c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m287c9e52459c.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 55.8,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5cb82abeae8a",
+    "title": "十字水母Haliclystus sanjuanensis（Staurozoa，刺胞动物门）的神经系统结构",
+    "original_title": "Structure of the nervous system in the Stauromedusae Haliclystus sanjuanensis (Staurozoa, Cnidaria)",
+    "summary": "免疫组化绘制Haliclystus sanjuanensis神经系统，揭示两个部分重叠的神经子系统，全身神经元密集，杯缘和次级触手较集中。RFamide阳性成分多与感觉结构相关，在锚基部形成致密网并在次级触手基部占优；微管蛋白阳性神经网络分布广泛，与刺胞动物水螅纲明显不同。",
+    "url": "https://doi.org/10.64898/2026.12.29.777333",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5cb82abeae8a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5cb82abeae8a.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 52.9,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m1739bef93a7f",
+    "title": "S2F-Agent：基于序列到功能模型的可验证基因组分析智能体",
+    "original_title": "S2F-Agent: a verifiable agent for genomic analysis with sequence-to-function models",
+    "summary": "研究提出人机协同框架S2F-Agent，将生物学问题转化为可验证基因组流程，整合模型技能与可复用流程，并含程序化验证和反馈恢复。243个基准案例首轮契约合规率97.1%，并在染色质可及性与H3K27ac联合预测、冠心病变异优先级等应用中展示能力。",
+    "url": "https://doi.org/10.64898/2026.05.13.724757",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1739bef93a7f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1739bef93a7f.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 50.1,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
