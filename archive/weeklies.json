@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T15:45:16Z",
+ "updated_at": "2026-12-30T15:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T15:45:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 569 条；从当前候选池保留的 569 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T15:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 571 条；从当前候选池保留的 571 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 569,
+    "new_items": 571,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1897,6 +1897,7 @@
    "m9c7e9964a20f",
    "m9c9dc6cd7dad",
    "m9dcb5a7bc204",
+   "m9e04d29ec136",
    "m9e22bd11fa2a",
    "m9ebbd0ee51ac",
    "m9ec9cabcd427",
@@ -2031,6 +2032,7 @@
    "mdc4670976ea7",
    "mdcc19856cdc1",
    "mdce8820aa551",
+   "mdcefd2c31928",
    "mdd2b07c2ef8d",
    "mddaafaa79bb0",
    "mdddefceeae1b",
@@ -14249,6 +14251,49 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "mdcefd2c31928",
+    "title": "从黑盒到可观测：DataWorks DataAgent 的可观测能力建设",
+    "original_title": "从黑盒到可观测：DataWorks DataAgent 的可观测能力建设",
+    "summary": "DataAgent已演变为跨控制台、IDE、模型网关、MCP和数据服务的复杂AI Agent，作者基于OpenTelemetry建设可观测能力，将一次交互拆解为trace、log、metric信号。通过trace可定位慢请求瓶颈和跨系统责任边界，使Agent执行过程从黑盒变为可追踪的工程系统。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513216&idx=1&sn=fdf8557fe04699ff0488559c836c2c0a",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdcefd2c31928",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdcefd2c31928.html",
+    "source_name": "微信公众号 · 阿里技术",
+    "venue": "微信公众号 · 阿里技术",
+    "published_at": "2026-12-30T10:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 62.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m9e04d29ec136",
+    "title": "CoreEnrich：用于解读GSEA结果的本地LLM辅助工具",
+    "original_title": "CoreEnrich: A Local LLM-Assisted Tool for Interpreting GSEA Results",
+    "summary": "CoreEnrich通过提取驱动高评分基因集的基因，并对内置大语言模型进行结构化提示，自动生成分层的GSEA结果解读报告。作者用三个已发表数据集展示并验证其能力，工具以Python代码及Windows、MacOS桌面应用免费提供。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.774338v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9e04d29ec136",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9e04d29ec136.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 63.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
