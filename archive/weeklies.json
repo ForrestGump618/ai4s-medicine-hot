@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T15:50:17Z",
+ "updated_at": "2026-12-30T16:00:02Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T15:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 571 条；从当前候选池保留的 571 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T16:00:02Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 572 条；从当前候选池保留的 572 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 571,
+    "new_items": 572,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1619,6 +1619,7 @@
    "m1cf50304410e",
    "m1d1e55142117",
    "m1d1fe1ec88c0",
+   "m1d364dccd2e9",
    "m1d563ecc3210",
    "m1d580416de50",
    "m1d5b0c9fd043",
@@ -14294,6 +14295,26 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m1d364dccd2e9",
+    "title": "癌症治疗悖论：救命药物同时损害免疫，而体系从中获利",
+    "original_title": "The Cancer Treatment Paradox: When the Drugs That Save Lives Also Damage Immunityâand the System Profits",
+    "summary": "文章指出癌症治疗中的悖论：挽救生命的药物同时也会损害患者的免疫功能。同时指出了医疗体系在这一过程中获取利益。",
+    "url": "https://trialsitenews.com/p/trialsitenews/the-cancer-treatment-paradox-when-the-drugs-that-save-lives-also-damage-immunityand-the-system-profits-ec197f07",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d364dccd2e9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d364dccd2e9.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-30T16:00:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
