@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T00:00:19Z",
+ "updated_at": "2026-12-30T00:05:28Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T00:00:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 418 条；从当前候选池保留的 418 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T00:05:28Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 419 条；从当前候选池保留的 419 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 418,
+    "new_items": 419,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 150
+    "sources_ok": 149
    },
    "sections": [
     {
@@ -1729,6 +1729,7 @@
    "m6b8f42863d3f",
    "m6b9eec7eb4c8",
    "m6bd133ae6cee",
+   "m6c7aafd72735",
    "m6d1dc9a1d991",
    "m6d257743b6e5",
    "m6d6ffc351642",
@@ -10878,6 +10879,26 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m6c7aafd72735",
+    "title": "凌科药业宣布LNK01004软膏治疗慢性手部湿疹II期临床试验首例患者给药",
+    "original_title": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema",
+    "summary": "凌科药业宣布，其LNK01004软膏治疗慢性手部湿疹的II期临床试验已完成首例患者给药。该公司是一家专注于免疫和炎症性疾病的临床阶段创新药研发企业。",
+    "url": "https://www.prnewswire.com/news-releases/lynk-pharmaceuticals-announces-first-patient-dosed-in-phase-ii-clinical-trial-of-lnk01004-ointment-for-chronic-hand-eczema-302975859.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6c7aafd72735",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6c7aafd72735.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 45.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
