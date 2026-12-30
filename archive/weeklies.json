@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T10:10:16Z",
+ "updated_at": "2026-12-30T10:45:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T10:10:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 523 条；从当前候选池保留的 523 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T10:45:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 524 条；从当前候选池保留的 524 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 523,
+    "new_items": 524,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1652,6 +1652,7 @@
    "m32e8c04bb511",
    "m335e97d878fb",
    "m336a754e3a43",
+   "m3375a911f272",
    "m3465f38650ba",
    "m34f7b46d48ca",
    "m35c8814901d8",
@@ -13239,6 +13240,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3375a911f272",
+    "title": "[AINews] AI Engineer Europe：2027年的主要主题",
+    "original_title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+    "summary": "AINews季度综述指出，2027年AI Engineer Europe将聚焦新兴行业主题，包括结果引擎（代理负责成果而非任务）和可验证系统等。同时为欧盟与企业受众新增主权AI方向，并延续对MCP、安全、评估等议题的关注。",
+    "url": "https://latent.space/p/ainews-gemini-4-breach/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3375a911f272",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3375a911f272.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-30T10:40:07Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
