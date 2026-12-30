@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T14:50:18Z",
+ "updated_at": "2026-12-30T15:00:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T14:50:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 561 条；从当前候选池保留的 561 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T15:00:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 562 条；从当前候选池保留的 562 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 561,
+    "new_items": 562,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1793,6 +1793,7 @@
    "m6d1dc9a1d991",
    "m6d257743b6e5",
    "m6d6ffc351642",
+   "m6f15e3a424b3",
    "m6f9bbbad5ac1",
    "m6fc6b965f3ea",
    "m70ca6b802870",
@@ -14075,6 +14076,26 @@
      "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m6f15e3a424b3",
+    "title": "NIH启动青少年长新冠里程碑试验，测试廉价老药纳曲酮",
+    "original_title": "NIH Launches Landmark Long COVID Trial in Youth, Testing Affordable Repurposed Drug Naltrexone",
+    "summary": "美国国立卫生研究院（NIH）启动针对青少年长新冠（Long COVID）的临床试验，测试可及性高、已上市的老药纳曲酮。该试验被视为青少年长新冠治疗研究的重要里程碑。",
+    "url": "https://trialsitenews.com/p/trialsitenews/nih-launches-landmark-long-covid-trial-in-youth-testing-affordable-repurposed-drug-naltrexone-7cb4a01d",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6f15e3a424b3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6f15e3a424b3.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-30T15:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
