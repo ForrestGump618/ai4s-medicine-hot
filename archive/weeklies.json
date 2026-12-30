@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T12:20:52Z",
+ "updated_at": "2026-12-30T12:25:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T12:20:52Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 531 条；从当前候选池保留的 531 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T12:25:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 532 条；从当前候选池保留的 532 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 531,
+    "new_items": 532,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1902,6 +1902,7 @@
    "ma67cb63e9424",
    "ma7095aaf8d9d",
    "ma7220cf4de0c",
+   "ma76e4b279f27",
    "ma7732f2a85c6",
    "ma7ff7337acfc",
    "maa7023d2acd8",
@@ -13420,6 +13421,27 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "神经网络"
+    ]
+   },
+   {
+    "id": "ma76e4b279f27",
+    "title": "居家日间近红外与可见光比值和对比敏感度",
+    "original_title": "Daytime near-infrared-to-visible light ratio at home and contrast sensitivity",
+    "summary": "探索性横断面分析纳入2030名40岁及以上有或无2型糖尿病成人，用居家传感器测量日间910 nm近红外与可见光比值，并校正因素分析明视觉和中间视觉对比敏感度。比值每升高3.9倍，明视觉对比敏感度高0.012 log单位（相当于3.7年年龄差），中间视觉高0.011；445–555 nm波段估计为负、近红外等长波为正。",
+    "url": "https://doi.org/10.64898/2026.12.28.26371621",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma76e4b279f27",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma76e4b279f27.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 52.3,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
