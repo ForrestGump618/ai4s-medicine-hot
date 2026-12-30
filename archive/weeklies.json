@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T15:05:20Z",
+ "updated_at": "2026-12-30T15:15:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T15:05:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 563 条；从当前候选池保留的 563 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T15:15:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 567 条；从当前候选池保留的 567 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 563,
+    "new_items": 567,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 155
+    "sources_ok": 156
    },
    "sections": [
     {
@@ -1794,6 +1794,7 @@
    "m6d1dc9a1d991",
    "m6d257743b6e5",
    "m6d6ffc351642",
+   "m6ee8c5d032df",
    "m6f15e3a424b3",
    "m6f9bbbad5ac1",
    "m6fc6b965f3ea",
@@ -1809,6 +1810,7 @@
    "m73ddfa1900c8",
    "m73e23d52aa3b",
    "m73f1199b9f5e",
+   "m742295e76147",
    "m75050c5ef6d5",
    "m75a71e8bf372",
    "m761b69407f7a",
@@ -2061,6 +2063,7 @@
    "mea3f0e908a49",
    "mebf2386aaf65",
    "mec62541050f6",
+   "mecda9d5e7296",
    "med441d299861",
    "med5ce5abebbb",
    "med9f5f9eff7d",
@@ -2075,6 +2078,7 @@
    "mefd72f7c788e",
    "mf0071dcadf58",
    "mf03597310d4f",
+   "mf0381121a3b9",
    "mf09daa29b22d",
    "mf0bc1cd70db4",
    "mf2a893c9ba75",
@@ -14118,6 +14122,90 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mf0381121a3b9",
+    "title": "有色人种皮肤科学会（SOCS）在变革性的2026年扩大全球覆盖与社区影响",
+    "original_title": "The Skin of Color Society (SOCS) Expands Its Global Reach and Community Impact in a Transformative 2026",
+    "summary": "有色人种皮肤科学会（SOCS）宣布成立全球理事会并启动SOCS Serves项目。该学会同时推进研究、教育、导师指导、倡导、服务和领导力发展，以促进患者护理卓越。",
+    "url": "https://www.prnewswire.com/news-releases/the-skin-of-color-society-socs-expands-its-global-reach-and-community-impact-in-a-transformative-2026-302976196.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf0381121a3b9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf0381121a3b9.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T15:10:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m6ee8c5d032df",
+    "title": "基于脑电图的自动化新生儿脑病严重程度评分",
+    "original_title": "Automated Electroencephalography-Based Score of Neonatal Encephalopathy Severity",
+    "summary": "该多中心诊断研究开发并外部验证了一种基于脑电图的深度学习模型，用于评估新生儿脑病临床严重程度。模型在出生后多个时间点区分Sarnat分级，并与BSN指数、aEEG及80例婴儿的MRI损伤和临床结局进行比较。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371665",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6ee8c5d032df",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6ee8c5d032df.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 62.7,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m742295e76147",
+    "title": "FUSED-3D：基础模型引导的跨维度蒸馏实现从切片到患者的分层3D病理评估",
+    "original_title": "FUSED-3D: Foundation-model-guided cross-dimensional distillation enables hierarchical 3D pathological assessment from patches to patients",
+    "summary": "FUSED-3D通过半监督解耦序列蒸馏和空间信息引导的2D-3D特征聚合，将2D病理基础模型知识迁移至轻量3D模型，实现少标注的高效学习。该框架在前列腺癌中优于现有3D基线及常规2D评估，可揭示空间异质性并发现隐匿高级别病变，且可推广至乳腺癌。",
+    "url": "https://doi.org/10.64898/2026.12.25.776800",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m742295e76147",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m742295e76147.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 60.4,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "mecda9d5e7296",
+    "title": "卒中后认知DSM5四级和七级有序量表的完善与评估：R4VaD研究",
+    "original_title": "Refinement and evaluation of DSM5 4- and 7-level ordinal scales for post-stroke cognition: the R4VaD study.",
+    "summary": "该研究基于DSM5开发并评估卒中后认知的四级和七级有序量表（DSM5-4L、DSM5-7L），利用常规收集的认知与临床数据提供低负担的结局判定方法。在英国R4VaD研究（n=2437）中，对7个中心250例参与者进行盲法裁定，并用加权kappa和Bhapkar检验评估一致性及不同数据来源的影响。",
+    "url": "https://doi.org/10.64898/2026.12.28.26371648",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mecda9d5e7296",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mecda9d5e7296.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 52.3,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
