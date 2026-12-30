@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T23:20:43Z",
+ "updated_at": "2026-12-30T23:35:34Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T23:20:43Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 672 条；从当前候选池保留的 672 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T23:35:34Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 674 条；从当前候选池保留的 674 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 672,
+    "new_items": 674,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -1970,6 +1970,7 @@
    "m94a77f3ff940",
    "m94e4648a33c5",
    "m952bae432323",
+   "m9572948df302",
    "m95dfc2945b9e",
    "m970b0a8f222c",
    "m97ed25754d3a",
@@ -1983,6 +1984,7 @@
    "m9c69113bb35c",
    "m9c7e9964a20f",
    "m9c9dc6cd7dad",
+   "m9d6cb4fc43ad",
    "m9dcb5a7bc204",
    "m9e04d29ec136",
    "m9e22bd11fa2a",
@@ -16600,6 +16602,49 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m9572948df302",
+    "title": "Amazon SageMaker 优化的生成式 AI 推理建议现已在 HyperPod 集群上线",
+    "original_title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+    "summary": "该功能可在用户自有 HyperPod 集群上针对实际流量自动部署和负载测试，寻找大语言模型的最佳服务配置。它替代手动逐项调参的试错流程，帮助根据模型、实例类型、流量形态和服务软件版本选择合适设置。",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9572948df302",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9572948df302.html",
+    "source_name": "AWS Machine Learning Blog",
+    "venue": "AWS Machine Learning Blog",
+    "published_at": "2026-12-30T23:30:18Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 82.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m9d6cb4fc43ad",
+    "title": "神经前体细胞常见脆性位点全基因组图谱揭示神经病理与脑肿瘤发生相关基因",
+    "original_title": "Genome-wide mapping of common fragile sites in neural precursor cells highlights genes in neuropathologies and brain tumorigenesis",
+    "summary": "研究在大脑类器官中诱导复制压力，并结合机器学习对增殖人神经前体细胞的候选常见脆性位点进行全基因组排序。前200位候选位点与既往DNA断裂热点及死后神经元大片段缺失重叠，富集神经精神疾病相关基因和抑癌基因，并提示其与神经发育中的基因组不稳定相关。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777104v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9d6cb4fc43ad",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9d6cb4fc43ad.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 49.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
