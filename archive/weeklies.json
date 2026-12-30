@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T01:17:38Z",
+ "updated_at": "2026-12-30T01:25:39Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T01:17:38Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 438 条；从当前候选池保留的 438 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T01:25:39Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 439 条；从当前候选池保留的 439 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 438,
+    "new_items": 439,
     "total_items": 900,
     "selected_items": 20,
     "groups": 7,
@@ -1830,6 +1830,7 @@
    "ma54b7da1d959",
    "ma57067bb191b",
    "ma5d8ed2d9759",
+   "ma5e8ef1bff89",
    "ma66a2996f580",
    "ma67cb63e9424",
    "ma7095aaf8d9d",
@@ -11327,6 +11328,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "ma5e8ef1bff89",
+    "title": "Caliway启动CBL-514中国临床试验入组，推进全球临床开发",
+    "original_title": "Caliway Initiates CBL-514 China Trial Enrollment, Advancing Global Clinical Development",
+    "summary": "Caliway已启动CBL-514在中国的临床研究CBL-0102的受试者入组。该试验预计于2027年第二季度完成并公布顶线数据，以支持后续开发及注册申报活动。",
+    "url": "https://www.prnewswire.com/news-releases/caliway-initiates-cbl-514-china-trial-enrollment-advancing-global-clinical-development-302976163.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma5e8ef1bff89",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma5e8ef1bff89.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T01:21:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 49.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
      "公开新闻 / 机构动态"
     ]
    }
