@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T00:50:31Z",
+ "updated_at": "2026-12-30T00:55:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T00:50:31Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 419 条；从当前候选池保留的 419 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T00:55:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 420 条；从当前候选池保留的 420 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 419,
+    "new_items": 420,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1607,6 +1607,7 @@
    "m1ed9680e56b0",
    "m1ef11d0545cb",
    "m1f9de5d3ca51",
+   "m200918916e2a",
    "m209884a34ad4",
    "m21b3fe26255d",
    "m21caaf5e3992",
@@ -10898,6 +10899,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m200918916e2a",
+    "title": "美国乳腺癌基金会将节日广告升级为时代广场三屏展示",
+    "original_title": "United Breast Cancer Foundation upgrades holiday presence with 3-screen Times Square display",
+    "summary": "美国乳腺癌基金会把其两块节日广告牌之一升级为纽约时代广场中心的三屏展示，以提升在该人气地标的曝光度。此举旨在扩大基金会在全球访客最多地区之一的宣传影响力。",
+    "url": "https://www.prnewswire.com/news-releases/united-breast-cancer-foundation-upgrades-holiday-presence-with-3-screen-times-square-display-302976110.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m200918916e2a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m200918916e2a.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T00:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
