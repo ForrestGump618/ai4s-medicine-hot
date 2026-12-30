@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:50:21Z",
+ "updated_at": "2026-12-30T14:00:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:50:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 552 条；从当前候选池保留的 552 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T14:00:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 554 条；从当前候选池保留的 554 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 552,
+    "new_items": 554,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1775,6 +1775,7 @@
    "m6727a8df1f5e",
    "m672cdd88330f",
    "m674a64df4605",
+   "m6854ff21397d",
    "m693d61b9ba49",
    "m69884753ea08",
    "m69dc4cda3071",
@@ -1941,6 +1942,7 @@
    "mb4759d9f4c95",
    "mb4ae4bf48701",
    "mb501513fcd50",
+   "mb5e5fd8eda36",
    "mb6fd787786e0",
    "mb7254fcabe2e",
    "mb7755fa91069",
@@ -13880,6 +13882,46 @@
      "医学影像与计算病理",
      "预印本（未经同行评议）",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m6854ff21397d",
+    "title": "押注患者？两党法案剑指临床试验与FDA审批的预测市场投注",
+    "original_title": "Betting on Patients? Bipartisan Bill Targets Prediction Markets Wagering on Clinical Trials and FDA Approvals",
+    "summary": "一项两党法案拟限制针对临床试验结果和FDA审批决定的预测市场投注。此举意在防止患者健康与药物审批结果沦为赌博标的。",
+    "url": "https://trialsitenews.com/p/trialsitenews/betting-on-patients-bipartisan-bill-targets-prediction-markets-wagering-on-clinical-trials-and-fda-approvals-32acb941",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6854ff21397d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6854ff21397d.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-30T14:00:01Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 46.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mb5e5fd8eda36",
+    "title": "Talkspace推出“弥合差距”新年活动，并发布美国人生活满意度新数据",
+    "original_title": "Talkspace Launches Bridge the Gap New Year's Campaign With New Data on Americans' Satisfaction with Life",
+    "summary": "Talkspace发起整合式新年宣传活动，结合新调查数据传达心理治疗可助人从将就走向蓬勃生活。调查显示60%的美国人称对生活现状已选择将就。",
+    "url": "https://www.prnewswire.com/news-releases/talkspace-launches-bridge-the-gap-new-years-campaign-with-new-data-on-americans-satisfaction-with-life-302974491.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb5e5fd8eda36",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb5e5fd8eda36.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
