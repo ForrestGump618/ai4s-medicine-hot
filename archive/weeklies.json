@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T19:15:39Z",
+ "updated_at": "2026-12-30T19:30:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T19:15:39Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 633 条；从当前候选池保留的 633 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T19:30:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 634 条；从当前候选池保留的 634 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 633,
+    "new_items": 634,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -2070,6 +2070,7 @@
    "mcc0f146e3cfc",
    "mcc2b29ad65db",
    "mcc9bfc1bac40",
+   "mcd1fc59b2786",
    "mcdfdbd096d51",
    "mce47131b2949",
    "mce4e696c6ede",
@@ -15727,6 +15728,27 @@
      "同行评议研究",
      "深度学习",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mcd1fc59b2786",
+    "title": "Senpex如何在Amazon Bedrock AgentCore上构建物流MCP服务器",
+    "original_title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+    "summary": "Senpex在Amazon Bedrock AgentCore上构建自助式物流代理，使调度员能用自然语言从实时运营数据中获取答案，通常耗时不到60秒。此前调度与运营团队需依赖开发者编写SQL查询，司机绩效跟踪也依赖人工。",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcd1fc59b2786",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcd1fc59b2786.html",
+    "source_name": "AWS Machine Learning Blog",
+    "venue": "AWS Machine Learning Blog",
+    "published_at": "2026-12-30T19:26:23Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
