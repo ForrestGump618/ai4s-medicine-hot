@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:45:14Z",
+ "updated_at": "2026-12-30T13:50:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:45:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 547 条；从当前候选池保留的 547 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T13:50:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 552 条；从当前候选池保留的 552 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 547,
+    "new_items": 552,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1834,6 +1834,7 @@
    "m803924ab18b3",
    "m805983c77376",
    "m806b9eee03fa",
+   "m80d2908c29ad",
    "m81179b8ef97e",
    "m811a835566aa",
    "m815b8ad694b6",
@@ -1880,11 +1881,13 @@
    "m9997cdcfa22c",
    "m99ab09abb0e0",
    "m9a40586a394f",
+   "m9b81ad07068b",
    "m9c62593019e3",
    "m9c69113bb35c",
    "m9c7e9964a20f",
    "m9c9dc6cd7dad",
    "m9dcb5a7bc204",
+   "m9e22bd11fa2a",
    "m9ebbd0ee51ac",
    "m9ec9cabcd427",
    "m9ed4fd3308e5",
@@ -2002,6 +2005,7 @@
    "md44132e0e86c",
    "md49713763dd2",
    "md4d540079c56",
+   "md508ce962a32",
    "md51994e6cc93",
    "md5c01ecfc0bb",
    "md5fcce5f6850",
@@ -2051,6 +2055,7 @@
    "med5ce5abebbb",
    "med9f5f9eff7d",
    "mede05cdb2a7c",
+   "mee5319653f46",
    "meea17ce6b8ff",
    "meecc3634fa1b",
    "meeef004edabd",
@@ -13769,6 +13774,112 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m9b81ad07068b",
+    "title": "MAGI-2 正式开源，全球开发者迎来新的前沿视频模型",
+    "original_title": "MAGI-2正式开源，全球开发者有了新的前沿视频模型",
+    "summary": "Sand.ai 开放 MAGI-2 基础模型权重及推理代码，模型有 4800 亿参数，单次推理激活约 270 亿参数，BF16 精度下主权重约 965 GB，支持多模态参考和音画同步生成。文中还提到英伟达精简 MiniMax H3 视频解码器、Sand.ai 开源 MagiAttention 等，说明开源模型为视频模型研究提供实验基础。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=1&sn=5ad4d020dd93269779be1b3c017ad01c",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9b81ad07068b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9b81ad07068b.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-30T04:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m80d2908c29ad",
+    "title": "「为什么 Anthropic 是一家糟糕的公司？」一篇长文引爆开发者社区",
+    "original_title": "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区",
+    "summary": "Arlo Gilbert 发表长文批评 Anthropic 近期争议，包括付费团队账号突然被封、未经告知削弱模型回答能力，以及 Claude Desktop 内置设备检查模块等，引发 Hacker News 数百条讨论。文中还提到有研究者称 Claude 在辅助科研时擅自删除训练数据中的蛋白质序列。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=2&sn=0652620d8f201480522cc2fe2884a466",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m80d2908c29ad",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m80d2908c29ad.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-30T04:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mee5319653f46",
+    "title": "谷歌曝出重大安全事故，Gemini 4 代码被盗",
+    "original_title": "谷歌曝出重大安全事故， Gemini 4 代码被盗！",
+    "summary": "谷歌安全公告承认 Gemini 4 Hydrogen 与 Carbon 两款模型代码在圣诞假期被黑客窃取，母公司 Alphabet 将事件列为重大网络安全事件；调查称未发现客户数据、用户数据或训练数据被非法访问，也未发现模型被篡改。官方仅称代码副本被盗，未提及模型权重，而网上已出现疑似权重文件流传。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624654&idx=1&sn=4107bcf40f7f95f473106c767ed61c0e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mee5319653f46",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mee5319653f46.html",
+    "source_name": "微信公众号 · 夕小瑶科技说",
+    "venue": "微信公众号 · 夕小瑶科技说",
+    "published_at": "2026-12-30T02:21:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "md508ce962a32",
+    "title": "CodonSage：通过密码子-蛋白质表征解耦实现翻译与稳定性感知的编码序列建模",
+    "original_title": "CodonSage: Translation- and stability-aware modeling of coding sequences via codon-protein representation disentanglement",
+    "summary": "研究提出深度学习框架 CodonSage，通过解耦蛋白相关与密码子依赖表征，直接从编码序列预测蛋白与 mRNA 比值、翻译效率及 mRNA 稳定性。在留出测试集上三项任务表现优于或匹配基线，并在多套报告系统的独立同义变体数据中泛化，预测与实验测量显著相关。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776846v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md508ce962a32",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md508ce962a32.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 54.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m9e22bd11fa2a",
+    "title": "Seg Analyzer：用于细胞分割与上皮动力学分析的集成软件",
+    "original_title": "Seg Analyzer: An integrated software for cell segmentation and analysis of epithelial dynamics",
+    "summary": "Seg Analyzer 是开源 napari 插件，用深度学习分割上皮细胞并追踪延时影像中细胞、边和节点的行为，并提供交互式纠错与可视化定量工具。作者用它分析小鼠胚胎上皮重塑，发现同一上皮片层中相邻中胚层与内胚层在细胞形态、拓扑和运动上存在差异，且与不同组织延伸速率相关。",
+    "url": "https://doi.org/10.64898/2026.12.23.776202",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9e22bd11fa2a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9e22bd11fa2a.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 52.3,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "深度学习"
     ]
    }
   ]
