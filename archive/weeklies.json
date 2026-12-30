@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T19:30:20Z",
+ "updated_at": "2026-12-30T19:45:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T19:30:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 634 条；从当前候选池保留的 634 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T19:45:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 635 条；从当前候选池保留的 635 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 634,
+    "new_items": 635,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -520,7 +520,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 9.0,
+     "heat": 8.9,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
@@ -1675,6 +1675,7 @@
    "m24338f1438ef",
    "m24a31cee5157",
    "m2531409c05a1",
+   "m2604f0980608",
    "m268898b7b5a9",
    "m269c85309d80",
    "m270df3a91897",
@@ -15749,6 +15750,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m2604f0980608",
+    "title": "整合多尺度生物学、试验方案与适配语言模型预测临床试验结果",
+    "original_title": "Predicting clinical trial outcomes by integrating multiscale biology and protocols with an adapted language model",
+    "summary": "研究开发了AI框架Murshid804，整合多尺度生物学、试验方案与经适配的语言模型来预测临床试验结局。在3427条留出记录中，I、II、III期AUROC分别为0.685、0.748、0.823，均高于HINT基准；方案特征在I、II期增益最大，语言模型在III期增益最大。",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2604f0980608",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2604f0980608.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 54.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
