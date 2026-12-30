@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T12:40:18Z",
+ "updated_at": "2026-12-30T12:55:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T12:40:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 532 条；从当前候选池保留的 532 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T12:55:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 533 条；从当前候选池保留的 533 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 532,
+    "new_items": 533,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2043,6 +2043,7 @@
    "meeef004edabd",
    "mef3048f6ba2f",
    "mef46aa2f2611",
+   "mefa37df4d6a7",
    "mefd72f7c788e",
    "mf0071dcadf58",
    "mf03597310d4f",
@@ -13442,6 +13443,27 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mefa37df4d6a7",
+    "title": "CycloLM：用于序列生成与优化的环肽语言模型",
+    "original_title": "CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization",
+    "summary": "环肽计算设计多依赖结构输入，限制了基于序列的生成与优化；作者提出基于Transformer的环肽语言模型CycloLM，在含271万条序列、涵盖主链/二硫键/异肽键三种环化拓扑的CPSea上以掩码语言建模训练。其伪对数似然对残基顺序与组成敏感并与建模结构势能相关，用于优化HIV整合酶抑制剂和upain-1，部分候选势能低于野生型。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775403v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mefa37df4d6a7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mefa37df4d6a7.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 59.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
