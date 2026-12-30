@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T21:45:17Z",
+ "updated_at": "2026-12-30T21:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T21:45:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 654 条；从当前候选池保留的 654 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T21:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 656 条；从当前候选池保留的 656 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 654,
+    "new_items": 656,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -1645,6 +1645,7 @@
    "m17958fbcd6a5",
    "m1797f0fc6784",
    "m17d3f5e20418",
+   "m181aa8206d67",
    "m185b5f64646a",
    "m188ef0b83fb6",
    "m1967e12e08c6",
@@ -1801,6 +1802,7 @@
    "m5be5b5f295bc",
    "m5c1952bf7c9e",
    "m5c3299bb4fe2",
+   "m5c758ee403a0",
    "m5c7cd346e4aa",
    "m5cb82abeae8a",
    "m5ccc630c7d23",
@@ -16192,6 +16194,49 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m181aa8206d67",
+    "title": "GPT-6作为蛋白质生物学的通用基础模型：超越专用模型",
+    "original_title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+    "summary": "研究显示，GPT-6系列通用语言模型仅靠推理与代码即可完成多种蛋白质建模与设计，并以自然语言指定分子约束。在骨架构象、逆折叠和抗体设计等任务中常匹配或超过专用基线，但全局折叠预测准确性仍明显较低。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m181aa8206d67",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m181aa8206d67.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m5c758ee403a0",
+    "title": "PA-ConST：面向虚拟空间转录组的可预测性感知梯度门控与均值去相关局部保形校准",
+    "original_title": "PA-ConST: Predictability-Aware Gradient Gating and Mean-Decorrelated Localized Conformal Calibration for Virtual Spatial Transcriptomics",
+    "summary": "研究针对虚拟空间转录组中不可预测基因引发负迁移及不确定性校准失效，提出PA-ConST闭环框架，结合训练折EPS梯度门控、OOD风险评分和形态局部加权保形校准。在25例癌症患者61张H&E-ST切片、48436个空间位点评估。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776771v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c758ee403a0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c758ee403a0.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 58.4,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "神经网络"
     ]
    }
   ]
