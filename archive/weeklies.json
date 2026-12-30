@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T06:05:17Z",
+ "updated_at": "2026-12-30T06:10:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T06:05:17Z",
+   "generated_at": "2026-12-30T06:10:20Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 512 条；从当前候选池保留的 512 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 512,
@@ -12874,9 +12874,9 @@
    },
    {
     "id": "mf88dea7d9ce0",
-    "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+    "title": "通过软体手从真实世界在线学习中解锁可靠灵巧操作",
     "original_title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
-    "summary": "arXiv:2612.47051v1 Announce Type: new Abstract: Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world rein…",
+    "summary": "SoftSkill软体手结合演示引导策略与阶段强化学习，实现基于基元的五指控制。抓取成功率达100%并在新环境与扰动下保持稳健，还完成翻页和冲洗动态交互。",
     "url": "https://arxiv.org/abs/2612.47051",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf88dea7d9ce0",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf88dea7d9ce0.html",
@@ -12895,9 +12895,9 @@
    },
    {
     "id": "m90b8e35f7bd9",
-    "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
+    "title": "针对性别与族裔的临床诊断编码文本联合对抗与对比去偏",
     "original_title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
-    "summary": "arXiv:2612.47026v1 Announce Type: new Abstract: Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions.",
+    "summary": "提出联合对抗表征学习与公平感知监督对比损失的去偏方法，为性别和族裔设置独立对抗权重。合成基准上均衡赔率差距显著降低，但住院时长预测加权F1由0.60降至0.44。",
     "url": "https://arxiv.org/abs/2612.47026",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m90b8e35f7bd9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m90b8e35f7bd9.html",
@@ -12916,9 +12916,9 @@
    },
    {
     "id": "ma32af08cae7b",
-    "title": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+    "title": "超越主诉：学习提出对诊断重要的问题",
     "original_title": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
-    "summary": "arXiv:2612.46587v1 Announce Type: new Abstract: Before a medical visit, a patient asks an AI assistant, \"What could this be, and can it wait?\" Both answers may hinge on a symptom the patient mentions only if asked.",
+    "summary": "构建PreVisit-Core与MIMIC-IV模拟患者基准，分别评分提问、主题覆盖与建议，并提出按轮次加权的GRPO。训练后紧凑模型在诊断方向及综合评估转诊得分上超过专有基线，且更佳病史使两个读者诊断一致性提高5.49至12.45分。",
     "url": "https://arxiv.org/abs/2612.46587",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma32af08cae7b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma32af08cae7b.html",
@@ -12937,9 +12937,9 @@
    },
    {
     "id": "me672ae67b684",
-    "title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
+    "title": "知识引导逐步优化的神经退行性疾病用药推荐",
     "original_title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
-    "summary": "arXiv:2612.46991v1 Announce Type: new Abstract: Adapting medication regimens to the evolving needs of patients with neurodegenerative diseases remains challenging.",
+    "summary": "提出知识引导强化学习框架SCORE，通过显式药物编辑与逐步GRPO实现状态依赖的处方修订。在PPMI、NACC和ADNI上优于18个基线，平衡评估Jaccard提升1.95至2.31个百分点。",
     "url": "https://arxiv.org/abs/2612.46991",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me672ae67b684",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me672ae67b684.html",
@@ -12958,9 +12958,9 @@
    },
    {
     "id": "m5a6b05914526",
-    "title": "CT-Lite: Resource-Efficient Multimodal Chest CT Analysis from JPEG-Compressed Volumes",
+    "title": "CT-Lite：基于JPEG压缩体数据的资源高效多模态胸部CT分析",
     "original_title": "CT-Lite: Resource-Efficient Multimodal Chest CT Analysis from JPEG-Compressed Volumes",
-    "summary": "arXiv:2605.00448v3 Announce Type: replace-cross Abstract: Deep learning-based CT analysis is constrained by the computational cost and bandwidth of uncompressed volumetric data, despite its rich diagnostic information.",
+    "summary": "提出CT-Lite，结合FAST知识蒸馏与SFP结构化分解，从JPEG压缩CT学习胸部异常检测。在三个数据集上AUROC等指标较未压缩基线低4.6–7.7%等，且优于现有模型。",
     "url": "https://arxiv.org/abs/2605.00448",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5a6b05914526",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5a6b05914526.html",
@@ -12979,9 +12979,9 @@
    },
    {
     "id": "mc0ffa4f01bf6",
-    "title": "Multi-View Synergistic Learning with Vision-Language Adaptation for Low-Resource Biomedical Image Classification",
+    "title": "多视角协同学习与视觉语言适配的低资源生物医学图像分类",
     "original_title": "Multi-View Synergistic Learning with Vision-Language Adaptation for Low-Resource Biomedical Image Classification",
-    "summary": "arXiv:2604.23977v2 Announce Type: replace Abstract: Accurate biomedical image classification under low-resource conditions remains challenging due to limited annotations, subtle inter-class visual differences, and complex disease semantics.",
+    "summary": "研究提出多视角协同学习（MVSL）框架，联合考虑适配范式、表征粒度与疾病语义关系，以应对低资源生物医学图像分类中标注有限、类间差异细微及语义复杂的问题。该框架解耦视觉与文本编码器适配，引入多粒度对比学习建模全局图像语义和局部病灶证据，并利用大语言模型结构化监督保持疾病级语义结构。",
     "url": "https://arxiv.org/abs/2604.23977",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc0ffa4f01bf6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc0ffa4f01bf6.html",
