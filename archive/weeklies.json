@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T18:50:20Z",
+ "updated_at": "2026-12-30T18:55:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T18:50:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 631 条；从当前候选池保留的 631 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T18:55:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 632 条；从当前候选池保留的 632 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 631,
+    "new_items": 632,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -520,7 +520,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 9.2,
+     "heat": 9.1,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
@@ -1680,6 +1680,7 @@
    "m270df3a91897",
    "m271f21a77757",
    "m273582953b3c",
+   "m287088c2396f",
    "m29f18b602ec3",
    "m2a8469994f0d",
    "m2a8d96a5c464",
@@ -15468,9 +15469,9 @@
    },
    {
     "id": "m6ec700bcdef3",
-    "title": "A deep learning framework for automated cervical spinal cord vertebral labeling and morphometric extraction from brain MRI with large-scale multicenter validation",
+    "title": "深度学习框架：脑MRI自动颈椎脊髓椎体标注、形态测量及多中心验证",
     "original_title": "A deep learning framework for automated cervical spinal cord vertebral labeling and morphometric extraction from brain MRI with large-scale multicenter validation",
-    "summary": "Abstract This study aimed to develop and validate a fully automated pipeline for vertebral level identification (C1–C3) of the upper cervical spinal cord (SC) in T1-weighted brain MRI with a quality control module to assess the generated masks.",
+    "summary": "研究开发并验证全自动流程，用于T1加权脑MRI上颈髓C1–C3椎体水平识别，并含评估生成掩膜的质量控制模块。使用998名对照和879例遗传性共济失调患者数据训练模型，外部验证显示标注准确率及对多发性硬化纵向脊髓萎缩的敏感性。",
     "url": "https://doi.org/10.1038/s41746-026-03403-w",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6ec700bcdef3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6ec700bcdef3.html",
@@ -15490,9 +15491,9 @@
    },
    {
     "id": "m14aad9a050f8",
-    "title": "Multi-criterion uncertainty estimation improves skin cancer distribution shift detection and malignancy prediction",
+    "title": "多准则不确定性估计可改进皮肤癌分布偏移检测与恶性预测",
     "original_title": "Multi-criterion uncertainty estimation improves skin cancer distribution shift detection and malignancy prediction",
-    "summary": "Abstract Accessible imaging technologies and stronger machine learning (ML) architectures have spurred a race to develop models to complete dermatological tasks like automated skin cancer diagnosis.",
+    "summary": "研究提出多准则不确定性估计方法SAGE，用于检测来自五个公开数据集、七个国家的分布外皮肤病变图像。基于SAGE评分过滤图像可提升独立恶性预测模型性能，并识别影响临床前预测可靠性的图像伪影。",
     "url": "https://doi.org/10.1038/s41746-026-03293-y",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m14aad9a050f8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m14aad9a050f8.html",
@@ -15512,9 +15513,9 @@
    },
    {
     "id": "mdc42fe8bdcc4",
-    "title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
+    "title": "开放PACS-AI平台部署影像AI的经验教训",
     "original_title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
-    "summary": "Abstract We describe imaging-AI deployment across six institutions using PACS-AI, an open, self-hosted platform.",
+    "summary": "描述六家机构使用开放自托管平台PACS-AI部署影像AI的经验，指出整合、资源规划和反馈收集仍受限。一个中心九个血管造影模型后台运行，93.5%任务有预期有限定量输出；发布模型就绪度、区分操作可行性与临床授权属治理实践，患者结局影响未确立。",
     "url": "https://doi.org/10.1038/s41746-026-03577-3",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdc42fe8bdcc4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdc42fe8bdcc4.html",
@@ -15534,9 +15535,9 @@
    },
    {
     "id": "m952bae432323",
-    "title": "OncoTagger: a reproducible abstract-level landscape of open-access AI-oncology articles in Web of Science",
+    "title": "OncoTagger：Web of Science开放获取AI肿瘤学论文摘要层面可复现全景",
     "original_title": "OncoTagger: a reproducible abstract-level landscape of open-access AI-oncology articles in Web of Science",
-    "summary": "Abstract AI-oncology evidence is expanding too quickly for static manual surveillance.",
+    "summary": "研究开发基于规则的摘要层面证据监测流程OncoTagger，应用于2019–2025年Web of Science核心合集英文开放获取文章。从59,994条记录筛得20,766条；加权估计指标检测准确率92.3%、敏感性89.3%、特异性98.2%，任务分配与人工共识中度一致，并发现词典覆盖缺口。",
     "url": "https://doi.org/10.1038/s41746-026-03252-7",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m952bae432323",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m952bae432323.html",
@@ -15556,9 +15557,9 @@
    },
    {
     "id": "maad5052b74cd",
-    "title": "From research to clinical practice: Expert consensus on Neuroimaging AI tools for the Memory clinic (Neuro-AIM)",
+    "title": "从研究到临床实践：记忆门诊神经影像AI工具专家共识（Neuro-AIM）",
     "original_title": "From research to clinical practice: Expert consensus on Neuroimaging AI tools for the Memory clinic (Neuro-AIM)",
-    "summary": "Abstract Although AI tools for neuroimaging show considerable promise in the diagnosis, prognosis, and management of neurodegenerative disorders, their uptake in memory clinics has been limited.",
+    "summary": "针对神经影像AI在记忆门诊应用有限，研究通过德尔菲流程就工具目标、使用和挑战建立专家共识。16名临床、学术和产业专家参与三轮问卷，就涵盖目的、质量、与临床医生和门诊互动、隐私伦理四主题的八项声明达成共识。",
     "url": "https://doi.org/10.1038/s41746-026-03296-9",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maad5052b74cd",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maad5052b74cd.html",
@@ -15578,9 +15579,9 @@
    },
    {
     "id": "mb1ae95caf09b",
-    "title": "A hybrid framework for Turner Syndrome facial detection: integrating deep feature learning and geometric prior knowledge under data scarcity",
+    "title": "特纳综合征面部检测的混合框架：在数据稀缺下融合深度特征学习与几何先验知识",
     "original_title": "A hybrid framework for Turner Syndrome facial detection: integrating deep feature learning and geometric prior knowledge under data scarcity",
-    "summary": "Abstract Turner Syndrome (TS) is a chromosomal disorder characterized by growth retardation and congenital ovarian dysgenesis.",
+    "summary": "研究提出融合深度特征学习与几何先验的混合AI面部识别框架，用于特纳综合征筛查，并在回顾性构建、前瞻性验证队列中评估。框架准确率95.41%、敏感性96.55%、特异性95.24%，在困难子集训练时敏感性达100%，Grad-CAM提升可解释性。",
     "url": "https://doi.org/10.1038/s41746-026-03221-0",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1ae95caf09b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1ae95caf09b.html",
@@ -15600,9 +15601,9 @@
    },
    {
     "id": "m76a6a7018714",
-    "title": "RD-Embed: unified representations of rare-disease knowledge from clinical records",
+    "title": "RD-Embed：来自临床记录的统一罕见病知识表示",
     "original_title": "RD-Embed: unified representations of rare-disease knowledge from clinical records",
-    "summary": "Abstract Rare diseases often present with incomplete, evolving symptoms and signs scattered across clinical notes and coded records, making diagnosis and gene discovery difficult even when genomic data are available.",
+    "summary": "RD-Embed三阶段表示框架构建保留领域知识的基础空间，对齐临床文本与SNOMED信号，并用图学习精炼关系，从异质临床记录中检索罕见病。在十个罕见病数据集上，其结合文本和表型的前十检索率最高超50%（其他模型平均约30%），EHR压力测试显示临床对齐优于仅本体表示。",
     "url": "https://doi.org/10.1038/s41746-026-03496-3",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m76a6a7018714",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m76a6a7018714.html",
@@ -15622,9 +15623,9 @@
    },
    {
     "id": "m8842401009e9",
-    "title": "Mobile application-based digital therapeutics for frozen shoulder rehabilitation: a single-center, randomized controlled pilot study",
+    "title": "基于移动应用的数字疗法用于冻结肩康复：单中心随机对照初步研究",
     "original_title": "Mobile application-based digital therapeutics for frozen shoulder rehabilitation: a single-center, randomized controlled pilot study",
-    "summary": "Abstract Digital therapeutics offer promising solutions for frozen shoulder rehabilitation.",
+    "summary": "单中心评估者盲法随机对照初步试验纳入18例冻结肩患者，比较AI数字疗法应用ANAPA ME与YouTube家庭锻炼，两组均接受一次超声引导关节内皮质类固醇注射并完成12周锻炼。12周时DTx组患侧外旋活动度及EQ-5D-5L改善更显著，VAS、SPADI、CSS无显著组间差异，尚需更大试验确认。",
     "url": "https://doi.org/10.1038/s41746-026-03436-1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8842401009e9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8842401009e9.html",
@@ -15644,9 +15645,9 @@
    },
    {
     "id": "m82b3b6e334ab",
-    "title": "BioTerm-Bench: A Harbor-Compatible Benchmark for Tracking Open-Model Progress on Terminal Bioinformatics Tasks",
+    "title": "BioTerm-Bench：追踪开放模型在终端生物信息学任务上进展的Harbor兼容基准",
     "original_title": "BioTerm-Bench: A Harbor-Compatible Benchmark for Tracking Open-Model Progress on Terminal Bioinformatics Tasks",
-    "summary": "These results show which routine analyses are already candidates for delegation to such an agent and provide a baseline for tracking future models.",
+    "summary": "BioTerm-Bench包含55项命令行生物信息学任务，涵盖基因组注释转换、表达计数标准化、遗传关联检验和多基因评分等，代理为语言模型提供文件检查、命令运行和纠错工具，结果自动对照参考解。测试45种托管配置发现发布日期比模型规模更能解释成功率差异，小型开放模型进展明显，但测序读段或组装推断类任务对最强模型仍困难。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775510v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82b3b6e334ab",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82b3b6e334ab.html",
@@ -15665,9 +15666,9 @@
    },
    {
     "id": "m0ea65c7064f8",
-    "title": "MicroWorld: a world model for live-cell microscopy dynamics",
+    "title": "MicroWorld：面向活细胞显微成像动态的世界模型",
     "original_title": "MicroWorld: a world model for live-cell microscopy dynamics",
-    "summary": "Live-cell microscopy captures how individual cells move, interact and divide, yet standard analysis relies on separate, retrospective steps that report only past events.",
+    "summary": "MicroWorld 是面向活细胞显微成像的对象中心世界模型，从细胞近期历史构建紧凑内部状态以预测后续行为，统一了分割、谱系追踪与分裂预测。它在八项基准上分割优于两个前沿基础模型，在五个细胞系上超越三种追踪器并大幅减少分裂误报，且能提前数帧预测多数分裂并扩展至斑马鱼胚胎三维追踪。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776902v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ea65c7064f8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ea65c7064f8.html",
@@ -15682,6 +15683,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m287088c2396f",
+    "title": "AI/ML建模的人类蛋白质相互作用结构合集及其功能与癌症网络",
+    "original_title": "An AI/ML-modeled structural collection of human protein interactions with functional and cancer-focused networks",
+    "summary": "研究利用AI/ML模型Boltz-2，基于IntAct数据库中精选的实验性pull-down互作数据，从头计算预测了1394个人类二元蛋白质相互作用结构。通过置信度指标评估、分析可能参与互作的注释结构域，并揭示生物学过程和癌症背景下的互作网络，突出Mdm2和p53等蛋白的广泛互作。",
+    "url": "https://doi.org/10.1101/2025.07.03.663068",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m287088c2396f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m287088c2396f.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 68.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
