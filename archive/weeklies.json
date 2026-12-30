@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T14:15:19Z",
+ "updated_at": "2026-12-30T14:20:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T14:15:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 555 条；从当前候选池保留的 555 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T14:20:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 557 条；从当前候选池保留的 557 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 555,
+    "new_items": 557,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1796,6 +1796,7 @@
    "m6f9bbbad5ac1",
    "m6fc6b965f3ea",
    "m70ca6b802870",
+   "m7136474870f3",
    "m71766af3756c",
    "m71a38686481e",
    "m71c025fa5322",
@@ -1913,6 +1914,7 @@
    "ma5e8ef1bff89",
    "ma66a2996f580",
    "ma67cb63e9424",
+   "ma704d602987f",
    "ma7095aaf8d9d",
    "ma7220cf4de0c",
    "ma76e4b279f27",
@@ -13943,6 +13945,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "ma704d602987f",
+    "title": "置信度引导的AI肺癌筛查CT初读：无显著变化判定的临床验证",
+    "original_title": "Confidence-Guided AI Primary Reading of Lung Cancer Screening CT: Clinical Validation of No Significant Change Determinations",
+    "summary": "研究评估I-ELCAP自动影像阅读系统AIRS-NSC能否识别随访肺癌筛查CT中无临床显著结节变化的检查。该回顾性分析纳入1051名参与者，以两名放射科医生的临床判读为参考标准。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371441",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma704d602987f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma704d602987f.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 67.8,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m7136474870f3",
+    "title": "褪黑素辅助治疗甲基苯丙胺所致精神病：随机对照试验中的临床改善与相关代谢变化",
+    "original_title": "Adjunctive Melatonin in Methamphetamine-Induced Psychosis: Clinical Improvement and Associated Metabolic Changes in a Randomized Controlled",
+    "summary": "该双盲随机安慰剂对照试验在64名男性甲基苯丙胺所致精神病住院患者中，评估每晚10 mg褪黑素联合利培酮对精神病症状及血浆代谢变化的影响。研究使用PANSS和PWQ评估症状，并分析临床改善与代谢改变的关联。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371575",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7136474870f3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7136474870f3.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 53.0,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
