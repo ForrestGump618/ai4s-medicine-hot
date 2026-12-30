@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T15:15:19Z",
+ "updated_at": "2026-12-30T15:20:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T15:15:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 567 条；从当前候选池保留的 567 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T15:20:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 569 条；从当前候选池保留的 569 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 567,
+    "new_items": 569,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1767,6 +1767,7 @@
    "m6326cdae47ec",
    "m6381925c6cee",
    "m638552db6d90",
+   "m6386671679b7",
    "m63aa7663098d",
    "m642a4a4b232f",
    "m64a31225f6f8",
@@ -1817,6 +1818,7 @@
    "m76c2b9305483",
    "m7724cef1dc47",
    "m78086fab6797",
+   "m7829d6b7a5e8",
    "m78303c83c306",
    "m786149b2adcb",
    "m78f13baf1d97",
@@ -14206,6 +14208,47 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m6386671679b7",
+    "title": "告别钻牙与针剂：认识vVARDIS背后的创始人和牙医",
+    "original_title": "SAY HELLO TO DRILL-FREE, NEEDLE-FREE DENTISTRY: MEET THE FOUNDERS AND DENTISTS BEHIND vVARDIS",
+    "summary": "资讯介绍vVARDIS创始团队与牙医，倡导无钻无针牙科。背景指龋齿为全球最常见非传染性疾病，影响约25亿人，传统预防失败后常仅能钻牙。",
+    "url": "https://www.prnewswire.com/news-releases/say-hello-to-drill-free-needle-free-dentistry-meet-the-founders-and-dentists-behind-vvardis-302975902.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6386671679b7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6386671679b7.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T15:17:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m7829d6b7a5e8",
+    "title": "CABLE：基于被试对齐EEG的岭回归在未见被试中优于两种神经网络EEG-fMRI模型",
+    "original_title": "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects",
+    "summary": "该研究比较线性模型CABLE与两种神经网络模型，从EEG预测fMRI的BOLD信号。CABLE跨被试相关系数达0.41，高于NeuroBOLT的0.30和MEL的0.35，并在另一站点数据中保持领先。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775936v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7829d6b7a5e8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7829d6b7a5e8.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 65.1,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
