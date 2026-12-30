@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T04:35:18Z",
+ "updated_at": "2026-12-30T04:40:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T04:35:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 451 条；从当前候选池保留的 451 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T04:40:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 470 条；从当前候选池保留的 470 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 451,
+    "new_items": 470,
     "total_items": 900,
     "selected_items": 20,
-    "groups": 7,
+    "groups": 8,
     "events": 0,
     "sources_total": 198,
     "sources_ok": 151
@@ -215,6 +215,28 @@
      "name": "医学影像与计算病理",
      "items": [
       {
+       "id": "m50f50f92aa54",
+       "title": "基于深度学习和影像组学术前预测宫颈癌淋巴血管间隙浸润：多参数MRI研究",
+       "original_title": "Preoperative Prediction of Lymphovascular Space Invasion in Cervical Cancer Using Deep Learning and Radiomics: A Multiparametric MRI Study.",
+       "summary": "研究基于多参数MRI构建深度学习、影像组学、临床及晚期融合模型，预测宫颈癌淋巴血管间隙浸润。在494例回顾性队列中比较模型性能，融合模型AUC数值最高，并用Grad-CAM提升可解释性。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43254657/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50f50f92aa54",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50f50f92aa54.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Acad Radiol",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 93.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "医学影像与计算病理",
+        "回顾性研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
        "id": "m624c4befc773",
        "title": "机械通气患者胸部X线序列预测氧合类别转变：可解释机器学习的影像组学特征分析",
        "original_title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning.",
@@ -237,6 +259,28 @@
        ]
       },
       {
+       "id": "m5114a3bbb341",
+       "title": "可解释双组学滤波技术预测乳腺癌患者局部区域放射性肺炎",
+       "original_title": "An explainable dual radiomic and dosiomic filtering technique for locoregional radiation pneumonitis prediction in breast cancer patients.",
+       "summary": "研究开发可解释双组学滤波模型，对IMRT乳腺癌患者进行体素级放射性肺炎预测，并揭示特征级响应函数。72例交叉验证和26例独立测试中AUC分别为0.95和0.94，显示较高敏感性与特异性。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43254289/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5114a3bbb341",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5114a3bbb341.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Biomed Inform",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "医学影像与计算病理",
+       "type": "paper",
+       "score": 86.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "医学影像与计算病理",
+        "前瞻性多中心研究",
+        "Journal Article",
+        "放射组学"
+       ]
+      },
+      {
        "id": "m5605088c8740",
        "title": "AI用于肺动脉高压无创诊断：系统综述与贝叶斯网络荟萃分析",
        "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
@@ -256,50 +300,6 @@
         "荟萃分析",
         "Journal Article",
         "人工智能"
-       ]
-      },
-      {
-       "id": "m1f9de5d3ca51",
-       "title": "GAS-MIL：用于数字病理图像分析基础模型集成的分组聚合选择多示例学习",
-       "original_title": "GAS-MIL: Group-aggregative selection multi-instance learning for ensemble of foundation models in digital pathology image analysis",
-       "summary": "研究提出分组聚合选择多示例学习（GAS-MIL）框架，将多个病理基础模型集成并保留互补优势，通过特征对齐和自适应选择自动识别信息性局部特征并生成组织级预测。在覆盖前列腺癌分级、卵巢癌亚型及乳腺癌组织学亚型分类的10,557张全切片图像上评估，GAS-MIL持续表现更优。",
-       "url": "https://doi.org/10.1016/j.jpi.2026.100877",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1f9de5d3ca51",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1f9de5d3ca51.html",
-       "source_name": "OpenAlex 学术索引",
-       "venue": "Journal of Pathology Informatics",
-       "published_at": "2026-12-01T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 86.0,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "同行评议研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      },
-      {
-       "id": "mdad800faa704",
-       "title": "RaiDrug-GBM：整合通路富集与基因集逆转分析的放射组学引导胶质母细胞瘤药物发现框架",
-       "original_title": "RaiDrug-GBM: a radiomics-guided drug discovery framework integrating pathway enrichment and gene set reversal analysis in glioblastoma.",
-       "summary": "该研究开发RaiDrug-GBM框架，将胶质母细胞瘤治疗前MRI多区域放射组学预后表型与通路生物学及计算药物逆转假设相连接。模型在训练、内部验证和外部验证中的C指数分别为0.787、0.701和0.702，高风险肿瘤富集翻译与线粒体呼吸相关通路。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43251665/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdad800faa704",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdad800faa704.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Biomed Phys Eng Express",
-       "published_at": "2026-12-29T00:00:00Z",
-       "group": "医学影像与计算病理",
-       "type": "paper",
-       "score": 82.9,
-       "score_label": "期刊论文",
-       "tags": [
-        "医学影像与计算病理",
-        "外部验证研究",
-        "Journal Article",
-        "放射组学"
        ]
       }
      ]
@@ -403,55 +403,6 @@
      ]
     },
     {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "m076e4d6537a6",
-       "title": "机器学习与生物医学数据科学推动数字健康与精准医学发展",
-       "original_title": "Machine Learning and Biomedical Data Science for Advancing Digital Health and Precision Medicine",
-       "summary": "该文提出一个端到端框架，通过数据摄入、预处理与特征融合、计算及临床输出四部分处理健康数据，并生成可供医疗专家使用的风险预测结果。该框架在公共生物医学诊断数据集上结合逻辑回归、随机森林、SVM和深度神经网络等集成学习，混合融合方法达到97.9%准确率、98.9%精确率、97.8%召回率和98.3% F1值。",
-       "url": "https://doi.org/10.58346/jowua.2026.i4.140",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m076e4d6537a6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m076e4d6537a6.html",
-       "source_name": "OpenAlex 学术索引",
-       "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
-       "published_at": "2026-12-30T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 87.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "同行评议研究",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "m5183ee64d674",
-       "title": "人工智能预测缺铁性贫血风险",
-       "original_title": "AI prediction of risk of iron deficiency anaemia.",
-       "summary": "基于美国All of Us电子健康记录开展回顾性匹配病例对照研究，在v8数据构建医学知识库与预测模型，不重新估计直接应用于v9参与者。v8与v9队列的AUC分别为0.718与0.719，固定阈值下敏感度76%–78%、特异度55%–57%，显示无需模型更新即可保持稳定判别性能。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43251204/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5183ee64d674",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5183ee64d674.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "BMJ Health Care Inform",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 82.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "回顾性研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      }
-     ]
-    },
-    {
      "name": "药物发现与药理",
      "items": [
       {
@@ -496,6 +447,60 @@
         "同行评议研究",
         "Journal Article",
         "生成式模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "AI 安全、伦理与治理",
+     "items": [
+      {
+       "id": "m1d1fe1ec88c0",
+       "title": "超越自动化偏见：大语言模型对急诊医学临床推理的特定风险",
+       "original_title": "Beyond automation bias: large language model-specific risks to clinical reasoning in emergency medicine.",
+       "summary": "文章指出大语言模型流畅叙事可使语言自信与认知准确性分离，带来不同于传统自动化偏见的风险。作者提出验证萎缩、伪共情替代和提示锚定推理三种机制，并按脱技能与去人性化风险分层提出治理及独立后比较保障流程。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43254568/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d1fe1ec88c0",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d1fe1ec88c0.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Emerg Med J",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "AI 安全、伦理与治理",
+       "type": "paper",
+       "score": 85.9,
+       "score_label": "期刊论文",
+       "tags": [
+        "AI 安全、伦理与治理",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "疾病管理与治疗决策",
+     "items": [
+      {
+       "id": "m076e4d6537a6",
+       "title": "机器学习与生物医学数据科学推动数字健康与精准医学发展",
+       "original_title": "Machine Learning and Biomedical Data Science for Advancing Digital Health and Precision Medicine",
+       "summary": "该文提出一个端到端框架，通过数据摄入、预处理与特征融合、计算及临床输出四部分处理健康数据，并生成可供医疗专家使用的风险预测结果。该框架在公共生物医学诊断数据集上结合逻辑回归、随机森林、SVM和深度神经网络等集成学习，混合融合方法达到97.9%准确率、98.9%精确率、97.8%召回率和98.3% F1值。",
+       "url": "https://doi.org/10.58346/jowua.2026.i4.140",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m076e4d6537a6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m076e4d6537a6.html",
+       "source_name": "OpenAlex 学术索引",
+       "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "同行评议研究",
+        "Journal Article",
+        "机器学习"
        ]
       }
      ]
@@ -1574,6 +1579,7 @@
    "m0c23e14a4923",
    "m0d4a7cc70701",
    "m0dedcb6456c5",
+   "m0e302231735e",
    "m0e7407856f8f",
    "m0eccbad9782f",
    "m102afb850e94",
@@ -1587,6 +1593,7 @@
    "m139f11610848",
    "m13ce13e66501",
    "m13e16eea5096",
+   "m13f8ce936593",
    "m142c45d3687e",
    "m14b4583e7b5b",
    "m1567b952e1b4",
@@ -1602,7 +1609,9 @@
    "m1a0396198894",
    "m1a3ac211746a",
    "m1cf50304410e",
+   "m1d1fe1ec88c0",
    "m1d563ecc3210",
+   "m1d5b0c9fd043",
    "m1e64874ec1d7",
    "m1ed9680e56b0",
    "m1ef11d0545cb",
@@ -1684,6 +1693,8 @@
    "m4ea5a2605c20",
    "m4f31a1f3d2c5",
    "m50511fb41252",
+   "m50f50f92aa54",
+   "m5114a3bbb341",
    "m5183ee64d674",
    "m51bc3d842c77",
    "m5219c1230d00",
@@ -1739,6 +1750,7 @@
    "m6a4ce9c84f8d",
    "m6ac66d9dcf2a",
    "m6b702cd1fc96",
+   "m6b7537033206",
    "m6b8f42863d3f",
    "m6b9eec7eb4c8",
    "m6bd133ae6cee",
@@ -1761,6 +1773,7 @@
    "m761b69407f7a",
    "m76c2b9305483",
    "m7724cef1dc47",
+   "m78086fab6797",
    "m78303c83c306",
    "m786149b2adcb",
    "m7a7d23ed974d",
@@ -1769,10 +1782,12 @@
    "m7b0010a77361",
    "m7b24f1b8f4df",
    "m7b2f26834dbe",
+   "m7b7e4f52a548",
    "m7c22999029f1",
    "m7c568e44bf96",
    "m7d3716353c49",
    "m7da665f0680b",
+   "m7e02c1b0cbcf",
    "m7e35e6d95c64",
    "m7e87307aa80b",
    "m7f27f2e4ec7b",
@@ -1799,6 +1814,8 @@
    "m87badce76561",
    "m87ce55ccae2a",
    "m888dc03fed3d",
+   "m88a0a7502aaa",
+   "m8b7d4052665c",
    "m8bf9b9c1a6d7",
    "m8bfb68e08d82",
    "m8c3a71d5f155",
@@ -1834,6 +1851,7 @@
    "ma032231b8fbc",
    "ma0363e1e1b62",
    "ma11c95e31b84",
+   "ma19224af2752",
    "ma1d837d5649e",
    "ma209b3863fd0",
    "ma27a833954f6",
@@ -1895,8 +1913,11 @@
    "mc9386d730815",
    "mc960d3de49e6",
    "mc97d50bfd8ab",
+   "mc9bd2db72667",
+   "mca16392d2eda",
    "mcb408916cd47",
    "mcb68d9cf7dfa",
+   "mcc06f19f7f18",
    "mcc2b29ad65db",
    "mcc9bfc1bac40",
    "mcdfdbd096d51",
@@ -1940,6 +1961,7 @@
    "me29b56e7a35f",
    "me44becaade28",
    "me486758ba1de",
+   "me5779b18e4e4",
    "me5a601442df5",
    "me6247e44cd4a",
    "me6772a8bd796",
@@ -1956,8 +1978,10 @@
    "mebf2386aaf65",
    "mec62541050f6",
    "med441d299861",
+   "med5ce5abebbb",
    "med9f5f9eff7d",
    "mede05cdb2a7c",
+   "meea17ce6b8ff",
    "meecc3634fa1b",
    "meeef004edabd",
    "mef3048f6ba2f",
@@ -11616,6 +11640,424 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m50f50f92aa54",
+    "title": "基于深度学习和影像组学术前预测宫颈癌淋巴血管间隙浸润：多参数MRI研究",
+    "original_title": "Preoperative Prediction of Lymphovascular Space Invasion in Cervical Cancer Using Deep Learning and Radiomics: A Multiparametric MRI Study.",
+    "summary": "研究基于多参数MRI构建深度学习、影像组学、临床及晚期融合模型，预测宫颈癌淋巴血管间隙浸润。在494例回顾性队列中比较模型性能，融合模型AUC数值最高，并用Grad-CAM提升可解释性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254657/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m50f50f92aa54",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m50f50f92aa54.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Acad Radiol",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 93.6,
+    "score_label": "编辑精选",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m1d1fe1ec88c0",
+    "title": "超越自动化偏见：大语言模型对急诊医学临床推理的特定风险",
+    "original_title": "Beyond automation bias: large language model-specific risks to clinical reasoning in emergency medicine.",
+    "summary": "文章指出大语言模型流畅叙事可使语言自信与认知准确性分离，带来不同于传统自动化偏见的风险。作者提出验证萎缩、伪共情替代和提示锚定推理三种机制，并按脱技能与去人性化风险分层提出治理及独立后比较保障流程。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254568/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d1fe1ec88c0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d1fe1ec88c0.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Emerg Med J",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "paper",
+    "score": 85.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m5114a3bbb341",
+    "title": "可解释双组学滤波技术预测乳腺癌患者局部区域放射性肺炎",
+    "original_title": "An explainable dual radiomic and dosiomic filtering technique for locoregional radiation pneumonitis prediction in breast cancer patients.",
+    "summary": "研究开发可解释双组学滤波模型，对IMRT乳腺癌患者进行体素级放射性肺炎预测，并揭示特征级响应函数。72例交叉验证和26例独立测试中AUC分别为0.95和0.94，显示较高敏感性与特异性。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254289/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5114a3bbb341",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5114a3bbb341.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Biomed Inform",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 86.6,
+    "score_label": "编辑精选",
+    "tags": [
+     "医学影像与计算病理",
+     "前瞻性多中心研究",
+     "Journal Article",
+     "放射组学"
+    ]
+   },
+   {
+    "id": "m78086fab6797",
+    "title": "大语言模型作为国家心脏病学大会摘要科学评审的可靠性：EUNOIA研究",
+    "original_title": "Reliability of large language models as scientific reviewers of abstracts submitted to a national cardiology congress: Evaluation of Unbiased Neural Outputs versus human Intelligence Assessment (EUNOIA) study.",
+    "summary": "前瞻性研究让三种大语言模型与人类评审对673篇大会摘要独立评分，模型与人类一致性均较差。敏感性分析显示部分模型与个体评审一致性接近人类间范围，但模型间相关性明显高于模型与人类相关性，尚不能可靠替代人类评审。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254563/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m78086fab6797",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m78086fab6797.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Heart",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 76.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m88a0a7502aaa",
+    "title": "定量超声预测切除胰腺导管腺癌血管侵犯：监督预测与无监督表型分析",
+    "original_title": "Quantitative Ultrasound for Vascular Invasion in Resected Pancreatic Ductal Adenocarcinoma: Supervised Prediction and Unsupervised Phenotyping.",
+    "summary": "研究构建双路径定量超声框架，结合监督式血管侵犯评估与无监督影像异质性表征。251例切除PDAC中，放射组学、深度学习及概率融合在锁定测试集AUC为0.868、0.799和0.861，并识别出五种探索性影像表型。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254656/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m88a0a7502aaa",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m88a0a7502aaa.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Acad Radiol",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 74.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m1d5b0c9fd043",
+    "title": "Interpretable machine learning for predicting progression-free and overall survival in metastatic breast cancer phase II trials.",
+    "original_title": "Interpretable machine learning for predicting progression-free and overall survival in metastatic breast cancer phase II trials.",
+    "summary": "Median PFS was more closely associated with mOS than ORR was, although these trial-level associations do not establish surrogacy for treatment effects.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253873/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d5b0c9fd043",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d5b0c9fd043.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Transl Oncol",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 73.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "2 期临床试验",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "me5779b18e4e4",
+    "title": "Medical Illustrations in the AI era - dysmorphic faces drawn by man and machine.",
+    "original_title": "Medical Illustrations in the AI era - dysmorphic faces drawn by man and machine.",
+    "summary": "Although generative AI is sometimes associated with concerns about deskilling, our findings suggest the opposite: effective interaction with AI requires substantial domain knowledge.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254128/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me5779b18e4e4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me5779b18e4e4.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Eur J Med Genet",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 72.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m7b7e4f52a548",
+    "title": "ProtFinder: An efficient machine learning framework for protein model selection on real data.",
+    "original_title": "ProtFinder: An efficient machine learning framework for protein model selection on real data.",
+    "summary": "ProtFinder slightly outperformed ModelFinder in RHAS model selection and substantially outperformed it in amino acid frequency model determination.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254124/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b7e4f52a548",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b7e4f52a548.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Mol Phylogenet Evol",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 70.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "ma19224af2752",
+    "title": "In Vitro Validation of AI-Assisted Marker-Free Dentition Registration for Dynamic Dental Navigation.",
+    "original_title": "In Vitro Validation of AI-Assisted Marker-Free Dentition Registration for Dynamic Dental Navigation.",
+    "summary": "Localized three-tooth 3D-to-3D RGB-D registration achieved submillimeter quantitative target localization for the patient-side component on stationary phantoms without patient-mounted optical markers, alongside a qualitative continuous-motion demonstration.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254296/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma19224af2752",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma19224af2752.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Dent",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 69.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "meea17ce6b8ff",
+    "title": "A Multi-Pronged Approach to Predict Reproduction Number (R 0) of SARS-CoV2 Transmission in India.",
+    "original_title": "A Multi-Pronged Approach to Predict Reproduction Number (R 0) of SARS-CoV2 Transmission in India.",
+    "summary": "Accurate forecasting of the COVID-19 pandemic's trajectory is critical for shaping timely public health responses, particularly in a geographically and demographically diverse country like India.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254044/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meea17ce6b8ff",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meea17ce6b8ff.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Hosp Top",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 66.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mcc06f19f7f18",
+    "title": "Causal Inference Methods in Observational Research: A Case Study of Coronary Thrombectomy in STEMI.",
+    "original_title": "Causal Inference Methods in Observational Research: A Case Study of Coronary Thrombectomy in STEMI.",
+    "summary": "The primary matched and IV analyses yielded similar findings for stroke and mortality, although the IV estimates were imprecise.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254293/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcc06f19f7f18",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcc06f19f7f18.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Am Heart J",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 65.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "随机对照试验",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m13f8ce936593",
+    "title": "Pathology foundation models for mutation prediction in oral squamous cell carcinoma with an exploratory analysis of CASP8.",
+    "original_title": "Pathology foundation models for mutation prediction in oral squamous cell carcinoma with an exploratory analysis of CASP8.",
+    "summary": "Most of the recurrent somatic mutations in OSCC were difficult to predict using histological images, and apparently strong predictive signals require careful evaluation for selection bias.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253895/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m13f8ce936593",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m13f8ce936593.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Oral Biosci",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 81.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m0e302231735e",
+    "title": "Machine learning-assisted sensor array based on MOFs-based nanozymes for intelligent recognition of multiple organophosphate pesticides.",
+    "original_title": "Machine learning-assisted sensor array based on MOFs-based nanozymes for intelligent recognition of multiple organophosphate pesticides.",
+    "summary": "Persistent residues of organophosphorus pesticides (OPs) in environmental media pose significant ecological and health risks.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253920/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e302231735e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e302231735e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Talanta",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m6b7537033206",
+    "title": "Predicting depression risk in Chinese adolescents using interpretable machine learning: Development and validation in a population-based screening program.",
+    "original_title": "Predicting depression risk in Chinese adolescents using interpretable machine learning: Development and validation in a population-based screening program.",
+    "summary": "Routinely collected school screening data may support interpretable risk screening and triage for adolescent depression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253693/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6b7537033206",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6b7537033206.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Psychiatry Res",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 68.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m8b7d4052665c",
+    "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in clinical decision support system.",
+    "original_title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in clinical decision support system.",
+    "summary": "Our results show that traditional Machine Learning models provide more reliable predictions and explanations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253823/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8b7d4052665c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8b7d4052665c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Artif Intell Med",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 81.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "med5ce5abebbb",
+    "title": "Altered multi-dimensional global signal properties and multi-level functional network topology in panic disorder: A resting-state fMRI and machine learning study.",
+    "original_title": "Altered multi-dimensional global signal properties and multi-level functional network topology in panic disorder: A resting-state fMRI and machine learning study.",
+    "summary": "PD is characterized by multidimensional abnormalities in GS dynamics and multi-level functional network reorganization, highlighting disrupted large-scale brain organization and its clinical relevance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253668/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/med5ce5abebbb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/med5ce5abebbb.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Psychiatry Res Neuroimaging",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 67.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m7e02c1b0cbcf",
+    "title": "Structure-preserving neural ordinary differential equations for stiff systems.",
+    "original_title": "Structure-preserving neural ordinary differential equations for stiff systems.",
+    "summary": "Neural ordinary differential equations (NODEs) are an effective approach for data-driven modeling of dynamical systems arising from simulations and experiments.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253863/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7e02c1b0cbcf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7e02c1b0cbcf.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Neural Netw",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 69.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mca16392d2eda",
+    "title": "PreciCE: Precision engineering of cell fates via data-driven multi-gene control of transcriptional networks.",
+    "original_title": "PreciCE: Precision engineering of cell fates via data-driven multi-gene control of transcriptional networks.",
+    "summary": "Directed differentiation of stem cells is essential for regenerative medicine and cell-based applications, yet current approaches remain inefficient, imprecise, and reliant on trial and error.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254031/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mca16392d2eda",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mca16392d2eda.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Mol Cell",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 77.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mc9bd2db72667",
+    "title": "Evaluating the readability, quality, and reliability of responses generated by ChatGPT, Gemini, and Perplexity on the most commonly asked questions about colostomy care.",
+    "original_title": "Evaluating the readability, quality, and reliability of responses generated by ChatGPT, Gemini, and Perplexity on the most commonly asked questions about colostomy care.",
+    "summary": "AI platforms differed in readability, reliability, and patient information quality.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253706/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc9bd2db72667",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc9bd2db72667.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Am J Surg",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 80.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
     ]
    }
   ]
