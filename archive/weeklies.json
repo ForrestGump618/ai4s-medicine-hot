@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T19:55:18Z",
+ "updated_at": "2026-12-30T20:30:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T19:55:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 644 条；从当前候选池保留的 644 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T20:30:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 645 条；从当前候选池保留的 645 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 644,
+    "new_items": 645,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -520,7 +520,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 8.9,
+     "heat": 8.7,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
@@ -2002,6 +2002,7 @@
    "ma76e4b279f27",
    "ma7732f2a85c6",
    "ma7ff7337acfc",
+   "ma98ef730c1ef",
    "maa7023d2acd8",
    "maaca262d8aca",
    "maad5052b74cd",
@@ -15972,6 +15973,27 @@
      "同行评议研究",
      "深度学习",
      "机器学习"
+    ]
+   },
+   {
+    "id": "ma98ef730c1ef",
+    "title": "靶点无关的化学基因组筛选鉴定与年龄相关性黄斑变性相关的视网膜色素上皮细胞状态转换调节剂",
+    "original_title": "A Target-agnostic Chemical Genomic Screen Identifies Modulators of Retinal Pigment Epithelial Cell-state Transition Relevant to Age-related Macular Degeneration",
+    "summary": "研究建立了基于细胞的高通量化学基因组筛选平台，用AI图像分析通过肌动蛋白重塑直接评分RPE细胞状态；筛选3,869种化合物获88个初筛命中，73个复筛确认。该靶点无关策略复现了TGF-β I型受体化学型，并提示KMO、CACNA1G及CDK9/溴结构域信号为AMD候选新靶点，相关抑制剂是潜在先导分子。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775631v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma98ef730c1ef",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma98ef730c1ef.html",
+    "source_name": "bioRxiv · Cell Biology",
+    "venue": "bioRxiv · Cell Biology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 52.0,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
