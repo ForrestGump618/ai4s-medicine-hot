@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T09:06:55Z",
+ "updated_at": "2026-12-30T09:30:23Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T09:06:55Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 519 条；从当前候选池保留的 519 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T09:30:23Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 521 条；从当前候选池保留的 521 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 519,
+    "new_items": 521,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 151
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -1860,6 +1860,7 @@
    "m94a77f3ff940",
    "m94e4648a33c5",
    "m970b0a8f222c",
+   "m97ed25754d3a",
    "m9962c931f29c",
    "m9997cdcfa22c",
    "m99ab09abb0e0",
@@ -1967,6 +1968,7 @@
    "mcfc5532ca28d",
    "md01e6ae9a9b6",
    "md05a57e502fa",
+   "md0758b5b2f83",
    "md098645b8a81",
    "md0f059f20359",
    "md10d136cb86f",
@@ -13151,6 +13153,48 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m97ed25754d3a",
+    "title": "观点：美国医学院协会如何看待人工智能",
+    "original_title": "Opinion: How the U.S. medical school association thinks about AI",
+    "summary": "文章介绍美国医学院协会在2026年年会上发布的人工智能医学教育新框架，现场座无虚席。该框架不仅是指导教育实践的资源，更是号召医学界重新构想人工智能时代医生角色的呼吁。",
+    "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m97ed25754d3a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m97ed25754d3a.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-30T09:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "md0758b5b2f83",
+    "title": "观点：STAT读者对2026年医学的最大胆看法",
+    "original_title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+    "summary": "STAT征集读者对2026年医学的大胆看法，人工智能是最受热议的话题。有读者认为医疗、公共卫生和科研经费的动荡长远看或许是好事，但疫情后正确的教训似乎并未被吸取。",
+    "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md0758b5b2f83",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md0758b5b2f83.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-30T09:30:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "news",
+    "score": 57.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "卫生系统与健康政策",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
