@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T14:30:20Z",
+ "updated_at": "2026-12-30T14:45:29Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T14:30:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 558 条；从当前候选池保留的 558 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T14:45:29Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 559 条；从当前候选池保留的 559 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 558,
+    "new_items": 559,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2074,6 +2074,7 @@
    "mf09daa29b22d",
    "mf0bc1cd70db4",
    "mf2a893c9ba75",
+   "mf4969e497d3c",
    "mf4a4e988604b",
    "mf52fc0779d9c",
    "mf56532203679",
@@ -14004,6 +14005,27 @@
     "group": "医学影像与计算病理",
     "type": "preprint",
     "score": 50.0,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mf4969e497d3c",
+    "title": "Stratipath Breast 的预后性能：以远处复发时间为终点的再分析",
+    "original_title": "Prognostic performance of Stratipath Breast: A re-analysis with time to distant recurrence as endpoint",
+    "summary": "研究对2719例乳腺癌患者进行再分析，评估AI医疗器械Stratipath Breast以远处复发时间为终点的预后性能。多因素分析显示，其高风险分类与远处复发无间期相关，全体、ER+/HER2-及LN0/ER+/HER2-亚组的HR分别为2.22、2.10和2.88。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371692",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf4969e497d3c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf4969e497d3c.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 59.4,
     "score_label": "预印本",
     "tags": [
      "医学影像与计算病理",
