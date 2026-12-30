@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T02:05:19Z",
+ "updated_at": "2026-12-30T02:10:42Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T02:05:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 440 条；从当前候选池保留的 440 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T02:10:42Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 441 条；从当前候选池保留的 441 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 440,
+    "new_items": 441,
     "total_items": 900,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 150
+    "sources_ok": 152
    },
    "sections": [
     {
@@ -1697,6 +1697,7 @@
    "m599b424e4789",
    "m59c8371cc7f3",
    "m5a02d61a7219",
+   "m5a9677a19001",
    "m5ab223c0292e",
    "m5be5b5f295bc",
    "m5c1952bf7c9e",
@@ -11370,6 +11371,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m5a9677a19001",
+    "title": "苦痛教训会降临基因组预测吗？未经调优的表格基础模型可匹敌或超越专用方法",
+    "original_title": "Is the Bitter Lesson coming to genomic prediction? An untuned tabular foundation model matches or beats specialized methods",
+    "summary": "基因组预测长期由专用模型主导；本研究将通用预训练表格基础模型TabPFN-3.5直接输入标记基因型，在18个物种-性状测试中11项排名第一、中位排名最佳。与同划分的GBLUP、RKHS、弹性网和GPFN相比，其在12/18测试领先（大豆三个性状、水稻开花期和柳枝稷开花期显著提升），但留出家系预测时精度下降，与GBLUP等相当。",
+    "url": "https://doi.org/10.64898/2026.11.03.764067",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5a9677a19001",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5a9677a19001.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 62.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "神经网络"
     ]
    }
   ]
