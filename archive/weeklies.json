@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T09:35:18Z",
+ "updated_at": "2026-12-30T10:05:26Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T09:35:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 521 条；从当前候选池保留的 521 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T10:05:26Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 523 条；从当前候选池保留的 523 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 521,
+    "new_items": 523,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1698,6 +1698,7 @@
    "m4c5bbed4b445",
    "m4c6987fd51dd",
    "m4c77abc93ab9",
+   "m4d1807f0c268",
    "m4d3b72d2e7c9",
    "m4df3189aa7d5",
    "m4e435b5dd554",
@@ -1749,6 +1750,7 @@
    "m611800550629",
    "m62487e8c3cf9",
    "m624c4befc773",
+   "m62534ee39868",
    "m62745959865f",
    "m629a01c8555b",
    "m6326cdae47ec",
@@ -13193,6 +13195,48 @@
     "score_label": "机构/产业动态",
     "tags": [
      "卫生系统与健康政策",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m4d1807f0c268",
+    "title": "OpenAI金融组负责人：人大附中校友",
+    "original_title": "OpenAI金融组Leader：人大附校友",
+    "summary": "OpenAI升级面向金融服务的ChatGPT，新增专用金融搜索索引，接入LSEG与Grata数据，并强化GPT-6.3 Astra的金融推理与研究能力。带队研究员战文婷为人大附中校友，在宾夕法尼亚大学获得三个学位，有四年华尔街量化研究经历，入职首年即入选o1推理研究贡献者名单。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=3&sn=0b5823d28fa9ee87ab486882d1825d2c",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4d1807f0c268",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4d1807f0c268.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-30T08:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 62.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m62534ee39868",
+    "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "original_title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "summary": "摩尔线程在MUSA开发者大会上发布“庐山”工程，宣布打通从芯片设计、晶圆制造、封测到模组加速卡、整机服务器及超节点的全链条国产化，并推出S6000等10余款新品与方案。MUSA生态开发者突破100万；京东透露已用其国产GPU搭建万卡级集群，并计划于明年扩展至十万卡。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247974299&idx=1&sn=ff7b8d7dd3cbdc2882dbbf8fb8609901",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m62534ee39868",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m62534ee39868.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-30T08:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
     ]
