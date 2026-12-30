@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T14:45:29Z",
+ "updated_at": "2026-12-30T14:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T14:45:29Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 559 条；从当前候选池保留的 559 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T14:50:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 561 条；从当前候选池保留的 561 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 559,
+    "new_items": 561,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1847,6 +1847,7 @@
    "m83eae6d6e3eb",
    "m84731efc3ff7",
    "m855a93df8688",
+   "m8560d310ad63",
    "m85a042b2a5d4",
    "m85c97348e64a",
    "m85d50c725be3",
@@ -1902,6 +1903,7 @@
    "ma0363e1e1b62",
    "ma11c95e31b84",
    "ma19224af2752",
+   "ma1a1950e11db",
    "ma1d837d5649e",
    "ma209b3863fd0",
    "ma2581a2306f8",
@@ -14029,6 +14031,48 @@
     "score_label": "预印本",
     "tags": [
      "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m8560d310ad63",
+    "title": "顺铂下克隆预测数字孪生的回顾性检验",
+    "original_title": "A retrospective test of a digital twin for clonal forecasting under cisplatin",
+    "summary": "该研究构建三阴性乳腺癌数字孪生，依据拷贝数设定各克隆信号网络，随计数更新克隆选择并模拟药物假期，以卡铂节点替代顺铂，在三个顺铂治疗的PDX中回顾性检验。更新型孪生在三系中误差均大于持久性模型，且无网络设置能在多系获得>0.5的等级相关，未显示预测获支持。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776920v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8560d310ad63",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8560d310ad63.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 64.8,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "数字孪生"
+    ]
+   },
+   {
+    "id": "ma1a1950e11db",
+    "title": "KRAS等位基因失衡定义与胰腺导管腺癌基底样转录表型相关的复发性等位基因比值模式",
+    "original_title": "KRAS allelic imbalance defines recurrent allelic-ratio patterns associated with basal-like transcriptional phenotypes in pancreatic ductal adenocarcinoma",
+    "summary": "研究用微滴数字PCR在118例PDX和135例PDO中量化KRAS等位基因失衡，并整合转录组和临床数据，鉴定出四种复发性等位基因比值模式，61对配对模型中52对一致。较高KRAS失衡与分化较差及基底样表型相关、与PAMG评分负相关；探索性分析中转移性PDX高失衡者总生存较短（HR=2.82）。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776637v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma1a1950e11db",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma1a1950e11db.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 52.6,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "人工智能"
     ]
