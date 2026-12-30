@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T19:10:20Z",
+ "updated_at": "2026-12-30T19:15:39Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T19:10:20Z",
+   "generated_at": "2026-12-30T19:15:39Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 633 条；从当前候选池保留的 633 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 633,
@@ -23,7 +23,7 @@
     "groups": 10,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 198
    },
    "sections": [
     {
@@ -520,7 +520,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 9.1,
+     "heat": 9.0,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
