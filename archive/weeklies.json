@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T21:50:20Z",
+ "updated_at": "2026-12-30T21:55:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T21:50:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 656 条；从当前候选池保留的 656 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T21:55:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 657 条；从当前候选池保留的 657 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 656,
+    "new_items": 657,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -2063,6 +2063,7 @@
    "mbdc88d0bf6e7",
    "mbeb16c49ec9d",
    "mbed8c1da23e2",
+   "mbf94160aec05",
    "mc03bdc5b866f",
    "mc0ffa4f01bf6",
    "mc1fb69e3247d",
@@ -16237,6 +16238,26 @@
      "预印本（未经同行评议）",
      "基础模型",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mbf94160aec05",
+    "title": "MemorialCare医疗基金会因高质量血压与糖尿病诊疗获全国认可",
+    "original_title": "MemorialCare Medical Foundation Nationally Recognized for High-Quality Blood Pressure and Diabetes Care",
+    "summary": "MemorialCare医疗基金会由MemorialCare医疗集团与独立医师组成，获得美国心脏协会两项金奖。该奖项表彰其在改善血压控制以及管理2型糖尿病患者心血管风险方面的成绩。",
+    "url": "https://www.prnewswire.com/news-releases/memorialcare-medical-foundation-nationally-recognized-for-high-quality-blood-pressure-and-diabetes-care-302976644.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbf94160aec05",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbf94160aec05.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T21:48:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
