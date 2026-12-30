@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T18:45:17Z",
+ "updated_at": "2026-12-30T18:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T18:45:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 629 条；从当前候选池保留的 629 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T18:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 631 条；从当前候选池保留的 631 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 629,
+    "new_items": 631,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -1608,6 +1608,7 @@
    "m0dedcb6456c5",
    "m0e302231735e",
    "m0e7407856f8f",
+   "m0ea65c7064f8",
    "m0eccbad9782f",
    "m0f3ebd9ca54c",
    "m102afb850e94",
@@ -1905,6 +1906,7 @@
    "m823035939f94",
    "m8267e1bc92cd",
    "m8271458d2311",
+   "m82b3b6e334ab",
    "m82df886762f9",
    "m83eae6d6e3eb",
    "m84731efc3ff7",
@@ -15356,9 +15358,9 @@
    },
    {
     "id": "m823035939f94",
-    "title": "Generalizable CT vision-language modeling for population health and disease risk",
+    "title": "可泛化的CT视觉语言建模用于人群健康与疾病风险",
     "original_title": "Generalizable CT vision-language modeling for population health and disease risk",
-    "summary": "Abstract Vision-language foundation models (VLMs) for computed tomography (CT) are emerging tools that learn generalizable representations from large-scale clinical imaging data.",
+    "summary": "研究提出CT原生视觉语言模型Percival，基于逾40万对CT-报告训练，并采用双编码器对称对比框架。在逾2万名留出参与者中，其潜空间与人口学、生理及实验室差异对齐，支持电子健康记录全表型关联，并在疾病分类和纵向风险建模中捕捉到仅视觉方案无法完全获取的临床信息。",
     "url": "https://doi.org/10.1038/s41746-026-03257-2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m823035939f94",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m823035939f94.html",
@@ -15378,9 +15380,9 @@
    },
    {
     "id": "m207fe70864d3",
-    "title": "Wearable sensor network for continuous whole body phototherapy dosimetry in neonatal intensive care",
+    "title": "可穿戴传感网络用于新生儿重症监护连续全身光疗剂量监测",
     "original_title": "Wearable sensor network for continuous whole body phototherapy dosimetry in neonatal intensive care",
-    "summary": "In a pilot study of nine neonates, estimated cumulative exposure was associated with bilirubin reduction.",
+    "summary": "研究开发无线剂量计网络与计算框架，在新生儿重症监护室连续监测全身光疗暴露，融合多位点传感器、空间重建与物理约束机器学习模型。台架和人体模型验证显示光谱选择性与剂量预测可靠，9名新生儿试点中估计累积暴露与胆红素下降相关。",
     "url": "https://doi.org/10.1038/s41746-026-03488-3",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m207fe70864d3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m207fe70864d3.html",
@@ -15400,9 +15402,9 @@
    },
    {
     "id": "m85f231a2e6d6",
-    "title": "Early prediction of prolonged ICU stay in sepsis patients using an explainable hybrid deep learning model",
+    "title": "可解释混合深度学习模型早期预测脓毒症患者ICU住院延长",
     "original_title": "Early prediction of prolonged ICU stay in sepsis patients using an explainable hybrid deep learning model",
-    "summary": "Abstract Sepsis remains a leading cause of intensive care unit (ICU) admission and is frequently associated with prolonged ICU stay, which contributes to increased morbidity, healthcare utilization, and strain on critical care resources.",
+    "summary": "研究构建FT-TabNet混合深度学习模型，利用ICU入院24小时内17项常规SOFA相关特征预测住院超过4天，并在MIMIC-IV及两家韩国医院队列验证。模型内部AUROC为0.848，外部为0.823和0.781，SHAP提供患者层面可解释性。",
     "url": "https://doi.org/10.1038/s41746-026-03387-7",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85f231a2e6d6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85f231a2e6d6.html",
@@ -15422,9 +15424,9 @@
    },
    {
     "id": "mf62170874432",
-    "title": "A physics-informed peripheral hemodynamic digital twin for personalized estimation of arterial stiffness",
+    "title": "物理信息外周血流动力学数字孪生用于个体化动脉僵硬度估计",
     "original_title": "A physics-informed peripheral hemodynamic digital twin for personalized estimation of arterial stiffness",
-    "summary": "These results indicate that physics-informed digital twins can enable scalable, noninvasive assessment of vascular aging from accessible peripheral waveforms.",
+    "summary": "研究提出物理信息外周血流动力学数字孪生框架，从单次肱动脉压力波形估计中心-肱动脉僵硬度，并在118名受试者中采集高分辨率波形。数字孪生参数改善盲测队列PWV估计（r=0.67，RMSE=1.12 m/s），优于仅用年龄和血压的基线（r=0.22，RMSE=1.90 m/s）。",
     "url": "https://doi.org/10.1038/s41746-026-03431-6",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf62170874432",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf62170874432.html",
@@ -15444,9 +15446,9 @@
    },
    {
     "id": "mf64c34060b73",
-    "title": "Calibrated AI approach to pharmacovigilance using FAERS",
+    "title": "基于FAERS的校准AI药物警戒方法",
     "original_title": "Calibrated AI approach to pharmacovigilance using FAERS",
-    "summary": "Abstract We developed a transparent, calibrated AI framework using 242,312 FAERS reports on GLP-1 receptor agonists to predict adverse event seriousness.",
+    "summary": "研究利用242,312份GLP-1受体激动剂FAERS报告开发透明、校准的AI框架，预测不良事件严重性，各模型ROC-AUC为0.877至0.930，事后校准改善概率可靠性。常见胃肠道事件预测重要性低，而给药/操作、注射部位和胰腺事件是最强预测因素，显示报告频率与预测重要性不一致。",
     "url": "https://doi.org/10.1038/s41746-026-03273-2",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf64c34060b73",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf64c34060b73.html",
@@ -15638,6 +15640,48 @@
      "随机试验",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m82b3b6e334ab",
+    "title": "BioTerm-Bench: A Harbor-Compatible Benchmark for Tracking Open-Model Progress on Terminal Bioinformatics Tasks",
+    "original_title": "BioTerm-Bench: A Harbor-Compatible Benchmark for Tracking Open-Model Progress on Terminal Bioinformatics Tasks",
+    "summary": "These results show which routine analyses are already candidates for delegation to such an agent and provide a baseline for tracking future models.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775510v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82b3b6e334ab",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82b3b6e334ab.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 57.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m0ea65c7064f8",
+    "title": "MicroWorld: a world model for live-cell microscopy dynamics",
+    "original_title": "MicroWorld: a world model for live-cell microscopy dynamics",
+    "summary": "Live-cell microscopy captures how individual cells move, interact and divide, yet standard analysis relies on separate, retrospective steps that report only past events.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776902v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ea65c7064f8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ea65c7064f8.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 49.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
