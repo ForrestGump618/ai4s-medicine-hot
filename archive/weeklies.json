@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T16:45:20Z",
+ "updated_at": "2026-12-30T16:50:38Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T16:45:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 595 条；从当前候选池保留的 595 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T16:50:38Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 598 条；从当前候选池保留的 598 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 595,
+    "new_items": 598,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1594,6 +1594,7 @@
    "m102afb850e94",
    "m1041983dccf0",
    "m1094880bb419",
+   "m10c150d6c1ec",
    "m10c3f15ac636",
    "m10fc320ca653",
    "m11700d4b4e3e",
@@ -1705,6 +1706,7 @@
    "m4288769eaf49",
    "m4298690f1579",
    "m43eec00cfada",
+   "m44c44389e6db",
    "m4556ca3d803f",
    "m4697eb1af8ed",
    "m46e21af9256f",
@@ -1850,6 +1852,7 @@
    "m7b7e4f52a548",
    "m7c22999029f1",
    "m7c568e44bf96",
+   "m7d29c347fbdb",
    "m7d3716353c49",
    "m7da665f0680b",
    "m7e02c1b0cbcf",
@@ -14845,6 +14848,70 @@
      "回顾性研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m7d29c347fbdb",
+    "title": "Learning each cells fate from unpaired single-cell snapshots with a self-coupled generative model",
+    "original_title": "Learning each cells fate from unpaired single-cell snapshots with a self-coupled generative model",
+    "summary": "Predicting cell fate is central to biology, yet sequencing destroys cells, leaving unpaired snapshots.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775667v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7d29c347fbdb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7d29c347fbdb.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 63.8,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m44c44389e6db",
+    "title": "Transcription-calibrated candidate noncoding RNAs and unannotated protein families across 479 complete archaeal genomes",
+    "original_title": "Transcription-calibrated candidate noncoding RNAs and unannotated protein families across 479 complete archaeal genomes",
+    "summary": "Archaeal noncoding RNAs are sparsely annotated, about a fifth of predicted archaeal proteins match no Pfam family, and candidates from comparative genomics are rarely tested against transcription data.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776832v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m44c44389e6db",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m44c44389e6db.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m10c150d6c1ec",
+    "title": "CellPerturb-Audit: A Validated Four-Layer Framework and Reliability Audit of Cellular Perturbation Models Across External Human Perturb-seq Cohorts",
+    "original_title": "CellPerturb-Audit: A Validated Four-Layer Framework and Reliability Audit of Cellular Perturbation Models Across External Human Perturb-seq Cohorts",
+    "summary": "Evaluating cellular perturbation prediction models on held-out human cells requires separating genuine target-specific biology from mean-shift inheritance, gene-level heteroscedasticity, output defects, differential-expression (DE) pseudoreplication, and voca…",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775835v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m10c150d6c1ec",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m10c150d6c1ec.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 50.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "扰动预测"
     ]
    }
   ]
