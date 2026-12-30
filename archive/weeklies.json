@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T23:45:29Z",
+ "updated_at": "2026-12-30T00:00:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T23:45:29Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 417 条；从当前候选池保留的 417 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T00:00:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 418 条；从当前候选池保留的 418 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 417,
+    "new_items": 418,
     "total_items": 900,
     "selected_items": 20,
-    "groups": 9,
+    "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 151
+    "sources_ok": 150
    },
    "sections": [
     {
@@ -375,28 +375,50 @@
      ]
     },
     {
-     "name": "分子与药物设计",
+     "name": "疾病管理与治疗决策",
      "items": [
       {
-       "id": "mda3b5e2c8ae9",
-       "title": "Motif-FPD：通过以基序为中心的大语言模型实现自由形式自然语言驱动的功能蛋白设计",
-       "original_title": "Motif-FPD: Towards Free-Form Natural Language-Driven Functional Protein Design via Motif-Centric LLM",
-       "summary": "研究提出NL2Protein任务及首个框架Motif-FPD，以功能基序为中间表示，将自由形式自然语言指令转化为结构化功能基序，再生成完整蛋白序列和三维结构。其核心MFPD-R1大语言模型通过生化思维链推理生成基序，并采用数据构建与分层推理对齐策略应对高质量基序生成瓶颈。",
-       "url": "https://doi.org/10.1145/3767308.3835524",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda3b5e2c8ae9",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda3b5e2c8ae9.html",
-       "source_name": "高水平会议论文（OpenAlex）",
-       "venue": "ACM International Conference on Multimedia (ACM MM)",
-       "published_at": "2026-11-09T00:00:00Z",
-       "group": "分子与药物设计",
+       "id": "m076e4d6537a6",
+       "title": "机器学习与生物医学数据科学推动数字健康与精准医学发展",
+       "original_title": "Machine Learning and Biomedical Data Science for Advancing Digital Health and Precision Medicine",
+       "summary": "该文提出一个端到端框架，通过数据摄入、预处理与特征融合、计算及临床输出四部分处理健康数据，并生成可供医疗专家使用的风险预测结果。该框架在公共生物医学诊断数据集上结合逻辑回归、随机森林、SVM和深度神经网络等集成学习，混合融合方法达到97.9%准确率、98.9%精确率、97.8%召回率和98.3% F1值。",
+       "url": "https://doi.org/10.58346/jowua.2026.i4.140",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m076e4d6537a6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m076e4d6537a6.html",
+       "source_name": "OpenAlex 学术索引",
+       "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "疾病管理与治疗决策",
        "type": "paper",
-       "score": 80.4,
+       "score": 87.6,
        "score_label": "期刊论文",
        "tags": [
-        "分子与药物设计",
+        "疾病管理与治疗决策",
         "同行评议研究",
-        "Conference Paper",
-        "大语言模型"
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "m5183ee64d674",
+       "title": "人工智能预测缺铁性贫血风险",
+       "original_title": "AI prediction of risk of iron deficiency anaemia.",
+       "summary": "基于美国All of Us电子健康记录开展回顾性匹配病例对照研究，在v8数据构建医学知识库与预测模型，不重新估计直接应用于v9参与者。v8与v9队列的AUC分别为0.718与0.719，固定阈值下敏感度76%–78%、特异度55%–57%，显示无需模型更新即可保持稳定判别性能。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43251204/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5183ee64d674",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5183ee64d674.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "BMJ Health Care Inform",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "疾病管理与治疗决策",
+       "type": "paper",
+       "score": 82.7,
+       "score_label": "期刊论文",
+       "tags": [
+        "疾病管理与治疗决策",
+        "回顾性研究",
+        "Journal Article",
+        "人工智能"
        ]
       }
      ]
@@ -451,33 +473,6 @@
         "外部验证研究",
         "Journal Article",
         "基础模型"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "疾病管理与治疗决策",
-     "items": [
-      {
-       "id": "m5183ee64d674",
-       "title": "人工智能预测缺铁性贫血风险",
-       "original_title": "AI prediction of risk of iron deficiency anaemia.",
-       "summary": "基于美国All of Us电子健康记录开展回顾性匹配病例对照研究，在v8数据构建医学知识库与预测模型，不重新估计直接应用于v9参与者。v8与v9队列的AUC分别为0.718与0.719，固定阈值下敏感度76%–78%、特异度55%–57%，显示无需模型更新即可保持稳定判别性能。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43251204/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5183ee64d674",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5183ee64d674.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "BMJ Health Care Inform",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "疾病管理与治疗决策",
-       "type": "paper",
-       "score": 82.7,
-       "score_label": "期刊论文",
-       "tags": [
-        "疾病管理与治疗决策",
-        "回顾性研究",
-        "Journal Article",
-        "人工智能"
        ]
       }
      ]
@@ -1567,6 +1562,7 @@
    "m06dc9c7d9ca4",
    "m07103ef20c93",
    "m073a3890324f",
+   "m076e4d6537a6",
    "m07e12a690cbd",
    "m08e231a5f4c0",
    "m098d3af5f28a",
@@ -10860,6 +10856,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m076e4d6537a6",
+    "title": "机器学习与生物医学数据科学推动数字健康与精准医学发展",
+    "original_title": "Machine Learning and Biomedical Data Science for Advancing Digital Health and Precision Medicine",
+    "summary": "该文提出一个端到端框架，通过数据摄入、预处理与特征融合、计算及临床输出四部分处理健康数据，并生成可供医疗专家使用的风险预测结果。该框架在公共生物医学诊断数据集上结合逻辑回归、随机森林、SVM和深度神经网络等集成学习，混合融合方法达到97.9%准确率、98.9%精确率、97.8%召回率和98.3% F1值。",
+    "url": "https://doi.org/10.58346/jowua.2026.i4.140",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m076e4d6537a6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m076e4d6537a6.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
