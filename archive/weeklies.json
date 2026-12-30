@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:20:33Z",
+ "updated_at": "2026-12-30T13:25:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:20:33Z",
+   "generated_at": "2026-12-30T13:25:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 541 条；从当前候选池保留的 541 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 541,
@@ -13557,9 +13557,9 @@
    },
    {
     "id": "m616c1f8a8258",
-    "title": "Cryo-EM maps steer AlphaFold 3 towards accurate models of large assemblies",
+    "title": "冷冻电镜图谱引导AlphaFold 3构建大型组装体精确模型",
     "original_title": "Cryo-EM maps steer AlphaFold 3 towards accurate models of large assemblies",
-    "summary": "Most cellular processes are carried out by large assemblies of proteins and other molecules, whose arrangement determines their function.",
+    "summary": "TandEM将预测链的刚性部分对接入冷冻电镜密度图，再由AlphaFold 3在密度引导下补全，并返回最吻合图谱的模型。在不同于开发集的108个复合物中，TandEM正确建模80个，单独AlphaFold 3仅50个，效果媲美基于图谱训练的网络。",
     "url": "https://doi.org/10.64898/2026.12.25.776787",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m616c1f8a8258",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m616c1f8a8258.html",
@@ -13578,9 +13578,9 @@
    },
    {
     "id": "m4c89d5569748",
-    "title": "AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials",
+    "title": "基于听觉诱发皮层电位的AI小鼠阿尔茨海默病早期检测",
     "original_title": "AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials",
-    "summary": "Synaptic and neuronal dysfunction is an early pathological feature of Alzheimer's disease (AD), preceding overt neuronal degeneration by many years.",
+    "summary": "研究利用自监督学习分析听觉诱发皮层电位，以识别阿尔茨海默病相关神经功能障碍。模型在测试集F1达86.5%，可区分AD模型鼠与对照（含年龄相关听力损失鼠），2–5月龄AD召回率78.3%，且APP/PS1与5xFAD结果相近。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776669v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c89d5569748",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c89d5569748.html",
@@ -13599,9 +13599,9 @@
    },
    {
     "id": "m898a0516eef5",
-    "title": "Learning conformation-sensitive MSA representations for protein ensemble prediction",
+    "title": "学习构象敏感的MSA表征以预测蛋白质构象系综",
     "original_title": "Learning conformation-sensitive MSA representations for protein ensemble prediction",
-    "summary": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states.",
+    "summary": "研究提出对比学习框架MSACLR，学习与蛋白构象差异相关的MSA变异表征，并用于指导MSA采样和MAP-Elites搜索。在29个有实验解析替代构象的蛋白中，其系综结构覆盖更广、质量评分高于AF-Cluster、随机MSA子采样和BioEmu，但预测状态的物理丰度与热力学意义仍待明确。",
     "url": "https://doi.org/10.64898/2026.12.24.776697",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m898a0516eef5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m898a0516eef5.html",
@@ -13620,9 +13620,9 @@
    },
    {
     "id": "mb8f828b83750",
-    "title": "Design of biomolecular condensates to partition enzymes and metabolites for acetoin bioproduction",
+    "title": "设计生物分子凝聚体分区富集酶与代谢物用于乙偶姻生物合成",
     "original_title": "Design of biomolecular condensates to partition enzymes and metabolites for acetoin bioproduction",
-    "summary": "Living cells use organelles to organize metabolic reactions in space.",
+    "summary": "研究以无细胞系统中的乙偶姻途径为概念验证，建立设计无膜细胞器（生物分子凝聚体）的框架，可同时招募代谢酶及其小分子底物，并由机器学习驱动的生物信息学算法指导、经分子动力学模拟和实验验证。结果显示，相比均相反应，凝聚体内酶与底物局部浓度升高可增强酶活性，提升用于化学品生产的生物合成途径效率。",
     "url": "https://doi.org/10.64898/2026.12.24.776658",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8f828b83750",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8f828b83750.html",
