@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:15:16Z",
+ "updated_at": "2026-12-30T13:20:33Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:15:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 537 条；从当前候选池保留的 537 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T13:20:33Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 541 条；从当前候选池保留的 541 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 537,
+    "new_items": 541,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1703,6 +1703,7 @@
    "m4c5bbed4b445",
    "m4c6987fd51dd",
    "m4c77abc93ab9",
+   "m4c89d5569748",
    "m4d1807f0c268",
    "m4d3b72d2e7c9",
    "m4df3189aa7d5",
@@ -1753,6 +1754,7 @@
    "m60de961be0b9",
    "m611297ab7a22",
    "m611800550629",
+   "m616c1f8a8258",
    "m62487e8c3cf9",
    "m624c4befc773",
    "m62534ee39868",
@@ -1848,6 +1850,7 @@
    "m87ce55ccae2a",
    "m888dc03fed3d",
    "m88a0a7502aaa",
+   "m898a0516eef5",
    "m8b7d4052665c",
    "m8bf9b9c1a6d7",
    "m8bfb68e08d82",
@@ -1938,6 +1941,7 @@
    "mb8014baaa438",
    "mb826b83221d6",
    "mb8e6bfaefa22",
+   "mb8f828b83750",
    "mb9c4a77c44b8",
    "mba4f05be9017",
    "mbae05b15e643",
@@ -13549,6 +13553,90 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m616c1f8a8258",
+    "title": "Cryo-EM maps steer AlphaFold 3 towards accurate models of large assemblies",
+    "original_title": "Cryo-EM maps steer AlphaFold 3 towards accurate models of large assemblies",
+    "summary": "Most cellular processes are carried out by large assemblies of proteins and other molecules, whose arrangement determines their function.",
+    "url": "https://doi.org/10.64898/2026.12.25.776787",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m616c1f8a8258",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m616c1f8a8258.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.9,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m4c89d5569748",
+    "title": "AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials",
+    "original_title": "AI-Based Early Detection of Alzheimer's Disease in Mice Using Auditory-Evoked Cortical Potentials",
+    "summary": "Synaptic and neuronal dysfunction is an early pathological feature of Alzheimer's disease (AD), preceding overt neuronal degeneration by many years.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776669v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4c89d5569748",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4c89d5569748.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 59.2,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m898a0516eef5",
+    "title": "Learning conformation-sensitive MSA representations for protein ensemble prediction",
+    "original_title": "Learning conformation-sensitive MSA representations for protein ensemble prediction",
+    "summary": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states.",
+    "url": "https://doi.org/10.64898/2026.12.24.776697",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m898a0516eef5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m898a0516eef5.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 56.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb8f828b83750",
+    "title": "Design of biomolecular condensates to partition enzymes and metabolites for acetoin bioproduction",
+    "original_title": "Design of biomolecular condensates to partition enzymes and metabolites for acetoin bioproduction",
+    "summary": "Living cells use organelles to organize metabolic reactions in space.",
+    "url": "https://doi.org/10.64898/2026.12.24.776658",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8f828b83750",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8f828b83750.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 51.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
