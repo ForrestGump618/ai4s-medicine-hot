@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:25:18Z",
+ "updated_at": "2026-12-30T13:35:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:25:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 541 条；从当前候选池保留的 541 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T13:35:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 547 条；从当前候选池保留的 547 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 541,
+    "new_items": 547,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1619,6 +1619,7 @@
    "m1d1e55142117",
    "m1d1fe1ec88c0",
    "m1d563ecc3210",
+   "m1d580416de50",
    "m1d5b0c9fd043",
    "m1e073504fac4",
    "m1e64874ec1d7",
@@ -1633,6 +1634,7 @@
    "m234ef5dd8c8a",
    "m24338f1438ef",
    "m24a31cee5157",
+   "m2531409c05a1",
    "m269c85309d80",
    "m270df3a91897",
    "m271f21a77757",
@@ -1765,11 +1767,13 @@
    "m638552db6d90",
    "m63aa7663098d",
    "m642a4a4b232f",
+   "m64a31225f6f8",
    "m652449832d0c",
    "m65cc690e8aea",
    "m66b7e142ae3e",
    "m66b9e90ff966",
    "m6727a8df1f5e",
+   "m672cdd88330f",
    "m674a64df4605",
    "m693d61b9ba49",
    "m69884753ea08",
@@ -1932,6 +1936,7 @@
    "mb4088e90f158",
    "mb42c319299c8",
    "mb4759d9f4c95",
+   "mb4ae4bf48701",
    "mb501513fcd50",
    "mb6fd787786e0",
    "mb7254fcabe2e",
@@ -1961,6 +1966,7 @@
    "mc3722b288cbb",
    "mc3998d83de02",
    "mc3d330e5a1a4",
+   "mc3dda6049fb3",
    "mc4626c00f20e",
    "mc5a1d4b0318f",
    "mc5a6a5f14e77",
@@ -13637,6 +13643,132 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m2531409c05a1",
+    "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+    "original_title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+    "summary": "ATLANTA, Dec. 30, 2026 /PRNewswire/ -- Piedmont Orthopedics | OrthoAtlanta is proud to serve as the official orthopedic and sports medicine provider for the 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl, scheduled for Friday, Jan. 1, 2027, at Mercedes-B…",
+    "url": "https://www.prnewswire.com/news-releases/piedmont-orthopedics--orthoatlanta-provides-on-site-medical-coverage-for-2027-cfp-quarterfinal-at-the-chick-fil-a-peach-bowl-302976092.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2531409c05a1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2531409c05a1.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T13:33:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m64a31225f6f8",
+    "title": "小米发布 Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "original_title": "小米发布 Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "summary": "小米技术 2026-12-30 14:02 北京 今天，我们正式发布小米新一代通用机器人基座模型 Xiaomi-Robotics-2 。 Xiaomi-Robotics-2 在开放场景开箱即用、复杂新任务低成本适配以及真实场景长时间自主作业三个方面实现了重要突破。 一个模型，一套权重，200+ 开放任务。 在训练中从未见过的环境里，仅凭自然语言指令，Xiaomi-Robotics-2 就能完成超过 200 个开放任务，涵盖柔性物体操作、铰链机构开合、工具使用等多种精细操作。 仅需五分之一的 微调 数据，达到上一代…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&mid=2247521168&idx=1&sn=2254148a0ad4e6cd61a9a70883a54492",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m64a31225f6f8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m64a31225f6f8.html",
+    "source_name": "微信公众号 · 小米技术",
+    "venue": "微信公众号 · 小米技术",
+    "published_at": "2026-12-30T06:02:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "mc3dda6049fb3",
+    "title": "要不，这次用AI把它做出来？",
+    "original_title": "要不，这次用AI把它做出来？",
+    "summary": "字节跳动 2026-12-30 08:30 天津 “AI给了我一种能力，也算是拿到一个新的本事。” 47岁的货车司机胡宏基常年跑长途，他用收废品攒下的钱换来算力Token，在等货、休息的间隙用豆包自学AI，如今已经做出几个实用产品，还帮同行把跑运输的账算得明明白白。 用豆包自学AI知识的货车司机胡宏基 活动颈椎能不能像打游戏一样有意思？ 24岁的彭铭裕当过流水线工人、做过保安，伏案久了，脖子常常发僵。他借助豆包旗下AI开发工具TRAE做出体感小游戏《动动脖子》，玩家对着摄像头，用鼻尖控制画面里的球拍，左右转头就能…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=1&sn=b2584108ed3872018868fb5321201ee3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3dda6049fb3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3dda6049fb3.html",
+    "source_name": "微信公众号 · 字节跳动技术团队",
+    "venue": "微信公众号 · 字节跳动技术团队",
+    "published_at": "2026-12-30T00:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb4ae4bf48701",
+    "title": "一个人能用AI做出产品，谁会为它买单？｜2026 JueJinXLab 年度大会观察",
+    "original_title": "一个人能用AI做出产品，谁会为它买单？｜2026 JueJinXLab 年度大会观察",
+    "summary": "掘金酱 2026-12-30 08:30 天津 以下文章来源于：稀土掘金技术社区 稀土掘金技术社区 掘金，一个帮助开发者成长的技术社区 12 月 26 日， 2026 JueJin X-Lab 年度大会在深圳圆满落幕。 12 月 26 日， 2026 JueJin X-Lab 年度大会 在深圳圆满落幕。本届大会以「AI 带来的新生意」为主题，汇聚开发者、创业者、投资人及行业嘉宾，共同探讨 AI 浪潮下的新技术、新产品与新商业机会。 大会共吸 引近 3000 人报名，现场参会人数突破 1000 人，60 余位分享嘉…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=2&sn=96993d115b9f6fe5e86464ea84137ce3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb4ae4bf48701",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb4ae4bf48701.html",
+    "source_name": "微信公众号 · 字节跳动技术团队",
+    "venue": "微信公众号 · 字节跳动技术团队",
+    "published_at": "2026-12-30T00:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m672cdd88330f",
+    "title": "AgentKit 全新升级：助力企业 Agent 走向规模应用",
+    "original_title": "AgentKit 全新升级：助力企业 Agent 走向规模应用",
+    "summary": "AgentKit 2026-12-30 08:30 天津 IDC 在《FutureScape 2026》中预测，到 2027 年，全球 2000 强企业（G2000）的 Agent 使用规模将增至原来的 10 倍，Token 和 API 调用负荷将增至原来的 1000 倍。 随着 Agent 加速进入企业生产环境，其规模化应用对底层基础设施提出了更高要求 。从试点到生产，企业需要解决业务接入、稳定运行和交付质量问题；从生产到规模应用， 则需要进一步实现跨团队能力复用、统一安全治理与持续的成本优化。 近期，在 20…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=3&sn=e14ce4e3cfdfcea58b6922a425539dc0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m672cdd88330f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m672cdd88330f.html",
+    "source_name": "微信公众号 · 字节跳动技术团队",
+    "venue": "微信公众号 · 字节跳动技术团队",
+    "published_at": "2026-12-30T00:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m1d580416de50",
+    "title": "Accurate detection of 8-oxoguanosine from nanopore direct RNA sequencing using an attention-based neural network",
+    "original_title": "Accurate detection of 8-oxoguanosine from nanopore direct RNA sequencing using an attention-based neural network",
+    "summary": "Nanopore direct RNA sequencing offers a promising approach for detecting oxidative RNA damage, yet dedicated models for identifying 8-oxo-7,8-dihydroguanosine (8-oxo-rG/O8rG) from nanopore RNA signals remain underdeveloped.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.772771v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d580416de50",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d580416de50.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 55.3,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
