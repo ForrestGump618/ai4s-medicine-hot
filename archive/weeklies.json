@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:05:15Z",
+ "updated_at": "2026-12-30T13:15:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:05:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 536 条；从当前候选池保留的 536 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T13:15:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 537 条；从当前候选池保留的 537 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 536,
+    "new_items": 537,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1955,6 +1955,7 @@
    "mc3024cd3e5d2",
    "mc324913d2d96",
    "mc3722b288cbb",
+   "mc3998d83de02",
    "mc3d330e5a1a4",
    "mc4626c00f20e",
    "mc5a1d4b0318f",
@@ -13521,6 +13522,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-30T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mc3998d83de02",
+    "title": "美国医生短缺，而企业化医疗正把医生逼走",
+    "original_title": "America Is Running Out of DoctorsâWhile Corporate Medicine Is Running Doctors Out",
+    "summary": "美国正面临医生短缺。与此同时，企业化医疗正在把医生逼走。",
+    "url": "https://trialsitenews.com/p/trialsitenews/america-is-running-out-of-doctorswhile-corporate-medicine-is-running-doctors-out-5b3ad7c6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc3998d83de02",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc3998d83de02.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-30T13:12:02Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
