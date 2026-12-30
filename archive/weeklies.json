@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T21:10:16Z",
+ "updated_at": "2026-12-30T21:15:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T21:10:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 651 条；从当前候选池保留的 651 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T21:15:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 652 条；从当前候选池保留的 652 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 651,
+    "new_items": 652,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -520,7 +520,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 8.6,
+     "heat": 8.5,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
@@ -1872,6 +1872,7 @@
    "m73e23d52aa3b",
    "m73f1199b9f5e",
    "m742295e76147",
+   "m74deca0566a1",
    "m75050c5ef6d5",
    "m75a71e8bf372",
    "m761b69407f7a",
@@ -16126,6 +16127,26 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m74deca0566a1",
+    "title": "辉瑞mRNA流感疫苗受到审视：缺失的安全性报告被当作没有副作用",
+    "original_title": "Pfizerâs mRNA Flu Vaccine Under the Microscope: When Missing Safety Reports Count as No Side Effects",
+    "summary": "该文审视辉瑞mRNA流感疫苗的安全性数据，指出缺失的安全性报告被当作没有副作用计入统计。文章聚焦于这一处理方式对疫苗安全性解读的影响。",
+    "url": "https://trialsitenews.com/p/trialsitenews/pfizers-mrna-flu-vaccine-under-the-microscope-when-missing-safety-reports-count-as-no-side-effects-1eb649ac",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m74deca0566a1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m74deca0566a1.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-30T21:14:59Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
