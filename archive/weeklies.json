@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T14:00:18Z",
+ "updated_at": "2026-12-30T14:05:34Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T14:00:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 554 条；从当前候选池保留的 554 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T14:05:34Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 555 条；从当前候选池保留的 555 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 554,
+    "new_items": 555,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1605,6 +1605,7 @@
    "m14b4583e7b5b",
    "m1567b952e1b4",
    "m159c76011a17",
+   "m163d56b390f2",
    "m1797f0fc6784",
    "m17d3f5e20418",
    "m185b5f64646a",
@@ -13915,6 +13916,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-30T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m163d56b390f2",
+    "title": "洛克斯生物能源报告：特拉华盆地试验中18个月时产油增幅持续扩大",
+    "original_title": "Locus Bio-Energy Reports Widening Oil Production Gains at 18 Months in Delaware Basin Trial",
+    "summary": "洛克斯生物能源报告，在特拉华盆地试验中，经SUSTAIN®生物表面活性剂处理的油井在18个月时累计产油量高出19%，相当于每口井增产近5.4万桶。预计最终采收率将提高18%–25%。",
+    "url": "https://www.prnewswire.com/news-releases/locus-bio-energy-reports-widening-oil-production-gains-at-18-months-in-delaware-basin-trial-302976394.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m163d56b390f2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m163d56b390f2.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T14:01:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
