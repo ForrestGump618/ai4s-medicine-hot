@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T17:35:19Z",
+ "updated_at": "2026-12-30T18:00:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T17:35:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 600 条；从当前候选池保留的 600 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T18:00:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 601 条；从当前候选池保留的 601 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 600,
+    "new_items": 601,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2141,6 +2141,7 @@
    "mfc1be6a312c7",
    "mfcb9babb2811",
    "mfd30ae441b46",
+   "mfd97324293c0",
    "mfda83a1afc26",
    "mfe5e732e5d64",
    "mff112a83f001",
@@ -14957,6 +14958,27 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mfd97324293c0",
+    "title": "差异构象图谱：整合实验与AI生成蛋白质构象系综的框架",
+    "original_title": "Differential Conformational Atlas: A Framework for Integrating Experimental and AI-Generated Protein Conformational Ensembles",
+    "summary": "研究提出构象图谱模块化流程，整合实验结构与AI生成构象系综，自动检索标注PDB结构、识别代表性实验状态并比较系综间结构变异与相似性。以大肠杆菌腺苷酸激酶为例比较5种AI方法，发现各方法探索的构象空间差异显著，配体及蛋白-配体接触约束会影响系综生成。",
+    "url": "https://doi.org/10.64898/2026.12.27.776884",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfd97324293c0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfd97324293c0.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 65.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
