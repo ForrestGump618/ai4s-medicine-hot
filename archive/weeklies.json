@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T18:30:17Z",
+ "updated_at": "2026-12-30T18:40:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T18:30:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 604 条；从当前候选池保留的 604 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T18:40:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 629 条；从当前候选池保留的 629 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 604,
+    "new_items": 629,
     "total_items": 900,
     "selected_items": 20,
-    "groups": 9,
-    "events": 0,
+    "groups": 10,
+    "events": 1,
     "sources_total": 198,
     "sources_ok": 197
    },
@@ -144,6 +144,28 @@
        ]
       },
       {
+       "id": "m0cac6d525906",
+       "title": "使用大语言模型自动从芬兰电子健康记录中检索临床信息",
+       "original_title": "Automating clinical information retrieval from Finnish electronic health records using large language models",
+       "summary": "研究在完全离线条件下测试14个本地开源大语言模型，对183名芬兰乳腺癌患者的电子健康记录进行结构化信息检索（1664个专家标注问答对）。最佳模型Llama-3.1-70B准确率95.3%、语义等价问题一致性97.3%，4位量化基本保持准确率；专科模型未见系统优势。",
+       "url": "https://doi.org/10.1038/s41746-026-03282-1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0cac6d525906",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0cac6d525906.html",
+       "source_name": "Crossref · Nature 医学与技术",
+       "venue": "npj Digital Medicine",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 88.9,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "模型验证研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
        "id": "m6b9eec7eb4c8",
        "title": "利用电子健康记录临床文档通过自动化机器学习预测急诊入院后住院时长：基于MIMIC-IV数据库的回顾性研究",
        "original_title": "Using Clinical Documentation in Electronic Health Records for Data Analytics and Prediction of Hospitalization Duration After Emergency Admission via Automated Machine Learning: A Retrospective Study Based on the MIMIC-IV Database.",
@@ -185,28 +207,6 @@
         "模型验证研究",
         "大语言模型",
         "神经网络"
-       ]
-      },
-      {
-       "id": "m4a3689b7b9d2",
-       "title": "利用机器学习技术预测孟加拉国五岁以下儿童发育迟缓",
-       "original_title": "Predicting stunting among under-five children in Bangladesh using machine learning techniques.",
-       "summary": "该研究基于2022年孟加拉国人口与健康调查的4053名五岁以下儿童数据，采用八种机器学习算法和四种特征选择方法预测发育迟缓并识别关键社会人口学风险因素。结果显示约24%儿童发育迟缓，LogitBoost表现最佳，准确率0.778、F1值0.872。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43250018/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a3689b7b9d2",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a3689b7b9d2.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "PLoS One",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 84.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床研究与真实世界证据",
-        "外部验证研究",
-        "Journal Article",
-        "机器学习"
        ]
       }
      ]
@@ -300,55 +300,6 @@
         "前瞻性多中心研究",
         "Journal Article",
         "放射组学"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "基因组、单细胞与多组学",
-     "items": [
-      {
-       "id": "me8573ebfc4af",
-       "title": "基于单细胞转录组学的患者分类可解释预测建模",
-       "original_title": "Interpretable Predictive Modeling for Patient Classification From Single-Cell Transcriptomics.",
-       "summary": "介绍singleDeep端到端深度学习框架，用于从单细胞转录组数据预测样本表型并分析基因贡献。以11例干燥综合征患者和14例健康对照为例，描述数据准备、各细胞群神经网络训练、模型评估及基因重要性评分。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43249539/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8573ebfc4af",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8573ebfc4af.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Bio Protoc",
-       "published_at": "2026-12-20T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 88.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "外部验证研究",
-        "Journal Article",
-        "深度学习"
-       ]
-      },
-      {
-       "id": "m0c050f0867a4",
-       "title": "整合单细胞转录组与加权基因共表达网络分析识别间质性膀胱炎的T细胞相关诊断标志物及药物重定位候选物",
-       "original_title": "Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.",
-       "summary": "该研究整合单细胞与批量转录组、WGCNA和机器学习，分析间质性膀胱炎/膀胱疼痛综合征膀胱组织，构建10基因诊断模型（AUC 0.865）并筛选关键基因和候选药物。T细胞亚群分析显示关键基因沿伪时间动态表达，计算机基因扰动提示EPS15和NCK1等与白细胞聚集及炎症信号相关。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43250069/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0c050f0867a4",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0c050f0867a4.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "PLoS One",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 83.3,
-       "score_label": "期刊论文",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "外部验证研究",
-        "Journal Article",
-        "机器学习"
        ]
       }
      ]
@@ -484,6 +435,59 @@
      ]
     },
     {
+     "name": "基因组、单细胞与多组学",
+     "items": [
+      {
+       "id": "me8573ebfc4af",
+       "title": "基于单细胞转录组学的患者分类可解释预测建模",
+       "original_title": "Interpretable Predictive Modeling for Patient Classification From Single-Cell Transcriptomics.",
+       "summary": "介绍singleDeep端到端深度学习框架，用于从单细胞转录组数据预测样本表型并分析基因贡献。以11例干燥综合征患者和14例健康对照为例，描述数据准备、各细胞群神经网络训练、模型评估及基因重要性评分。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249539/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8573ebfc4af",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8573ebfc4af.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Bio Protoc",
+       "published_at": "2026-12-20T00:00:00Z",
+       "group": "基因组、单细胞与多组学",
+       "type": "paper",
+       "score": 88.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "基因组、单细胞与多组学",
+        "外部验证研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "me66927c853f0",
+       "title": "利用专家知识与因果结构学习构建儿科重症监护病房急性脑功能障碍的简约预测模型",
+       "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation",
+       "summary": "研究分析2010-2022年16,949例PICU住院，通过4名临床医生的迭代访谈构建共识有向无环图，并结合因果结构学习算法估计获得性急性脑功能障碍的驱动因素。目标是开发仅用少量生物标志物、性能损失不大的预测模型，以提升透明度和稳健性。",
+       "url": "https://medinform.jmir.org/2026/1/e94523/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me66927c853f0",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me66927c853f0.html",
+       "source_name": "JMIR Medical Informatics",
+       "venue": "JMIR Medical Informatics",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "模型验证研究",
+        "机器学习"
+       ]
+      }
+     ]
+    },
+    {
      "name": "疾病管理与治疗决策",
      "items": [
       {
@@ -511,7 +515,20 @@
      ]
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "event_id": "evt-32afb6fc9cca",
+     "title": "大语言模型用于多模态临床预测建模：系统综述",
+     "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
+     "heat": 9.2,
+     "importance": 84,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19825ef8256f",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19825ef8256f.html",
+     "url": "https://doi.org/10.1038/s41746-026-03349-z"
+    }
+   ],
    "config": {
     "enabled": true,
     "timezone_offset_hours": 8,
@@ -1584,8 +1601,10 @@
    "m0bcdffc7f66f",
    "m0c050f0867a4",
    "m0c23e14a4923",
+   "m0cac6d525906",
    "m0cb73e8ec13a",
    "m0d4a7cc70701",
+   "m0d4babddbbe0",
    "m0dedcb6456c5",
    "m0e302231735e",
    "m0e7407856f8f",
@@ -1599,6 +1618,7 @@
    "m10fc320ca653",
    "m11700d4b4e3e",
    "m11b1537dd106",
+   "m11deb5bc8c7b",
    "m124dd9f4cab6",
    "m12c8fde0d17e",
    "m1332227ddfb1",
@@ -1612,6 +1632,7 @@
    "m13e16eea5096",
    "m13f8ce936593",
    "m142c45d3687e",
+   "m14aad9a050f8",
    "m14b21bee3328",
    "m14b4583e7b5b",
    "m155beae457af",
@@ -1624,6 +1645,7 @@
    "m188ef0b83fb6",
    "m1967e12e08c6",
    "m1981d3059649",
+   "m19825ef8256f",
    "m19ab2fc025b9",
    "m19b53182b8a8",
    "m1a0396198894",
@@ -1641,6 +1663,7 @@
    "m1ef11d0545cb",
    "m1f9de5d3ca51",
    "m200918916e2a",
+   "m207fe70864d3",
    "m209884a34ad4",
    "m20db73709ce7",
    "m21487f6349c3",
@@ -1681,6 +1704,7 @@
    "m35c8814901d8",
    "m363fb0877f6d",
    "m368087bd9e23",
+   "m36a65dd0cf65",
    "m36ee3bb7fc30",
    "m37073b75d3ee",
    "m3770344fdf3a",
@@ -1697,6 +1721,7 @@
    "m3dfa2627223a",
    "m3e514bc37efd",
    "m3e7e00e0f590",
+   "m3ecc34692cae",
    "m3f4c2ba7dc7a",
    "m3f9cbd1d2f22",
    "m403fcf6561a9",
@@ -1706,6 +1731,7 @@
    "m42378108423d",
    "m4288769eaf49",
    "m4298690f1579",
+   "m43bb1f8f7dfe",
    "m43eec00cfada",
    "m44c44389e6db",
    "m4556ca3d803f",
@@ -1793,6 +1819,7 @@
    "m64a31225f6f8",
    "m652449832d0c",
    "m65cc690e8aea",
+   "m6609b64c5ed6",
    "m66b7e142ae3e",
    "m66b9e90ff966",
    "m6727a8df1f5e",
@@ -1816,6 +1843,7 @@
    "m6d1dc9a1d991",
    "m6d257743b6e5",
    "m6d6ffc351642",
+   "m6ec700bcdef3",
    "m6ee8c5d032df",
    "m6f15e3a424b3",
    "m6f9bbbad5ac1",
@@ -1836,6 +1864,7 @@
    "m75050c5ef6d5",
    "m75a71e8bf372",
    "m761b69407f7a",
+   "m76a6a7018714",
    "m76c2b9305483",
    "m7724cef1dc47",
    "m78086fab6797",
@@ -1872,6 +1901,8 @@
    "m81179b8ef97e",
    "m811a835566aa",
    "m815b8ad694b6",
+   "m8188a10f0771",
+   "m823035939f94",
    "m8267e1bc92cd",
    "m8271458d2311",
    "m82df886762f9",
@@ -1882,12 +1913,14 @@
    "m85a042b2a5d4",
    "m85c97348e64a",
    "m85d50c725be3",
+   "m85f231a2e6d6",
    "m863f6188d3a0",
    "m86a6455f47b8",
    "m86f4b0460beb",
    "m879b107b65da",
    "m87badce76561",
    "m87ce55ccae2a",
+   "m8842401009e9",
    "m888dc03fed3d",
    "m88a0a7502aaa",
    "m898a0516eef5",
@@ -1911,6 +1944,7 @@
    "m942746d13487",
    "m94a77f3ff940",
    "m94e4648a33c5",
+   "m952bae432323",
    "m95dfc2945b9e",
    "m970b0a8f222c",
    "m97ed25754d3a",
@@ -1958,6 +1992,7 @@
    "ma7ff7337acfc",
    "maa7023d2acd8",
    "maaca262d8aca",
+   "maad5052b74cd",
    "mab51648727b0",
    "mabd9b55db14e",
    "macbe1e6eb7f5",
@@ -1974,6 +2009,7 @@
    "mb09773a68c5b",
    "mb0e86b45b77b",
    "mb1378f806f12",
+   "mb1ae95caf09b",
    "mb2329eff6a76",
    "mb36ba36b8b55",
    "mb3ae0a801e6e",
@@ -2032,6 +2068,8 @@
    "mcc9bfc1bac40",
    "mcdfdbd096d51",
    "mce47131b2949",
+   "mce4e696c6ede",
+   "mce95bc7e1fdf",
    "mcec5881b92b9",
    "mcec95783f1e5",
    "mcf02175caca4",
@@ -2062,6 +2100,7 @@
    "mdad800faa704",
    "mdbe6efc90e17",
    "mdc20f9da6902",
+   "mdc42fe8bdcc4",
    "mdc4670976ea7",
    "mdcc19856cdc1",
    "mdce8820aa551",
@@ -2087,6 +2126,7 @@
    "me5779b18e4e4",
    "me5a601442df5",
    "me6247e44cd4a",
+   "me66927c853f0",
    "me672ae67b684",
    "me6772a8bd796",
    "me6bf92fe51e2",
@@ -2129,6 +2169,8 @@
    "mf56532203679",
    "mf5be9d77d1d3",
    "mf61c4854943d",
+   "mf62170874432",
+   "mf64c34060b73",
    "mf67cc283e270",
    "mf69f76a45eca",
    "mf6f165291885",
@@ -15047,6 +15089,555 @@
      "预印本（未经同行评议）",
      "深度学习",
      "机器学习"
+    ]
+   },
+   {
+    "id": "me66927c853f0",
+    "title": "利用专家知识与因果结构学习构建儿科重症监护病房急性脑功能障碍的简约预测模型",
+    "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation",
+    "summary": "研究分析2010-2022年16,949例PICU住院，通过4名临床医生的迭代访谈构建共识有向无环图，并结合因果结构学习算法估计获得性急性脑功能障碍的驱动因素。目标是开发仅用少量生物标志物、性能损失不大的预测模型，以提升透明度和稳健性。",
+    "url": "https://medinform.jmir.org/2026/1/e94523/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me66927c853f0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me66927c853f0.html",
+    "source_name": "JMIR Medical Informatics",
+    "venue": "JMIR Medical Informatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "模型验证研究",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m0cac6d525906",
+    "title": "使用大语言模型自动从芬兰电子健康记录中检索临床信息",
+    "original_title": "Automating clinical information retrieval from Finnish electronic health records using large language models",
+    "summary": "研究在完全离线条件下测试14个本地开源大语言模型，对183名芬兰乳腺癌患者的电子健康记录进行结构化信息检索（1664个专家标注问答对）。最佳模型Llama-3.1-70B准确率95.3%、语义等价问题一致性97.3%，4位量化基本保持准确率；专科模型未见系统优势。",
+    "url": "https://doi.org/10.1038/s41746-026-03282-1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0cac6d525906",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0cac6d525906.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 88.9,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床研究与真实世界证据",
+     "模型验证研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mce4e696c6ede",
+    "title": "融入流行病学信息的图神经网络预测和解释可传播医院获得性感染",
+    "original_title": "Epidemiology-informed graph neural networks for predicting and interpreting transmissible hospital-acquired infections",
+    "summary": "研究提出流行病学信息图神经网络（EIGNN）框架，将机制性流行病学模型融入图神经网络，用于动态医院环境中患者层面状态转移预测，并推断潜在流行病学状态与传播、恢复率等参数。在真实医院发病COVID-19队列及两个模拟病毒和细菌医院感染公开数据集上，EIGNN的AUC-ROC最高达98.46%，并提供可解释、机制一致的见解。",
+    "url": "https://doi.org/10.1038/s41746-026-03382-y",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mce4e696c6ede",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mce4e696c6ede.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 84.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "队列研究",
+     "Journal Article",
+     "图神经网络"
+    ]
+   },
+   {
+    "id": "m19825ef8256f",
+    "title": "大语言模型用于多模态临床预测建模：系统综述",
+    "original_title": "Large language models for multimodal clinical predictive modeling: a systematic review",
+    "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
+    "url": "https://doi.org/10.1038/s41746-026-03349-z",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19825ef8256f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19825ef8256f.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 84.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "系统综述",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m0d4babddbbe0",
+    "title": "人工智能用于ADHD数据驱动诊断：系统综述与荟萃分析",
+    "original_title": "Artificial intelligence for the data-driven diagnosis of ADHD: a systematic review and meta-analysis",
+    "summary": "该系统综述与荟萃分析聚焦人工智能用于注意缺陷多动障碍（ADHD）的数据驱动诊断。研究对相关证据进行系统梳理与定量合并。",
+    "url": "https://doi.org/10.1038/s41746-026-03289-8",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0d4babddbbe0",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0d4babddbbe0.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 82.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "荟萃分析",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m43bb1f8f7dfe",
+    "title": "用于多框架沟通编码的智能体人工智能系统",
+    "original_title": "An agentic AI system for multi-framework communication coding",
+    "summary": "研究开发MOSAIC智能体AI系统，结合动态少样本提示、检索增强生成与多智能体工作流，用于临床沟通编码。在120份风湿病和妇产科转录文本上评估，总体加权F1为95.6%。",
+    "url": "https://doi.org/10.1038/s41746-026-03314-w",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43bb1f8f7dfe",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43bb1f8f7dfe.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 81.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m11deb5bc8c7b",
+    "title": "低资源放射肿瘤学中人工智能的实施与推广：部署情况系统综述",
+    "original_title": "Implementing and Scaling Artificial Intelligence in Low-Resourced Radiation Oncology: A Systematic Review of Deployments",
+    "summary": "该系统综述评估中低收入国家放射肿瘤学中的人工智能部署及安全实施与推广的准备度。纳入18项研究，多数处于早期整合阶段，无研究达到Level 4运行证据。",
+    "url": "https://doi.org/10.1038/s41746-026-03391-x",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m11deb5bc8c7b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m11deb5bc8c7b.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 81.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "系统综述",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mce95bc7e1fdf",
+    "title": "DoseTailor：利用可解释AI实现多中心人群他克莫司个体化剂量优化",
+    "original_title": "DoseTailor for personalised tacrolimus dose optimisation across multicentre populations using interpretable AI",
+    "summary": "研究开发可解释LSTM模型，基于西班牙和美国1774名患者14年数据预测他克莫司血药浓度，平均绝对误差低于2 ng/mL，优于现有机器学习和深度学习基线。并推出dosetailor.com平台，支持临床医生主导的治疗药物监测剂量优化。",
+    "url": "https://doi.org/10.1038/s41746-026-03244-7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mce95bc7e1fdf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mce95bc7e1fdf.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 80.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "多中心研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6609b64c5ed6",
+    "title": "超越语言：AI介导心理治疗中的具身性、人际同步与多感官互动",
+    "original_title": "Beyond language: embodiment, interpersonal synchrony, and multisensory interaction in AI-mediated psychotherapy",
+    "summary": "文章指出生成式AI聊天机器人多基于文本，而心理治疗还依赖具身、多感官和人际过程。作者基于具身认知、预测加工和人际神经科学，提出评估治疗过程、校准多感官特征及治理AI介导心理治疗的研究议程。",
+    "url": "https://doi.org/10.1038/s41746-026-03344-4",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6609b64c5ed6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6609b64c5ed6.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 79.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m8188a10f0771",
+    "title": "大语言模型基于简短每日日记评估抑郁",
+    "original_title": "Large language models for depression assessment from brief daily diaries",
+    "summary": "研究纳入108名参与者，收集临床访谈、14-21天抑郁问卷和视频日记，用大语言模型从日记转录文本评估每日抑郁。模型评分与自评在个体内（r=0.45）和总体（r=0.61）相关，并与访谈抑郁严重度相关（r=0.53），且与日常功能关联模式相似并具增量预测。",
+    "url": "https://doi.org/10.1038/s41746-026-03388-6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8188a10f0771",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8188a10f0771.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 81.3,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m3ecc34692cae",
+    "title": "VOICE-AE：利用语音识别与大语言模型从临床环境音频自动进行CTCAE评分",
+    "original_title": "VOICE-AE: automated CTCAE scoring from ambient clinical audio using speech recognition and large language models",
+    "summary": "研究开发 VOICE-AE 多阶段流程，整合语音识别、说话人分离与大语言模型，从前列腺癌放疗医患录音中自动提取并分级 CTCAE 毒性。31 例患者 39 次就诊共 390 项评估中，系统与专家参考标准的平均加权 kappa 为 0.717、完全一致率 82.6%，但因 0 级占比高，在需临床干预的 1–2 级上表现较弱。",
+    "url": "https://doi.org/10.1038/s41746-026-03373-z",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3ecc34692cae",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3ecc34692cae.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 77.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m36a65dd0cf65",
+    "title": "英国 NHS 初级保健中 LLM 用药安全审查的真实世界评估",
+    "original_title": "A real-world evaluation of LLM medication safety reviews in NHS primary care",
+    "summary": "研究在英国 NHS 初级保健中真实世界评估大语言模型用药安全审查系统，问题检出能力较强。但在临床复杂性富集的评估样本中，完全正确的问题–干预配对仅占 46.9%，且情境推理失败多于用药知识缺口，揭示安全临床部署的主要障碍。",
+    "url": "https://doi.org/10.1038/s41746-026-03457-w",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m36a65dd0cf65",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m36a65dd0cf65.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 77.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m823035939f94",
+    "title": "Generalizable CT vision-language modeling for population health and disease risk",
+    "original_title": "Generalizable CT vision-language modeling for population health and disease risk",
+    "summary": "Abstract Vision-language foundation models (VLMs) for computed tomography (CT) are emerging tools that learn generalizable representations from large-scale clinical imaging data.",
+    "url": "https://doi.org/10.1038/s41746-026-03257-2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m823035939f94",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m823035939f94.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 76.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "m207fe70864d3",
+    "title": "Wearable sensor network for continuous whole body phototherapy dosimetry in neonatal intensive care",
+    "original_title": "Wearable sensor network for continuous whole body phototherapy dosimetry in neonatal intensive care",
+    "summary": "In a pilot study of nine neonates, estimated cumulative exposure was associated with bilirubin reduction.",
+    "url": "https://doi.org/10.1038/s41746-026-03488-3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m207fe70864d3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m207fe70864d3.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 74.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "前瞻性队列研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m85f231a2e6d6",
+    "title": "Early prediction of prolonged ICU stay in sepsis patients using an explainable hybrid deep learning model",
+    "original_title": "Early prediction of prolonged ICU stay in sepsis patients using an explainable hybrid deep learning model",
+    "summary": "Abstract Sepsis remains a leading cause of intensive care unit (ICU) admission and is frequently associated with prolonged ICU stay, which contributes to increased morbidity, healthcare utilization, and strain on critical care resources.",
+    "url": "https://doi.org/10.1038/s41746-026-03387-7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85f231a2e6d6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85f231a2e6d6.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 74.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mf62170874432",
+    "title": "A physics-informed peripheral hemodynamic digital twin for personalized estimation of arterial stiffness",
+    "original_title": "A physics-informed peripheral hemodynamic digital twin for personalized estimation of arterial stiffness",
+    "summary": "These results indicate that physics-informed digital twins can enable scalable, noninvasive assessment of vascular aging from accessible peripheral waveforms.",
+    "url": "https://doi.org/10.1038/s41746-026-03431-6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf62170874432",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf62170874432.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 74.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "队列研究",
+     "Journal Article",
+     "数字孪生"
+    ]
+   },
+   {
+    "id": "mf64c34060b73",
+    "title": "Calibrated AI approach to pharmacovigilance using FAERS",
+    "original_title": "Calibrated AI approach to pharmacovigilance using FAERS",
+    "summary": "Abstract We developed a transparent, calibrated AI framework using 242,312 FAERS reports on GLP-1 receptor agonists to predict adverse event seriousness.",
+    "url": "https://doi.org/10.1038/s41746-026-03273-2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf64c34060b73",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf64c34060b73.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "paper",
+    "score": 73.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6ec700bcdef3",
+    "title": "A deep learning framework for automated cervical spinal cord vertebral labeling and morphometric extraction from brain MRI with large-scale multicenter validation",
+    "original_title": "A deep learning framework for automated cervical spinal cord vertebral labeling and morphometric extraction from brain MRI with large-scale multicenter validation",
+    "summary": "Abstract This study aimed to develop and validate a fully automated pipeline for vertebral level identification (C1–C3) of the upper cervical spinal cord (SC) in T1-weighted brain MRI with a quality control module to assess the generated masks.",
+    "url": "https://doi.org/10.1038/s41746-026-03403-w",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6ec700bcdef3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6ec700bcdef3.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 71.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m14aad9a050f8",
+    "title": "Multi-criterion uncertainty estimation improves skin cancer distribution shift detection and malignancy prediction",
+    "original_title": "Multi-criterion uncertainty estimation improves skin cancer distribution shift detection and malignancy prediction",
+    "summary": "Abstract Accessible imaging technologies and stronger machine learning (ML) architectures have spurred a race to develop models to complete dermatological tasks like automated skin cancer diagnosis.",
+    "url": "https://doi.org/10.1038/s41746-026-03293-y",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m14aad9a050f8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m14aad9a050f8.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 71.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "mdc42fe8bdcc4",
+    "title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
+    "original_title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
+    "summary": "Abstract We describe imaging-AI deployment across six institutions using PACS-AI, an open, self-hosted platform.",
+    "url": "https://doi.org/10.1038/s41746-026-03577-3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdc42fe8bdcc4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdc42fe8bdcc4.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 70.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m952bae432323",
+    "title": "OncoTagger: a reproducible abstract-level landscape of open-access AI-oncology articles in Web of Science",
+    "original_title": "OncoTagger: a reproducible abstract-level landscape of open-access AI-oncology articles in Web of Science",
+    "summary": "Abstract AI-oncology evidence is expanding too quickly for static manual surveillance.",
+    "url": "https://doi.org/10.1038/s41746-026-03252-7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m952bae432323",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m952bae432323.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 68.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "maad5052b74cd",
+    "title": "From research to clinical practice: Expert consensus on Neuroimaging AI tools for the Memory clinic (Neuro-AIM)",
+    "original_title": "From research to clinical practice: Expert consensus on Neuroimaging AI tools for the Memory clinic (Neuro-AIM)",
+    "summary": "Abstract Although AI tools for neuroimaging show considerable promise in the diagnosis, prognosis, and management of neurodegenerative disorders, their uptake in memory clinics has been limited.",
+    "url": "https://doi.org/10.1038/s41746-026-03296-9",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maad5052b74cd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maad5052b74cd.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 68.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb1ae95caf09b",
+    "title": "A hybrid framework for Turner Syndrome facial detection: integrating deep feature learning and geometric prior knowledge under data scarcity",
+    "original_title": "A hybrid framework for Turner Syndrome facial detection: integrating deep feature learning and geometric prior knowledge under data scarcity",
+    "summary": "Abstract Turner Syndrome (TS) is a chromosomal disorder characterized by growth retardation and congenital ovarian dysgenesis.",
+    "url": "https://doi.org/10.1038/s41746-026-03221-0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb1ae95caf09b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb1ae95caf09b.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 65.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "前瞻性队列研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m76a6a7018714",
+    "title": "RD-Embed: unified representations of rare-disease knowledge from clinical records",
+    "original_title": "RD-Embed: unified representations of rare-disease knowledge from clinical records",
+    "summary": "Abstract Rare diseases often present with incomplete, evolving symptoms and signs scattered across clinical notes and coded records, making diagnosis and gene discovery difficult even when genomic data are available.",
+    "url": "https://doi.org/10.1038/s41746-026-03496-3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m76a6a7018714",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m76a6a7018714.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 65.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m8842401009e9",
+    "title": "Mobile application-based digital therapeutics for frozen shoulder rehabilitation: a single-center, randomized controlled pilot study",
+    "original_title": "Mobile application-based digital therapeutics for frozen shoulder rehabilitation: a single-center, randomized controlled pilot study",
+    "summary": "Abstract Digital therapeutics offer promising solutions for frozen shoulder rehabilitation.",
+    "url": "https://doi.org/10.1038/s41746-026-03436-1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8842401009e9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8842401009e9.html",
+    "source_name": "Crossref · Nature 医学与技术",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 64.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "随机试验",
+     "Journal Article",
+     "人工智能"
     ]
    }
   ]
