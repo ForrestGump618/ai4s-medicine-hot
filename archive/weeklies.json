@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T20:30:19Z",
+ "updated_at": "2026-12-30T20:40:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T20:30:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 645 条；从当前候选池保留的 645 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T20:40:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 647 条；从当前候选池保留的 647 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 645,
+    "new_items": 647,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -2020,6 +2020,7 @@
    "mb0242e49aae6",
    "mb063ecb59396",
    "mb09773a68c5b",
+   "mb0d856f0489e",
    "mb0e86b45b77b",
    "mb1378f806f12",
    "mb1ae95caf09b",
@@ -2033,6 +2034,7 @@
    "mb4ae4bf48701",
    "mb501513fcd50",
    "mb5e5fd8eda36",
+   "mb6375090af66",
    "mb6fd787786e0",
    "mb7254fcabe2e",
    "mb7755fa91069",
@@ -15994,6 +15996,48 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mb0d856f0489e",
+    "title": "医疗保健中实施AI过程的动机、促进因素、障碍与结局：范围综述",
+    "original_title": "Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review",
+    "summary": "该范围综述综合65项研究，梳理医疗中AI实施与实施科学的交叉，涵盖所用AI技术类型、预期用途及实施过程。研究归纳实施动机与报告结局，并用NASSS框架和AI实施指导分析决定因素、过程要素与框架。",
+    "url": "https://www.jmir.org/article/view/jmir_v28i1e103232",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb0d856f0489e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb0d856f0489e.html",
+    "source_name": "Journal of Medical Internet Research",
+    "venue": "Journal of Medical Internet Research",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 82.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "系统综述",
+     "计算机视觉"
+    ]
+   },
+   {
+    "id": "mb6375090af66",
+    "title": "AI辅助保真度监测：随机对照试验二次分析中人工审核AI生成会话摘要与音频审核的方法比较",
+    "original_title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review",
+    "summary": "该二次方法比较研究嵌入CBT-I随机对照试验，评估通用AI工具生成的会话摘要作为人工音频审核替代方案用于保真度监测。研究对前35名参与者的144份AI生成摘要与119次音频审核应用访视特异性保真检查表。",
+    "url": "https://www.jmir.org/article/view/jmir_v28i1e109606",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6375090af66",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6375090af66.html",
+    "source_name": "Journal of Medical Internet Research",
+    "venue": "Journal of Medical Internet Research",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 84.3,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床研究与真实世界证据",
+     "随机对照试验",
+     "机器学习"
     ]
    }
   ]
