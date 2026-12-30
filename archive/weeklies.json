@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T01:25:39Z",
+ "updated_at": "2026-12-30T02:05:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T01:25:39Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 439 条；从当前候选池保留的 439 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T02:05:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 440 条；从当前候选池保留的 440 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 439,
+    "new_items": 440,
     "total_items": 900,
     "selected_items": 20,
     "groups": 7,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 149
+    "sources_ok": 150
    },
    "sections": [
     {
@@ -1752,6 +1752,7 @@
    "m73e23d52aa3b",
    "m73f1199b9f5e",
    "m75050c5ef6d5",
+   "m761b69407f7a",
    "m7724cef1dc47",
    "m78303c83c306",
    "m786149b2adcb",
@@ -11348,6 +11349,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m761b69407f7a",
+    "title": "CDC研究277万剂新冠疫苗：卒中、心梗与吉兰-巴雷综合征信号解读",
+    "original_title": "CDC Study of 2.77 Million COVID-19 Vaccine Doses Flags Strokes, Heart Attacks and Guillain-BarrÃ© SyndromeâWhat the Safety Signals Really Mean",
+    "summary": "美国CDC对277万剂新冠疫苗接种数据的研究提示存在卒中、心脏病发作和吉兰-巴雷综合征等安全性信号。文章对这些安全信号的实际含义进行了解读。",
+    "url": "https://trialsitenews.com/p/trialsitenews/cdc-study-of-2.77-million-covid-19-vaccine-doses-flags-strokes-heart-attacks-and-guillain-barre-syndromewhat-the-safety-signals-really-mean-fd42c82f",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m761b69407f7a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m761b69407f7a.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-30T02:04:45Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
