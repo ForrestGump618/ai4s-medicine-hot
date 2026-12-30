@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T02:45:20Z",
+ "updated_at": "2026-12-30T03:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T02:45:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 446 条；从当前候选池保留的 446 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T03:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 451 条；从当前候选池保留的 451 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 446,
+    "new_items": 451,
     "total_items": 900,
     "selected_items": 20,
     "groups": 7,
@@ -1553,6 +1553,7 @@
    "m03520a9c8c8c",
    "m03ad3f659fd5",
    "m04ae7cb95f8c",
+   "m05fdb625bf5c",
    "m06318087d79b",
    "m069eb2ebea27",
    "m06cacd55f3d7",
@@ -1668,6 +1669,7 @@
    "m48bd6b8d04aa",
    "m49d241700e23",
    "m4a1a39a5245e",
+   "m4a35b018319b",
    "m4a3689b7b9d2",
    "m4ac7306aeac2",
    "m4ba176f6c351",
@@ -1693,6 +1695,7 @@
    "m5614c20ecf1f",
    "m56829d58e992",
    "m569bb9a10401",
+   "m576c6fd65614",
    "m57b88adce8c8",
    "m5887887e2fc8",
    "m594bc088cd86",
@@ -1756,6 +1759,7 @@
    "m73f1199b9f5e",
    "m75050c5ef6d5",
    "m761b69407f7a",
+   "m76c2b9305483",
    "m7724cef1dc47",
    "m78303c83c306",
    "m786149b2adcb",
@@ -1806,6 +1810,7 @@
    "m914410d098b5",
    "m926e4ad4b4ad",
    "m92be8ba66fc7",
+   "m93995b477c99",
    "m93a728df2373",
    "m9400563e920e",
    "m942746d13487",
@@ -11505,6 +11510,112 @@
      "预印本（未经同行评议）",
      "生成式模型",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m93995b477c99",
+    "title": "EpiFlow：面向靶点条件化表位设计的偏好对齐离散流匹配",
+    "original_title": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+    "summary": "EpiFlow将基于蛋白质语言模型的离散流匹配与后训练偏好对齐相结合，并通过自适应上下文调制把MHC信息注入生成主干，用于靶点条件化表位设计。其在100个HLA等位基因上平均结合自由能达-46.14 REU，兼顾结构性能、界面质量、稳定性与多样性。",
+    "url": "https://arxiv.org/abs/2612.46350v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m93995b477c99",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m93995b477c99.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-29T10:28:39Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 63.0,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m4a35b018319b",
+    "title": "谁扮演患者？面向患者模拟的LLM基准测试",
+    "original_title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+    "summary": "研究以55段成人求助者与GPT-4o聊天机器人Amanda的语音对话为参照，比较Google、Anthropic和OpenAI的22种模型配置在88个场景中模拟患者的表现。Claude Opus 4.6排名第一，成本为GPT-4o的1.85-1.97倍；Claude Sonnet 5第二并在1.5倍成本限制内领先，而GPT-4o对单条人类回复的匹配最接近。",
+    "url": "https://arxiv.org/abs/2612.43663",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4a35b018319b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4a35b018319b.html",
+    "source_name": "arXiv cs.HC",
+    "venue": "arXiv cs.HC",
+    "published_at": "2026-12-29T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 74.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m76c2b9305483",
+    "title": "MedGlocal-Bench：评估LLM跨语言对中国与国际医疗标准的适配",
+    "original_title": "MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages",
+    "summary": "该研究推出中英双语基准MedGlocal-Bench，涵盖7个医疗领域983个场景，并用条款对齐配对评估框架在改变就医地和提问语言时检验模型对区域标准的适配与跨语言一致性。实验显示13个模型平均适配得分仅48%，对中国标准的遵循度持续较低；用中文提问会改变默认偏好但很少显著提升遵循度。",
+    "url": "https://arxiv.org/abs/2612.44412",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m76c2b9305483",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m76c2b9305483.html",
+    "source_name": "arXiv cs.CL",
+    "venue": "arXiv cs.CL",
+    "published_at": "2026-12-29T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 68.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m05fdb625bf5c",
+    "title": "疗愈而不遗忘：揭示并缓解多语言与低资源医学语言模型的灾难性遗忘",
+    "original_title": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models",
+    "summary": "研究提出Med2DBench二维评估框架，含对抗性选择题问答与医学竞技场，并用指令遵循差距和灾难性遗忘退化指标量化格式要求下的准确率损失。结果显示放松格式的选择题准确率掩盖模型差异，持续预训练加通用指令与模型合并可保留指令遵循，据此开发的Qwen-3.5系列在巴斯克语、英语、西班牙语和中文上达到新最优。",
+    "url": "https://arxiv.org/abs/2612.43744",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m05fdb625bf5c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m05fdb625bf5c.html",
+    "source_name": "arXiv cs.CL",
+    "venue": "arXiv cs.CL",
+    "published_at": "2026-12-29T05:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 60.0,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m576c6fd65614",
+    "title": "FreqGen：基于频率引导生成重放的在线持续EEG解码",
+    "original_title": "FreqGen: Online Continual EEG Decoding with Frequency Guided Generative Replay",
+    "summary": "FreqGen将原始EEG试次编码为具有生理基础的频带协方差特征，并用类条件特征VAE合成过往受试者的重放数据，从而无需存储原始记录并缓解缓冲区稀释。在BCI-IV 2a和High-Gamma数据集上，无样本存储时仅生成器分别达到50.82%和59.26%的平均准确率，而对应最高为33.39%和48.40%。",
+    "url": "https://arxiv.org/abs/2612.43729",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m576c6fd65614",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m576c6fd65614.html",
+    "source_name": "arXiv eess.SP",
+    "venue": "arXiv eess.SP",
+    "published_at": "2026-12-29T05:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 53.6,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "生成式模型"
     ]
    }
   ]
