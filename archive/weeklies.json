@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T22:45:19Z",
+ "updated_at": "2026-12-30T22:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T22:45:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 671 条；从当前候选池保留的 671 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T22:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 672 条；从当前候选池保留的 672 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 671,
+    "new_items": 672,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -2148,6 +2148,7 @@
    "mde1cea75148f",
    "mde50164d3422",
    "mdeba40d05c2f",
+   "mdee8823d9d63",
    "mdef250313abc",
    "mdf1e256a60bf",
    "mdfef47ee9f54",
@@ -16539,23 +16540,24 @@
    },
    {
     "id": "madd47d731403",
-    "title": "AI智能体如何改变医疗保健：Commure的Dhruv Parthasarathy访谈",
+    "title": "AI智能体如何变革医疗 | Commure联合创始人Dhruv Parthasarathy",
     "original_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-    "summary": "访谈介绍Commure的AI智能体已撰写并发送70%的保险申诉，并探讨美国医疗支付流程中的低效与保险方限制。Dhruv认为首次把索赔做对比自动化随访电话更有价值，并谈及为何现在不会创办AI病历记录公司。",
-    "url": "https://latent.space/p/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure/",
+    "summary": "Commure的AI智能体已撰写并发送70%的保险申诉，通话另一端也可能是AI智能体；其平台用AI覆盖从首次来电到最终保险支付的诊所运营。访谈还提到保险公司首次拒赔率可达15%–20%、部分合同禁止机器人，并认为首次就把申诉做对比自动化后续电话更有价值。",
+    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/madd47d731403",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/madd47d731403.html",
     "source_name": "Latent Space",
     "venue": "Latent Space",
-    "published_at": "2026-12-30T22:38:12Z",
+    "published_at": "2026-12-30T22:45:31Z",
     "group": "临床研究与真实世界证据",
     "type": "news",
-    "score": 60.2,
+    "score": 68.3,
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
      "公开新闻 / 机构动态",
-     "科研智能体"
+     "深度学习",
+     "神经网络"
     ]
    },
    {
@@ -16577,6 +16579,27 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "mdee8823d9d63",
+    "title": "LLM挖掘的肠道微生物组特征揭示独立队列中属内物种水平关联相反",
+    "original_title": "LLM-mined gut microbiome signatures reveal opposing species-level associations within genera in independent cohorts",
+    "summary": "研究用大语言模型从文献提取物种-疾病关联，构建IBD、克罗恩病、溃疡性结肠炎和自闭症特征，并在8个独立队列中不重新拟合验证。同属物种可与疾病呈相反关联，属水平值反映最常见而非效应最大物种；IBD特征在4个队列中的3个可区分病例与对照（AUROC 0.64–0.76）。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777105v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdee8823d9d63",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdee8823d9d63.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 63.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
