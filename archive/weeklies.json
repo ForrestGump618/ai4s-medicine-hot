@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T07:50:17Z",
+ "updated_at": "2026-12-30T08:00:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T07:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 513 条；从当前候选池保留的 513 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T08:00:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 514 条；从当前候选池保留的 514 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 513,
+    "new_items": 514,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1828,6 +1828,7 @@
    "m84731efc3ff7",
    "m855a93df8688",
    "m85a042b2a5d4",
+   "m85c97348e64a",
    "m85d50c725be3",
    "m863f6188d3a0",
    "m86a6455f47b8",
@@ -13018,6 +13019,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m85c97348e64a",
+    "title": "emb2dis：基于ResNets、空洞卷积与蛋白质语言模型的新型蛋白质无序预测工具",
+    "original_title": "emb2dis: a novel protein disorder prediction tool based on ResNets, dilated convolutions & protein language models",
+    "summary": "研究提出emb2dis深度学习模型，利用蛋白质语言模型嵌入并结合残差网络与空洞卷积，从序列预测每个残基的无序倾向。在CAID3盲测数据集上评估，Disorder-PDB和Disorder-NOX结果与最先进方法相当，测试蛋白覆盖率达100%。",
+    "url": "https://doi.org/10.64898/2026.03.30.715414",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85c97348e64a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85c97348e64a.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 71.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "深度学习"
     ]
    }
   ]
