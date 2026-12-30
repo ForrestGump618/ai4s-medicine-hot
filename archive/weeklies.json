@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T16:55:16Z",
+ "updated_at": "2026-12-30T17:00:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T16:55:16Z",
+   "generated_at": "2026-12-30T17:00:19Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 598 条；从当前候选池保留的 598 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 598,
@@ -14393,9 +14393,9 @@
    },
    {
     "id": "m155beae457af",
-    "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+    "title": "从首次登录到应用落地：AWS Quick 用户组——班加罗尔",
     "original_title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
-    "summary": "Figure 1: Welcome to the first-ever AWS Quick User Group in India. Taurus-1, Bengaluru, October 13, 2026. The AWS Quick User Group – Bengaluru is a local community of AWS Quick users who meet in person to learn from each other, share what they’re building, an…",
+    "summary": "2026年10月13日，印度首个 AWS Quick 用户组聚会在班加罗尔举办，99人到场，多数人是首次体验智能体 AI。AWS Quick 是一个 AI 驱动的服务，将智能体、研究、数据分析、应用和自动化集中在一起，并基于你自身的数据和你已经在使用的应用来运行。",
     "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m155beae457af",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m155beae457af.html",
@@ -14417,7 +14417,7 @@
     "id": "m54a8ee44d2a5",
     "title": "Datawhale 邀你晒出年度 AI 成果！",
     "original_title": "Datawhale 邀你晒出年度 AI 成果！",
-    "summary": "Datawhale 2026-12-30 15:09 浙江 📣 Datawhale 邀请你，晒出这一年的 AI 实践成果！ 从个人提效到团队协作，从业务创新到组织增长，过去一年，你和你的团队用 AI 做成了哪些事？ 2026 腾讯 WorkBuddy 企业版年度评选正式启动！本次评选以「超级组织，超级增长！」为主题，由 IDC 提供评审与研究支持，寻找真正将 AI 融入核心业务流程、带来实际增长的企业与个人。 期待更多优秀的 AI 实践被看见，也让更多人从中获得启发。欢迎大家报名参与！🚀 报名🔗：https://…",
+    "summary": "Datawhale 邀请你和团队分享过去一年的 AI 实践成果。腾讯 WorkBuddy 企业版年度评选以「超级组织，超级增长！」为主题启动，由 IDC 提供评审与研究支持，寻找真正将 AI 融入核心业务流程并带来实际增长的企业与个人。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732104&idx=1&sn=b9a2565fa84119d1065f0a11d45c9bc8",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m54a8ee44d2a5",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m54a8ee44d2a5.html",
