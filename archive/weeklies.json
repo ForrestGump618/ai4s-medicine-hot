@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:40:21Z",
+ "updated_at": "2026-12-30T13:45:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:40:21Z",
+   "generated_at": "2026-12-30T13:45:14Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 547 条；从当前候选池保留的 547 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 547,
@@ -13081,7 +13081,7 @@
     "title": "Mibro推出Ciora超薄智能手表，融合日常时尚、健康与女性安全",
     "original_title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
     "summary": "Mibro推出面向女性的超薄智能手表Ciora，主打精致设计、舒适佩戴与日常健康。该产品将健康监测和个人安全功能融入日常风格。",
-    "url": "https://www.prnewswire.com/news-releases/mibro-introduces-ciora-an-ultra-slim-smartwatch-blending-everyday-style-wellness-and-safety-for-women-302975836.html",
+    "url": "https://www.prnewswire.com/news-releases/mibro-introduces-ciora-an-ultra-slim-smartwatch-blending-everyday-style-wellness-and-safety-for-women-302975823.html",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m31dfa431fdf9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m31dfa431fdf9.html",
     "source_name": "PR Newswire · Health",
