@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T16:00:02Z",
+ "updated_at": "2026-12-30T16:01:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T16:00:02Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 572 条；从当前候选池保留的 572 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T16:01:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 573 条；从当前候选池保留的 573 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 572,
+    "new_items": 573,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1588,6 +1588,7 @@
    "m1041983dccf0",
    "m1094880bb419",
    "m10fc320ca653",
+   "m11700d4b4e3e",
    "m11b1537dd106",
    "m124dd9f4cab6",
    "m12c8fde0d17e",
@@ -14299,9 +14300,9 @@
    },
    {
     "id": "m1d364dccd2e9",
-    "title": "癌症治疗悖论：救命药物同时损害免疫，而体系从中获利",
+    "title": "癌症治疗悖论：救命药物也会损害免疫，而医疗体系从中获利",
     "original_title": "The Cancer Treatment Paradox: When the Drugs That Save Lives Also Damage Immunityâand the System Profits",
-    "summary": "文章指出癌症治疗中的悖论：挽救生命的药物同时也会损害患者的免疫功能。同时指出了医疗体系在这一过程中获取利益。",
+    "summary": "该资讯讨论癌症治疗中的悖论：挽救生命的药物同时会损害免疫，而医疗体系从中获利。其要点是治疗获益与免疫损伤及体系获利并存的矛盾。",
     "url": "https://trialsitenews.com/p/trialsitenews/the-cancer-treatment-paradox-when-the-drugs-that-save-lives-also-damage-immunityand-the-system-profits-ec197f07",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d364dccd2e9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d364dccd2e9.html",
@@ -14315,6 +14316,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m11700d4b4e3e",
+    "title": "理解反义寡核苷酸活性并实现高效理性设计的综合生物物理-机器学习框架",
+    "original_title": "A Comprehensive Biophysical-Machine Learning Framework for Understanding Antisense Oligonucleotide Activity for its Efficient Rational Design",
+    "summary": "研究提出MAP-GAP，基于679个可解释生物物理特征和143,253条重新整理的ASO Atlas数据训练梯度提升模型，在经典2'-MOE和cEt gapmer上优于既有工具（r²=0.40 vs 0.21；Spearman 0.61 vs 0.45），并可泛化至未见基因。模型揭示杂交、剪接、靶标可及性、序列与化学、脱靶负荷及ASO:RNA双链几何等关键机制，并在MALAT1和DIAPH3基准基因上获实验验证，且免费开放。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776871v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m11700d4b4e3e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m11700d4b4e3e.html",
+    "source_name": "bioRxiv · Synthetic Biology",
+    "venue": "bioRxiv · Synthetic Biology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 55.5,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
