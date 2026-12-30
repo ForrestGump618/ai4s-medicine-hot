@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T11:55:58Z",
+ "updated_at": "2026-12-30T12:20:52Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T11:55:58Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 529 条；从当前候选池保留的 529 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T12:20:52Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 531 条；从当前候选池保留的 531 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 529,
+    "new_items": 531,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 150
+    "sources_ok": 156
    },
    "sections": [
     {
@@ -1996,6 +1996,7 @@
    "md8cbefa42875",
    "mda3b5e2c8ae9",
    "mdad800faa704",
+   "mdbe6efc90e17",
    "mdc4670976ea7",
    "mdcc19856cdc1",
    "mdce8820aa551",
@@ -2012,6 +2013,7 @@
    "me2258c868232",
    "me2271d5277e2",
    "me29b56e7a35f",
+   "me38ff2268304",
    "me44becaade28",
    "me486758ba1de",
    "me5779b18e4e4",
@@ -13376,6 +13378,48 @@
      "同行评议研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mdbe6efc90e17",
+    "title": "StimCardio宣布NeuroPulse房颤关键研究完成首例患者入组",
+    "original_title": "StimCardio Announces First Patient Enrollment in NeuroPulse Pivotal Study for Atrial Fibrillation",
+    "summary": "该多中心、随机、双盲、假刺激对照研究计划在最多25个中心入组450例患者，评估可穿戴神经调控作为房颤消融的辅助治疗。StimCardio是一家临床阶段医疗器械公司。",
+    "url": "https://www.prnewswire.com/news-releases/stimcardio-announces-first-patient-enrollment-in-neuropulse-pivotal-study-for-atrial-fibrillation-302976211.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdbe6efc90e17",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdbe6efc90e17.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T12:03:00Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 46.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "me38ff2268304",
+    "title": "万字长文：AI Infra 与内存墙——从 HBM 瓶颈到注意力架构演进",
+    "original_title": "万字长文：AI Infra 与内存墙——从 HBM 瓶颈到注意力架构演进",
+    "summary": "文章系统梳理AI Infra与内存墙问题：从视频生成与L40S/H20对比切入，讨论HBM必要性、批处理、PagedAttention、投机采样及权重与KV Cache读取分摊。随后分析HBM不足下的MLA、稀疏与线性注意力、序列压缩、模型-存储协同及MFlashKV异步SSD引擎，并深入MLA与RoPE设计。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812523&idx=1&sn=d9db8438223892f1f239ae94d2c8f50e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me38ff2268304",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me38ff2268304.html",
+    "source_name": "微信公众号 · 腾讯技术工程",
+    "venue": "微信公众号 · 腾讯技术工程",
+    "published_at": "2026-12-30T09:47:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 72.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "神经网络"
     ]
    }
   ]
