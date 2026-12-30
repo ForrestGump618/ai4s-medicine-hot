@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T04:40:18Z",
+ "updated_at": "2026-12-30T04:45:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T04:40:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 470 条；从当前候选池保留的 470 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T04:45:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 472 条；从当前候选池保留的 472 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 470,
+    "new_items": 472,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1675,6 +1675,7 @@
    "m4697eb1af8ed",
    "m46e21af9256f",
    "m4746670a61e3",
+   "m478dbde7df48",
    "m48bd6b8d04aa",
    "m49d241700e23",
    "m4a1a39a5245e",
@@ -1995,6 +1996,7 @@
    "mf52fc0779d9c",
    "mf56532203679",
    "mf5be9d77d1d3",
+   "mf61c4854943d",
    "mf67cc283e270",
    "mf69f76a45eca",
    "mf6f165291885",
@@ -11754,9 +11756,9 @@
    },
    {
     "id": "m1d5b0c9fd043",
-    "title": "Interpretable machine learning for predicting progression-free and overall survival in metastatic breast cancer phase II trials.",
+    "title": "可解释机器学习预测转移性乳腺癌II期试验的无进展生存和总生存",
     "original_title": "Interpretable machine learning for predicting progression-free and overall survival in metastatic breast cancer phase II trials.",
-    "summary": "Median PFS was more closely associated with mOS than ORR was, although these trial-level associations do not establish surrogacy for treatment effects.",
+    "summary": "该研究基于892项转移性乳腺癌II期试验的1088个治疗臂，开发可解释机器学习模型，利用试验早期可用特征预测中位无进展生存期和中位总生存期。随机森林预测误差分别为1.59和3.69个月，决策树显示客观缓解率是无进展生存期的首要预测因子，而无进展生存期是总生存期的首要预测因子。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253873/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1d5b0c9fd043",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1d5b0c9fd043.html",
@@ -11776,9 +11778,9 @@
    },
    {
     "id": "me5779b18e4e4",
-    "title": "Medical Illustrations in the AI era - dysmorphic faces drawn by man and machine.",
+    "title": "AI时代的医学插图——人与机器绘制的畸形面容",
     "original_title": "Medical Illustrations in the AI era - dysmorphic faces drawn by man and machine.",
-    "summary": "Although generative AI is sometimes associated with concerns about deskilling, our findings suggest the opposite: effective interaction with AI requires substantial domain knowledge.",
+    "summary": "该工作比较两种医学可视化流程：由专家与专业插画师互动的人工作流程，以及基于Stable Diffusion的AI图像合成方法，并以一对单卵双胞胎中一人患唐氏综合征、另一人未患病的已发表照片为例。作者指出人际协作可通过对话澄清歧义，而AI模型难以理解语言提示且缺乏语境理解，并尝试弥合这一差距。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43254128/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me5779b18e4e4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me5779b18e4e4.html",
@@ -11798,9 +11800,9 @@
    },
    {
     "id": "m7b7e4f52a548",
-    "title": "ProtFinder: An efficient machine learning framework for protein model selection on real data.",
+    "title": "ProtFinder：面向真实数据的高效蛋白质模型选择机器学习框架",
     "original_title": "ProtFinder: An efficient machine learning framework for protein model selection on real data.",
-    "summary": "ProtFinder slightly outperformed ModelFinder in RHAS model selection and substantially outperformed it in amino acid frequency model determination.",
+    "summary": "研究提出ProtFinder，一个用于蛋白质模型选择的高效机器学习框架，可预测氨基酸替代模型、位点间速率异质性模型和氨基酸频率模型。为提升真实数据表现，它采用三阶段迁移学习策略：大规模模拟数据预训练、模拟与真实数据联合训练、真实数据微调，并在实验中优于ModelDetector。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43254124/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7b7e4f52a548",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7b7e4f52a548.html",
@@ -11820,9 +11822,9 @@
    },
    {
     "id": "ma19224af2752",
-    "title": "In Vitro Validation of AI-Assisted Marker-Free Dentition Registration for Dynamic Dental Navigation.",
+    "title": "AI辅助无标记牙列配准用于动态牙科导航的体外验证",
     "original_title": "In Vitro Validation of AI-Assisted Marker-Free Dentition Registration for Dynamic Dental Navigation.",
-    "summary": "Localized three-tooth 3D-to-3D RGB-D registration achieved submillimeter quantitative target localization for the patient-side component on stationary phantoms without patient-mounted optical markers, alongside a qualitative continuous-motion demonstration.",
+    "summary": "该体外研究评估AI辅助、无标记的三牙RGB-D配准流程在上颌和下颌模型中的准确性，使用YOLO11s-seg分割牙齿并经FPFH粗配准和ICP精配准。结果显示表面均方根误差约0.27–0.38 mm，目标配准误差均值约0.372 mm，后牙误差高于前牙。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43254296/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma19224af2752",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma19224af2752.html",
@@ -11842,9 +11844,9 @@
    },
    {
     "id": "meea17ce6b8ff",
-    "title": "A Multi-Pronged Approach to Predict Reproduction Number (R 0) of SARS-CoV2 Transmission in India.",
+    "title": "多管齐下预测印度SARS-CoV-2传播基本再生数R0",
     "original_title": "A Multi-Pronged Approach to Predict Reproduction Number (R 0) of SARS-CoV2 Transmission in India.",
-    "summary": "Accurate forecasting of the COVID-19 pandemic's trajectory is critical for shaping timely public health responses, particularly in a geographically and demographically diverse country like India.",
+    "summary": "该研究提出整合SEIRD模型、ARIMA和LSTM等深度学习架构的混合框架，用于估计和预测印度SARS-CoV-2的基本再生数。结果显示ARIMA低估、指数模型高估，多项式回归适合中期预测，LSTM集成显著提高短期预测准确性，并考虑报告不一致、流动性和区域异质性等因素。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43254044/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/meea17ce6b8ff",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/meea17ce6b8ff.html",
@@ -12058,6 +12060,49 @@
      "同行评议研究",
      "Journal Article",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m478dbde7df48",
+    "title": "Species and Orientation Recognition of Bark and Ambrosia Beetles from Standardized Images Using Deep Learning",
+    "original_title": "Species and Orientation Recognition of Bark and Ambrosia Beetles from Standardized Images Using Deep Learning",
+    "summary": "These results demonstrate a laboratory-validated, non-destructive triage method for smart forest-pest monitoring and phytosanitary screening of non-native scolytines, provided that images are acquired under a standardized protocol, including the same lens mag…",
+    "url": "https://doi.org/10.64898/2026.12.23.776326",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m478dbde7df48",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m478dbde7df48.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 62.8,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "mf61c4854943d",
+    "title": "Mechanistic basis for the dual hydrolysis of ester and urethane bonds by a newly identified cutinase in polyurethane depolymerization",
+    "original_title": "Mechanistic basis for the dual hydrolysis of ester and urethane bonds by a newly identified cutinase in polyurethane depolymerization",
+    "summary": "Polyurethanes (PU) recycling is hindered by their structural heterogeneity.",
+    "url": "https://doi.org/10.64898/2026.12.22.776267",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf61c4854943d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf61c4854943d.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 52.9,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
