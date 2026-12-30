@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T20:40:15Z",
+ "updated_at": "2026-12-30T20:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T20:40:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 647 条；从当前候选池保留的 647 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T20:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 651 条；从当前候选池保留的 651 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 647,
+    "new_items": 651,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -520,7 +520,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 8.7,
+     "heat": 8.6,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
@@ -1687,6 +1687,7 @@
    "m273582953b3c",
    "m287088c2396f",
    "m287c9e52459c",
+   "m290d63087f52",
    "m29f18b602ec3",
    "m2a8469994f0d",
    "m2a8d96a5c464",
@@ -1988,6 +1989,8 @@
    "ma2581a2306f8",
    "ma27a833954f6",
    "ma32af08cae7b",
+   "ma37554e7c994",
+   "ma4dcd2d73bbb",
    "ma548b698543b",
    "ma54b7da1d959",
    "ma57067bb191b",
@@ -2016,6 +2019,7 @@
    "maeb4ea31288e",
    "maed919e9a760",
    "maeeff3627dd2",
+   "maf1caa54a62f",
    "maf2c354db733",
    "mb0242e49aae6",
    "mb063ecb59396",
@@ -16038,6 +16042,90 @@
      "临床研究与真实世界证据",
      "随机对照试验",
      "机器学习"
+    ]
+   },
+   {
+    "id": "ma4dcd2d73bbb",
+    "title": "结构域匹配模板与跨模型剪接审计解决DMD变异分诊陷阱：基于673万SNV图谱",
+    "original_title": "Domain-Matched Structural Templates and Cross-Model Splicing Audits Resolve Pitfalls in DMD Variant Triage Across a 6.73-Million-SNV Atlas",
+    "summary": "研究构建整合三维稳定性、锌结合标志和剪接的Dp427m 6,725,799-SNV图谱及本地分诊工具，并在98个ClinVar/LOVD等位基因上评估模型、审计剪接预测。域匹配模板可改善模型一致性，apo ThermoMPNN表现优于gnomAD缺失指标，锌标志补回阳性等位基因，OpenSpliceAI对RNA验证内含子变异检出低于SpliceAI/Pangolin。",
+    "url": "https://doi.org/10.64898/2026.12.30.26371754",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma4dcd2d73bbb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma4dcd2d73bbb.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 60.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "ma37554e7c994",
+    "title": "根治性前列腺切除术后生化复发16基因表达评分的开发与外部验证：回顾性多队列研究",
+    "original_title": "Development and external validation of a 16-gene expression score for biochemical recurrence after radical prostatectomy: a retrospective multicohort study",
+    "summary": "研究按预设分析方案在TCGA前列腺癌队列中开发16基因表达评分，并在三个独立根治术后队列及放疗活检队列中冻结后验证。主要检验评分是否在临床模型基础上增加价值，并与CAPRA-S及细胞周期增殖评分比较，评估区分度、校准和净获益。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371672",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma37554e7c994",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma37554e7c994.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 55.4,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m290d63087f52",
+    "title": "中晚年心血管风险与淀粉样β阳性对AD高风险认知未受损者认知下降的交互作用",
+    "original_title": "Interplay Between Late-Midlife Cardiovascular Risk and amyloid-β positivity on Cognitive Decline in Cognitively Unimpaired Individuals at Increased Risk for Alzheimer's Disease",
+    "summary": "研究纳入ALFA+队列288名认知未受损者，平均随访3.3和6.6年，分析中晚年心血管风险、Aβ阳性与认知下降及MRI白质高信号/血管周围间隙的关系。高血压与更陡认知下降相关且不受Framingham评分解释，该关联受Aβ状态修饰并在Aβ阳性者中更强；探索性分析中白质高信号与二者相关但未显示中介作用。",
+    "url": "https://doi.org/10.64898/2026.12.29.26371715",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m290d63087f52",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m290d63087f52.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 53.4,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "maf1caa54a62f",
+    "title": "S2Q：单细胞分割与定量图像分析的一体化平台",
+    "original_title": "S2Q: An integrated platform for single-cell segmentation and quantitative image analysis",
+    "summary": "S2Q是桌面应用，在单一图形界面整合细胞分割到定量图像分析的全流程，支持Cellpose-SAM/StarDist分割、通道自动配对和逐细胞测量导出。内置校正编辑器可像素级编辑并辅助补漏、管理多通道/时间点图层、生成线强度曲线和跨图单掩膜测量，校正掩膜还可用于微调或训练模型。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776781v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maf1caa54a62f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maf1caa54a62f.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 48.2,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
