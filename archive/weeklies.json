@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T00:55:19Z",
+ "updated_at": "2026-12-30T01:00:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T00:55:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 420 条；从当前候选池保留的 420 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T01:00:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 435 条；从当前候选池保留的 435 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 420,
+    "new_items": 435,
     "total_items": 900,
     "selected_items": 20,
-    "groups": 8,
+    "groups": 7,
     "events": 0,
     "sources_total": 198,
     "sources_ok": 150
@@ -32,23 +32,23 @@
       {
        "id": "me1d19e449c41",
        "title": "通用大语言模型用于心理健康支持：在线讨论的混合方法分析",
-       "original_title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions",
-       "summary": "研究分析2022—2024年Reddit心理健康社区3142条帖文评论，考察用户如何描述使用ChatGPT等通用大语言模型获得心理健康支持。通过主题建模与混合主题分析，识别其使用模式及将生成式AI负责任整合入心理保健的启示。",
-       "url": "https://www.jmir.org/article/view/jmir_v28i1e102790",
+       "original_title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions.",
+       "summary": "该研究采用混合方法文本分析，考察2022年11月至2024年11月三个在线社区中用户如何描述使用通用大语言模型获取心理健康支持。研究旨在识别将生成式AI负责任地融入心理健康照护的启示。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43253196/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1d19e449c41",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1d19e449c41.html",
-       "source_name": "Journal of Medical Internet Research",
-       "venue": "Journal of Medical Internet Research",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
        "published_at": "2026-12-29T00:00:00Z",
        "group": "临床推理与决策支持",
        "type": "paper",
-       "score": 92.7,
+       "score": 93.0,
        "score_label": "编辑精选",
        "tags": [
         "临床推理与决策支持",
         "同行评议研究",
-        "大语言模型",
-        "生成式模型"
+        "Journal Article",
+        "大语言模型"
        ]
       },
       {
@@ -216,14 +216,14 @@
      "items": [
       {
        "id": "m624c4befc773",
-       "title": "机械通气患者胸部X光序列预测氧合分级转变：可解释机器学习的放射组学特征分析",
-       "original_title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning",
-       "summary": "该回顾性单中心研究纳入机械通气超过48小时的ICU患者，利用仰卧前后位胸片提取放射组学特征，结合可解释机器学习预测氧合分级（PF比值）的临床意义转变。研究还分析哪些特征和肺区对预测贡献最大。",
-       "url": "https://medinform.jmir.org/2026/1/e107425/",
+       "title": "机械通气患者胸部X线序列预测氧合类别转变：可解释机器学习的影像组学特征分析",
+       "original_title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning.",
+       "summary": "这项回顾性单中心研究纳入ICU机械通气超过48小时的患者，将仰卧位胸片与24小时内获取的氧合指数（PF比值）配对，并采用三种解剖分区策略提取影像组学特征。研究旨在判断胸片序列的影像组学特征能否预测有临床意义的氧合类别转变，并识别贡献最大的特征和肺区。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43253225/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m624c4befc773",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m624c4befc773.html",
-       "source_name": "JMIR Medical Informatics",
-       "venue": "JMIR Medical Informatics",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Med Inform",
        "published_at": "2026-12-29T00:00:00Z",
        "group": "医学影像与计算病理",
        "type": "paper",
@@ -232,20 +232,20 @@
        "tags": [
         "医学影像与计算病理",
         "外部验证研究",
-        "深度学习",
-        "机器学习"
+        "Journal Article",
+        "深度学习"
        ]
       },
       {
        "id": "m5605088c8740",
-       "title": "AI用于肺动脉高压无创诊断：系统评价与贝叶斯网络荟萃分析",
-       "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis",
-       "summary": "该系统评价与贝叶斯网络荟萃分析比较常规及AI增强影像无创诊断肺动脉高压的敏感度和特异度。纳入接受右心导管检查的成人研究，联合估计敏感度与特异度并进行排序。",
-       "url": "https://www.jmir.org/article/view/jmir_v28i1e109329",
+       "title": "AI用于肺动脉高压无创诊断：系统综述与贝叶斯网络荟萃分析",
+       "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+       "summary": "该系统综述与贝叶斯网络荟萃分析比较传统影像与AI增强影像（超声心动图、CT/CT肺动脉造影、心血管磁共振、AI胸片及多模态融合）诊断肺动脉高压的敏感度和特异度。研究以右心导管检查为参照，纳入成人诊断数据，并评估验证方法、偏倚风险和证据质量。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43253593/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5605088c8740",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5605088c8740.html",
-       "source_name": "Journal of Medical Internet Research",
-       "venue": "Journal of Medical Internet Research",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
        "published_at": "2026-12-29T00:00:00Z",
        "group": "医学影像与计算病理",
        "type": "paper",
@@ -254,6 +254,7 @@
        "tags": [
         "医学影像与计算病理",
         "荟萃分析",
+        "Journal Article",
         "人工智能"
        ]
       },
@@ -304,6 +305,55 @@
      ]
     },
     {
+     "name": "卫生系统与健康政策",
+     "items": [
+      {
+       "id": "mb826b83221d6",
+       "title": "谨慎乐观但准备不足：英国公共卫生专家对生成式AI使用、能力与担忧的横断面调查",
+       "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
+       "summary": "该横断面调查于2024年12月至2025年3月调查英国公共卫生学院成员和UKHSA人员对生成式AI的职业使用、能力和担忧。结果显示职业使用率中等（42%–53%）、多为非正式且由个人驱动，总体概念知晓较高但技术与机器学习知识很低，呈“谨慎乐观”但“准备不足”。",
+       "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
+       "source_name": "PLOS Digital Health",
+       "venue": "PLOS Digital Health",
+       "published_at": "2026-12-14T14:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "卫生系统与健康政策",
+        "横断面研究",
+        "生成式模型",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "mfc1be6a312c7",
+       "title": "中国AI赋能远程会诊排程框架的真实世界实施与运行评估",
+       "original_title": "Real-World Implementation and Operational Evaluation of an AI-Enabled Teleconsultation Scheduling Framework in China.",
+       "summary": "研究开发了融合注意力机制的LSTM会诊时长预测模型，并在河南省远程医学中心实施AI赋能的排程框架，基于10个月14,736条远程会诊记录进行分析。框架在前7个月数据上训练，后3个月用于常规排程评估，并比较多种预测模型性能及AI与非AI排程场景的成本。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43253213/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfc1be6a312c7",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfc1be6a312c7.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Telemed J E Health",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "卫生系统与健康政策",
+       "type": "paper",
+       "score": 83.1,
+       "score_label": "期刊论文",
+       "tags": [
+        "卫生系统与健康政策",
+        "同行评议研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      }
+     ]
+    },
+    {
      "name": "基因组、单细胞与多组学",
      "items": [
       {
@@ -348,28 +398,6 @@
         "外部验证研究",
         "Journal Article",
         "机器学习"
-       ]
-      },
-      {
-       "id": "mc960d3de49e6",
-       "title": "以单细胞转录组为条件生成抗原特异性功能T细胞受体",
-       "original_title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome",
-       "summary": "提出生成模型TCR-GACGen，以基因表达谱和抗原特异性为条件生成TCR候选；采用门控注意力衔接连续表达谱与离散TCR序列，并用双向解码器和句法平滑提升多样性、减少分布偏差。",
-       "url": "https://doi.org/10.1093/bioinformatics/btag950",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc960d3de49e6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc960d3de49e6.html",
-       "source_name": "Crossref · 医学信息学与影像",
-       "venue": "Bioinformatics",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "基因组、单细胞与多组学",
-       "type": "paper",
-       "score": 82.5,
-       "score_label": "编辑精选",
-       "tags": [
-        "基因组、单细胞与多组学",
-        "同行评议研究",
-        "Journal Article",
-        "生成式模型"
        ]
       }
      ]
@@ -424,60 +452,6 @@
      ]
     },
     {
-     "name": "卫生系统与健康政策",
-     "items": [
-      {
-       "id": "mb826b83221d6",
-       "title": "谨慎乐观但准备不足：英国公共卫生专家对生成式AI使用、能力与担忧的横断面调查",
-       "original_title": "Cautiously optimistic but unprepared: A cross-sectional survey of UK public health specialists’ use, capability, and concerns for generative artificial intelligence",
-       "summary": "该横断面调查于2024年12月至2025年3月调查英国公共卫生学院成员和UKHSA人员对生成式AI的职业使用、能力和担忧。结果显示职业使用率中等（42%–53%）、多为非正式且由个人驱动，总体概念知晓较高但技术与机器学习知识很低，呈“谨慎乐观”但“准备不足”。",
-       "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001881",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb826b83221d6",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb826b83221d6.html",
-       "source_name": "PLOS Digital Health",
-       "venue": "PLOS Digital Health",
-       "published_at": "2026-12-14T14:00:00Z",
-       "group": "卫生系统与健康政策",
-       "type": "paper",
-       "score": 87.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "卫生系统与健康政策",
-        "横断面研究",
-        "生成式模型",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "生理监测与数字健康",
-     "items": [
-      {
-       "id": "m07103ef20c93",
-       "title": "基于可解释、可扩展的预测因子驱动框架从心电图检测低左心室射血分数：模型开发与验证研究",
-       "original_title": "Detecting low left ventricular ejection fraction from ECG using an interpretable and scalable predictor-driven framework: a model development and validation study.",
-       "summary": "研究开发并验证一种可解释、可扩展的预测因子驱动框架，利用心电图基础模型衍生的常规心电图诊断评分检测低左心室射血分数。内部测试纳入EchoNext的5442例心电-超声心动图配对，外部测试纳入MIMIC-IV-ECG的16017例，主要结局为心电图后1年内LVEF≤45%。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43249910/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m07103ef20c93",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m07103ef20c93.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "EClinicalMedicine",
-       "published_at": "2026-11-14T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 80.9,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "外部验证研究",
-        "Journal Article",
-        "基础模型"
-       ]
-      }
-     ]
-    },
-    {
      "name": "药物发现与药理",
      "items": [
       {
@@ -500,6 +474,28 @@
         "同行评议研究",
         "Journal Article",
         "基础模型"
+       ]
+      },
+      {
+       "id": "md3bf56499258",
+       "title": "利用生成式AI和虚拟筛选对类药化学空间进行进化式探索",
+       "original_title": "Evolutionary Exploration of Drug-like Chemical Space Utilizing Generative AI and Virtual Screening.",
+       "summary": "研究提出结合分子生成AI、基于反应的亚结构搜索和迭代模型微调的进化算法框架，用于高效探索超大化学片段空间，并与大规模虚拟筛选结合。该方法从Enamine按需合成空间（约10^14个化合物）中识别靶点特异性候选分子，并成功发现和生化验证了μ阿片受体的pH特异性配体。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43253461/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3bf56499258",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3bf56499258.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Chem Inf Model",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "药物发现与药理",
+       "type": "paper",
+       "score": 88.8,
+       "score_label": "编辑精选",
+       "tags": [
+        "药物发现与药理",
+        "同行评议研究",
+        "Journal Article",
+        "生成式模型"
        ]
       }
      ]
@@ -1596,6 +1592,7 @@
    "m1797f0fc6784",
    "m17d3f5e20418",
    "m185b5f64646a",
+   "m188ef0b83fb6",
    "m1967e12e08c6",
    "m1981d3059649",
    "m19b53182b8a8",
@@ -1609,6 +1606,7 @@
    "m1f9de5d3ca51",
    "m200918916e2a",
    "m209884a34ad4",
+   "m21487f6349c3",
    "m21b3fe26255d",
    "m21caaf5e3992",
    "m234ef5dd8c8a",
@@ -1624,6 +1622,7 @@
    "m2cfa9c3cd481",
    "m2d1734160a52",
    "m2db2b79957a2",
+   "m2e850258041d",
    "m301fdaca3304",
    "m30af4252c3f7",
    "m31e518c45010",
@@ -1645,6 +1644,7 @@
    "m3931d62a8e70",
    "m3c38228ded11",
    "m3c9873f80e39",
+   "m3d19a6c62627",
    "m3da5eeca5066",
    "m3db09752a5f4",
    "m3dfa2627223a",
@@ -1663,6 +1663,7 @@
    "m46e21af9256f",
    "m4746670a61e3",
    "m48bd6b8d04aa",
+   "m49d241700e23",
    "m4a1a39a5245e",
    "m4a3689b7b9d2",
    "m4ac7306aeac2",
@@ -1680,6 +1681,7 @@
    "m50511fb41252",
    "m5183ee64d674",
    "m51bc3d842c77",
+   "m5219c1230d00",
    "m53cb7d460dec",
    "m541c137ecdcb",
    "m54721e25daf0",
@@ -1718,11 +1720,13 @@
    "m6381925c6cee",
    "m638552db6d90",
    "m63aa7663098d",
+   "m642a4a4b232f",
    "m652449832d0c",
    "m66b7e142ae3e",
    "m66b9e90ff966",
    "m6727a8df1f5e",
    "m674a64df4605",
+   "m693d61b9ba49",
    "m69dc4cda3071",
    "m6a4ce9c84f8d",
    "m6ac66d9dcf2a",
@@ -1741,6 +1745,7 @@
    "m71e48a36b733",
    "m7204cbc36d02",
    "m7393471523d9",
+   "m73d6be72693e",
    "m73ddfa1900c8",
    "m73e23d52aa3b",
    "m73f1199b9f5e",
@@ -1784,6 +1789,7 @@
    "m87ce55ccae2a",
    "m888dc03fed3d",
    "m8bf9b9c1a6d7",
+   "m8bfb68e08d82",
    "m8c3a71d5f155",
    "m8ccab544d657",
    "m8d109fc433ba",
@@ -1797,9 +1803,11 @@
    "m9400563e920e",
    "m942746d13487",
    "m94e4648a33c5",
+   "m970b0a8f222c",
    "m9962c931f29c",
    "m9997cdcfa22c",
    "m99ab09abb0e0",
+   "m9a40586a394f",
    "m9c62593019e3",
    "m9c69113bb35c",
    "m9c7e9964a20f",
@@ -1889,8 +1897,10 @@
    "md18f83c84a9d",
    "md282cbd1786f",
    "md32042723376",
+   "md3bf56499258",
    "md3c635d95873",
    "md44132e0e86c",
+   "md49713763dd2",
    "md4d540079c56",
    "md5c01ecfc0bb",
    "md5fcce5f6850",
@@ -1954,6 +1964,7 @@
    "mf8e14efeba6c",
    "mf90cc92d0d3e",
    "mf97600c6f53e",
+   "mfc1be6a312c7",
    "mfcb9babb2811",
    "mfd30ae441b46",
    "mfda83a1afc26",
@@ -8923,43 +8934,44 @@
    {
     "id": "me1d19e449c41",
     "title": "通用大语言模型用于心理健康支持：在线讨论的混合方法分析",
-    "original_title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions",
-    "summary": "研究分析2022—2024年Reddit心理健康社区3142条帖文评论，考察用户如何描述使用ChatGPT等通用大语言模型获得心理健康支持。通过主题建模与混合主题分析，识别其使用模式及将生成式AI负责任整合入心理保健的启示。",
-    "url": "https://www.jmir.org/article/view/jmir_v28i1e102790",
+    "original_title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions.",
+    "summary": "该研究采用混合方法文本分析，考察2022年11月至2024年11月三个在线社区中用户如何描述使用通用大语言模型获取心理健康支持。研究旨在识别将生成式AI负责任地融入心理健康照护的启示。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253196/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1d19e449c41",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1d19e449c41.html",
-    "source_name": "Journal of Medical Internet Research",
-    "venue": "Journal of Medical Internet Research",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Internet Res",
     "published_at": "2026-12-29T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "paper",
-    "score": 92.7,
+    "score": 93.0,
     "score_label": "编辑精选",
     "tags": [
      "临床推理与决策支持",
      "同行评议研究",
-     "大语言模型",
-     "生成式模型"
+     "Journal Article",
+     "大语言模型"
     ]
    },
    {
     "id": "m82df886762f9",
-    "title": "大语言模型基于放射学报告诊断肝脏局灶性病变：系统综述与Meta分析",
-    "original_title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis",
-    "summary": "系统检索6个数据库并纳入7项研究，评估大语言模型解读文本放射学报告诊断局灶性肝病变的表现，并与人类读者及辅助流程比较。探索性双变量随机效应Meta分析补充估计肝细胞癌、总体恶性肿瘤及非肝细胞癌恶性肿瘤诊断表现。",
-    "url": "https://www.jmir.org/article/view/jmir_v28i1e104270",
+    "title": "大语言模型基于放射学报告诊断局灶性肝病变的表现：系统综述与Meta分析",
+    "original_title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
+    "summary": "该系统综述与Meta分析评估大语言模型通过文本放射学报告诊断局灶性肝病变的性能，并比较其与人类读者及辅助流程的表现。共纳入7项研究，采用叙述性综合及探索性双变量随机效应Meta分析，为肝细胞癌、总体恶性肿瘤和非肝细胞癌恶性肿瘤提供补充估计。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253192/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m82df886762f9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m82df886762f9.html",
-    "source_name": "Journal of Medical Internet Research",
-    "venue": "Journal of Medical Internet Research",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Internet Res",
     "published_at": "2026-12-29T00:00:00Z",
-    "group": "医学影像与计算病理",
+    "group": "临床推理与决策支持",
     "type": "paper",
-    "score": 81.7,
+    "score": 82.1,
     "score_label": "期刊论文",
     "tags": [
-     "医学影像与计算病理",
+     "临床推理与决策支持",
      "荟萃分析",
+     "Journal Article",
      "大语言模型"
     ]
    },
@@ -10381,14 +10393,14 @@
    },
    {
     "id": "m624c4befc773",
-    "title": "机械通气患者胸部X光序列预测氧合分级转变：可解释机器学习的放射组学特征分析",
-    "original_title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning",
-    "summary": "该回顾性单中心研究纳入机械通气超过48小时的ICU患者，利用仰卧前后位胸片提取放射组学特征，结合可解释机器学习预测氧合分级（PF比值）的临床意义转变。研究还分析哪些特征和肺区对预测贡献最大。",
-    "url": "https://medinform.jmir.org/2026/1/e107425/",
+    "title": "机械通气患者胸部X线序列预测氧合类别转变：可解释机器学习的影像组学特征分析",
+    "original_title": "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning.",
+    "summary": "这项回顾性单中心研究纳入ICU机械通气超过48小时的患者，将仰卧位胸片与24小时内获取的氧合指数（PF比值）配对，并采用三种解剖分区策略提取影像组学特征。研究旨在判断胸片序列的影像组学特征能否预测有临床意义的氧合类别转变，并识别贡献最大的特征和肺区。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253225/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m624c4befc773",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m624c4befc773.html",
-    "source_name": "JMIR Medical Informatics",
-    "venue": "JMIR Medical Informatics",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Med Inform",
     "published_at": "2026-12-29T00:00:00Z",
     "group": "医学影像与计算病理",
     "type": "paper",
@@ -10397,8 +10409,8 @@
     "tags": [
      "医学影像与计算病理",
      "外部验证研究",
-     "深度学习",
-     "机器学习"
+     "Journal Article",
+     "深度学习"
     ]
    },
    {
@@ -10550,15 +10562,15 @@
    },
    {
     "id": "m19b53182b8a8",
-    "title": "中国山东省发热伴血小板减少综合征的空间驱动因素分析与风险区构建",
-    "original_title": "Spatial drivers analysis and risk zone construction of severe fever with thrombocytopenia syndrome in Shandong Province, China",
-    "summary": "研究收集2020—2024年山东省SFTS病例及气候、地理、社会经济和家畜因素，利用地理探测器和机器学习模型筛选驱动因素并预测空间风险分布。结果显示病例数从2020年708例升至2024年1657例，主要集中于4—10月，共16个驱动因素纳入模型分析。",
-    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014930",
+    "title": "Spatial drivers analysis and risk zone construction of severe fever with thrombocytopenia syndrome in Shandong Province, China.",
+    "original_title": "Spatial drivers analysis and risk zone construction of severe fever with thrombocytopenia syndrome in Shandong Province, China.",
+    "summary": "The SFTS risk zone continues to expand, influenced by both internal provincial factors and potentially inter-provincial transmission.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253452/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19b53182b8a8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19b53182b8a8.html",
-    "source_name": "PLOS Neglected Tropical Diseases",
-    "venue": "PLOS Neglected Tropical Diseases",
-    "published_at": "2026-12-29T14:00:00Z",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS Negl Trop Dis",
+    "published_at": "2026-12-29T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "paper",
     "score": 59.2,
@@ -10566,19 +10578,20 @@
     "tags": [
      "临床推理与决策支持",
      "同行评议研究",
+     "Journal Article",
      "机器学习"
     ]
    },
    {
     "id": "m5605088c8740",
-    "title": "AI用于肺动脉高压无创诊断：系统评价与贝叶斯网络荟萃分析",
-    "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis",
-    "summary": "该系统评价与贝叶斯网络荟萃分析比较常规及AI增强影像无创诊断肺动脉高压的敏感度和特异度。纳入接受右心导管检查的成人研究，联合估计敏感度与特异度并进行排序。",
-    "url": "https://www.jmir.org/article/view/jmir_v28i1e109329",
+    "title": "AI用于肺动脉高压无创诊断：系统综述与贝叶斯网络荟萃分析",
+    "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+    "summary": "该系统综述与贝叶斯网络荟萃分析比较传统影像与AI增强影像（超声心动图、CT/CT肺动脉造影、心血管磁共振、AI胸片及多模态融合）诊断肺动脉高压的敏感度和特异度。研究以右心导管检查为参照，纳入成人诊断数据，并评估验证方法、偏倚风险和证据质量。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253593/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5605088c8740",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5605088c8740.html",
-    "source_name": "Journal of Medical Internet Research",
-    "venue": "Journal of Medical Internet Research",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Internet Res",
     "published_at": "2026-12-29T00:00:00Z",
     "group": "医学影像与计算病理",
     "type": "paper",
@@ -10587,27 +10600,29 @@
     "tags": [
      "医学影像与计算病理",
      "荟萃分析",
+     "Journal Article",
      "人工智能"
     ]
    },
    {
     "id": "m32637da075f6",
-    "title": "比较美国成年人对COVID-19视频中AI虚拟人与真人讲者的评价：随机实验",
-    "original_title": "Comparing US Adult Evaluations of AI Avatars and Human Speakers in COVID-19 Videos: Randomized Experiment",
-    "summary": "随机实验将903名美国成年人分配观看由AI写实虚拟人、AI动画虚拟人或真人讲者传递的两段COVID-19疫苗视频。参与者评价讲者、视频喜爱度、可信度及感知有效性。",
-    "url": "https://ai.jmir.org/2026/1/e111392/",
+    "title": "比较美国成年人对COVID-19视频中AI虚拟形象与真人讲述者的评价：随机实验",
+    "original_title": "Comparing US Adult Evaluations of AI Avatars and Human Speakers in COVID-19 Videos: Randomized Experiment.",
+    "summary": "该随机实验将903名美国成年人随机分配观看由AI生成写实虚拟形象、AI动画风格虚拟形象或真人讲述者传递的两条新冠疫苗接种视频。参与者对讲述者、视频喜爱度、可信度和感知有效性等结果进行评价。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253586/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m32637da075f6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m32637da075f6.html",
-    "source_name": "JMIR AI",
+    "source_name": "PubMed 期刊论文",
     "venue": "JMIR AI",
     "published_at": "2026-12-29T00:00:00Z",
     "group": "卫生系统与健康政策",
     "type": "paper",
-    "score": 76.7,
+    "score": 81.5,
     "score_label": "期刊论文",
     "tags": [
      "卫生系统与健康政策",
      "随机试验",
+     "Journal Article",
      "生成式模型"
     ]
    },
@@ -10920,6 +10935,336 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "md3bf56499258",
+    "title": "利用生成式AI和虚拟筛选对类药化学空间进行进化式探索",
+    "original_title": "Evolutionary Exploration of Drug-like Chemical Space Utilizing Generative AI and Virtual Screening.",
+    "summary": "研究提出结合分子生成AI、基于反应的亚结构搜索和迭代模型微调的进化算法框架，用于高效探索超大化学片段空间，并与大规模虚拟筛选结合。该方法从Enamine按需合成空间（约10^14个化合物）中识别靶点特异性候选分子，并成功发现和生化验证了μ阿片受体的pH特异性配体。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253461/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md3bf56499258",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md3bf56499258.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Chem Inf Model",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 88.8,
+    "score_label": "编辑精选",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "mfc1be6a312c7",
+    "title": "中国AI赋能远程会诊排程框架的真实世界实施与运行评估",
+    "original_title": "Real-World Implementation and Operational Evaluation of an AI-Enabled Teleconsultation Scheduling Framework in China.",
+    "summary": "研究开发了融合注意力机制的LSTM会诊时长预测模型，并在河南省远程医学中心实施AI赋能的排程框架，基于10个月14,736条远程会诊记录进行分析。框架在前7个月数据上训练，后3个月用于常规排程评估，并比较多种预测模型性能及AI与非AI排程场景的成本。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253213/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfc1be6a312c7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfc1be6a312c7.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Telemed J E Health",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 83.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m21487f6349c3",
+    "title": "比较机器学习模型利用大规模超声心动图数据预测主动脉瓣狭窄进展",
+    "original_title": "Comparison of machine learning models for predicting aortic stenosis progression using large-scale echocardiographic data.",
+    "summary": "该回顾性队列研究纳入11,378例轻至中度主动脉瓣狭窄患者的21,810次超声心动图检查，训练七种机器学习模型预测5年内进展为重度主动脉瓣狭窄。在留出测试集中ROC-AUC为0.850–0.880、PR-AUC为0.766–0.819，CatBoost、LightGBM和XGBoost间差异无统计学意义。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253405/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m21487f6349c3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m21487f6349c3.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 79.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m9a40586a394f",
+    "title": "基于深度学习从颌骨解剖预测三维牙弓形态用于修复规划",
+    "original_title": "Deep learning-based prediction of three-dimensional dental arch morphology from jawbone anatomy for prosthodontic planning.",
+    "summary": "该研究利用185例有牙患者的锥形束CT数据，以去除牙后的下颌骨模型预测14颗下颌牙的三维牙冠质心位置，并比较PointNet与3D CNN。PointNet的平均三维欧氏误差为3.096 mm，显著低于3D CNN的7.359 mm。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253147/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a40586a394f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a40586a394f.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Prosthodont",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 78.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m642a4a4b232f",
+    "title": "可解释多视图深度学习揭示病毒感染期间可转移的m6A改变特征及新型m6A调控因子",
+    "original_title": "Interpretable Multi-View Deep Learning Revealed Transferable m6A Alteration Signatures and Novel m6A Regulators During Virus Infection.",
+    "summary": "研究基于九种病毒的表观转录组数据开发VAM6A深度学习框架，分析并预测病毒感染中的宿主m6A改变，发现跨病毒可转移的m6A模式。模型解释与基序分析优先筛选出候选调控蛋白RBM5，并经实验验证其与m6A去甲基化酶FTO和ALKBH5相互作用。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253473/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m642a4a4b232f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m642a4a4b232f.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Adv Sci (Weinh)",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 75.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m5219c1230d00",
+    "title": "通过参与式行动研究在医疗保健中实施伦理AI：教育干预研究",
+    "original_title": "Implementing Ethical AI in Health Care Through Participatory Action Research: Educational Intervention Study.",
+    "summary": "该研究在教育型医疗机构开展两周期参与式行动研究，基于国际伦理AI框架识别5个部门45名利益相关者的伦理挑战，并对38人实施需求导向培训干预。定量与定性数据经三角验证，结果部分报告伦理AI知识正确应答比例的前后变化，具体数值未完整显示。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253503/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5219c1230d00",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5219c1230d00.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Med Educ",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "AI 安全、伦理与治理",
+    "type": "paper",
+    "score": 75.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "AI 安全、伦理与治理",
+     "队列研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m49d241700e23",
+    "title": "ChiralRTlib：具有标准化负数据、可用于机器学习的手性分离预测数据库",
+    "original_title": "ChiralRTlib: A Machine-Learning-Ready Database for Chiral Separation Prediction with Standardized Negative Data.",
+    "summary": "研究报道ChiralRTlib，一个在四种常用手性固定相标准化条件下采集、含12,642对对映体药物的机器学习就绪数据集，并开发了加入手性描述符的Chemprop图神经网络ChiralCP。ChiralCP在四种手性柱上表现稳健且持续优于基线模型，负数据组成显著影响性能，中等相似性负样本泛化最强。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253455/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m49d241700e23",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m49d241700e23.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Anal Chem",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 74.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "图神经网络"
+    ]
+   },
+   {
+    "id": "m693d61b9ba49",
+    "title": "Computational optimization of functionally graded porous dental implants using patient-specific finite element analysis and artificial intelligence.",
+    "original_title": "Computational optimization of functionally graded porous dental implants using patient-specific finite element analysis and artificial intelligence.",
+    "summary": "Stiffness mismatch between titanium dental implants and mandibular bone causes nonuniform load transfer and stress shielding.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253579/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m693d61b9ba49",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m693d61b9ba49.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Comput Methods Biomech Biomed Engin",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 74.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m970b0a8f222c",
+    "title": "Research on bearing fault diagnosis method based on chaos similarity combined with ensemble learning.",
+    "original_title": "Research on bearing fault diagnosis method based on chaos similarity combined with ensemble learning.",
+    "summary": "Failure to promptly detect motor bearing faults can lead to equipment shutdown.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253420/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m970b0a8f222c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m970b0a8f222c.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 70.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m73d6be72693e",
+    "title": "Widespread presence of functional NLSs across archaeal proteomes suggests the preexistence of an importin-NLS recognition network.",
+    "original_title": "Widespread presence of functional NLSs across archaeal proteomes suggests the preexistence of an importin-NLS recognition network.",
+    "summary": "Collectively, this study demonstrated the immense power of protein language models to rescue highly divergent SLiMs from noise, providing evidence for the widespread presence of functional NLSs in archaea and identifying the putative evolutionary precursor of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253382/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73d6be72693e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73d6be72693e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Proc Natl Acad Sci U S A",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 70.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m8bfb68e08d82",
+    "title": "Global Modulation and Locally Adaptive Fusion for Pediatric Short-Duration PET Image Restoration Toward Sedation-Free Imaging.",
+    "original_title": "Global Modulation and Locally Adaptive Fusion for Pediatric Short-Duration PET Image Restoration Toward Sedation-Free Imaging.",
+    "summary": "Short-duration positron emission tomography (PET) imaging is particularly important for pediatric patients, who often struggle to remain still during long scan durations, leading to motion artifacts.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253493/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8bfb68e08d82",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8bfb68e08d82.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "IEEE J Biomed Health Inform",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 69.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "多中心研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "md49713763dd2",
+    "title": "Development and validation of an explainable machine learning model for early functional voice dysfunction after thyroid surgery.",
+    "original_title": "Development and validation of an explainable machine learning model for early functional voice dysfunction after thyroid surgery.",
+    "summary": "The model showed predictive potential for POD2 acoustic dysfunction.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253581/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md49713763dd2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md49713763dd2.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ann Med",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 69.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "前瞻性多中心研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m188ef0b83fb6",
+    "title": "Reduced Signal Complexity in Awake Resting-State EEG as a Putative Biomarker of Focal Epilepsy.",
+    "original_title": "Reduced Signal Complexity in Awake Resting-State EEG as a Putative Biomarker of Focal Epilepsy.",
+    "summary": "Source-space complexity and power-based features identify biologically meaningful regional abnormalities in TLE, offering parcel-level localization not achievable with sensor-space analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253284/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m188ef0b83fb6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m188ef0b83fb6.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Clin Neurophysiol",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 65.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m3d19a6c62627",
+    "title": "MMUDA: A Collaborative Multi-Channel Multi-Source Unsupervised Domain Adaptation Framework for Sleep Staging.",
+    "original_title": "MMUDA: A Collaborative Multi-Channel Multi-Source Unsupervised Domain Adaptation Framework for Sleep Staging.",
+    "summary": "Sleep staging based on polysomnography is a fundamental task in sleep medicine, and deep learning models trained on large annotated datasets have achieved promising results; however, domain shift across datasets significantly limits their generalization and h…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253492/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d19a6c62627",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d19a6c62627.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "IEEE J Biomed Health Inform",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 65.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "队列研究",
+     "Journal Article",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m2e850258041d",
+    "title": "Altered co-expression patterns of mitochondrial ribosomal large subunit genes are associated with Alzheimer's disease.",
+    "original_title": "Altered co-expression patterns of mitochondrial ribosomal large subunit genes are associated with Alzheimer's disease.",
+    "summary": "Mitochondrial ribosomes (mitoribosomes) synthesize proteins within mitochondria.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253406/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e850258041d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e850258041d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 59.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
