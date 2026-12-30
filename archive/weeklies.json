@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T01:05:14Z",
+ "updated_at": "2026-12-30T01:10:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T01:05:14Z",
+   "generated_at": "2026-12-30T01:10:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 438 条；从当前候选池保留的 438 条中精选 20 条，覆盖 7 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 438,
@@ -23,7 +23,7 @@
     "groups": 7,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 150
+    "sources_ok": 149
    },
    "sections": [
     {
@@ -10565,9 +10565,9 @@
    },
    {
     "id": "m19b53182b8a8",
-    "title": "Spatial drivers analysis and risk zone construction of severe fever with thrombocytopenia syndrome in Shandong Province, China.",
+    "title": "中国山东省发热伴血小板减少综合征空间驱动因素分析与风险区构建",
     "original_title": "Spatial drivers analysis and risk zone construction of severe fever with thrombocytopenia syndrome in Shandong Province, China.",
-    "summary": "The SFTS risk zone continues to expand, influenced by both internal provincial factors and potentially inter-provincial transmission.",
+    "summary": "研究收集山东省2020—2024年SFTS病例及气候、地理、社会经济和牲畜因素，筛选16个驱动因素并用MaxEnt和随机森林预测风险分布。病例数从708例升至1657例，主要集中在4—10月，高风险区主要位于中部、东部和东南部。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253452/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19b53182b8a8",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19b53182b8a8.html",
@@ -11206,9 +11206,9 @@
    },
    {
     "id": "m188ef0b83fb6",
-    "title": "Reduced Signal Complexity in Awake Resting-State EEG as a Putative Biomarker of Focal Epilepsy.",
+    "title": "清醒静息态EEG信号复杂性降低作为局灶性癫痫的潜在生物标志物",
     "original_title": "Reduced Signal Complexity in Awake Resting-State EEG as a Putative Biomarker of Focal Epilepsy.",
-    "summary": "Source-space complexity and power-based features identify biologically meaningful regional abnormalities in TLE, offering parcel-level localization not achievable with sensor-space analysis.",
+    "summary": "该研究分析颞叶癫痫患者与健康对照的128通道静息态EEG，发现患者delta功率升高、alpha功率降低，且癫痫相关脑区信号复杂度显著下降。机器学习分类显示联合特征AUC为0.747，提示源空间复杂度与功率特征可识别TLE的区域性异常。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253284/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m188ef0b83fb6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m188ef0b83fb6.html",
@@ -11228,9 +11228,9 @@
    },
    {
     "id": "m3d19a6c62627",
-    "title": "MMUDA: A Collaborative Multi-Channel Multi-Source Unsupervised Domain Adaptation Framework for Sleep Staging.",
+    "title": "MMUDA：用于睡眠分期的协同多通道多源无监督域适应框架",
     "original_title": "MMUDA: A Collaborative Multi-Channel Multi-Source Unsupervised Domain Adaptation Framework for Sleep Staging.",
-    "summary": "Sleep staging based on polysomnography is a fundamental task in sleep medicine, and deep learning models trained on large annotated datasets have achieved promising results; however, domain shift across datasets significantly limits their generalization and h…",
+    "summary": "研究提出MMUDA框架，通过多尺度时间编码、通道重校准、源-源/源-目标MMD及监督对比学习，学习域不变EEG-EOG表征。在五个公开睡眠数据集上，MMUDA取得最佳平均准确率77.49%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253492/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d19a6c62627",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d19a6c62627.html",
@@ -11250,9 +11250,9 @@
    },
    {
     "id": "m2e850258041d",
-    "title": "Altered co-expression patterns of mitochondrial ribosomal large subunit genes are associated with Alzheimer's disease.",
+    "title": "线粒体核糖体大亚基基因共表达模式改变与阿尔茨海默病相关",
     "original_title": "Altered co-expression patterns of mitochondrial ribosomal large subunit genes are associated with Alzheimer's disease.",
-    "summary": "Mitochondrial ribosomes (mitoribosomes) synthesize proteins within mitochondria.",
+    "summary": "该研究分析两个独立数据集发现，线粒体大核糖体蛋白（MRPL）基因在阿尔茨海默病相关数据集中表达模式改变，基因间协同表达受损。其中MRPL17-MRPL42基因对在多种数据集与机器学习模型中表现出一致的判别能力，提示其共表达改变与AD分子改变相关。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253406/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e850258041d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e850258041d.html",
@@ -11274,7 +11274,7 @@
     "id": "m19ab2fc025b9",
     "title": "胡大一：说说肌痛——他汀类药物的副作用",
     "original_title": "胡大一：说说肌痛——他汀类药物的副作用",
-    "summary": "胡大一大夫 2026-12-30 07:46 河北 服用他汀后如发生无其他明确原因可解释的骨骼肌（如我们四肢的肌肉）疼痛和疲乏无力，应警惕他汀的副作用。遇到这种情况，应及时到医院，明确肌痛的原因。 横纹肌受到损伤时，可能会使它含有的肌酸激酶释放入血液，取血检验会发现肌酸激酶增高。 他汀引发肌痛可能有以下三种情况。 1. 有肌痛、乏力，但验血肌酸激酶不高。停用他汀，肌痛消失，再服他汀，肌痛又出现。 2. 肌痛、乏力，同时肌酸激酶增高。如升高至化验单上的正常上限5倍或更高，应停药，待血肌酸激酶水平恢复正常后，可再改他…",
+    "summary": "文章指出服用他汀后出现不明原因肌痛乏力应警惕副作用，并根据肌酸激酶水平区分单纯肌痛、肌酸激酶升高及罕见横纹肌溶解。同时列出高龄、肾功能不全、多药合用等高危因素，强调肌病风险与剂量相关，建议用药前后监测肌酸激酶。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=1&sn=855522710184edb5409f808799dddb5e",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19ab2fc025b9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19ab2fc025b9.html",
@@ -11294,7 +11294,7 @@
     "id": "ma032231b8fbc",
     "title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
     "original_title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
-    "summary": "赵水平 2026-12-30 07:46 河北 以下文章来源于：赵水平 赵水平 血脂研究临床37年，主编出版国内首部临床血脂学，长期致力于血脂知识推广与普及。 围术期他汀证据背后的冷静思考 2004 年意大利学者观察到一个有意思的现象：做冠脉介入手术，也就是大家常说的PC 围术期他汀证据背后的冷静思考 2004 年意大利学者观察 到 一个有意思的现象：做冠脉介入手术，也就是大家常说的 PCI、放支架之前，如果提前用上 大剂量的 阿托伐他汀，好像能减轻手术带来的心肌损伤 和并发症 。顺着这个线索，他们陆续开展了一连…",
+    "summary": "文章回顾支架术前大剂量他汀预处理的证据：小样本单中心试验及荟萃分析显示可降低围术期心梗和30天不良心脏事件。但研究来源单一、样本量不足，证据尚不足以支持其成为常规临床措施。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=2&sn=5766fa2f8db0e1f3d5188ba39e045710",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma032231b8fbc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma032231b8fbc.html",
@@ -11314,7 +11314,7 @@
     "id": "m5be5b5f295bc",
     "title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
     "original_title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
-    "summary": "胡大一谈医说病 2026-12-30 07:46 河北 极目新闻通讯员 杨玉玲 12月26日，国内著名心血管病专家胡大一教授携手北京知名精神心理专家莅临武汉市武昌医院，开展双心模式联合坐诊，以“双心同治”守护江城百姓身心健康。据了解，两位专家此前多次来院坐诊、带教查房，把心血管诊疗与情绪心理干预放上同一张诊台。 胡大一教授在坐诊 年过七旬的刘婆婆（化姓）在家属的陪同下，向专家们诉说着自己的困扰。她说，自己做完心脏搭桥手术后，血压忽高忽低，睡眠不佳，而且十分焦虑。有高脂血症的她，原本一个月打两次降脂针，因为体重掉得…",
+    "summary": "胡大一教授与精神心理专家在武汉市武昌医院开展双心联合坐诊，对心血管病患者同时进行心脏和情绪心理干预。医院借此推动双心模式常态化，将诊疗延伸至预防、康复和随访。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=3&sn=2e7948710f66de91aae0eca607f8d1ac",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5be5b5f295bc",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5be5b5f295bc.html",
