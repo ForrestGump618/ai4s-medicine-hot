@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T18:10:21Z",
+ "updated_at": "2026-12-30T18:20:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T18:10:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 601 条；从当前候选池保留的 601 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T18:20:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 602 条；从当前候选池保留的 602 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 601,
+    "new_items": 602,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2022,6 +2022,7 @@
    "mc9bd2db72667",
    "mca16392d2eda",
    "mcb408916cd47",
+   "mcb5feae39e2b",
    "mcb68d9cf7dfa",
    "mcc06f19f7f18",
    "mcc0f146e3cfc",
@@ -14978,6 +14979,27 @@
     "tags": [
      "分子与药物设计",
      "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mcb5feae39e2b",
+    "title": "医学期刊 NEJM AI 将 AI 检查纳入同行评审标准流程",
+    "original_title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+    "summary": "从2027年起，NEJM AI 将只要求一位外部审稿人而非两位，并把 AI 辅助编辑检查设为同行评审的标准环节，以应对投稿激增、审稿人不足的状况。AI 工具可标记错误但不得提出建议，所有决定仍由人类编辑做出。",
+    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb5feae39e2b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb5feae39e2b.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-30T18:17:47Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
      "人工智能"
     ]
    }
