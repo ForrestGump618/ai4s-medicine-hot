@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T14:20:19Z",
+ "updated_at": "2026-12-30T14:30:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T14:20:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 557 条；从当前候选池保留的 557 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T14:30:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 558 条；从当前候选池保留的 558 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 557,
+    "new_items": 558,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2031,6 +2031,7 @@
    "mdf1e256a60bf",
    "mdfef47ee9f54",
    "me05e6934d840",
+   "me06d418a1bf3",
    "me0af63c0f316",
    "me1d19e449c41",
    "me2258c868232",
@@ -13985,6 +13986,27 @@
     "score_label": "预印本",
     "tags": [
      "药物发现与药理",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "me06d418a1bf3",
+    "title": "MyoSeg：肌管三维分割与定量形态学分析的自动化框架",
+    "original_title": "MyoSeg: An automated framework for 3D segmentation and quantitative morphometric analysis of myotubes",
+    "summary": "MyoSeg是集成细胞与肌核分割的深度学习框架，可从荧光显微镜z轴堆栈中区分肌管与成肌细胞，量化肌管直径、长度、体积及核数。经C2C12分化3天和5天手动标注验证，能检出融合指数及肌管尺寸随分化的形态变化。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777001v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me06d418a1bf3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me06d418a1bf3.html",
+    "source_name": "bioRxiv · Cell Biology",
+    "venue": "bioRxiv · Cell Biology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 50.0,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
      "预印本（未经同行评议）",
      "人工智能"
     ]
