@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T18:20:17Z",
+ "updated_at": "2026-12-30T18:30:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T18:20:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 602 条；从当前候选池保留的 602 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T18:30:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 604 条；从当前候选池保留的 604 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 602,
+    "new_items": 604,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1646,6 +1646,7 @@
    "m21487f6349c3",
    "m21b3fe26255d",
    "m21caaf5e3992",
+   "m2246c07a83a6",
    "m234ef5dd8c8a",
    "m24338f1438ef",
    "m24a31cee5157",
@@ -1891,6 +1892,7 @@
    "m88a0a7502aaa",
    "m898a0516eef5",
    "m8b7d4052665c",
+   "m8bd4ce2f8800",
    "m8bf9b9c1a6d7",
    "m8bfb68e08d82",
    "m8c3a71d5f155",
@@ -15001,6 +15003,50 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m8bd4ce2f8800",
+    "title": "基于智能手机的人工智能工具鉴定尼日利亚奥卡医学重要有瓣蝇类",
+    "original_title": "Smartphone-based Artificial Intelligence Tools for Identification of Medically Important Calyptrate Flies in Awka, Nigeria",
+    "summary": "研究比较iNaturalist与Google Gemini用智能手机照片鉴定尼日利亚奥卡100只有瓣蝇；iNaturalist种级鉴定率更高（24% vs 9%），Gemini属级更高（70% vs 30%）。但两者均受占样本65%的铜绿蝇影响，总体准确率均未超过30%。",
+    "url": "https://doi.org/10.64898/2026.12.08.772305",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8bd4ce2f8800",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8bd4ce2f8800.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 74.6,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "多模态模型"
+    ]
+   },
+   {
+    "id": "m2246c07a83a6",
+    "title": "从模型平均到深度学习：重症监护中阿莫西林的精准给药",
+    "original_title": "From model averaging to deep learning: precision dosing of amoxicillin in intensive care",
+    "summary": "研究基于模拟数据比较群体药动学模型平均、XGBoost及神经网络/LSTM/SMINN等后验精准给药方法对阿莫西林AUC、Cmax、Cmin的预测。模型平均与直接终点法误差为4–20%，时间序列法多数略低但有时更优；SMINN可估计主要PK参数，准确度更高、偏倚更小。",
+    "url": "https://doi.org/10.64898/2026.12.18.775225",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2246c07a83a6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2246c07a83a6.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 67.0,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "深度学习",
+     "机器学习"
     ]
    }
   ]
