@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T22:35:37Z",
+ "updated_at": "2026-12-30T22:40:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T22:35:37Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 669 条；从当前候选池保留的 669 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-30T22:40:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 670 条；从当前候选池保留的 670 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 669,
+    "new_items": 670,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -2028,6 +2028,7 @@
    "macbe1e6eb7f5",
    "mad0d7611b07d",
    "mad70934aa4c2",
+   "madd47d731403",
    "mae6e60116454",
    "mae8f348c1a74",
    "maeb4ea31288e",
@@ -16451,9 +16452,9 @@
    },
    {
     "id": "m287e2db52af3",
-    "title": "Prognostic Value of Infarct Tissue Morphology After ST-Segment Elevation Myocardial Infarction.",
+    "title": "ST段抬高型心肌梗死后梗死组织形态学的预后价值",
     "original_title": "Prognostic Value of Infarct Tissue Morphology After ST-Segment Elevation Myocardial Infarction.",
-    "summary": "In this study, infarct tissue morphology on LGE images provided incremental prognostic information beyond clinical and conventional cardiac MRI variables in an independent validation cohort, suggesting potential utility for refined risk stratification.",
+    "summary": "研究评估深度学习提取的梗死核心、微血管阻塞和梗死周边区形态特征在临床及常规心脏MRI变量之外的增量预后价值。纳入中国4中心再灌注STEMI患者（推导队列1118例、验证队列893例），主要终点为MACE。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43257607/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m287e2db52af3",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m287e2db52af3.html",
@@ -16473,9 +16474,9 @@
    },
    {
     "id": "mee8d56bc256e",
-    "title": "How account-level conditions are associated with visibility and interaction efficiency of intangible cultural heritage creators on Bilibili.",
+    "title": "哔哩哔哩非遗创作者账号层面条件与可见度及互动效率的关联",
     "original_title": "How account-level conditions are associated with visibility and interaction efficiency of intangible cultural heritage creators on Bilibili.",
-    "summary": "Research on the dissemination of intangible cultural heritage (ICH) through short videos has largely focused on individual videos.",
+    "summary": "研究分析112个B站非遗账号及9896个视频，从身份、内容和运营三维度构建账号条件，用fsQCA识别高可见度与高互动效率的组态。高可见度组态均含发布跨度；高互动效率探索性组态均含更强内容组织与更低月均发布频率。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43257903/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mee8d56bc256e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mee8d56bc256e.html",
@@ -16495,9 +16496,9 @@
    },
    {
     "id": "me3eed1ae51aa",
-    "title": "Revisiting cancer genomes with T2T-aware somatic variant calling",
+    "title": "基于T2T参考基因组的体细胞变异检测重访癌症基因组",
     "original_title": "Revisiting cancer genomes with T2T-aware somatic variant calling",
-    "summary": "A more complete human reference genome could reveal somatic mutations missed in existing cancer sequencing data, but established callers and filters require validation and recalibration for this reference.",
+    "summary": "研究将SNV、indel和SV体细胞检测流程适配T2T CHM13组装，并用机器学习优化以提升基准支持变异的判别。与GRCh38流程相比，T2T适配流程可回收额外可靠变异，在肺癌、卵巢癌和子宫癌WGS中约占额外编码变异的2-10%。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774085v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me3eed1ae51aa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me3eed1ae51aa.html",
@@ -16516,9 +16517,9 @@
    },
    {
     "id": "mde1cea75148f",
-    "title": "Novel Decorin-CreERT2 Mouse Lines for Lineage Tracing of Aortic Adventitial Fibroblasts",
+    "title": "用于主动脉外膜成纤维细胞谱系示踪的新型Decorin-CreERT2小鼠品系",
     "original_title": "Novel Decorin-CreERT2 Mouse Lines for Lineage Tracing of Aortic Adventitial Fibroblasts",
-    "summary": "Adventitial fibroblasts have been implicated in aortic biology and pathophysiology, but their fate and contributions to aortic aneurysm and dissection remain poorly understood, partly because existing fibroblast-targeting Cre driver lines also label subsets o…",
+    "summary": "研究基于Dcn在主动脉成纤维细胞高表达、平滑肌细胞低表达，构建P2A和IRES两种可诱导Dcn-CreERT2小鼠品系并交配Rosa26-Ai14报告鼠。两品系谱系标记主要位于主动脉外膜，且不与平滑肌标志物MYH11共定位，为外膜成纤维细胞研究提供工具。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774851v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mde1cea75148f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mde1cea75148f.html",
@@ -16533,6 +16534,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "madd47d731403",
+    "title": "AI智能体如何改变医疗保健：Commure的Dhruv Parthasarathy访谈",
+    "original_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+    "summary": "访谈介绍Commure的AI智能体已撰写并发送70%的保险申诉，并探讨美国医疗支付流程中的低效与保险方限制。Dhruv认为首次把索赔做对比自动化随访电话更有价值，并谈及为何现在不会创办AI病历记录公司。",
+    "url": "https://latent.space/p/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/madd47d731403",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/madd47d731403.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-30T22:38:12Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态",
+     "科研智能体"
     ]
    }
   ]
