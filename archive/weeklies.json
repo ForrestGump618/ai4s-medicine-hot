@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T08:00:21Z",
+ "updated_at": "2026-12-30T08:03:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T08:00:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 514 条；从当前候选池保留的 514 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T08:03:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 517 条；从当前候选池保留的 517 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 514,
+    "new_items": 517,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1645,6 +1645,7 @@
    "m2e850258041d",
    "m301fdaca3304",
    "m30af4252c3f7",
+   "m31dfa431fdf9",
    "m31e518c45010",
    "m32637da075f6",
    "m32c4c52907bd",
@@ -1744,6 +1745,7 @@
    "m6058c7148128",
    "m607f193da6ce",
    "m60de961be0b9",
+   "m611297ab7a22",
    "m611800550629",
    "m62487e8c3cf9",
    "m624c4befc773",
@@ -1939,6 +1941,7 @@
    "mc1fb69e3247d",
    "mc2e5ea0e8cf1",
    "mc3024cd3e5d2",
+   "mc324913d2d96",
    "mc3722b288cbb",
    "mc3d330e5a1a4",
    "mc4626c00f20e",
@@ -13041,6 +13044,68 @@
      "预印本（未经同行评议）",
      "蛋白质语言模型",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m31dfa431fdf9",
+    "title": "Mibro推出Ciora超薄智能手表，融合日常时尚、健康与女性安全",
+    "original_title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
+    "summary": "Mibro推出面向女性的超薄智能手表Ciora，主打精致设计、舒适佩戴与日常健康。该产品将健康监测和个人安全功能融入日常风格。",
+    "url": "https://www.prnewswire.com/news-releases/mibro-introduces-ciora-an-ultra-slim-smartwatch-blending-everyday-style-wellness-and-safety-for-women-302975836.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m31dfa431fdf9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m31dfa431fdf9.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T08:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "news",
+    "score": 45.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "生理监测与数字健康",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m611297ab7a22",
+    "title": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
+    "original_title": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
+    "summary": "摩尔线程发布全国产化“庐山”工程，覆盖芯片设计、制造、封测到整机集群全链条。同场推出十余款GPU新品，包括96GB光追显卡MTT S180，端侧运行DeepSeek预填充性能最高达国际高端卡7倍。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=1&sn=2125f7ac420b9919cc3ff78afe23cc30",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m611297ab7a22",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m611297ab7a22.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-30T06:19:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mc324913d2d96",
+    "title": "突发：数学「大一统理论」或已被AI彻底攻克！",
+    "original_title": "突发：数学「大一统理论」或已被AI彻底攻克！",
+    "summary": "GitHub出现1816万行匿名数学证明，声称攻克黎曼猜想、朗兰兹互反律等难题，MIT数学家Sutherland的8项独立检查已有5项通过。证明作者身份及是否使用AI未获确认，外界猜测与Alpöge和Claude有关但无证据。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=2&sn=6f22b0ab2918515b6f4d3dac2850d4ae",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc324913d2d96",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc324913d2d96.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-30T06:19:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
