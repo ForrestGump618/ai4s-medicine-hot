@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T23:50:20Z",
+ "updated_at": "2026-12-31T00:00:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T23:50:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 675 条；从当前候选池保留的 675 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T00:00:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 676 条；从当前候选池保留的 676 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 675,
+    "new_items": 676,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 196
    },
    "sections": [
     {
@@ -1649,6 +1649,7 @@
    "m181aa8206d67",
    "m185b5f64646a",
    "m188ef0b83fb6",
+   "m18ce6048f284",
    "m1967e12e08c6",
    "m1981d3059649",
    "m19825ef8256f",
@@ -16667,6 +16668,28 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m18ce6048f284",
+    "title": "Kolmogorov-Arnold网络驱动的动态多尺度时频网络用于可解释癫痫发作预测",
+    "original_title": "Kolmogorov-Arnold Network-Driven Dynamic Multiscale Time-Frequency Network for Explainable Seizure Prediction.",
+    "summary": "研究提出KAN驱动的动态多尺度时频网络KSTFNet，通过自适应残差分解、双分支时频融合及跨尺度动态双向交互实现癫痫发作的端到端预测。该框架引入联合特征可视化与高效特征消融两种可解释性方法，以揭示局部特征响应并弥合深度学习“黑箱”与临床需求之间的差距。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257525/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m18ce6048f284",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m18ce6048f284.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int J Neural Syst",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 65.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
     ]
    }
   ]
