@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T07:10:22Z",
+ "updated_at": "2026-12-31T07:50:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T07:10:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 749 条；从当前候选池保留的 749 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T07:50:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 751 条；从当前候选池保留的 751 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 749,
+    "new_items": 751,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 8.8,
+     "heat": 8.6,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1999,6 +1999,7 @@
    "m90b8e35f7bd9",
    "m914410d098b5",
    "m926e4ad4b4ad",
+   "m9285ad2f5aa2",
    "m92be8ba66fc7",
    "m93995b477c99",
    "m93a728df2373",
@@ -2076,6 +2077,7 @@
    "madd47d731403",
    "mae6e60116454",
    "mae8f348c1a74",
+   "mae9bc2f4d797",
    "maeb4ea31288e",
    "maed919e9a760",
    "maeeff3627dd2",
@@ -18320,6 +18322,48 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mae9bc2f4d797",
+    "title": "边界、涌现与企业AI应用｜AI时代复杂组织架构读书会 第11期",
+    "original_title": "边界、涌现与企业AI应用｜AI时代复杂组织架构读书会 第11期",
+    "summary": "本期为“AI时代复杂组织架构”读书会第11期，聚焦多智能体演进下企业组织架构面临的系统性挑战。分享基于软件开发与业务管理实践，从连接宏观与微观的“介观”维度提出新组织形态与机制，旨在将AI带来的效率溢出转化为企业应对变化的能力。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739402&idx=2&sn=b90c0e39058127ff89ce6062bf70e674",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mae9bc2f4d797",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mae9bc2f4d797.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-31T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m9285ad2f5aa2",
+    "title": "2026年百篇顶刊文献综述复杂科学进展",
+    "original_title": "2026年百篇顶刊文献综述复杂科学进展",
+    "summary": "本文梳理2026年发表于Nature、Science系列等期刊的100篇复杂科学文献，围绕高阶网络与集体动力学、临界转变与可预测性、因果涌现与信息分解、人工智能与复杂系统四条主线展开。文章强调，本年度研究更关注重新审视既有理论的适用条件、解释能力与预测边界。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739402&idx=1&sn=fa039c07a9ed0a27b151a97b19eb8a66",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9285ad2f5aa2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9285ad2f5aa2.html",
+    "source_name": "微信公众号 · 集智俱乐部",
+    "venue": "微信公众号 · 集智俱乐部",
+    "published_at": "2026-12-31T06:30:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
