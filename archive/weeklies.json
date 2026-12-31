@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T13:50:20Z",
+ "updated_at": "2026-12-31T13:55:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T13:50:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 774 条；从当前候选池保留的 774 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T13:55:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 775 条；从当前候选池保留的 775 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 774,
+    "new_items": 775,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1672,6 +1672,7 @@
    "m1dddac8df05b",
    "m1e073504fac4",
    "m1e64874ec1d7",
+   "m1e77a1cb9b8a",
    "m1ed9680e56b0",
    "m1ef11d0545cb",
    "m1f9de5d3ca51",
@@ -18883,6 +18884,26 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m1e77a1cb9b8a",
+    "title": "NMPA受理万春医药VC005片NDA申请，系公司第三个自主研发1类创新药",
+    "original_title": "NDA Accepted by NMPA for Vcare PharmaTech's VC005 Tablets, the Company's Third Self-Developed Class 1 Innovative Drug",
+    "summary": "江苏万春医药提交的VC005片用于治疗中重度特应性皮炎的新药上市申请，已获国家药监局药品审评中心正式受理。该品种是公司第三个自主研发的1类创新药。",
+    "url": "https://www.prnewswire.com/news-releases/nda-accepted-by-nmpa-for-vcare-pharmatechs-vc005-tablets-the-companys-third-self-developed-class-1-innovative-drug-302976962.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1e77a1cb9b8a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1e77a1cb9b8a.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-31T13:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
