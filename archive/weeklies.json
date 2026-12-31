@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T17:35:14Z",
+ "updated_at": "2026-12-31T17:36:10Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T17:35:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 812 条；从当前候选池保留的 812 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T17:36:10Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 814 条；从当前候选池保留的 814 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 812,
+    "new_items": 814,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1751,6 +1751,7 @@
    "m36a65dd0cf65",
    "m36ee3bb7fc30",
    "m37073b75d3ee",
+   "m37186d919716",
    "m3770344fdf3a",
    "m379a5e31eed8",
    "m37f740617d47",
@@ -2328,6 +2329,7 @@
    "mefa37df4d6a7",
    "mefd72f7c788e",
    "mf0071dcadf58",
+   "mf0347fd1e79d",
    "mf03597310d4f",
    "mf0381121a3b9",
    "mf09daa29b22d",
@@ -19716,6 +19718,27 @@
     ]
    },
    {
+    "id": "m37186d919716",
+    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "original_title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "summary": "For decades, building fusion power plants required building stadium-sized structures.",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37186d919716",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37186d919716.html",
+    "source_name": "MIT News - Artificial intelligence",
+    "venue": "MIT News - Artificial intelligence",
+    "published_at": "2026-12-31T16:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 78.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "强化学习"
+    ]
+   },
+   {
     "id": "mf5e86456b229",
     "title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
     "original_title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
@@ -19735,6 +19758,27 @@
      "预印本（未经同行评议）",
      "大语言模型",
      "基础模型"
+    ]
+   },
+   {
+    "id": "mf0347fd1e79d",
+    "title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources–Based Data Portal: Mixed Methods Study",
+    "original_title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources–Based Data Portal: Mixed Methods Study",
+    "summary": "Access to distributed routine clinical data for research is challenged by fragmented systems, heterogeneous standards, and complex governance.",
+    "url": "https://humanfactors.jmir.org/2026/1/e103570/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf0347fd1e79d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf0347fd1e79d.html",
+    "source_name": "JMIR Human Factors",
+    "venue": "JMIR Human Factors",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 59.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "队列研究",
+     "人工智能"
     ]
    }
   ]
