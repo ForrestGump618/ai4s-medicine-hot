@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T06:30:16Z",
+ "updated_at": "2026-12-31T06:35:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T06:30:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 747 条；从当前候选池保留的 747 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T06:35:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 748 条；从当前候选池保留的 748 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 747,
+    "new_items": 748,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1770,6 +1770,7 @@
    "m4746670a61e3",
    "m478dbde7df48",
    "m48351465e072",
+   "m488267bbc399",
    "m48bd6b8d04aa",
    "m49ba8b6d1f60",
    "m49d241700e23",
@@ -18277,6 +18278,27 @@
      "医学影像与计算病理",
      "预印本（未经同行评议）",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m488267bbc399",
+    "title": "阿里发布全球第三图像模型与第一语音模型：Qwen Image 3.5和Qwen Audio 4，但不再开源",
+    "original_title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+    "summary": "阿里推出Qwen Image 3.5与Qwen Audio 4，前者在图像模型排名第三，后者在全球TTS模型排名第一。团队未公布训练细节，且不再默认开源权重。",
+    "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m488267bbc399",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m488267bbc399.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-31T06:33:49Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
