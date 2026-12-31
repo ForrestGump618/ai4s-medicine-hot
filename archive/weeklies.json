@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T21:40:23Z",
+ "updated_at": "2026-12-31T21:45:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T21:40:23Z",
+   "generated_at": "2026-12-31T21:45:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 840 条；从当前候选池保留的 840 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 840,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 5.8,
+     "heat": 5.7,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -20335,7 +20335,7 @@
     "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
     "original_title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
     "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call it when y…",
-    "url": "https://latent.space/p/creating_luck_and_latent_space_ft_gergely_orosz_and_2026_greatest_hits_year_in_review/",
+    "url": "https://latent.space/p/2026-recap/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbecd66a2778b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbecd66a2778b.html",
     "source_name": "Latent Space",
