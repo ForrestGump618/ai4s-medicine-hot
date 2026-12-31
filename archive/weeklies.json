@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T17:05:17Z",
+ "updated_at": "2026-12-31T17:20:34Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T17:05:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 806 条；从当前候选池保留的 806 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T17:20:34Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 809 条；从当前候选池保留的 809 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 806,
+    "new_items": 809,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.6,
+     "heat": 6.5,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1643,6 +1643,7 @@
    "m14aad9a050f8",
    "m14b21bee3328",
    "m14b4583e7b5b",
+   "m14ba279ddc25",
    "m14d79f376813",
    "m155beae457af",
    "m1567b952e1b4",
@@ -1781,6 +1782,7 @@
    "m4288769eaf49",
    "m4298690f1579",
    "m430df79381f4",
+   "m43344bd6f64f",
    "m43bb1f8f7dfe",
    "m43eec00cfada",
    "m44c44389e6db",
@@ -1856,6 +1858,7 @@
    "m5cb82abeae8a",
    "m5ccc630c7d23",
    "m5d42c42e50f8",
+   "m5d587b6f36dc",
    "m5d75581a64e4",
    "m5dc325dbde53",
    "m5ddde42928e8",
@@ -19601,6 +19604,69 @@
      "预印本（未经同行评议）",
      "机器学习",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "m14ba279ddc25",
+    "title": "AI and the Future of Vaccines: Can Computers Predict What the Human Immune System Will Do?",
+    "original_title": "AI and the Future of Vaccines: Can Computers Predict What the Human Immune System Will Do?",
+    "summary": "AI and the Future of Vaccines: Can Computers Predict What the Human Immune System Will Do?",
+    "url": "https://trialsitenews.com/p/trialsitenews/ai-and-the-future-of-vaccines-can-computers-predict-what-the-human-immune-system-will-do-613123c5",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m14ba279ddc25",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m14ba279ddc25.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2026-12-31T17:20:40Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5d587b6f36dc",
+    "title": "Population brain anatomy from heterogeneous imaging",
+    "original_title": "Population brain anatomy from heterogeneous imaging",
+    "summary": "Population studies of brain MRI largely rely on high-resolution research acquisitions, leaving vast numbers of clinical scans in hospital archives untapped because analysis methods cannot handle their variability in contrast, resolution, and coverage.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777611v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5d587b6f36dc",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5d587b6f36dc.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 51.6,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m43344bd6f64f",
+    "title": "Structured Transitions Between Motor Attractors in Drosophila Grooming",
+    "original_title": "Structured Transitions Between Motor Attractors in Drosophila Grooming",
+    "summary": "Animals must balance behavioral stability with flexibility, yet the principles governing switching among actions remain poorly understood.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777441v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m43344bd6f64f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m43344bd6f64f.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 50.9,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
