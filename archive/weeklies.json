@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T01:00:21Z",
+ "updated_at": "2026-12-31T01:05:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T01:00:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 677 条；从当前候选池保留的 677 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T01:05:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 679 条；从当前候选池保留的 679 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 677,
+    "new_items": 679,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 188
+    "sources_ok": 187
    },
    "sections": [
     {
@@ -521,7 +521,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 7.7,
+     "heat": 7.6,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
@@ -1694,6 +1694,7 @@
    "m287e2db52af3",
    "m290d63087f52",
    "m29f18b602ec3",
+   "m2a37b7a09da9",
    "m2a8469994f0d",
    "m2a8d96a5c464",
    "m2b7d5f012144",
@@ -1927,6 +1928,7 @@
    "m815b8ad694b6",
    "m8188a10f0771",
    "m823035939f94",
+   "m823d61545906",
    "m8267e1bc92cd",
    "m8271458d2311",
    "m82b3b6e334ab",
@@ -16710,6 +16712,46 @@
     "score_label": "机构/产业动态",
     "tags": [
      "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m823d61545906",
+    "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
+    "original_title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
+    "summary": "文章介绍他汀经肝脏代谢、主要随粪便排泄，肝病患者需谨慎选择他汀，匹伐他汀可能肝损伤风险较低；肾病患者可选经肾排泄比例小的他汀，并需定期监测肾功能。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530996&idx=1&sn=ae433fa0e903fe72d0a7e3f05424fd06",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m823d61545906",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m823d61545906.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m2a37b7a09da9",
+    "title": "吃他汀真会吃出糖尿病？",
+    "original_title": "吃他汀真会吃出糖尿病？",
+    "summary": "他汀整体仅小幅升高新发糖尿病风险，但不同品种差异明显：匹伐他汀、普伐他汀对血糖较友好，阿托伐他汀、辛伐他汀、瑞舒伐他汀有轻度升糖倾向。风险主要集中于血糖偏高、肥胖、高血压、高甘油三酯者及老年人和绝经后女性，他汀护心血管的总体收益远大于升糖副作用。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530996&idx=2&sn=a203ec227b4b29a0219907367eaa741c",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a37b7a09da9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a37b7a09da9.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
