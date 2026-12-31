@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T14:30:22Z",
+ "updated_at": "2026-12-31T15:10:48Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T14:30:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 775 条；从当前候选池保留的 775 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T15:10:48Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 778 条；从当前候选池保留的 778 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 775,
+    "new_items": 778,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 196
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 7.1,
+     "heat": 7.0,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1583,6 +1583,7 @@
    "m06318087d79b",
    "m069eb2ebea27",
    "m06cacd55f3d7",
+   "m06dbdd48256c",
    "m06dc9c7d9ca4",
    "m07103ef20c93",
    "m073a3890324f",
@@ -1869,6 +1870,7 @@
    "m6386671679b7",
    "m63aa7663098d",
    "m642a4a4b232f",
+   "m64569d54ac40",
    "m64a31225f6f8",
    "m64acbd3f2a43",
    "m652449832d0c",
@@ -1979,6 +1981,7 @@
    "m84731efc3ff7",
    "m855a93df8688",
    "m8560d310ad63",
+   "m8584fcf7d773",
    "m85a042b2a5d4",
    "m85c97348e64a",
    "m85d50c725be3",
@@ -18904,6 +18907,69 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m8584fcf7d773",
+    "title": "Finding where breast cancer has spread: AI scans medical records to spot metastatic disease",
+    "original_title": "Finding where breast cancer has spread: AI scans medical records to spot metastatic disease",
+    "summary": "One of the first things I noticed while working with oncology data at Mayo Clinic was how difficult it can be to answer what seems like a simple question: Where did a patient's cancer spread?",
+    "url": "https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8584fcf7d773",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8584fcf7d773.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2026-12-31T13:50:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m06dbdd48256c",
+    "title": "MOFI reveals dynamic multi-omics coordination during cell fate progression",
+    "original_title": "MOFI reveals dynamic multi-omics coordination during cell fate progression",
+    "summary": "Cell fate decisions are shaped by dynamic coordination across transcriptomic, chromatin, and protein layers.",
+    "url": "https://doi.org/10.64898/2026.10.09.757904",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m06dbdd48256c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m06dbdd48256c.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 49.5,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
+    ]
+   },
+   {
+    "id": "m64569d54ac40",
+    "title": "给「虚高SOTA」踩刹车？ICML 2027投稿又出新规了",
+    "original_title": "给「虚高SOTA」踩刹车？ICML 2027投稿又出新规了",
+    "summary": "原创 让你更懂AI的 2026-12-30 23:50 北京 投稿指南来了，截稿前必看 先登记方案，再跑实验？ICML 开放新选项。 继首次收取投稿费之后，ICML 2027 又出新规了。 12 月 28 日，ICML 宣布将在投稿环节新增 实验方案预注册 选项 ，以防范科研中的 p-hacking（P 值操纵）。 所谓 p-hacking，就是反复调整数据筛选条件和统计分析方法，直到得到具有统计显著性的结果，并选择性地报告对研究结论有利的发现。 在 LLM-as-a-Judge 等评测场景中，研究人员可以反复修…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724969&idx=1&sn=a0e0729da86b9505dc8cb548337aaf84",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m64569d54ac40",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m64569d54ac40.html",
+    "source_name": "微信公众号 · PaperWeekly",
+    "venue": "微信公众号 · PaperWeekly",
+    "published_at": "2026-12-30T15:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
