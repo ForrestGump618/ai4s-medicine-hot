@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T11:00:21Z",
+ "updated_at": "2026-12-31T11:05:28Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T11:00:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 769 条；从当前候选池保留的 769 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T11:05:28Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 771 条；从当前候选池保留的 771 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 769,
+    "new_items": 771,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -1690,6 +1690,7 @@
    "m23538b83b6b9",
    "m24338f1438ef",
    "m24a31cee5157",
+   "m24e18c706e79",
    "m250a593dff28",
    "m2531409c05a1",
    "m259053703bb1",
@@ -2076,6 +2077,7 @@
    "ma76e4b279f27",
    "ma7732f2a85c6",
    "ma7ff7337acfc",
+   "ma87021040ad1",
    "ma98ef730c1ef",
    "maa7023d2acd8",
    "maaca262d8aca",
@@ -18770,6 +18772,49 @@
      "同行评议研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m24e18c706e79",
+    "title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
+    "original_title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
+    "summary": "Meta发布RoLT研究，显示标准视觉语言模型加文本输出即可有效进行机器人学习，无需专为VLA设计的架构、损失、数据增强或动作归一化。相同骨干和训练数据下，RoLT在多个机器人数据集的控制成功率与速度上超越SOTA VLA，并借plan-while-execute和LLM推理加速实现最高15–20Hz控制。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=3&sn=c3379fb26a0dac258576adfc2a2a6291",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m24e18c706e79",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m24e18c706e79.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-31T08:10:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 66.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "多模态模型"
+    ]
+   },
+   {
+    "id": "ma87021040ad1",
+    "title": "灵巧手真进厂造自己了！我们去车间看了看",
+    "original_title": "灵巧手真进厂造自己了！我们去车间看了看",
+    "summary": "临界点OmniHand 3灵巧手在卧龙希尔工厂并线担任质检员，完成拧螺丝、按按钮、检测同类灵巧手等72步作业，第2万只灵巧手下线。双工站压测连续12小时检测215只、零失误，平均不到3分半钟一只，超过人工线最快节拍，但长期稳定性和产线换型仍是挑战。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084414&idx=1&sn=daa1888edb16602864d6859d6e77d5d3",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma87021040ad1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma87021040ad1.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2026-12-31T08:10:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 54.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
