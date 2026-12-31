@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T04:05:19Z",
+ "updated_at": "2026-12-31T04:20:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T04:05:19Z",
+   "generated_at": "2026-12-31T04:20:14Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 685 条；从当前候选池保留的 685 条中精选 20 条，覆盖 10 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 685,
@@ -23,7 +23,7 @@
     "groups": 10,
     "events": 2,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -298,7 +298,7 @@
        "published_at": "2026-12-30T00:00:00Z",
        "group": "卫生系统与健康政策",
        "type": "paper",
-       "score": 91.3,
+       "score": 92.3,
        "score_label": "编辑精选",
        "tags": [
         "卫生系统与健康政策",
@@ -533,7 +533,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 9.6,
+     "heat": 9.5,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -16064,12 +16064,12 @@
     "published_at": "2026-12-30T00:00:00Z",
     "group": "卫生系统与健康政策",
     "type": "paper",
-    "score": 82.5,
+    "score": 82.2,
     "score_label": "期刊论文",
     "tags": [
      "卫生系统与健康政策",
      "系统综述",
-     "Journal Article",
+     "Scoping Review",
      "计算机视觉"
     ]
    },
@@ -16358,7 +16358,7 @@
     "published_at": "2026-12-30T00:00:00Z",
     "group": "卫生系统与健康政策",
     "type": "paper",
-    "score": 91.3,
+    "score": 92.3,
     "score_label": "编辑精选",
     "tags": [
      "卫生系统与健康政策",
