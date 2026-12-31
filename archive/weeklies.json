@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T00:40:33Z",
+ "updated_at": "2026-12-31T00:45:12Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T00:40:33Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 676 条；从当前候选池保留的 676 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T00:45:12Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 677 条；从当前候选池保留的 677 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 676,
+    "new_items": 677,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
@@ -2135,6 +2135,7 @@
    "md5fcce5f6850",
    "md61efcf96574",
    "md82f79e5cabd",
+   "md8bdb22f9f01",
    "md8cbefa42875",
    "mda1affb10066",
    "mda3b5e2c8ae9",
@@ -16690,6 +16691,26 @@
      "同行评议研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "md8bdb22f9f01",
+    "title": "Nootropics Depot 解析 InfiniFiber 十一纤维配方背后的发酵科学",
+    "original_title": "Nootropics Depot Explains the Fermentation Science Behind InfiniFiber's Eleven-Fiber Formula",
+    "summary": "公司详解每种纤维在结肠的发酵部位，以及肠道细菌利用这些纤维产生的物质；一项临床试验今年秋季复现了该配方主要成分的效果。",
+    "url": "https://www.prnewswire.com/news-releases/nootropics-depot-explains-the-fermentation-science-behind-infinifibers-eleven-fiber-formula-302976728.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md8bdb22f9f01",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md8bdb22f9f01.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-31T00:40:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "news",
+    "score": 44.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床研究与真实世界证据",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
