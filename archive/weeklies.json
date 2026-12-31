@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T04:55:19Z",
+ "updated_at": "2026-12-31T05:20:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T04:55:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 703 条；从当前候选池保留的 703 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-31T05:20:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 703 条；从当前候选池保留的 703 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 703,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
-    "events": 2,
+    "events": 1,
     "sources_total": 198,
-    "sources_ok": 196
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -513,22 +513,10 @@
    ],
    "events": [
     {
-     "event_id": "evt-32afb6fc9cca",
-     "title": "大语言模型用于多模态临床预测建模：系统综述",
-     "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 6.8,
-     "importance": 84,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19825ef8256f",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19825ef8256f.html",
-     "url": "https://doi.org/10.1038/s41746-026-03349-z"
-    },
-    {
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 9.3,
+     "heat": 9.2,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
