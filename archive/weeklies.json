@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T19:10:58Z",
+ "updated_at": "2026-12-31T19:15:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T19:10:58Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 829 条；从当前候选池保留的 829 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T19:15:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 831 条；从当前候选池保留的 831 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 829,
+    "new_items": 831,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1742,6 +1742,7 @@
    "m32c4c52907bd",
    "m32e8c04bb511",
    "m33221382861f",
+   "m33451f0a7ca4",
    "m33508e11e94f",
    "m335e97d878fb",
    "m336a754e3a43",
@@ -2063,6 +2064,7 @@
    "m99ab09abb0e0",
    "m9a221dd7f148",
    "m9a40586a394f",
+   "m9a7f9bbce942",
    "m9a8882c40ebb",
    "m9b81ad07068b",
    "m9c62593019e3",
@@ -20112,6 +20114,48 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m9a7f9bbce942",
+    "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
+    "original_title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
+    "summary": "by Camille Godin, Jean-Philippe Thivierge A central challenge in neuroscience is to explain how cortical circuits maintain stable responses to external inputs while preserving the rich, internally generated variability that underlies flexible behavior.",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015035",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a7f9bbce942",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a7f9bbce942.html",
+    "source_name": "PLOS Computational Biology",
+    "venue": "PLOS Computational Biology",
+    "published_at": "2026-12-31T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m33451f0a7ca4",
+    "title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+    "original_title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+    "summary": "Hebart, Stefania Bracci Occipitotemporal cortex (OTC) contains multiple regions that respond preferentially to the same category.",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015045",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m33451f0a7ca4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m33451f0a7ca4.html",
+    "source_name": "PLOS Computational Biology",
+    "venue": "PLOS Computational Biology",
+    "published_at": "2026-12-31T14:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "神经网络"
     ]
    }
   ]
