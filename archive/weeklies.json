@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T13:45:25Z",
+ "updated_at": "2026-12-31T13:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T13:45:25Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 773 条；从当前候选池保留的 773 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T13:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 774 条；从当前候选池保留的 774 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 773,
+    "new_items": 774,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2166,6 +2166,7 @@
    "mc6fbd4fc5538",
    "mc82c89de5df0",
    "mc8fc7d3430ad",
+   "mc92fb3ca8d03",
    "mc9386d730815",
    "mc960d3de49e6",
    "mc97d50bfd8ab",
@@ -18861,6 +18862,27 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "mc92fb3ca8d03",
+    "title": "《游戏产业智能化转型白皮书：AI 技术、场景与落地实践》发布",
+    "original_title": "《游戏产业智能化转型白皮书：AI 技术、场景与落地实践》发布",
+    "summary": "阿里云发布白皮书，提出AI游戏由Demo转向可交付、可算账、可规模复制的工业化交付，并归纳推理成本、原生全模态与视觉生成协同、Agent编排与工作流标准化三大变量。白皮书覆盖内容生产、玩法、研发、模型训练、运营与安全等8大环节，全书4万余字。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513233&idx=1&sn=79ae20ea09b813e43964d9c41f27cd5e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc92fb3ca8d03",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc92fb3ca8d03.html",
+    "source_name": "微信公众号 · 阿里技术",
+    "venue": "微信公众号 · 阿里技术",
+    "published_at": "2026-12-31T10:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
