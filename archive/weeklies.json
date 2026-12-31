@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T19:20:29Z",
+ "updated_at": "2026-12-31T19:35:12Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T19:20:29Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 831 条；从当前候选池保留的 831 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T19:35:12Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 833 条；从当前候选池保留的 833 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 831,
+    "new_items": 833,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.2,
+     "heat": 6.1,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1717,6 +1717,7 @@
    "m287088c2396f",
    "m287c9e52459c",
    "m287e2db52af3",
+   "m28e1bac49880",
    "m290d63087f52",
    "m29f18b602ec3",
    "m2a37b7a09da9",
@@ -2205,6 +2206,7 @@
    "mc4626c00f20e",
    "mc5a1d4b0318f",
    "mc5a6a5f14e77",
+   "mc601a573cc3f",
    "mc6144eccc666",
    "mc69d773178d8",
    "mc6fbd4fc5538",
@@ -20156,6 +20158,48 @@
      "临床推理与决策支持",
      "同行评议研究",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mc601a573cc3f",
+    "title": "Development and validation of a machine learning tool for acute aortic syndrome diagnosis in the emergency department",
+    "original_title": "Development and validation of a machine learning tool for acute aortic syndrome diagnosis in the emergency department",
+    "summary": "by Paolo Bima, Flavio Sartori, Diane Zlotnik, Tiziana Sanavia, Giovanni Birolo, Marco Santoro, Chiara Dini, Peiman Nazerian, Christian Mueller, Alexandre de Matos Soeiro, Alessandro Cipriano, Giorgio Costantino, Simone Vanni, Bernd A.",
+    "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001899",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc601a573cc3f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc601a573cc3f.html",
+    "source_name": "PLOS Digital Health",
+    "venue": "PLOS Digital Health",
+    "published_at": "2026-12-31T14:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 73.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "外部验证研究",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m28e1bac49880",
+    "title": "Beyond accuracy: Using reconstruction metrics to identify high-risk predictions in chest X-ray AI classifiers",
+    "original_title": "Beyond accuracy: Using reconstruction metrics to identify high-risk predictions in chest X-ray AI classifiers",
+    "summary": "by Francesca Giada Antonaci, Takeshi Tohyama, Ahram Han, Ryohei Yamamoto, Giorgia Marullo, Luca Ulrich, Sandro Moos, Leo Anthony Celi, Enrico Vezzetti Artificial intelligence tools increasingly support chest X-ray interpretation, yet current validation relies…",
+    "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001896",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m28e1bac49880",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m28e1bac49880.html",
+    "source_name": "PLOS Digital Health",
+    "venue": "PLOS Digital Health",
+    "published_at": "2026-12-31T14:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 73.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "人工智能"
     ]
    }
   ]
