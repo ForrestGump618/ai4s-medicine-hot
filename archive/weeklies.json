@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T18:25:14Z",
+ "updated_at": "2026-12-31T18:30:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T18:25:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 826 条；从当前候选池保留的 826 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T18:30:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 828 条；从当前候选池保留的 828 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 826,
+    "new_items": 828,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1593,6 +1593,7 @@
    "m098d3af5f28a",
    "m09b31e411bda",
    "m09d04c1c6d19",
+   "m0a44890d9bbd",
    "m0a52bf851845",
    "m0b3fb584c11e",
    "m0b7b16b98fe8",
@@ -1740,6 +1741,7 @@
    "m32637da075f6",
    "m32c4c52907bd",
    "m32e8c04bb511",
+   "m33221382861f",
    "m33508e11e94f",
    "m335e97d878fb",
    "m336a754e3a43",
@@ -20046,6 +20048,48 @@
      "同行评议研究",
      "大语言模型",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m33221382861f",
+    "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+    "original_title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+    "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+    "url": "https://www.qbitai.com/2026/12/520306.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m33221382861f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m33221382861f.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2026-12-31T05:21:39Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m0a44890d9bbd",
+    "title": "Multicenter Study Protocol of Sex-Specific Cancer Risk After Kidney Transplantation",
+    "original_title": "Multicenter Study Protocol of Sex-Specific Cancer Risk After Kidney Transplantation",
+    "summary": "GeGe4Nephro investigates whether risk factors for post-transplant malignancies (PTMs) differ between women and men after kidney transplantation.",
+    "url": "https://doi.org/10.64898/2026.12.30.26371780",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a44890d9bbd",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a44890d9bbd.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "精准诊断与生物标志物",
+    "type": "preprint",
+    "score": 62.1,
+    "score_label": "预印本",
+    "tags": [
+     "精准诊断与生物标志物",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
