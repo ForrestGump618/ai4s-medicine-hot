@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T04:35:18Z",
+ "updated_at": "2026-12-31T04:40:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T04:35:18Z",
+   "generated_at": "2026-12-31T04:40:15Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 702 条；从当前候选池保留的 702 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 702,
@@ -17177,9 +17177,9 @@
    },
    {
     "id": "mb89546a08998",
-    "title": "Proteasome-related transcriptional features are associated with outcome and immune contexture in lung adenocarcinoma.",
+    "title": "蛋白酶体相关转录特征与肺腺癌预后及免疫背景相关",
     "original_title": "Proteasome-related transcriptional features are associated with outcome and immune contexture in lung adenocarcinoma.",
-    "summary": "These retrospective findings associate proteasome-related transcription with outcome and immune contexture in LUAD.",
+    "summary": "研究基于TCGA和5个GEO队列评估蛋白酶体相关基因并构建预后模型，分析其与临床病理特征、肿瘤突变负荷及免疫炎症状态的关联。PSMD11在细胞和异种移植实验中的扰动显示出生长相关表型变化，但模型区分度随队列而异。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43258493/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb89546a08998",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb89546a08998.html",
@@ -17199,9 +17199,9 @@
    },
    {
     "id": "maf3b48219c98",
-    "title": "High-resolution metagenomic profiling identifies microbial determinants of inflammatory bowel disease heterogeneity.",
+    "title": "高分辨率宏基因组分析揭示炎症性肠病异质性的微生物决定因素",
     "original_title": "High-resolution metagenomic profiling identifies microbial determinants of inflammatory bowel disease heterogeneity.",
-    "summary": "We found shared and disease- or activity-specific microbial signatures, including a non-monotonic triphasic signal for some bacterial taxa.",
+    "summary": "研究利用横断面队列的鸟枪法宏基因组和临床数据，精细解析炎症性肠病微生物组与表型关系，发现共享及疾病或活动度特异性特征，部分菌群呈非单调三相信号。常规免疫抑制剂和手术与菌群失调加重相关，生物制剂与耗竭共生菌部分恢复相关；菌株水平差异主要与基因含量多样性有关，并构建了1年复发预测模型。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43258548/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maf3b48219c98",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maf3b48219c98.html",
@@ -17221,9 +17221,9 @@
    },
    {
     "id": "m0ebd1592192c",
-    "title": "In-situ DNA hydrogel preparation via single-base tandem primers for liver disease classification.",
+    "title": "单碱基串联引物原位制备DNA水凝胶用于肝病分类",
     "original_title": "In-situ DNA hydrogel preparation via single-base tandem primers for liver disease classification.",
-    "summary": "Programmed death-ligand 1 (PD-L1) is a protein expressed on the surface of human cells.",
+    "summary": "研究提出基于单碱基串联引物对的超快扩增方法，可一步原位制备DNA水凝胶，无需产物纯化和浓缩。将引物与DNA适配体嫁接至自组装模块后，30分钟内检测PD-L1阳性肿瘤来源细胞外囊泡，检测限为151个颗粒/mL，并结合常规生化指标和机器学习对240例临床血浆样本进行肝病进展判别。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43258282/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0ebd1592192c",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0ebd1592192c.html",
@@ -17243,9 +17243,9 @@
    },
    {
     "id": "mf2bc7f0aadd1",
-    "title": "A complementary machine-learning framework using RGB imaging and near- and mid-infrared spectroscopy for species authentication and geographical-origin classification of Dilong (Pheretima).",
+    "title": "结合RGB成像与近/中红外光谱的机器学习框架用于地龙物种鉴定与产地分类",
     "original_title": "A complementary machine-learning framework using RGB imaging and near- and mid-infrared spectroscopy for species authentication and geographical-origin classification of Dilong (Pheretima).",
-    "summary": "None of the fusion strategies significantly outperformed MIR alone, although decision-level fusion significantly improved on NIR in geographical-origin classification.",
+    "summary": "研究对206批已鉴定地龙样本采用互补机器学习框架，包括独立RGB成像分支和配对近/中红外光谱分支，并比较五种预训练卷积网络进行图像物种分类。光谱分支评估单模态及数据、特征和决策层融合，用于广地龙与沪地龙区分及广地龙产地分类，SHAP识别了有影响的近/中红外区域。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43258397/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf2bc7f0aadd1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf2bc7f0aadd1.html",
@@ -17265,9 +17265,9 @@
    },
    {
     "id": "mf6162be5450b",
-    "title": "LLM entails cognition: Deep knowledge tracing through cognitive prior distillation.",
+    "title": "LLM蕴含认知：通过认知先验蒸馏进行深度知识追踪",
     "original_title": "LLM entails cognition: Deep knowledge tracing through cognitive prior distillation.",
-    "summary": "These results suggest the real-world mindset towards cognition entailed in LLMs can be distilled towards KT and other applications.",
+    "summary": "针对深度知识追踪在连续知识状态表征、认知建模和LLM实时部署上的局限，研究提出DISTIL-KT框架，将LLM的认知先验蒸馏到知识追踪模型中。该框架由LLM教师和学生模型组成，教师通过结构化API提示生成连续认知标注，并采用多关系建模刻画序列内、问题间和知识概念间关系。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43258405/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf6162be5450b",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf6162be5450b.html",
