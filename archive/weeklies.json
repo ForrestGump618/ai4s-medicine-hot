@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T16:20:22Z",
+ "updated_at": "2026-12-31T16:35:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T16:20:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 788 条；从当前候选池保留的 788 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T16:35:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 801 条；从当前候选池保留的 801 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 788,
+    "new_items": 801,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 196
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -73,6 +73,28 @@
        ]
       },
       {
+       "id": "m3e3787db5adb",
+       "title": "Artificial Intelligence Chatbots as a Source of Information on Oral Leukoplakia and Related White Lesions: An Evaluation of Quality and Readability.",
+       "original_title": "Artificial Intelligence Chatbots as a Source of Information on Oral Leukoplakia and Related White Lesions: An Evaluation of Quality and Readability.",
+       "summary": "Under default prompting, chatbot information on OL and related white lesions showed limited transparency and readability for patient education.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43261648/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3e3787db5adb",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3e3787db5adb.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Oral Dis",
+       "published_at": "2026-12-31T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      },
+      {
        "id": "me8348477f59f",
        "title": "多模态大语言模型在鼻整形规划中的应用：一致性有限且人工智能存在系统性过度推荐",
        "original_title": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
@@ -92,121 +114,6 @@
         "回顾性研究",
         "Journal Article",
         "大语言模型"
-       ]
-      },
-      {
-       "id": "m73e23d52aa3b",
-       "title": "大语言模型心理健康基准：系统范围综述",
-       "original_title": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
-       "summary": "该范围综述遵循JBI与PRISMA-ScR方法，检索多数据库及补充来源，系统梳理公开的大语言模型心理健康基准。研究刻画这些基准的测量内容、构建方式及模型性能评价方法，并由2名评审独立编码48个字段。",
-       "url": "https://www.jmir.org/article/view/jmir_v28i1e108791",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m73e23d52aa3b",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m73e23d52aa3b.html",
-       "source_name": "Journal of Medical Internet Research",
-       "venue": "Journal of Medical Internet Research",
-       "published_at": "2026-12-24T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 86.1,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床推理与决策支持",
-        "系统综述",
-        "大语言模型",
-        "机器学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "临床研究与真实世界证据",
-     "items": [
-      {
-       "id": "mb6375090af66",
-       "title": "随机对照试验二次分析中的AI辅助保真度监测：人工审阅AI生成会谈摘要与音频审阅的方法比较",
-       "original_title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.",
-       "summary": "该二次方法比较研究嵌套于一项针对克罗恩病伴失眠成人的CBT-I随机对照试验，评估通用AI工具能否替代音频人工审阅用于干预保真度监测。研究对AI生成的会谈摘要应用访视特异性保真度清单，并与音频审阅会话进行比较。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43258051/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6375090af66",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6375090af66.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Med Internet Res",
-       "published_at": "2026-12-30T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 89.4,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床研究与真实世界证据",
-        "随机对照试验",
-        "Journal Article",
-        "机器学习"
-       ]
-      },
-      {
-       "id": "mba4f05be9017",
-       "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
-       "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
-       "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "J Natl Cancer Inst",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 89.3,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床研究与真实世界证据",
-        "同行评议研究",
-        "Journal Article",
-        "人工智能"
-       ]
-      },
-      {
-       "id": "m0cac6d525906",
-       "title": "使用大语言模型自动从芬兰电子健康记录中检索临床信息",
-       "original_title": "Automating clinical information retrieval from Finnish electronic health records using large language models",
-       "summary": "研究在完全离线条件下测试14个本地开源大语言模型，对183名芬兰乳腺癌患者的电子健康记录进行结构化信息检索（1664个专家标注问答对）。最佳模型Llama-3.1-70B准确率95.3%、语义等价问题一致性97.3%，4位量化基本保持准确率；专科模型未见系统优势。",
-       "url": "https://doi.org/10.1038/s41746-026-03282-1",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0cac6d525906",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0cac6d525906.html",
-       "source_name": "Crossref · Nature 医学与技术",
-       "venue": "npj Digital Medicine",
-       "published_at": "2026-12-30T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 88.9,
-       "score_label": "编辑精选",
-       "tags": [
-        "临床研究与真实世界证据",
-        "模型验证研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "m3f04e25ae42f",
-       "title": "妊娠早期重金属与微量元素共暴露与妊娠糖尿病：机器学习预测模型",
-       "original_title": "Co-exposure to heavy metals and trace elements in early pregnancy and gestational diabetes mellitus: A machine-learning prediction model.",
-       "summary": "该前瞻性队列纳入500名单胎孕妇，检测孕早期全血和血清中重金属及微量元素，并按IADPSG标准诊断妊娠糖尿病。研究采用多变量logistic回归、WQS、BKMR和分位数g计算评估关联，构建早期预测模型并探讨母体暴露对新生儿肠道菌群的影响。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43258375/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3f04e25ae42f",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3f04e25ae42f.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Ecotoxicol Environ Saf",
-       "published_at": "2026-12-30T00:00:00Z",
-       "group": "临床研究与真实世界证据",
-       "type": "paper",
-       "score": 86.9,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床研究与真实世界证据",
-        "前瞻性多中心研究",
-        "Journal Article",
-        "机器学习"
        ]
       }
      ]
@@ -305,6 +212,77 @@
      ]
     },
     {
+     "name": "临床研究与真实世界证据",
+     "items": [
+      {
+       "id": "mb6375090af66",
+       "title": "随机对照试验二次分析中的AI辅助保真度监测：人工审阅AI生成会谈摘要与音频审阅的方法比较",
+       "original_title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.",
+       "summary": "该二次方法比较研究嵌套于一项针对克罗恩病伴失眠成人的CBT-I随机对照试验，评估通用AI工具能否替代音频人工审阅用于干预保真度监测。研究对AI生成的会谈摘要应用访视特异性保真度清单，并与音频审阅会话进行比较。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43258051/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6375090af66",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6375090af66.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 89.4,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "随机对照试验",
+        "Journal Article",
+        "机器学习"
+       ]
+      },
+      {
+       "id": "mba4f05be9017",
+       "title": "人工智能驱动与传统平台用于肿瘤临床试验匹配的可用性与有效性",
+       "original_title": "Usability and efficacy of artificial intelligence-driven versus traditional platforms for oncology clinical trial matching.",
+       "summary": "前瞻性混合方法模拟研究纳入20名临床用户，比较AI匹配系统、可浏览试验数据库和通用聊天机器人。AI系统平均每例识别2.35个合格且招募中的试验，高于数据库1.35和聊天机器人1.15；推荐合格率分别为83.9%、52.9%和51.1%。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245088/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba4f05be9017",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba4f05be9017.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Natl Cancer Inst",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 89.3,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "同行评议研究",
+        "Journal Article",
+        "人工智能"
+       ]
+      },
+      {
+       "id": "m0cac6d525906",
+       "title": "使用大语言模型自动从芬兰电子健康记录中检索临床信息",
+       "original_title": "Automating clinical information retrieval from Finnish electronic health records using large language models",
+       "summary": "研究在完全离线条件下测试14个本地开源大语言模型，对183名芬兰乳腺癌患者的电子健康记录进行结构化信息检索（1664个专家标注问答对）。最佳模型Llama-3.1-70B准确率95.3%、语义等价问题一致性97.3%，4位量化基本保持准确率；专科模型未见系统优势。",
+       "url": "https://doi.org/10.1038/s41746-026-03282-1",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0cac6d525906",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0cac6d525906.html",
+       "source_name": "Crossref · Nature 医学与技术",
+       "venue": "npj Digital Medicine",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "临床研究与真实世界证据",
+       "type": "paper",
+       "score": 88.9,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床研究与真实世界证据",
+        "模型验证研究",
+        "Journal Article",
+        "大语言模型"
+       ]
+      }
+     ]
+    },
+    {
      "name": "卫生系统与健康政策",
      "items": [
       {
@@ -348,6 +326,55 @@
         "卫生系统与健康政策",
         "横断面研究",
         "生成式模型",
+        "机器学习"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "生理监测与数字健康",
+     "items": [
+      {
+       "id": "m9418d060857d",
+       "title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence.",
+       "original_title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence.",
+       "summary": "In cross-validation, the CWT-hybrid CNN achieved a median F1 score of 94.7% and accuracy of 96.9% across folds.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43262040/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9418d060857d",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9418d060857d.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "Epilepsia Open",
+       "published_at": "2026-12-31T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 88.0,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "外部验证研究",
+        "Journal Article",
+        "深度学习"
+       ]
+      },
+      {
+       "id": "me66927c853f0",
+       "title": "利用专家知识与因果结构学习的儿科重症监护病房急性脑功能障碍简约预测模型：算法开发与验证",
+       "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.",
+       "summary": "研究分析16949例PICU住院，结合临床专家知识与因果结构学习估计获得性急性脑功能障碍的驱动因素，并构建使用有限生物标志物的预测模型。目标是使模型与临床心智模型一致且不显著损失性能。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43258125/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me66927c853f0",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me66927c853f0.html",
+       "source_name": "PubMed 期刊论文",
+       "venue": "JMIR Med Inform",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "生理监测与数字健康",
+       "type": "paper",
+       "score": 87.6,
+       "score_label": "期刊论文",
+       "tags": [
+        "生理监测与数字健康",
+        "模型验证研究",
+        "Journal Article",
         "机器学习"
        ]
       }
@@ -452,33 +479,6 @@
         "外部验证研究",
         "Journal Article",
         "深度学习"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "生理监测与数字健康",
-     "items": [
-      {
-       "id": "me66927c853f0",
-       "title": "利用专家知识与因果结构学习的儿科重症监护病房急性脑功能障碍简约预测模型：算法开发与验证",
-       "original_title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.",
-       "summary": "研究分析16949例PICU住院，结合临床专家知识与因果结构学习估计获得性急性脑功能障碍的驱动因素，并构建使用有限生物标志物的预测模型。目标是使模型与临床心智模型一致且不显著损失性能。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43258125/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me66927c853f0",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me66927c853f0.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "JMIR Med Inform",
-       "published_at": "2026-12-30T00:00:00Z",
-       "group": "生理监测与数字健康",
-       "type": "paper",
-       "score": 87.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "生理监测与数字健康",
-        "模型验证研究",
-        "Journal Article",
-        "机器学习"
        ]
       }
      ]
@@ -1623,6 +1623,7 @@
    "m10c3f15ac636",
    "m10d9801bbb3b",
    "m10fc320ca653",
+   "m114483932311",
    "m11700d4b4e3e",
    "m11b1537dd106",
    "m11deb5bc8c7b",
@@ -1698,6 +1699,7 @@
    "m250a593dff28",
    "m2531409c05a1",
    "m259053703bb1",
+   "m25c27ee738f1",
    "m2604f0980608",
    "m2659e3821426",
    "m268898b7b5a9",
@@ -1725,6 +1727,7 @@
    "m2edbcc9cff7c",
    "m2fb0f74d7019",
    "m301fdaca3304",
+   "m3023111e2e27",
    "m30af4252c3f7",
    "m310bb2feae2b",
    "m31dfa431fdf9",
@@ -1758,6 +1761,7 @@
    "m3da5eeca5066",
    "m3db09752a5f4",
    "m3dfa2627223a",
+   "m3e3787db5adb",
    "m3e514bc37efd",
    "m3e7e00e0f590",
    "m3ecc34692cae",
@@ -1769,6 +1773,7 @@
    "m4068ec885c69",
    "m40afbdc06806",
    "m4147fe3e2c32",
+   "m4196b0ecfa5a",
    "m42378108423d",
    "m4288769eaf49",
    "m4298690f1579",
@@ -1840,6 +1845,7 @@
    "m5ab223c0292e",
    "m5be5b5f295bc",
    "m5c1952bf7c9e",
+   "m5c2ca56b931a",
    "m5c3299bb4fe2",
    "m5c758ee403a0",
    "m5c7b074dfefb",
@@ -1972,6 +1978,7 @@
    "m81179b8ef97e",
    "m811a835566aa",
    "m815b8ad694b6",
+   "m8183aeee9172",
    "m8188a10f0771",
    "m81a58e77874a",
    "m823035939f94",
@@ -2026,6 +2033,7 @@
    "m93995b477c99",
    "m93a728df2373",
    "m9400563e920e",
+   "m9418d060857d",
    "m942746d13487",
    "m94a77f3ff940",
    "m94e4648a33c5",
@@ -2074,6 +2082,7 @@
    "ma4eb7b837dfb",
    "ma548b698543b",
    "ma54b7da1d959",
+   "ma56b85342e06",
    "ma57067bb191b",
    "ma5b9846f7208",
    "ma5d8ed2d9759",
@@ -2094,6 +2103,7 @@
    "mab51648727b0",
    "mab7d0dbba9e4",
    "mabd9b55db14e",
+   "mabf9859fa4ec",
    "mac51a4631369",
    "mac71d3263004",
    "macbe1e6eb7f5",
@@ -2142,6 +2152,7 @@
    "mb8014baaa438",
    "mb826b83221d6",
    "mb89546a08998",
+   "mb8d4b6870a2a",
    "mb8e6bfaefa22",
    "mb8f828b83750",
    "mb9c4a77c44b8",
@@ -2222,6 +2233,7 @@
    "md4d540079c56",
    "md508ce962a32",
    "md51994e6cc93",
+   "md5bb4a00df32",
    "md5c01ecfc0bb",
    "md5fcce5f6850",
    "md61efcf96574",
@@ -2278,6 +2290,7 @@
    "me72af5e323fe",
    "me73ccd5d54b9",
    "me7596ae74c7e",
+   "me8004aec5373",
    "me8348477f59f",
    "me8573ebfc4af",
    "me8b3d9f45d61",
@@ -19191,6 +19204,292 @@
      "临床研究与真实世界证据",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m9418d060857d",
+    "title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence.",
+    "original_title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence.",
+    "summary": "In cross-validation, the CWT-hybrid CNN achieved a median F1 score of 94.7% and accuracy of 96.9% across folds.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262040/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9418d060857d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9418d060857d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Epilepsia Open",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 88.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m3e3787db5adb",
+    "title": "Artificial Intelligence Chatbots as a Source of Information on Oral Leukoplakia and Related White Lesions: An Evaluation of Quality and Readability.",
+    "original_title": "Artificial Intelligence Chatbots as a Source of Information on Oral Leukoplakia and Related White Lesions: An Evaluation of Quality and Readability.",
+    "summary": "Under default prompting, chatbot information on OL and related white lesions showed limited transparency and readability for patient education.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261648/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3e3787db5adb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3e3787db5adb.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Oral Dis",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 87.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "ma56b85342e06",
+    "title": "Artificial intelligence-assisted learning for continuous glucose monitoring interpretation among residents: a randomized controlled trial.",
+    "original_title": "Artificial intelligence-assisted learning for continuous glucose monitoring interpretation among residents: a randomized controlled trial.",
+    "summary": "AI-assisted case-based learning improved residents' CGM interpretation at 8 weeks beyond a matched digital curriculum, though confidence intervals encompassed effects below the 5-point educational benchmark.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262195/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma56b85342e06",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma56b85342e06.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Postgrad Med J",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 81.1,
+    "score_label": "编辑精选",
+    "tags": [
+     "生理监测与数字健康",
+     "随机对照试验",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m5c2ca56b931a",
+    "title": "The Association of Systemic Body Composition with Indeterminate Pulmonary Nodule Evolution on Low-dose CT.",
+    "original_title": "The Association of Systemic Body Composition with Indeterminate Pulmonary Nodule Evolution on Low-dose CT.",
+    "summary": "Skeletal muscle attenuation was associated with malignancy, whereas skeletal muscle attenuation and intramuscular adipose tissue attenuation were associated with growth.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262184/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5c2ca56b931a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5c2ca56b931a.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Radiol Cardiothorac Imaging",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 74.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m8183aeee9172",
+    "title": "Development of Machine Learning Models Using Passive Acoustic Mapping and B-Mode Imaging to Assess and Predict Focused Ultrasound-Mediated Blood-Brain Barrier Opening in Pediatric Patients With Diffuse Midline Glioma.",
+    "original_title": "Development of Machine Learning Models Using Passive Acoustic Mapping and B-Mode Imaging to Assess and Predict Focused Ultrasound-Mediated Blood-Brain Barrier Opening in Pediatric Patients With Diffuse Midline Glioma.",
+    "summary": "Diffuse midline glioma (DMG) is an aggressive form of pediatric brain cancer with poor prognosis and no effective treatment, partly because the blood-brain barrier (BBB) limits drug delivery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261902/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8183aeee9172",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8183aeee9172.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Adv Sci (Weinh)",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 70.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m114483932311",
+    "title": "Visual Conspicuity of Centrilobular Emphysema on Chest CT Using Deep Learning versus Hybrid Iterative Reconstruction.",
+    "original_title": "Visual Conspicuity of Centrilobular Emphysema on Chest CT Using Deep Learning versus Hybrid Iterative Reconstruction.",
+    "summary": "Visual CLE grading was lower with TrueFidelity DLIR than with ASiR-V 50%, while reconstruction-dependent differences in CLE attenuation and CNR were most pronounced in small CLE foci.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262157/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m114483932311",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m114483932311.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Radiol Cardiothorac Imaging",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 66.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "回顾性研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m3023111e2e27",
+    "title": "An Interpretable Discovery-to-Validation Proteomic Analytical Framework Integrating a Six-Protein Panel and Machine Learning for Non-Blood Body Fluid Source Attribution.",
+    "original_title": "An Interpretable Discovery-to-Validation Proteomic Analytical Framework Integrating a Six-Protein Panel and Machine Learning for Non-Blood Body Fluid Source Attribution.",
+    "summary": "Accurate attribution of non-blood body fluids requires informative markers and interpretable classification methods.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261835/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3023111e2e27",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3023111e2e27.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Anal Chem",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 65.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m4196b0ecfa5a",
+    "title": "Causal Representation Learning from Disentangled EEG Signals for Cross-Subject Intention Recognition.",
+    "original_title": "Causal Representation Learning from Disentangled EEG Signals for Cross-Subject Intention Recognition.",
+    "summary": "Recent advances in deep learning have substantially accelerated progress in brain-computer interface (BCI) research, particularly in decoding motor intentions from electroencephalographic (EEG) signals.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261928/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4196b0ecfa5a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4196b0ecfa5a.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Int J Neural Syst",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "paper",
+    "score": 65.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "生理监测与数字健康",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "md5bb4a00df32",
+    "title": "Video-Based Deep Learning for Detecting and Staging Chronic Obstructive Pulmonary Disease Using Dynamic Digital Radiography.",
+    "original_title": "Video-Based Deep Learning for Detecting and Staging Chronic Obstructive Pulmonary Disease Using Dynamic Digital Radiography.",
+    "summary": "A video-based deep-learning model estimated pulmonary function from tidal breathing DDR, detected COPD with high performance, and showed potential for severity classification.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262171/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md5bb4a00df32",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md5bb4a00df32.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Radiol Cardiothorac Imaging",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m25c27ee738f1",
+    "title": "Towards an ideometrics-based general theory of human progress: A conceptual framework.",
+    "original_title": "Towards an ideometrics-based general theory of human progress: A conceptual framework.",
+    "summary": "The ideometric formulation of human progress shifts the analytical focus from the outcomes conventionally associated with human progress towards the processes by which competing ideas are generated, evaluated, prioritised, implemented, and assessed.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261800/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m25c27ee738f1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m25c27ee738f1.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Glob Health",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 59.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb8d4b6870a2a",
+    "title": "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
+    "original_title": "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
+    "summary": "In the A4 placebo arm, the estimate was associated with faster 5-year cognitive decline beyond all covariates (p < 0.001), although the out-of-sample predictive gain was small and uncertain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260938/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8d4b6870a2a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8d4b6870a2a.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Alzheimers Dement (Amst)",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 63.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "队列研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mabf9859fa4ec",
+    "title": "Comparison of Deep Learning-Reconstructed and Conventionally Reconstructed Multi-Arterial Phase Images in Gadoxetic Acid-Enhanced Liver MRI.",
+    "original_title": "Comparison of Deep Learning-Reconstructed and Conventionally Reconstructed Multi-Arterial Phase Images in Gadoxetic Acid-Enhanced Liver MRI.",
+    "summary": "Deep learning-reconstructed arterial phases showed a more pronounced synthetic appearance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261615/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabf9859fa4ec",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabf9859fa4ec.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Curr Med Imaging",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 68.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "1 期临床试验",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "me8004aec5373",
+    "title": "The Role of FKBP10 in Diffuse Large B-Cell Lymphoma Progression and Its Relationship with Immune Cell Infiltration.",
+    "original_title": "The Role of FKBP10 in Diffuse Large B-Cell Lymphoma Progression and Its Relationship with Immune Cell Infiltration.",
+    "summary": "In SUDHL-4 and DB cells, small interfering RNA (siRNA)-mediated FKBP10 knockdown suppressed proliferation and colony formation and increased apoptosis; conversely, higher tumor FKBP10 expression was associated with longer overall survival in the training coho…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261993/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8004aec5373",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8004aec5373.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Vis Exp",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 63.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "队列研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
