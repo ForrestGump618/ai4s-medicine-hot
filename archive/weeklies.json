@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T19:40:39Z",
+ "updated_at": "2026-12-31T19:45:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T19:40:39Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 837 条；从当前候选池保留的 837 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T19:45:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 838 条；从当前候选池保留的 838 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 837,
+    "new_items": 838,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1720,6 +1720,7 @@
    "m28e1bac49880",
    "m290d63087f52",
    "m29f18b602ec3",
+   "m2a129223d72e",
    "m2a37b7a09da9",
    "m2a8469994f0d",
    "m2a8d96a5c464",
@@ -20283,6 +20284,26 @@
     "score_label": "机构/产业动态",
     "tags": [
      "药物发现与药理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m2a129223d72e",
+    "title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
+    "original_title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
+    "summary": "The webinar titled, Navigating Antibody-Drug Conjugate Therapy in Relapsed or Refractory Multiple Myeloma, will be held 12–1 PM CST/1–2 pm EST on January 29, 2027. HOUSTON, Dec. 31, 2026 /PRNewswire/ -- Managing the complexities of antibody-drug conjugate (AD…",
+    "url": "https://www.prnewswire.com/news-releases/soho-holds-webinar-on-antibody-drug-conjugate-therapies-for-multiple-myeloma-302977125.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2a129223d72e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2a129223d72e.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-31T19:44:00Z",
+    "group": "分子与药物设计",
+    "type": "news",
+    "score": 45.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "分子与药物设计",
      "公开新闻 / 机构动态"
     ]
    }
