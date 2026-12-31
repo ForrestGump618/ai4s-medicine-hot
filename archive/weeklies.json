@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T08:30:33Z",
+ "updated_at": "2026-12-31T08:35:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T08:30:33Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 752 条；从当前候选池保留的 752 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T08:35:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 753 条；从当前候选池保留的 753 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 752,
+    "new_items": 753,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1792,6 +1792,7 @@
    "m4d1807f0c268",
    "m4d3b72d2e7c9",
    "m4df3189aa7d5",
+   "m4e08fbae2c40",
    "m4e435b5dd554",
    "m4ea5a2605c20",
    "m4f31a1f3d2c5",
@@ -18387,6 +18388,27 @@
      "同行评议研究",
      "Journal Article",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m4e08fbae2c40",
+    "title": "FishNALM：面向经济重要鱼类基因组学的DNA语言模型家族",
+    "original_title": "FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics",
+    "summary": "研究构建了基于8种核心鲤科鱼类和20种鱼类基因组预训练的DNA语言模型FishNALM，并建立含17项任务的鱼类基因组学基准FishGUE。模型在染色质相关调控任务和跨物种剪接位点预测中表现优异，零样本分析可捕捉突变效应信号并优先排序低频变异。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777456v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4e08fbae2c40",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4e08fbae2c40.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 51.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型"
     ]
    }
   ]
