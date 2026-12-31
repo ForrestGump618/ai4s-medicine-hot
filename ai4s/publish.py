@@ -150,7 +150,8 @@ def home_snapshot(meta: dict[str, Any], items: list[dict[str, Any]], digest: dic
     summary["tracks"] = [project(track, track_keys) for track in meta["tracks"]]
     source_keys = ("name", "status", "count", "fallback", "last_result_count")
     summary["source_health"] = [project(source, source_keys) for source in health[:6]]
-    card_keys = ("id", "title", "title_zh", "summary_zh", "item_type", "authors", "venue", "source_name",
+    # 原文地址已在公开目录内，首屏卡片可直接复用，无需等待详情分片。
+    card_keys = ("id", "title", "title_zh", "summary_zh", "item_type", "authors", "venue", "source_name", "url",
                  "topic_id", "first_seen_at", "published_at", "trend", "source_count", "study_type",
                  "featured", "heat", "editorial_score", "ai_relevance", "key_finding")
     cards = []

@@ -107,7 +107,8 @@ class DiscoveryTests(unittest.TestCase):
             self.assertTrue(all("description" not in t for t in preview["meta"]["tracks"]))
             full = {item["id"]: item for item in library["items"]}
             for card in preview["items"]:
-                self.assertNotIn("url", card)
+                # 首屏详情应当能立即打开原文，链接必须逐一匹配同一条目录记录。
+                self.assertEqual(card.get("url"), full[card["id"]].get("url"))
                 self.assertNotIn("related_versions", card)
                 self.assertEqual(card.get("title"), full[card["id"]]["title"])
                 self.assertEqual(card.get("first_seen_at"), full[card["id"]]["first_seen_at"])
