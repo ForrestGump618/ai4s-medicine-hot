@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T21:20:30Z",
+ "updated_at": "2026-12-31T21:40:23Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T21:20:30Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 839 条；从当前候选池保留的 839 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T21:40:23Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 840 条；从当前候选池保留的 840 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 839,
+    "new_items": 840,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2190,6 +2190,7 @@
    "mbc975d54581f",
    "mbdc88d0bf6e7",
    "mbeb16c49ec9d",
+   "mbecd66a2778b",
    "mbed8c1da23e2",
    "mbf94160aec05",
    "mbf961e729b11",
@@ -20327,6 +20328,27 @@
      "疾病管理与治疗决策",
      "同行评议研究",
      "深度学习"
+    ]
+   },
+   {
+    "id": "mbecd66a2778b",
+    "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+    "original_title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+    "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call it when y…",
+    "url": "https://latent.space/p/creating_luck_and_latent_space_ft_gergely_orosz_and_2026_greatest_hits_year_in_review/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbecd66a2778b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbecd66a2778b.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2026-12-31T21:37:40Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
