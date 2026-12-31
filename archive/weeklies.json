@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T06:00:16Z",
+ "updated_at": "2026-12-31T06:05:25Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T06:00:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 746 条；从当前候选池保留的 746 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T06:05:25Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 747 条；从当前候选池保留的 747 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 746,
+    "new_items": 747,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 9.1,
+     "heat": 9.0,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -2275,6 +2275,7 @@
    "mf11febc686de",
    "mf2a893c9ba75",
    "mf2bc7f0aadd1",
+   "mf33377e20981",
    "mf4969e497d3c",
    "mf4a4e988604b",
    "mf52fc0779d9c",
@@ -17341,9 +17342,9 @@
    },
    {
     "id": "mcfe64b7d2367",
-    "title": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+    "title": "通用大语言模型在蛋白质环状重排设计中优于蛋白质基础模型",
     "original_title": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
-    "summary": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel.",
+    "summary": "研究在9种蛋白质的527个实验表征位点上评估环状重排位点预测，比较专用预测器与21种通用大语言模型配置。GPT-6.3-astra在四项指标的平均排名最佳，总体优于所有专用预测器。",
     "url": "https://arxiv.org/abs/2612.48402v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcfe64b7d2367",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcfe64b7d2367.html",
@@ -17472,9 +17473,9 @@
    },
    {
     "id": "m006a65736589",
-    "title": "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
+    "title": "CellCodex：基于大语言模型的虚拟细胞用于遗传与药物扰动",
     "original_title": "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
-    "summary": "Predicting how genetic knockdowns and small-molecule drugs remodel cellular transcription is a central challenge for virtual cell modeling.",
+    "summary": "CellCodex是基于冻结大语言模型的无训练虚拟细胞，无需任务训练或未见细胞系基线即可预测遗传与化学扰动的差异表达方向。在960个留出扰动上，其遗传扰动方向F1较直接提示提升2.45倍（16.53 vs 6.76）。",
     "url": "https://arxiv.org/abs/2612.48313v1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m006a65736589",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m006a65736589.html",
@@ -18253,6 +18254,27 @@
     "score_label": "预印本",
     "tags": [
      "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "mf33377e20981",
+    "title": "连接组织病理学与DNA甲基化的多模态基础模型",
+    "original_title": "A multimodal foundation model linking histopathology and DNA methylation",
+    "summary": "HistoMethyl在预训练中将对齐全切片H&E病理与基因组尺度DNA甲基化β值谱，推理时仅需H&E切片。研究在14个癌症队列、81项基因突变任务中评估，最佳配置使平均突变AUROC提高5.03个百分点。",
+    "url": "https://doi.org/10.64898/2026.06.11.731518",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf33377e20981",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf33377e20981.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 61.6,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
      "预印本（未经同行评议）",
      "基础模型"
     ]
