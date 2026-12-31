@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T02:05:17Z",
+ "updated_at": "2026-12-31T02:20:23Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T02:05:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 682 条；从当前候选池保留的 682 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T02:20:23Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 684 条；从当前候选池保留的 684 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 682,
+    "new_items": 684,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 195
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -1950,6 +1950,7 @@
    "m87badce76561",
    "m87ce55ccae2a",
    "m880ccd7f2db1",
+   "m882ad143b223",
    "m8842401009e9",
    "m888dc03fed3d",
    "m88a0a7502aaa",
@@ -2142,6 +2143,7 @@
    "md82f79e5cabd",
    "md8bdb22f9f01",
    "md8cbefa42875",
+   "md9116edc89b4",
    "mda1affb10066",
    "mda3b5e2c8ae9",
    "mdad800faa704",
@@ -16819,6 +16821,48 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质设计"
+    ]
+   },
+   {
+    "id": "md9116edc89b4",
+    "title": "缺血性卒中患者肠道菌群的多队列分析揭示与预后的独立关联",
+    "original_title": "Multi-cohort analysis of gut microbiota in patients with ischaemic stroke reveals independent associations with outcome",
+    "summary": "对13个数据集（1288份16S rRNA和428份宏基因组）的多队列荟萃分析发现，Eggerthella lenta等特定菌群与缺血性卒中90天功能预后相关，校正年龄、性别和卒中严重程度后仍稳健。菌群特征未改善现有临床变量的预后预测；卒中相关菌群变化高度异质并与主要危险因素（尤其衰老）重叠，但卒中对菌群组成的影响最强。",
+    "url": "https://doi.org/10.64898/2026.12.29.777136",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md9116edc89b4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md9116edc89b4.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 52.6,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m882ad143b223",
+    "title": "细胞培养肉中牛去分化脂肪细胞无血清培养基的开发框架",
+    "original_title": "A framework for the development of serum-free media for bovine dedifferentiated fat cells in cultivated meat",
+    "summary": "研究整合实验设计、转录组分析、多代培养和贝叶斯优化，为牛去分化脂肪细胞开发无血清培养基，获得两种配方，分别较对照降低补充成本67.4%和27.9%。连续五代培养中，前一配方无需胰岛素即可持续增殖但累计群体倍增低于对照，后一配方扩增效果相当；该框架兼顾细胞特异需求与经济性。",
+    "url": "https://doi.org/10.64898/2026.12.28.777175",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m882ad143b223",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m882ad143b223.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 50.9,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
