@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T17:20:34Z",
+ "updated_at": "2026-12-31T17:30:34Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T17:20:34Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 809 条；从当前候选池保留的 809 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T17:30:34Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 811 条；从当前候选池保留的 811 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 809,
+    "new_items": 811,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2177,6 +2177,7 @@
    "mbf961e729b11",
    "mc03bdc5b866f",
    "mc0ffa4f01bf6",
+   "mc161ba31e468",
    "mc1bcc77220c1",
    "mc1fb69e3247d",
    "mc26632962e99",
@@ -2280,6 +2281,7 @@
    "me2258c868232",
    "me2271d5277e2",
    "me29b56e7a35f",
+   "me2a276727b98",
    "me38ff2268304",
    "me3eed1ae51aa",
    "me44becaade28",
@@ -19667,6 +19669,49 @@
      "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "me2a276727b98",
+    "title": "CARS Cart Deployed with AI4Glioma Provides Point-of-Care Glioma Pathology",
+    "original_title": "CARS Cart Deployed with AI4Glioma Provides Point-of-Care Glioma Pathology",
+    "summary": "In brain tumour surgeries, rapid intraoperative frozen-section haematoxylin and eosin (H&E) staining is a routine and indispensable standard for achieving safe resection of gliomas.",
+    "url": "https://doi.org/10.64898/2026.12.23.26371323",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me2a276727b98",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me2a276727b98.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 69.6,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "mc161ba31e468",
+    "title": "System One Foundation Model for Multimodal Ultrasound Liver Understanding",
+    "original_title": "System One Foundation Model for Multimodal Ultrasound Liver Understanding",
+    "summary": "Although B-mode ultrasonography is widely used to detect hepatic steatosis, discrepancies between sonographic findings and routine laboratory markers pose challenges in identifying patients with metabolic dysfunction-associated steatotic liver disease (MASLD)…",
+    "url": "https://doi.org/10.64898/2026.12.31.26371212",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc161ba31e468",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc161ba31e468.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 64.4,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "多模态模型"
     ]
    }
   ]
