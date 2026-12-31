@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T22:25:20Z",
+ "updated_at": "2026-12-31T22:35:28Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T22:25:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 840 条；从当前候选池保留的 840 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T22:35:28Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 849 条；从当前候选池保留的 849 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 840,
+    "new_items": 849,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -31,14 +31,14 @@
      "items": [
       {
        "id": "m2e99cbd47f65",
-       "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
-       "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
-       "summary": "As generative AI tools become increasingly integrated into health care, their reliability and safety in providing personalized medication counseling have not been assessed.",
-       "url": "https://www.jmir.org/article/view/jmir_v28i1e91909",
+       "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
+       "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
+       "summary": "Generative AI chatbots demonstrated variable performance in providing medication counseling across commonly prescribed medications.",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43262313/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e99cbd47f65",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e99cbd47f65.html",
-       "source_name": "Journal of Medical Internet Research",
-       "venue": "Journal of Medical Internet Research",
+       "source_name": "PubMed 期刊论文",
+       "venue": "J Med Internet Res",
        "published_at": "2026-12-31T00:00:00Z",
        "group": "临床推理与决策支持",
        "type": "paper",
@@ -47,8 +47,8 @@
        "tags": [
         "临床推理与决策支持",
         "同行评议研究",
-        "大语言模型",
-        "生成式模型"
+        "Journal Article",
+        "大语言模型"
        ]
       },
       {
@@ -1670,6 +1670,7 @@
    "m1a0396198894",
    "m1a215dc9a36c",
    "m1a3ac211746a",
+   "m1a7913ade56e",
    "m1aff1535958f",
    "m1bed9d6ab9a6",
    "m1cf50304410e",
@@ -1730,6 +1731,7 @@
    "m2cf9c809602e",
    "m2cfa9c3cd481",
    "m2d1734160a52",
+   "m2d5ffb115beb",
    "m2db2b79957a2",
    "m2e850258041d",
    "m2e99cbd47f65",
@@ -1772,8 +1774,10 @@
    "m3c38228ded11",
    "m3c9873f80e39",
    "m3d19a6c62627",
+   "m3d7530306dea",
    "m3da5eeca5066",
    "m3db09752a5f4",
+   "m3db685c0aeac",
    "m3dfa2627223a",
    "m3e3787db5adb",
    "m3e514bc37efd",
@@ -1821,6 +1825,7 @@
    "m4c6987fd51dd",
    "m4c77abc93ab9",
    "m4c89d5569748",
+   "m4cf4708f2452",
    "m4d1807f0c268",
    "m4d3b72d2e7c9",
    "m4df3189aa7d5",
@@ -1868,6 +1873,7 @@
    "m5c7cd346e4aa",
    "m5cb82abeae8a",
    "m5ccc630c7d23",
+   "m5d194b395468",
    "m5d42c42e50f8",
    "m5d587b6f36dc",
    "m5d75581a64e4",
@@ -2179,6 +2185,7 @@
    "mb8d4b6870a2a",
    "mb8e6bfaefa22",
    "mb8f828b83750",
+   "mb92dea1b36ed",
    "mb9c4a77c44b8",
    "mba4f05be9017",
    "mbae05b15e643",
@@ -2298,6 +2305,7 @@
    "mdfef47ee9f54",
    "me05e6934d840",
    "me06d418a1bf3",
+   "me0745aa512e7",
    "me0af63c0f316",
    "me0e55d1d81b6",
    "me1d19e449c41",
@@ -2307,6 +2315,7 @@
    "me2271d5277e2",
    "me29b56e7a35f",
    "me2a276727b98",
+   "me33414e7d587",
    "me38ff2268304",
    "me3eed1ae51aa",
    "me44becaade28",
@@ -19163,22 +19172,23 @@
    },
    {
     "id": "m90aae6e1f954",
-    "title": "Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study",
-    "original_title": "Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study",
-    "summary": "Results: Fine-tuning substantially reduced transcription errors across all model sizes.",
-    "url": "https://medinform.jmir.org/2026/1/e99797/",
+    "title": "Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study.",
+    "original_title": "Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study.",
+    "summary": "MumbleMED demonstrates that synthetic, terminology-grounded clinical speech can effectively improve ASR performance without requiring sensitive patient recordings.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262254/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m90aae6e1f954",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m90aae6e1f954.html",
-    "source_name": "JMIR Medical Informatics",
-    "venue": "JMIR Medical Informatics",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Med Inform",
     "published_at": "2026-12-31T00:00:00Z",
-    "group": "医学影像与计算病理",
+    "group": "临床推理与决策支持",
     "type": "paper",
-    "score": 68.5,
+    "score": 67.9,
     "score_label": "期刊论文",
     "tags": [
-     "医学影像与计算病理",
+     "临床推理与决策支持",
      "同行评议研究",
+     "Journal Article",
      "大语言模型"
     ]
    },
@@ -19205,14 +19215,14 @@
    },
    {
     "id": "mac51a4631369",
-    "title": "Online Engagement With a Provincial CDC WeChat Official Account During and After the COVID-19 Pandemic (2017-2025): Interrupted Time-Series Analysis",
-    "original_title": "Online Engagement With a Provincial CDC WeChat Official Account During and After the COVID-19 Pandemic (2017-2025): Interrupted Time-Series Analysis",
-    "summary": "WeChat official accounts are an important channel through which Chinese provincial Centers for Disease Control and Prevention (CDC) communicate directly with the public.",
-    "url": "https://publichealth.jmir.org/2026/1/e111594/",
+    "title": "Online Engagement With a Provincial CDC WeChat Official Account During and After the COVID-19 Pandemic (2017-2025): Interrupted Time-Series Analysis.",
+    "original_title": "Online Engagement With a Provincial CDC WeChat Official Account During and After the COVID-19 Pandemic (2017-2025): Interrupted Time-Series Analysis.",
+    "summary": "This account sustained elevated online engagement after the pandemic, while posting volume remained stable.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262238/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mac51a4631369",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mac51a4631369.html",
-    "source_name": "JMIR Public Health and Surveillance",
-    "venue": "JMIR Public Health and Surveillance",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Public Health Surveill",
     "published_at": "2026-12-31T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "paper",
@@ -19221,6 +19231,7 @@
     "tags": [
      "临床推理与决策支持",
      "同行评议研究",
+     "Journal Article",
      "大语言模型"
     ]
    },
@@ -19788,14 +19799,14 @@
    },
    {
     "id": "mf0347fd1e79d",
-    "title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources–Based Data Portal: Mixed Methods Study",
-    "original_title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources–Based Data Portal: Mixed Methods Study",
-    "summary": "Access to distributed routine clinical data for research is challenged by fragmented systems, heterogeneous standards, and complex governance.",
-    "url": "https://humanfactors.jmir.org/2026/1/e103570/",
+    "title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources-Based Data Portal: Mixed Methods Study.",
+    "original_title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources-Based Data Portal: Mixed Methods Study.",
+    "summary": "The redesigned workflow-oriented interface demonstrates good usability among technical users while supporting interaction with a large ontology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262375/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf0347fd1e79d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf0347fd1e79d.html",
-    "source_name": "JMIR Human Factors",
-    "venue": "JMIR Human Factors",
+    "source_name": "PubMed 期刊论文",
+    "venue": "JMIR Hum Factors",
     "published_at": "2026-12-31T00:00:00Z",
     "group": "临床研究与真实世界证据",
     "type": "paper",
@@ -19804,6 +19815,7 @@
     "tags": [
      "临床研究与真实世界证据",
      "队列研究",
+     "Journal Article",
      "人工智能"
     ]
    },
@@ -20020,14 +20032,14 @@
    },
    {
     "id": "m2e99cbd47f65",
-    "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
-    "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
-    "summary": "As generative AI tools become increasingly integrated into health care, their reliability and safety in providing personalized medication counseling have not been assessed.",
-    "url": "https://www.jmir.org/article/view/jmir_v28i1e91909",
+    "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
+    "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
+    "summary": "Generative AI chatbots demonstrated variable performance in providing medication counseling across commonly prescribed medications.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262313/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e99cbd47f65",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e99cbd47f65.html",
-    "source_name": "Journal of Medical Internet Research",
-    "venue": "Journal of Medical Internet Research",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Med Internet Res",
     "published_at": "2026-12-31T00:00:00Z",
     "group": "临床推理与决策支持",
     "type": "paper",
@@ -20036,8 +20048,8 @@
     "tags": [
      "临床推理与决策支持",
      "同行评议研究",
-     "大语言模型",
-     "生成式模型"
+     "Journal Article",
+     "大语言模型"
     ]
    },
    {
@@ -20169,15 +20181,15 @@
    },
    {
     "id": "mc601a573cc3f",
-    "title": "Development and validation of a machine learning tool for acute aortic syndrome diagnosis in the emergency department",
-    "original_title": "Development and validation of a machine learning tool for acute aortic syndrome diagnosis in the emergency department",
-    "summary": "by Paolo Bima, Flavio Sartori, Diane Zlotnik, Tiziana Sanavia, Giovanni Birolo, Marco Santoro, Chiara Dini, Peiman Nazerian, Christian Mueller, Alexandre de Matos Soeiro, Alessandro Cipriano, Giorgio Costantino, Simone Vanni, Bernd A.",
-    "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001899",
+    "title": "Development and validation of a machine learning tool for acute aortic syndrome diagnosis in the emergency department.",
+    "original_title": "Development and validation of a machine learning tool for acute aortic syndrome diagnosis in the emergency department.",
+    "summary": "Acute aortic syndromes (AAS) are life-threatening emergencies presenting with non-specific symptoms and prone to misdiagnosis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262506/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc601a573cc3f",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc601a573cc3f.html",
-    "source_name": "PLOS Digital Health",
-    "venue": "PLOS Digital Health",
-    "published_at": "2026-12-31T14:00:00Z",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLOS Digit Health",
+    "published_at": "2026-12-31T00:00:00Z",
     "group": "卫生系统与健康政策",
     "type": "paper",
     "score": 73.9,
@@ -20185,20 +20197,21 @@
     "tags": [
      "卫生系统与健康政策",
      "外部验证研究",
+     "Journal Article",
      "机器学习"
     ]
    },
    {
     "id": "m28e1bac49880",
-    "title": "Beyond accuracy: Using reconstruction metrics to identify high-risk predictions in chest X-ray AI classifiers",
-    "original_title": "Beyond accuracy: Using reconstruction metrics to identify high-risk predictions in chest X-ray AI classifiers",
-    "summary": "by Francesca Giada Antonaci, Takeshi Tohyama, Ahram Han, Ryohei Yamamoto, Giorgia Marullo, Luca Ulrich, Sandro Moos, Leo Anthony Celi, Enrico Vezzetti Artificial intelligence tools increasingly support chest X-ray interpretation, yet current validation relies…",
-    "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001896",
+    "title": "Beyond accuracy: Using reconstruction metrics to identify high-risk predictions in chest X-ray AI classifiers.",
+    "original_title": "Beyond accuracy: Using reconstruction metrics to identify high-risk predictions in chest X-ray AI classifiers.",
+    "summary": "Artificial intelligence tools increasingly support chest X-ray interpretation, yet current validation relies on aggregated performance metrics that may not capture the clinical risk of diagnostic errors, particularly false negatives.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262499/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m28e1bac49880",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m28e1bac49880.html",
-    "source_name": "PLOS Digital Health",
-    "venue": "PLOS Digital Health",
-    "published_at": "2026-12-31T14:00:00Z",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLOS Digit Health",
+    "published_at": "2026-12-31T00:00:00Z",
     "group": "医学影像与计算病理",
     "type": "paper",
     "score": 73.2,
@@ -20206,6 +20219,7 @@
     "tags": [
      "医学影像与计算病理",
      "模型验证研究",
+     "Journal Article",
      "人工智能"
     ]
    },
@@ -20311,22 +20325,23 @@
    },
    {
     "id": "m045286754189",
-    "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
-    "original_title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
-    "summary": "by Taixing Qiu, Senyu Tang, Jiaqi Deng, Jijun Tang, Xiaoyi Liu Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data.",
-    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014988",
+    "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning.",
+    "original_title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning.",
+    "summary": "Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262545/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m045286754189",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m045286754189.html",
-    "source_name": "PLOS Computational Biology",
-    "venue": "PLOS Computational Biology",
-    "published_at": "2026-12-31T14:00:00Z",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS Comput Biol",
+    "published_at": "2026-12-31T00:00:00Z",
     "group": "疾病管理与治疗决策",
     "type": "paper",
-    "score": 61.4,
+    "score": 76.7,
     "score_label": "期刊论文",
     "tags": [
      "疾病管理与治疗决策",
      "同行评议研究",
+     "Journal Article",
      "深度学习"
     ]
    },
@@ -20349,6 +20364,204 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3db685c0aeac",
+    "title": "Quality, reliability, and readability of health information generated by ChatGPT, DeepSeek, and Doubao for patients with metabolic dysfunction-associated steatotic liver disease: A comparative evaluation study.",
+    "original_title": "Quality, reliability, and readability of health information generated by ChatGPT, DeepSeek, and Doubao for patients with metabolic dysfunction-associated steatotic liver disease: A comparative evaluation study.",
+    "summary": "Large language models (LLMs) are increasingly used by the public to obtain health information, but their performance in patient education for metabolic dysfunction-associated steatotic liver disease (MASLD) has not been well characterized.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262417/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3db685c0aeac",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3db685c0aeac.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 86.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m5d194b395468",
+    "title": "BioMDbench: A Benchmark for Evaluating Large Language Model Agents in Biomolecular Simulation with SPONGE as a Case Study.",
+    "original_title": "BioMDbench: A Benchmark for Evaluating Large Language Model Agents in Biomolecular Simulation with SPONGE as a Case Study.",
+    "summary": "These results demonstrate both the promise and current boundaries of autonomous MD agents and highlight benchmark-driven harness engineering as a critical step toward more reliable LLM-assisted biomolecular simulation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262209/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5d194b395468",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5d194b395468.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Chem Inf Model",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 77.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m3d7530306dea",
+    "title": "Computational and Experimental Design of Renilla muelleri Luciferase Mutants with Improved Reporter Properties.",
+    "original_title": "Computational and Experimental Design of Renilla muelleri Luciferase Mutants with Improved Reporter Properties.",
+    "summary": "Renilla luciferase (RLuc) is a well-known and effective bioluminescent reporter of intracellular and extracellular events that utilizes coelenterazine and its synthetic analogues as substrates in a cofactor-independent reaction.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262666/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d7530306dea",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d7530306dea.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Biochemistry",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 75.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "同行评议研究",
+     "Journal Article",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m1a7913ade56e",
+    "title": "Leakage-controlled benchmark evaluation of ensemble machine learning models for chronic kidney disease classification from clinical and laboratory data.",
+    "original_title": "Leakage-controlled benchmark evaluation of ensemble machine learning models for chronic kidney disease classification from clinical and laboratory data.",
+    "summary": "Leakage-controlled validation demonstrated strong internal CKD classification performance across several conventional and ensemble models.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262481/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a7913ade56e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a7913ade56e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "paper",
+    "score": 73.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床研究与真实世界证据",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m4cf4708f2452",
+    "title": "Towards interpretable predictive modeling for detecting Alzheimer's disease using Raman spectra.",
+    "original_title": "Towards interpretable predictive modeling for detecting Alzheimer's disease using Raman spectra.",
+    "summary": "Raman spectroscopy has become a rapid and effective approach for the detection of Alzheimer's disease (AD).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262439/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4cf4708f2452",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4cf4708f2452.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "paper",
+    "score": 73.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "药物发现与药理",
+     "同行评议研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m2d5ffb115beb",
+    "title": "Complementing clinical markers with whole-liver radiomics for biopsy-defined liver fibrosis: A nested cross-validation study using routine non-contrast CT.",
+    "original_title": "Complementing clinical markers with whole-liver radiomics for biopsy-defined liver fibrosis: A nested cross-validation study using routine non-contrast CT.",
+    "summary": "In patients without overt cirrhosis, routine clinical scores and isolated non-contrast CT radiomics showed limited discrimination.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262501/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2d5ffb115beb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2d5ffb115beb.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 73.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "Journal Article",
+     "放射组学"
+    ]
+   },
+   {
+    "id": "me33414e7d587",
+    "title": "MI-Workbench: An autonomous multi-agent platform for mechanistic interpretability of biological foundation models.",
+    "original_title": "MI-Workbench: An autonomous multi-agent platform for mechanistic interpretability of biological foundation models.",
+    "summary": "Mechanistic interpretability analyses of biological foundation models can mistake co-expression or reference-network structure for regulation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262547/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me33414e7d587",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me33414e7d587.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 72.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mb92dea1b36ed",
+    "title": "Network toxicology integrated with machine learning and molecular simulation identifies SLC2A1 as the primary target underlying the dependence and toxicity liabilities of oliceridine.",
+    "original_title": "Network toxicology integrated with machine learning and molecular simulation identifies SLC2A1 as the primary target underlying the dependence and toxicity liabilities of oliceridine.",
+    "summary": "The Oliceridine is plausibly mediated by the SLC2A1 (GLUT1) glucose-transporter target, alongside cardiac risk; concurrent cardiac and metabolic surveillance is warranted.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262470/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb92dea1b36ed",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb92dea1b36ed.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "paper",
+    "score": 70.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "分子与药物设计",
+     "外部验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "me0745aa512e7",
+    "title": "Single-cell Raman-DIP reveals VBNC-compatible metabolic signatures in disinfectant-exposed seafood pathogens.",
+    "original_title": "Single-cell Raman-DIP reveals VBNC-compatible metabolic signatures in disinfectant-exposed seafood pathogens.",
+    "summary": "Overall, these results indicate that Raman-DIP combined with machine learning provides a powerful approach for characterizing metabolic signatures and potential viability state transitions in disinfectant-treated L. monocytogenes and V. parahaemolyticus at th…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262509/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me0745aa512e7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me0745aa512e7.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "PLoS One",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 64.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
