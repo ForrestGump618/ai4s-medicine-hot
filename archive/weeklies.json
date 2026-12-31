@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T13:30:20Z",
+ "updated_at": "2026-12-31T13:35:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T13:30:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 772 条；从当前候选池保留的 772 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T13:35:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 773 条；从当前候选池保留的 773 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 772,
+    "new_items": 773,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2320,6 +2320,7 @@
    "mf90cc92d0d3e",
    "mf93d62e2bd5f",
    "mf97600c6f53e",
+   "mfa2b287226f5",
    "mfa47ecd3fa10",
    "mfa52a0fd24e4",
    "mfc1be6a312c7",
@@ -18838,6 +18839,28 @@
      "预印本（未经同行评议）",
      "图神经网络",
      "机器学习"
+    ]
+   },
+   {
+    "id": "mfa2b287226f5",
+    "title": "批评者称 Claude 把一个生物学问题复杂化了",
+    "original_title": "Claude made a biology problem more complicated than it needed to be, critics say",
+    "summary": "专家质疑一项由1亿美元研究资助计划产出的AI生成假说“Claude猜想”，认为Claude忽视生物学与空间约束，借一系列可疑类比构建了高度推测性的论证。这一批评引发人们对生成式AI用于科学研究的更广泛置疑。",
+    "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mfa2b287226f5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mfa2b287226f5.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2026-12-31T13:31:12Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 62.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "生成式模型"
     ]
    }
   ]
