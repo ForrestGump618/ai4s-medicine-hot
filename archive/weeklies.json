@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T03:45:34Z",
+ "updated_at": "2026-12-31T03:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T03:45:34Z",
+   "generated_at": "2026-12-31T03:50:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 685 条；从当前候选池保留的 685 条中精选 20 条，覆盖 10 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 685,
@@ -533,7 +533,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 9.7,
+     "heat": 9.6,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
