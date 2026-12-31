@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T04:50:15Z",
+ "updated_at": "2026-12-31T04:55:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T04:50:15Z",
+   "generated_at": "2026-12-31T04:55:19Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 703 条；从当前候选池保留的 703 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
     "new_items": 703,
@@ -23,7 +23,7 @@
     "groups": 9,
     "events": 2,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 196
    },
    "sections": [
     {
@@ -516,7 +516,7 @@
      "event_id": "evt-32afb6fc9cca",
      "title": "大语言模型用于多模态临床预测建模：系统综述",
      "summary": "该研究为系统综述，聚焦大语言模型在多模态临床预测建模中的应用。原文未提供摘要，无法概述具体方法与结果。",
-     "heat": 6.9,
+     "heat": 6.8,
      "importance": 84,
      "participant_count": 2,
      "update_count": 1,
@@ -528,7 +528,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 9.4,
+     "heat": 9.3,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
