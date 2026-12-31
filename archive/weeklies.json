@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T03:25:18Z",
+ "updated_at": "2026-12-31T03:45:34Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,14 +14,14 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T03:25:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 684 条；从当前候选池保留的 684 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T03:45:34Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 685 条；从当前候选池保留的 685 条中精选 20 条，覆盖 10 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 684,
+    "new_items": 685,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
-    "events": 1,
+    "events": 2,
     "sources_total": 198,
     "sources_ok": 197
    },
@@ -528,6 +528,18 @@
      "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19825ef8256f",
      "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19825ef8256f.html",
      "url": "https://doi.org/10.1038/s41746-026-03349-z"
+    },
+    {
+     "event_id": "evt-cc5054c1ab9f",
+     "title": "vNeuro：脑电视觉模型的基础框架",
+     "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
+     "heat": 9.7,
+     "importance": 59,
+     "participant_count": 2,
+     "update_count": 2,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6f9bbbad5ac1",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6f9bbbad5ac1.html",
+     "url": "https://arxiv.org/abs/2612.46051"
     }
    ],
    "config": {
@@ -2105,6 +2117,7 @@
    "mc97d50bfd8ab",
    "mc9bd2db72667",
    "mca16392d2eda",
+   "mcb0238ab9375",
    "mcb408916cd47",
    "mcb5feae39e2b",
    "mcb68d9cf7dfa",
@@ -16863,6 +16876,27 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "mcb0238ab9375",
+    "title": "毒性关联：探测蛋白质语言模型中的毒性相关表征",
+    "original_title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+    "summary": "研究用ESM-2检验表征层面探针能否将危害信号与普通功能或组成信号区分，涵盖成孔毒素、毒力因子、肽毒性及六个非危害对照。危害标签线性可读，但组成基线接近探针，ProteinMPNN设计集与残基打乱副本均被高比例标记，且三个危害任务间相似性未高于任意任务三元组。",
+    "url": "https://arxiv.org/abs/2612.48044v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb0238ab9375",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb0238ab9375.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-30T09:06:44Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 58.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
     ]
    }
   ]
