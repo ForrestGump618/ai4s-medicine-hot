@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T22:52:44Z",
+ "updated_at": "2026-12-31T23:15:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T22:52:44Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 849 条；从当前候选池保留的 849 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T23:15:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 850 条；从当前候选池保留的 850 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 849,
+    "new_items": 850,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 5.6,
+     "heat": 5.5,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -2090,6 +2090,7 @@
    "m9ec9cabcd427",
    "m9ed4fd3308e5",
    "m9ed9d56913db",
+   "m9f0620796e20",
    "m9f1577529820",
    "m9fa118d947a6",
    "m9fb5c405c6cc",
@@ -20562,6 +20563,26 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m9f0620796e20",
+    "title": "MY DR NOW Brings Argyle a Family Doctor Who's Open Seven Days a Week",
+    "original_title": "MY DR NOW Brings Argyle a Family Doctor Who's Open Seven Days a Week",
+    "summary": "ARGYLE, Texas, Dec. 31, 2026 /PRNewswire/ -- Argyle families can start the new year with one doctor's office for the whole family, from a baby's first checkup to a grandparent's annual physical. MY DR NOW opens its Argyle clinic at 8 a.m. Monday, Jan. 4, with…",
+    "url": "https://www.prnewswire.com/news-releases/my-dr-now-brings-argyle-a-family-doctor-whos-open-seven-days-a-week-302977156.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9f0620796e20",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9f0620796e20.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-31T23:10:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
