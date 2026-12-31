@@ -1,6 +1,6 @@
 /* Network-first tiny service worker: fresh Pages snapshots when online,
    a readable cached copy when offline. All routes are hash routes. */
-const CACHE = 'ai4s-medicine-v21';
+const CACHE = 'ai4s-medicine-v22';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -17,31 +17,27 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (!url.href.startsWith(self.registration.scope)) return;
   // Live data is versioned and fetched directly; never let an offline cache
   // serve an older snapshot behind the page's back.
   if (url.pathname.includes('/data/')) return;
+  // 只缓存当前子站。命中时立即响应，后台写入交给 waitUntil 保活。
+  const bucket = caches.open(CACHE).catch(() => null);
+  const network = fetch(req, { cache: 'no-store' });
+  event.waitUntil(network.then(response => {
+    if (!response.ok) return;
+    const copy = response.clone();
+    return bucket.then(cache => cache?.put(req, copy));
+  }).catch(() => {}));
   event.respondWith((async () => {
-    const cache = await caches.open(CACHE);
-    const cached = await cache.match(req);
-    // Stale-while-revalidate for the app shell/assets: returning from another
-    // site paints instantly from cache, while a background refresh keeps the
-    // next visit current. Data is handled separately by the app's versioned
-    // IndexedDB layer and is intentionally excluded above.
-    const refresh = (async () => {
-      const fresh = await fetch(req, { cache: 'no-store' });
-      if (fresh && fresh.ok) cache.put(req, fresh.clone()).catch(() => {});
-      return fresh;
-    })();
-    if (cached) {
-      refresh.catch(() => {});
-      return cached;
-    }
-    try {
-      return await refresh;
-    } catch (err) {
-      if (req.mode === 'navigate') {
-        const shell = await cache.match(new URL('./index.html', self.location.href).href);
+    const cache = await bucket;
+    const cached = await cache?.match(req).catch(() => null);
+    if (cached) return cached;
+    try { return await network; }
+    catch (err) {
+      if (cache && req.mode === 'navigate') {
+        const shell = await cache.match(self.registration.scope, { ignoreSearch: true })
+          || await cache.match(new URL('./index.html', self.location.href).href);
         if (shell) return shell;
       }
       throw err;

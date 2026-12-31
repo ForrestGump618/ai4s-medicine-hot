@@ -73,7 +73,7 @@
   const safeColor = (value) => /^#[0-9a-f]{6}$/i.test(String(value || '')) ? value : '#0a7cff';
   function safeUrl(value) {
     try {
-      const u = new URL(String(value || ''), location.href);
+      const u = new URL(String(value || ''));
       return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#';
     } catch (_) { return '#'; }
   }
@@ -224,23 +224,224 @@
     } catch (_) {}
   }
 
+  // 收藏只保存稳定 ID。写入失败时保留上一次成功的状态，避免误报。
+  const BOOKMARK_KEY = 'ai4s-bookmarks-v1';
+  function readBookmarks() {
+    const raw = localStorage.getItem(BOOKMARK_KEY);
+    if (!raw) return [];
+    let rows;
+    try { rows = JSON.parse(raw); } catch (_) { return []; }
+    return Array.isArray(rows) ? [...new Set(rows.filter(id => typeof id === 'string' && id.trim()))] : [];
+  }
+  function applyBookmarks(rows) {
+    state.bookmarkOrder = rows;
+    state.bookmarks = new Set(rows);
+  }
   function loadBookmarks() {
+    try { applyBookmarks(readBookmarks()); } catch (_) { /* 禁用存储时仍可浏览 */ }
+  }
+  function updateBookmarkCount() {
+    const count = $('#bookmark-count');
+    if (!count) return;
+    count.textContent = String(state.bookmarks.size);
+    count.hidden = state.bookmarks.size === 0;
+  }
+  function syncBookmarkButtons() {
+    updateBookmarkCount();
+    for (const button of $$('[data-action="bookmark"]')) {
+      const active = state.bookmarks.has(button.dataset.id);
+      if (button.getAttribute('aria-pressed') === String(active)) continue;
+      const action = active ? '取消收藏' : '收藏';
+      const label = button.getAttribute('aria-label') || '';
+      const title = label.includes('：') ? label.substring(label.indexOf('：') + 1) : '';
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+      button.setAttribute('aria-label', title ? action + '：' + title : action);
+      button.title = action;
+      const text = $('.bookmark-label', button);
+      if (text) text.textContent = active ? '已收藏' : '收藏';
+    }
+  }
+  function bookmarkItem(id) {
+    return state.details.get(id) || state.itemMap.get(id);
+  }
+  async function ensureBookmarks() {
+    const missing = state.bookmarkOrder.filter(id => !bookmarkItem(id));
+    if (!missing.length) return;
+    // 少量收藏按分片读取，大清单用单个索引，避免并发成百上千个请求。
+    if (missing.length > 8) {
+      await ensureLibrary();
+      return;
+    }
+    await Promise.allSettled(missing.map(ensureDetail));
+  }
+  function bookmarkRows(card) {
+    return state.bookmarkOrder.map(id => {
+      const item = bookmarkItem(id);
+      if (item) return card(item);
+      return `<div class="missing-bookmark"><span>当前快照暂未载入这条收藏 · ${esc(id)}</span>
+        <button type="button" class="btn btn-sm" data-action="retry-bookmarks">重试</button>
+        <button type="button" class="btn btn-sm" data-action="bookmark" aria-pressed="true" data-id="${esc(id)}">取消收藏</button></div>`;
+    }).join('');
+  }
+  async function refreshBookmarks(focusIndex = -1) {
+    syncBookmarkButtons();
+    if (!state.meta || state.route.name !== 'bookmarks') return;
+    const route = state.route;
+    try { await ensureBookmarks(); } catch (_) { toast('收藏读取失败，已保留本机记录'); }
+    if (state.route !== route || parseHash().name !== 'bookmarks') return;
+    render({ silent: true });
+    if (focusIndex >= 0) {
+      const buttons = $$('#view [data-action="bookmark"]');
+      (buttons[Math.min(focusIndex, buttons.length - 1)] || $('#view a'))?.focus({ preventScroll: true });
+    }
+  }
+  function toggleBookmark(button) {
+    const id = button.dataset.id;
+    if (!id) return;
+    const index = state.route.name === 'bookmarks' ? state.bookmarkOrder.indexOf(id) : -1;
+    const add = button.getAttribute('aria-pressed') !== 'true';
     try {
-      const raw = JSON.parse(localStorage.getItem('ai4s-bookmarks-v1') || '[]');
-      state.bookmarkOrder = Array.isArray(raw) ? raw.filter((x) => typeof x === 'string') : [];
-    } catch (_) { state.bookmarkOrder = []; }
-    state.bookmarks = new Set(state.bookmarkOrder);
+      const next = readBookmarks().filter(key => key !== id);
+      if (add) next.unshift(id);
+      localStorage.setItem(BOOKMARK_KEY, JSON.stringify(next));
+      applyBookmarks(next);
+    } catch (_) {
+      toast('本机存储不可用或空间不足，收藏未更改');
+      return;
+    }
+    toast(add ? '已加入收藏' : '已取消收藏', 'bookmark');
+    refreshBookmarks(index);
   }
-  function saveBookmarks() {
-    state.bookmarkOrder = state.bookmarkOrder.filter((id) => state.bookmarks.has(id));
-    try { localStorage.setItem('ai4s-bookmarks-v1', JSON.stringify(state.bookmarkOrder)); } catch (_) {}
+  function reloadBookmarks() {
+    const old = state.bookmarkOrder;
+    loadBookmarks();
+    if (old.length !== state.bookmarkOrder.length || old.some((id, i) => id !== state.bookmarkOrder[i])) refreshBookmarks();
   }
-  function currentBookmarkCount() {
-    if (state.preview) return state.bookmarks.size;
-    let n = 0;
-    for (const id of state.bookmarkOrder) if (state.itemMap.has(id)) n++;
-    return n;
+  window.addEventListener('storage', event => {
+    if (event.key === BOOKMARK_KEY || event.key === null) reloadBookmarks();
+  });
+  window.addEventListener('pageshow', event => { if (event.persisted) reloadBookmarks(); });
+
+  // 只在同一个详情目标上持续停留才预读。卡片内的书签、摘要、分类链接各自独立。
+  function itemTarget(target) {
+    if (!(target instanceof Element) || target.closest('button, input, summary, select, textarea, [contenteditable], [data-action]')) return '';
+    const el = target.closest('a, [data-href]');
+    const raw = el?.getAttribute('href') || el?.dataset.href || '';
+    return raw.startsWith('#/item/') ? raw.slice(7) : '';
   }
+  function bindIntent() {
+    let timer, hovered = '';
+    function cancel() { clearTimeout(timer); hovered = ''; }
+    function request(id) {
+      if (!id || !state.meta || document.hidden || navigator.connection?.saveData || navigator.connection?.effectiveType?.includes('2g')) return;
+      try { ensureDetail(decodeURIComponent(id)).catch(() => {}); } catch (_) { /* 非法链接交由路由处理 */ }
+    }
+    function schedule(event) {
+      const id = itemTarget(event.target);
+      if (event.pointerType === 'touch' || id === hovered) return;
+      cancel();
+      if (!id) return;
+      hovered = id;
+      timer = setTimeout(() => {
+        if (event.target.isConnected && hovered === id) request(id);
+      }, 160);
+    }
+    document.addEventListener('pointerover', schedule, { passive: true });
+    document.addEventListener('pointerout', e => {
+      if (hovered && itemTarget(e.relatedTarget) !== hovered) cancel();
+    }, { passive: true });
+    document.addEventListener('pointerdown', e => {
+      cancel();
+      if (e.button === 0 && e.pointerType !== 'touch') request(itemTarget(e.target));
+    }, { passive: true });
+    document.addEventListener('focusin', e => { if (e.target.matches(':focus-visible') && !(e.target.closest('#view') && state.restoring)) schedule(e); });
+    document.addEventListener('focusout', cancel);
+    document.addEventListener('pointercancel', cancel);
+    document.addEventListener('visibilitychange', cancel);
+    window.addEventListener('hashchange', cancel);
+    window.addEventListener('pagehide', cancel);
+    // 鼠标中键在卡片空白区会被浏览器的自动滚动接管。真实链接保留原生行为。
+    document.addEventListener('mousedown', e => {
+      if (e.button === 1 && !e.target.closest('a, button, input, textarea, select, summary, [contenteditable], .feed-abstract, .card-abstract') &&
+          e.target.closest('[data-href], [data-external]')) e.preventDefault();
+    });
+    document.addEventListener('auxclick', e => { if (e.button === 1) followCard(e); });
+  }
+  function followCard(event) {
+    const target = event.target;
+    if (event.defaultPrevented || event.altKey || target.closest('a, button, summary, input, textarea, select, [contenteditable], .feed-abstract, .card-abstract')) return;
+    const card = target.closest('[data-href], [data-external]');
+    const selection = window.getSelection();
+    if (!card || (selection && !selection.isCollapsed && card.contains(selection.anchorNode))) return;
+    const href = card.dataset.href || safeUrl(card.dataset.external);
+    if (!href || href === '#') return;
+    if (card.dataset.external || event.button === 1 || event.ctrlKey || event.metaKey || event.shiftKey) {
+      window.open(href, '_blank', 'noopener,noreferrer');
+    } else if (event.button === 0) {
+      if (state.searchOpen) closeSearch(false);
+      location.hash = href;
+    }
+  }
+
+  // 返回信息与浏览器历史条目绑定。刷新详情仍可回到入口，直达链接不会借用别的列表。
+  function rememberListPosition(event) {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.shiftKey || event.altKey || event.metaKey || !itemTarget(event.target)) return;
+    if (state.route.name === 'detail') {
+      state.returnState = history.state?.radarOrigin || state.returnState;
+      return;
+    }
+    const selection = window.getSelection();
+    if (selection && !selection.isCollapsed && !event.target.closest('a')) return;
+    const saved = {
+      hash: location.hash || '#/', scrollY: Math.round(window.scrollY), filters: { ...state.filters },
+      page: state.list?.page, unreadOnly: state.unreadOnly, watchLimit: state.watchLimit,
+      target: itemTarget(event.target), rails: $$('[data-edge-scroll]').map(el => el.scrollLeft)
+    };
+    state.returnState = saved;
+    try { history.replaceState({ ...history.state, radarList: saved }, ''); } catch (_) { /* 保留内存中的返回位置 */ }
+  }
+  function enterRoute(previous, next) {
+    const entry = history.state;
+    if (next.name === 'detail') {
+      const saved = entry?.radarOrigin || state.returnState;
+      if (saved && !entry?.radarOrigin) {
+        const depth = previous.name === 'detail' ? (saved.depth || 1) + 1 : 1;
+        state.returnState = { ...saved, depth };
+        try { history.replaceState({ ...entry, radarOrigin: state.returnState }, ''); } catch (_) { /* 仍可通过列表地址返回 */ }
+      } else state.returnState = saved;
+      return null;
+    }
+    const saved = entry?.radarList || (previous.name === 'detail' && state.returnState);
+    state.returnState = null;
+    if (!saved || saved.hash !== (location.hash || '#/')) return null;
+    Object.assign(state.filters, saved.filters);
+    if (saved.watchLimit) { state.unreadOnly = saved.unreadOnly; state.watchLimit = saved.watchLimit; }
+    return saved;
+  }
+  function backToList() {
+    const saved = history.state?.radarOrigin;
+    if (saved?.depth && saved.depth < history.length) history.go(-saved.depth);
+    else location.hash = state.returnState?.hash || '#/';
+  }
+  function restorePosition(saved) {
+    const route = state.route;
+    function place() {
+      if (state.route !== route || saved.hash !== (location.hash || '#/')) return;
+      scrollInstant(saved.scrollY);
+      $$('[data-edge-scroll]').forEach((el, i) => { if (saved.rails?.[i]) el.scrollLeft = saved.rails[i]; });
+    }
+    place();
+    requestAnimationFrame(() => {
+      place();
+      if (state.route !== route || document.activeElement !== document.body) return;
+      const link = $$('#view a[href^="#/item/"]').find(el => itemTarget(el) === saved.target && el.getBoundingClientRect().bottom > 0 && el.getBoundingClientRect().top < innerHeight);
+      state.restoring = true;
+      link?.focus({ preventScroll: true });
+      state.restoring = false;
+    });
+  }
+
   function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
   function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
@@ -312,18 +513,33 @@
   /* ============================================================
      Data loading
      ============================================================ */
+  async function firstSnapshot() {
+    const early = window.radarBoot;
+    delete window.radarBoot;
+    const data = (early && await early) || await fetchJSON('./data/home.json');
+    try { sessionStorage.setItem('ai4s-boot', '1'); } catch (_) {}
+    return data;
+  }
   async function fetchJSON(path, { cacheMode = 'no-store' } = {}) {
-    const response = await fetch(path, { cache: cacheMode });
+    const response = await fetch(path, { cache: cacheMode, signal: AbortSignal.timeout?.(15000) });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
   }
+  const pendingFetches = new Map();
   async function fetchVersioned(path, version) {
+    const key = version + ':' + path;
+    if (pendingFetches.has(key)) return pendingFetches.get(key);
+    const pending = readVersioned(path, version);
+    pendingFetches.set(key, pending);
+    try { return await pending; } finally { pendingFetches.delete(key); }
+  }
+  async function readVersioned(path, version) {
     const url = path + (path.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(version || '');
     const key = 'ai4s:v2:' + url;
     if (memCache.has(key)) return memCache.get(key);
     const cached = await idbGet(key);
     if (cached !== null && cached !== undefined) { memCache.set(key, cached); return cached; }
-    const response = await fetch(url, { cache: 'default' });
+    const response = await fetch(url, { cache: 'default', signal: AbortSignal.timeout?.(15000) });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (data?.version && typeof data.version === 'string' && data.version.startsWith('v2-') && data.version !== version) {
@@ -333,6 +549,8 @@
     return data;
   }
   async function ensureDetail(id) {
+    if (!/^[a-z0-9_-]{2,128}$/i.test(id)) return null;
+    const epoch = state.details;
     if (state.details.has(id)) return state.details.get(id);
     state.detailPromises = state.detailPromises || new Map();
     if (state.detailPromises.has(id)) return state.detailPromises.get(id);
@@ -341,21 +559,16 @@
       const base = state.meta?.storage?.details_base || './data/details';
       const version = state.meta?.site?.data_version || '';
       if (!state.detailBuckets.has(bucket)) {
-        const data = await fetchVersioned(`${base}/${bucket}.json`, version); state.detailBuckets.set(bucket, data);
+        const data = await fetchVersioned(`${base}/${bucket}.json`, version);
+        if (epoch !== state.details) return null;
+        state.detailBuckets.set(bucket, data);
         for (const [key, value] of Object.entries(data || {})) state.details.set(key, value);
       }
       return state.details.get(id) || null;
     })();
     state.detailPromises.set(id, promise);
-    try { return await promise; } finally { state.detailPromises.delete(id); }
+    try { return await promise; } finally { if (state.detailPromises.get(id) === promise) state.detailPromises.delete(id); }
   }
-  function detailIdFromTarget(target) {
-    const el = target && target.closest && target.closest('a[href^="#/item/"], [data-item-link], [data-href^="#/item/"]'); if (!el) return '';
-    const raw = el.getAttribute('href') || el.dataset.href || el.dataset.itemLink || ''; const m = raw.match(/#\/item\/([^/?#]+)/); if (!m) return '';
-    try { return decodeURIComponent(m[1]); } catch (_) { return m[1]; }
-  }
-  let ai4sPrefetchTimer = 0;
-  function prefetchAI4SDetail(id) { const it = id && state.itemMap.get(id); if (!it || it.__full) return; ensureDetail(id).catch(() => {}); }
   async function ensureAbstract(id) {
     if (state.abstracts.has(id)) return state.abstracts.get(id);
     const bucket = (String(id).slice(-2) || '00').toLowerCase();
@@ -381,10 +594,18 @@
   }
 
   async function hydrateCurrentDetail() {
-    if (state.route.name !== 'detail') return;
-    const current = state.itemMap.get(state.route.id);
-    if (!current || current.__full) return;
-    try { const full = await ensureDetail(state.route.id); if (full) Object.assign(current, full, { __full: true }); } catch (_) {}
+    const route = state.route;
+    if (route.name === 'bookmarks') { try { await ensureBookmarks(); } catch (_) { toast('收藏索引暂不可用，已保留本机记录'); } return; }
+    if (route.name !== 'detail') return;
+    const id = route.id;
+    state.detailError = '';
+    try {
+      const full = await ensureDetail(id);
+      if (full) state.itemMap.set(id, full);
+      else if (state.route === route) state.detailError = '当前快照暂未收录这条记录';
+    } catch (_) {
+      if (state.route === route) state.detailError = '详情加载失败，请检查网络后重试';
+    }
   }
   async function fetchSnapshot(meta) {
     const version = String((meta.site && meta.site.data_version) || '');
@@ -403,7 +624,7 @@
       for (const key of memCache.keys()) {
         if (!key.endsWith('v=' + encodeURIComponent(nextVersion))) memCache.delete(key);
       }
-      state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
+      state.detailPromises = new Map(); state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
       state.searchExtras = null; state.searchExtrasLoading = false; state.searchExtrasError = '';
       state.hot = null; state.hotLoading = false; state.hotError = '';
     }
@@ -423,8 +644,9 @@
     state.digestData = null;
     state.digestError = null;
   }
+  const lightRoute = () => ['discover', 'detail', 'bookmarks'].includes(parseHash().name);
   async function loadCachedSnapshot() {
-    if (parseHash().name === 'discover') {
+    if (lightRoute()) {
       const cached = await idbGet('ai4s:home');
       if (cached?.meta?.site && cached.items?.length) {
         applySnapshot(cached.meta, cached);
@@ -446,11 +668,11 @@
   async function loadData(bust = false, full = false) {
     if (!state.meta) state.loading = true;
     try {
-      if (!full && parseHash().name === 'discover' && !state.searchOpen) {
+      if (!full && lightRoute() && !state.searchOpen) {
         try {
-          const home = await fetchJSON('./data/home.json');
+          const home = bust ? await fetchJSON('./data/home.json') : await firstSnapshot();
           if (home?.preview && home.meta?.site && Array.isArray(home.items) &&
-              parseHash().name === 'discover' && !state.searchOpen) {
+              lightRoute() && !state.searchOpen) {
             applySnapshot(home.meta, home);
             idbSet('ai4s:home', home);
             cleanupOldCache(home.meta.site.data_version);
@@ -510,6 +732,8 @@
     if (!state.meta || state.polling || state.reloading || document.hidden) return false;
     state.polling = true;
     try {
+      if (state.route.name === 'detail' || state.searchOpen || window.scrollY > 160 ||
+          document.querySelector('[data-action="card-abstract"][aria-expanded="true"]')) return false;
       const stamp = await fetchJSON('./data/version.json').catch(() => null);
       if (stamp?.version && stamp.version === state.meta.site.data_version) return false;
       const meta = await fetchJSON('./data/meta.json');
@@ -517,6 +741,8 @@
       const current = state.meta.site && state.meta.site.data_version;
       if (!fresh || fresh === current) return false;
       const payload = await fetchSnapshot(meta);
+      if (state.route.name === 'detail' || state.searchOpen || window.scrollY > 160 || document.hidden ||
+          document.querySelector('[data-action="card-abstract"][aria-expanded="true"]')) return false;
       applySnapshot(meta, payload);
       idbSet('ai4s:meta', meta);
       cleanupOldCache(fresh);
@@ -541,6 +767,7 @@
     const before = state.meta && state.meta.site && state.meta.site.data_version;
     try {
       await loadData(true);
+      await hydrateCurrentDetail();
       prepareDigestForRoute();
       render({ silent: true });
       const after = state.meta && state.meta.site && state.meta.site.data_version;
@@ -560,8 +787,7 @@
      ============================================================ */
   function parseHash() {
     let raw = location.hash.replace(/^#/, '') || '/';
-    try { raw = decodeURIComponent(raw); } catch (_) {}
-    const parts = raw.split('?')[0].split('/').filter(Boolean);
+    const parts = raw.split('?')[0].split('/').filter(Boolean).map(part => { try { return decodeURIComponent(part); } catch (_) { return part; } });
     if (!parts.length) return { name: 'discover' };
     const first = parts[0];
     if (['discover', 'all', 'topics', 'hot', 'watch', 'bookmarks', 'about'].includes(first) && parts.length === 1) return { name: first === 'discover' ? 'discover' : first };
@@ -577,14 +803,15 @@
   }
   async function handleHashChange() {
     if (!state.meta) return;
-    const previousName = state.route.name;
-    const oldHash = state.currentHash || '#/';
+    const previous = state.route;
     const nextHash = location.hash || '#/';
     const next = parseHash();
-    if (state.preview && next.name !== 'discover') {
+    if (state.preview && !lightRoute()) {
+      $('#view').setAttribute('aria-busy', 'true');
       try { await ensureLibrary(); }
       catch (_) {
         if ((location.hash || '#/') === nextHash) {
+          $('#view').setAttribute('aria-busy', 'false');
           $('#view').innerHTML = errorPage('完整目录加载失败');
           state.route = next;
         }
@@ -592,44 +819,43 @@
       }
       if ((location.hash || '#/') !== nextHash) return;
     }
-    if (next.name === 'detail' && next.id !== (state.route.id || null)) {
-      if (previousName !== 'detail' || !state.previousHash) state.previousHash = oldHash;
-      if (previousName !== 'detail') {
-        state.returnState = { hash: oldHash, scrollY: Math.round(window.scrollY), filters: JSON.parse(JSON.stringify(state.filters)) };
-      }
-    }
-    let restore = null;
-    if (previousName === 'detail' && next.name !== 'detail' && state.returnState && state.returnState.hash === nextHash) {
-      restore = state.returnState;
-      state.returnState = null;
-      Object.assign(state.filters, restore.filters || {});
-    }
+    const restore = enterRoute(previous, next);
     state.route = next;
     state.currentHash = nextHash;
     if (state.searchOpen) closeSearch(false);
     state.digestReq++;
     if (next.name === 'daily') prepareDigestForRoute(); else { state.digestData = null; state.digestLoading = false; }
     if (next.name === 'weekly') { const target = next.week || ''; if (!state.weeklyData || (target && state.weeklyData.week_id !== target)) state.weeklyData = null; state.weeklyLoading = true; state.weeklyError = ''; } else { state.weeklyReq++; state.weeklyLoading = false; }
+    if (next.name === 'bookmarks') {
+      try { await ensureBookmarks(); } catch (_) { toast('收藏索引暂不可用，已保留本机记录'); }
+      if (state.route !== next || (location.hash || '#/') !== nextHash) return;
+    }
     if (next.name === 'detail') {
+      state.detailError = '';
+      const ready = state.details.get(next.id);
+      if (ready) state.itemMap.set(next.id, ready);
       const current = state.itemMap.get(next.id);
-      if (current && !current.__full) {
-        // Paint immediately from the compact index item; hydrate full abstract/sources in the background.
-        const hashAt = nextHash;
-        if (!current.__loading) {
-          current.__loading = true;
-          ensureDetail(next.id).then((full) => { current.__loading = false; if (full) Object.assign(current, full, { __full: true }); if (state.route.name === 'detail' && state.route.id === next.id && (location.hash || '#/') === hashAt) render({ silent: true }); }).catch(() => { current.__loading = false; });
+      if (!ready) {
+        if (!current) {
+          $('#view').innerHTML = skeletonPage();
+          scrollInstant(0);
         }
-      } else if (!current) {
-        try { const full = await ensureDetail(next.id); if (full) state.itemMap.set(next.id, Object.assign(current || {}, full, { __full: true })); } catch (_) {}
-        if ((location.hash || '#/') !== nextHash) return;
+        const load = hydrateCurrentDetail();
+        if (!current) {
+          await load;
+          if (state.route !== next || (location.hash || '#/') !== nextHash) return;
+        } else {
+          load.then(() => {
+            if (state.route === next && (location.hash || '#/') === nextHash) render({ silent: true });
+          });
+        }
       }
     }
     if (restore) {
       render({ silent: true });
-      scrollInstant(restore.scrollY);
-      requestAnimationFrame(() => { scrollInstant(restore.scrollY); requestAnimationFrame(() => scrollInstant(restore.scrollY)); });
+      restorePosition(restore);
     } else {
-      window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+      scrollInstant(0);
       render();
     }
     if (next.name === 'daily' && state.digestLoading) loadDigestForRoute();
@@ -676,9 +902,7 @@
       alerts.hidden = !pending;
       alerts.textContent = String(pending);
     }
-    const count = currentBookmarkCount();
-    const badge = $('#bookmark-count');
-    if (badge) { badge.hidden = count === 0; badge.textContent = String(count); }
+    updateBookmarkCount();
     const updated = $('#side-updated');
     if (updated) {
       const st = state.meta.latest_run && state.meta.latest_run.status;
@@ -688,7 +912,7 @@
     }
     let pageTitle = `${title} · AI4S Medicine`;
     if (route.name === 'detail') {
-      const item = state.itemMap.get(route.id);
+      const item = state.details.get(route.id) || state.itemMap.get(route.id);
       if (item) pageTitle = `${item.title} · AI4S Medicine`;
     } else if (route.name === 'topic') {
       const tr = state.trackMap[route.id];
@@ -1180,10 +1404,10 @@
   }
 
   function renderBookmarks() {
-    const saved = state.bookmarkOrder.map((id) => state.itemMap.get(id)).filter(Boolean);
+    const saved = state.bookmarkOrder;
     const header = `<header class="page-header"><h1 class="page-title">我的收藏</h1><p class="page-subtitle">已收藏 ${saved.length} 条 · 仅本机</p></header>`;
     if (!saved.length) return `<div class="all-layout view-enter">${header}${emptyState('bookmark', '还没有收藏', '点击书签会保存在当前浏览器。', '<a class="btn btn-primary btn-sm" href="#/">查看全部动态</a>')}</div>`;
-    return `<div class="all-layout view-enter">${header}<div class="feed-list">${saved.map(feedCard).join('')}</div></div>`;
+    return `<div class="all-layout view-enter">${header}<div class="feed-list">${bookmarkRows(feedCard)}</div></div>`;
   }
 
   function sourceState(source) {
@@ -1241,7 +1465,8 @@
   }
 
   function renderDetail(route) {
-    const item = state.itemMap.get(route.id);
+    const item = state.details.get(route.id) || state.itemMap.get(route.id);
+    if (state.detailError && !item) return errorPage(state.detailError);
     if (!item) return renderNotFound('这条记录可能已被新的快照替换，或链接有误。');
     const track = trackOf(item.topic_id);
     const authors = Array.isArray(item.authors) ? item.authors : [];
@@ -1282,13 +1507,17 @@
     const relatedScore = row => (row.topic_id === item.topic_id ? 4 : 0)
       + (row.diseases || []).filter(t => tagsInCommon.has(t)).length * 3
       + (row.tags || []).slice(2).filter(t => tagsInCommon.has(t)).length;
-    const related = state.items.filter(i => i.id !== item.id && isResearch(i) && relatedScore(i) >= 4)
-      .sort((a, b) => relatedScore(b) - relatedScore(a) || byScore(a, b)).slice(0, 3);
+    const related = state.items.filter(i => i.id !== item.id && isResearch(i))
+      .map(row => ({ row, score: relatedScore(row) })).filter(x => x.score >= 4)
+      .sort((a, b) => b.score - a.score || byScore(a.row, b.row)).slice(0, 3).map(x => x.row);
     const abstractText = localLikeName(item.abstract || '');
     const hasZh = Boolean(item.title_zh || item.summary_zh);
     const showZh = hasZh && state.detailLang !== 'en';
     const showTitle = showZh ? (item.title_zh || item.title) : item.title;
     const original = safeUrl(item.url);
+    const source = original !== '#' ? `<a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a>`
+      : state.detailError ? '<button class="btn btn-secondary" data-action="reload-data">重试加载原文</button>'
+      : state.details.has(item.id) ? '<span class="source-unavailable">原始链接暂不可用</span>' : '<span class="source-unavailable">原文链接加载中…</span>';
     return `<div class="detail-page view-enter" style="${trackVars(track)}">
       <div class="detail-toolbar"><button class="back-btn" type="button" data-action="go-back">${icon('arrowLeft', 16)}返回</button><div class="toolbar-actions">${detailBookmarkBtn(item)}<button class="btn btn-secondary btn-sm btn-copy" type="button" data-action="copy-link" data-id="${esc(item.id)}" aria-label="复制本条链接">${icon('link', 14)}复制链接</button></div></div>
       <article class="detail-card">
@@ -1304,7 +1533,7 @@
         <section class="detail-section"><h2 class="detail-section-title">研究信息</h2><div class="meta-grid">${metaCells.join('')}</div></section>
         <section class="detail-section"><h2 class="detail-section-title">排序指标<small>站内规则评分</small></h2><div class="score-grid">${tri('编辑评分', item.editorial_score)}${tri('主题相关性', item.ai_relevance)}${tri('证据线索', item.evidence_score)}</div>${qualityDimensionsHtml(item)}</section>
         <details class="heat-explainer"><summary>${icon('hot', 14)}热度 ${Math.round(Number(item.heat) || 0)} 分</summary><p>${esc(item.heat_reason || '')}</p><p>热度只由证据、主题相关性与时效性计算；数据库或索引重复收录不计入热度或独立证据。</p></details>
-        <div class="detail-actions"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文${icon('arrowUpRight', 15)}</a></div>
+        <div class="detail-actions">${source}</div>
       </article>
       <section class="comments-card" id="comments" aria-labelledby="comments-title">
         <div class="comments-head">
@@ -1316,7 +1545,7 @@
       </section>
       ${related.length ? `<section class="related-block"><h2 class="related-title">同方向的更多记录</h2><div class="feed-list">${related.map(feedCard).join('')}</div></section>` : ''}
     </div>
-    <div class="detail-dock glass" aria-label="文章快捷操作"><a class="btn btn-primary" href="${esc(original)}" target="_blank" rel="noopener noreferrer">${icon('external', 16)}阅读原文</a>${detailBookmarkBtn(item)}</div>`;
+    <div class="detail-dock glass" aria-label="文章快捷操作">${source}${detailBookmarkBtn(item)}</div>`;
   }
 
   function renderNotFound(message) {
@@ -1348,6 +1577,12 @@
     const scrollY = window.scrollY;
     if (silent) document.documentElement.classList.add('silent-render');
     view.innerHTML = html;
+    for (const link of view.querySelectorAll('a[target="_blank"][href="#"]')) {
+      const note = document.createElement('span');
+      note.className = 'source-unavailable';
+      note.textContent = '原始链接暂不可用';
+      link.replaceWith(note);
+    }
     if (silent) {
       // A silent update should never replay the page entrance animation or
       // shift the reader's viewport (especially when appending list pages).
@@ -1373,11 +1608,11 @@
     });
   }
   function setupComments(root) {
+    if (commentsObserver) { commentsObserver.disconnect(); commentsObserver = null; }
     const slot = root.querySelector('#comments-slot');
     if (!slot) return;
-    if (commentsObserver) { commentsObserver.disconnect(); commentsObserver = null; }
     const load = () => {
-      if (slot.dataset.loaded === '1') return;
+      if (!slot.isConnected || slot.dataset.loaded === '1') return;
       slot.dataset.loaded = '1';
       const script = document.createElement('script');
       script.src = 'https://utteranc.es/client.js';
@@ -1396,7 +1631,7 @@
     if ('IntersectionObserver' in window) {
       commentsObserver = new IntersectionObserver((entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) { commentsObserver.disconnect(); commentsObserver = null; load(); break; }
+          if (entry.isIntersecting) { if (slot.isConnected) { commentsObserver?.disconnect(); commentsObserver = null; load(); } break; }
         }
       }, { rootMargin: '240px 0px' });
       commentsObserver.observe(slot);
@@ -1647,32 +1882,6 @@
     region.appendChild(el);
     setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 280); }, 2400);
   }
-  function updateBookmarkButtons(id, active) {
-    const title = esc(String((state.itemMap.get(id) || {}).title || '').slice(0, 90));
-    const label = `${active ? '取消收藏' : '收藏'}：${title}`;
-    $$('[data-action="bookmark"]').forEach((btn) => {
-      if (btn.dataset.id !== id) return;
-      btn.classList.toggle('active', active);
-      btn.setAttribute('aria-pressed', String(active));
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', active ? '取消收藏' : '收藏');
-      const labelEl = $('.bookmark-label', btn);
-      if (labelEl) labelEl.textContent = active ? '已收藏' : '收藏';
-    });
-  }
-  function toggleBookmark(id) {
-    if (!state.itemMap.has(id)) return;
-    const exists = state.bookmarks.has(id);
-    if (exists) { state.bookmarks.delete(id); state.bookmarkOrder = state.bookmarkOrder.filter((x) => x !== id); }
-    else { state.bookmarks.add(id); state.bookmarkOrder.unshift(id); }
-    saveBookmarks();
-    updateBookmarkButtons(id, !exists);
-    const badge = $('#bookmark-count');
-    const count = currentBookmarkCount();
-    if (badge) { badge.hidden = count === 0; badge.textContent = String(count); }
-    toast(exists ? '已取消收藏' : '已加入收藏', 'bookmark');
-    if (state.route.name === 'bookmarks' && exists) render();
-  }
   async function copyLink() {
     const url = location.href;
     let ok = false;
@@ -1687,11 +1896,6 @@
       input.remove();
     }
     toast(ok ? '本条链接已复制' : '复制未成功，请从地址栏复制', ok ? 'link' : 'info');
-  }
-  function goBack() {
-    const fallback = state.previousHash && state.previousHash !== location.hash ? state.previousHash : '#/';
-    if (state.previousHash && state.previousHash !== location.hash) { location.hash = fallback; }
-    else { location.hash = '#/'; }
   }
   function renderMore(actionName) {
     // Preserve the scroll position and keyboard focus when appending a page.
@@ -1752,9 +1956,10 @@
     if (action === 'toggle-theme') return toggleTheme();
     if (action === 'reload-data') { reloadData(true); return; }
     if (action === 'focus-main') { $('#view').focus(); return; }
-    if (action === 'bookmark') { toggleBookmark(el.dataset.id); return; }
+    if (action === 'bookmark') { toggleBookmark(el); return; }
+    if (action === 'retry-bookmarks') { refreshBookmarks(); return; }
     if (action === 'copy-link') { copyLink(); return; }
-    if (action === 'go-back') { goBack(); return; }
+    if (action === 'go-back') { backToList(); return; }
     if (action === 'set-home-mode' && ['featured', 'all'].includes(value)) { f.homeMode = value; render(); return; }
     if (action === 'set-all-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.allType = value; f.allLimit = 12; render(); return; }
     if (action === 'set-all-sort' && ['latest', 'heat'].includes(value)) { f.allSort = value; render(); return; }
@@ -1788,25 +1993,11 @@
         if (action !== 'focus-main') event.preventDefault();
         return;
       }
-      const externalEl = event.target.closest('[data-external]');
-      if (externalEl && !event.target.closest('button, a, input, summary')) {
-        const url = safeUrl(externalEl.dataset.external);
-        if (url !== '#') window.open(url, '_blank', 'noopener,noreferrer');
-        return;
-      }
-      const hrefEl = event.target.closest('[data-href]');
-      if (hrefEl && !event.target.closest('button, a, input, summary')) {
-        const href = hrefEl.dataset.href;
-        if (href) {
-          if (state.searchOpen) closeSearch(false);
-          location.hash = href;
-        }
-      }
+      rememberListPosition(event);
+      if (state.searchOpen && event.target.closest('a.search-row') && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) closeSearch(false);
+      followCard(event);
     });
-    document.addEventListener('pointerover', (event) => { const id = detailIdFromTarget(event.target); if (!id || event.pointerType === 'touch') return; clearTimeout(ai4sPrefetchTimer); ai4sPrefetchTimer = setTimeout(() => prefetchAI4SDetail(id), 45); }, { passive: true });
-    document.addEventListener('pointerdown', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchAI4SDetail(id); }, { passive: true });
-    document.addEventListener('touchstart', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchAI4SDetail(id); }, { passive: true });
-    document.addEventListener('focusin', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchAI4SDetail(id); });
+    bindIntent();
     document.addEventListener('change', (event) => { if (event.target && event.target.id === 'weekly-archive-select') { const w = event.target.value; if (/^\d{4}-W\d{2}$/.test(w)) location.hash = '#/weekly/' + w; } });
     document.addEventListener('keydown', (event) => {
       const target = event.target;
@@ -1827,7 +2018,7 @@
         else if (!event.shiftKey && (target === last || !panel.contains(target))) { event.preventDefault(); first.focus(); }
         return;
       }
-      if (event.key === 'Enter' && target && target.id === 'search-input') {
+      if (event.key === 'Enter' && !event.isComposing && target && target.id === 'search-input') {
         const first = $('#search-results .search-row');
         if (first) { event.preventDefault(); first.click(); }
         return;
@@ -1841,11 +2032,12 @@
     });
     window.addEventListener('hashchange', () => { handleHashChange(); });
     window.addEventListener('storage', (event) => {
-      if (event.key === 'ai4s-bookmarks-v1') {
-        loadBookmarks();
-    loadWatch();
-        if (state.meta) { updateChrome(); render({ silent: true }); }
+      if (event.key === WATCH_KEY || event.key === null) {
+        loadWatch();
+        if (state.meta && state.route.name === 'watch') render({ silent: true });
+        else if (state.meta) updateChrome();
       }
+      if (event.key === 'shokax-color-scheme' && ['light', 'dark'].includes(event.newValue)) { applyTheme(event.newValue); syncCommentTheme(); }
     });
   }
 
@@ -1857,6 +2049,7 @@
     let shownCached = false;
     try { shownCached = await loadCachedSnapshot(); } catch (_) {}
     if (shownCached) {
+      try { sessionStorage.setItem('ai4s-boot', '1'); } catch (_) {}
       state.currentHash = location.hash || '#/';
       state.route = parseHash();
       prepareDigestForRoute();
@@ -1866,7 +2059,13 @@
     }
     try {
       const previousVersion = state.meta && state.meta.site && state.meta.site.data_version;
-      await loadData();
+      const stamp = !shownCached ? null : window.radarBoot
+        ? { version: (await window.radarBoot)?.meta?.site?.data_version }
+        : await fetchJSON('./data/version.json').catch(() => null);
+      if (!shownCached || stamp?.version !== previousVersion) {
+        if (!shownCached || (state.route.name !== 'detail' && !state.searchOpen && window.scrollY < 160)) await loadData();
+      }
+      delete window.radarBoot;
       const changed = !shownCached || previousVersion !== (state.meta.site && state.meta.site.data_version);
       if (changed) {
         state.currentHash = location.hash || '#/';
@@ -1880,14 +2079,14 @@
       if (!shownCached) { state.route = { name: 'error' }; render(); return; }
     }
     if (state.route.name === 'daily' && state.digestLoading) loadDigestForRoute();
-    if (state.route.name === 'weekly') loadWeeklyForRoute();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      try { navigator.serviceWorker.register('./sw.js?v=21'); } catch (_) {}
+      try { navigator.serviceWorker.register('./sw.js?v=22').catch(() => {}); } catch (_) {}
     }
     // Check once a minute in the background. When the data version changes we
     // swap the snapshot silently: no page reload, no fade-out, no toast, and
     // no repaint while a reader is scrolled into an article or typing.
-    state.pollTimer = setInterval(() => { checkForUpdate(); }, 60000);
+    state.pollTimer = setInterval(checkForUpdate, 60000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) checkForUpdate(); });
   }
 
   // Pointer craft: a brief ring on primary click, matching the personal blog.
