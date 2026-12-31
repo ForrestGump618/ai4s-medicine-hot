@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T09:35:15Z",
+ "updated_at": "2026-12-31T10:05:38Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T09:35:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 757 条；从当前候选池保留的 757 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T10:05:38Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 758 条；从当前候选池保留的 758 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 757,
+    "new_items": 758,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 8.2,
+     "heat": 8.1,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -2006,6 +2006,7 @@
    "m926e4ad4b4ad",
    "m9285ad2f5aa2",
    "m92be8ba66fc7",
+   "m92ce6d1dc6e2",
    "m93995b477c99",
    "m93a728df2373",
    "m9400563e920e",
@@ -18497,6 +18498,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m92ce6d1dc6e2",
+    "title": "基于RamaSign扩散拉氏图盆地的生成式蛋白质设计",
+    "original_title": "Generative protein design from diffusing Ramachandran basins with RamaSign",
+    "summary": "研究提出统计势感知生成模型RamaSign，通过扩散拉氏图盆地并整合物理统计势与功能相关残基来设计类天然蛋白质。利用该模型生成了人端粒酶逆转录酶类似物，虽与野生型序列一致性低，但保持天然折叠且结构保真度高。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777144v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m92ce6d1dc6e2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m92ce6d1dc6e2.html",
+    "source_name": "bioRxiv · Synthetic Biology",
+    "venue": "bioRxiv · Synthetic Biology",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 61.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型",
+     "蛋白质设计"
     ]
    }
   ]
