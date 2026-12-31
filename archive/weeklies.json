@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T08:06:48Z",
+ "updated_at": "2026-12-31T08:20:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T08:06:48Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 751 条；从当前候选池保留的 751 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T08:20:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 752 条；从当前候选池保留的 752 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 751,
+    "new_items": 752,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1750,6 +1750,7 @@
    "m3e514bc37efd",
    "m3e7e00e0f590",
    "m3ecc34692cae",
+   "m3eef150ef25b",
    "m3f04e25ae42f",
    "m3f4c2ba7dc7a",
    "m3f9cbd1d2f22",
@@ -18364,6 +18365,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m3eef150ef25b",
+    "title": "用于多样化文本引导医学图像合成的通用模型",
+    "original_title": "A generalist model for diverse text-guided medical image synthesis",
+    "summary": "研究推出开放获取的通用文本引导潜在扩散模型MediSyn，仅用公开数据训练，可在6个医学专科和10种成像模态生成图像；其生成质量与任务特定模型相当且计算更高效，合成图像视觉上区别于真实训练图像，并能在数据有限时提升分类器性能。",
+    "url": "https://doi.org/10.1038/s41746-026-03381-z",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3eef150ef25b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3eef150ef25b.html",
+    "source_name": "OpenAlex 学术索引",
+    "venue": "npj Digital Medicine",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 68.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "生成式模型"
     ]
    }
   ]
