@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T15:30:38Z",
+ "updated_at": "2026-12-31T15:40:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T15:30:38Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 778 条；从当前候选池保留的 778 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T15:40:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 780 条；从当前候选池保留的 780 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 778,
+    "new_items": 780,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1620,6 +1620,7 @@
    "m1094880bb419",
    "m10c150d6c1ec",
    "m10c3f15ac636",
+   "m10d9801bbb3b",
    "m10fc320ca653",
    "m11700d4b4e3e",
    "m11b1537dd106",
@@ -2224,6 +2225,7 @@
    "md9116edc89b4",
    "mda1affb10066",
    "mda3b5e2c8ae9",
+   "mda99a51db8fb",
    "mdad800faa704",
    "mdb6caccea387",
    "mdbe6efc90e17",
@@ -18970,6 +18972,49 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m10d9801bbb3b",
+    "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+    "original_title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+    "summary": "This post was co-written with Saerom So, Junghyun Kim, Jaeyoung Kim, Dongjun Lee, Songhee Choi, and Subeen Pyeon from the Samsung Account SRE team at Samsung Electronics. Samsung Account is the unified authentication system that connects approximately 2.1 bil…",
+    "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m10d9801bbb3b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m10d9801bbb3b.html",
+    "source_name": "AWS Machine Learning Blog",
+    "venue": "AWS Machine Learning Blog",
+    "published_at": "2026-12-31T15:38:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 73.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "mda99a51db8fb",
+    "title": "Healthcare Big Data Platform for Linking National Databases in Korea: System Development and Research Applications",
+    "original_title": "Healthcare Big Data Platform for Linking National Databases in Korea: System Development and Research Applications",
+    "summary": "Public healthcare databases in South Korea have been distributed across disparate government agencies, requiring researchers to navigate multiple, separate institutional approval processes for data linkage.",
+    "url": "https://doi.org/10.64898/2026.07.09.26357705",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda99a51db8fb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda99a51db8fb.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 53.4,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
