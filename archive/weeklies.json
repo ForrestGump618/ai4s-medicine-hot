@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T16:40:39Z",
+ "updated_at": "2026-12-31T16:50:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T16:40:39Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 801 条；从当前候选池保留的 801 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T16:50:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 804 条；从当前候选池保留的 804 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 801,
+    "new_items": 804,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.7,
+     "heat": 6.6,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1664,6 +1664,7 @@
    "m19ab2fc025b9",
    "m19b53182b8a8",
    "m1a0396198894",
+   "m1a215dc9a36c",
    "m1a3ac211746a",
    "m1aff1535958f",
    "m1cf50304410e",
@@ -1755,6 +1756,7 @@
    "m381892e4b2ec",
    "m382de6e7817d",
    "m3931d62a8e70",
+   "m3b2c5faad6e2",
    "m3c38228ded11",
    "m3c9873f80e39",
    "m3d19a6c62627",
@@ -2228,6 +2230,7 @@
    "md32042723376",
    "md3bf56499258",
    "md3c635d95873",
+   "md40ee933dfda",
    "md44132e0e86c",
    "md49713763dd2",
    "md4d540079c56",
@@ -19490,6 +19493,69 @@
      "队列研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "md40ee933dfda",
+    "title": "Cellery: a foundation model for cellular representation learning in histopathology",
+    "original_title": "Cellery: a foundation model for cellular representation learning in histopathology",
+    "summary": "Many histopathological assessments rely on the morphology and spatial distribution of individual cells, yet most pathology foundation models generate representations of biologically-agnostic tissue patches, while conventional cellular analysis pipelines rely…",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777545v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md40ee933dfda",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md40ee933dfda.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 61.2,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m1a215dc9a36c",
+    "title": "PepAffBench, a benchmark for peptide-protein binding affinity prediction and candidate selection",
+    "original_title": "PepAffBench, a benchmark for peptide-protein binding affinity prediction and candidate selection",
+    "summary": "Measurements of peptide-target binding affinity guide hit selection and lead optimization in drug discovery.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777663v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1a215dc9a36c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1a215dc9a36c.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "药物发现与药理",
+    "type": "preprint",
+    "score": 53.9,
+    "score_label": "预印本",
+    "tags": [
+     "药物发现与药理",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m3b2c5faad6e2",
+    "title": "如何更好地纪念谭医生？",
+    "original_title": "如何更好地纪念谭医生？",
+    "summary": "原创 Dr阿司匹林 2026-12-31 06:24 美国 1. 给他的家人一些实际的帮助 开始我觉得没必要挤在这几天去他的小店买东西，应该细水长流，过一阵再去定期购买。后来想万一以后忘了呢，先买起来再说。虽然这些东西我用不到，但我买了送给家人朋友挺好的，都是挺实用的东西。 2. 转发，让更多人知道谭医生 转发有关谭医生的文章也是一种助力。让更多人了解谭医生当年写了一篇怎样的文章，以及一个当时仅有5个粉丝的账号所发表的文章，为何引发了那场广受关注的跨省抓捕事件，本身就是对科学理性和独立思考的支持。 相关阅读： 我…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzUzMzkxOTc4NA==&mid=2247489731&idx=1&sn=c57b6f3af587730d28fde7f20c40f5e4",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3b2c5faad6e2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3b2c5faad6e2.html",
+    "source_name": "微信公众号 · 阿司匹林42195米",
+    "venue": "微信公众号 · 阿司匹林42195米",
+    "published_at": "2026-12-30T22:24:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
