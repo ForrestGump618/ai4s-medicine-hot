@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T08:40:14Z",
+ "updated_at": "2026-12-31T08:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T08:40:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 754 条；从当前候选池保留的 754 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T08:50:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 757 条；从当前候选池保留的 757 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 754,
+    "new_items": 757,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 8.4,
+     "heat": 8.3,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1698,6 +1698,7 @@
    "m270df3a91897",
    "m271f21a77757",
    "m273582953b3c",
+   "m27d61a09e259",
    "m287088c2396f",
    "m287c9e52459c",
    "m287e2db52af3",
@@ -1938,6 +1939,7 @@
    "m7b7e4f52a548",
    "m7c22999029f1",
    "m7c568e44bf96",
+   "m7c9fd795b738",
    "m7d29c347fbdb",
    "m7d3716353c49",
    "m7da665f0680b",
@@ -2171,6 +2173,7 @@
    "mce95bc7e1fdf",
    "mcec5881b92b9",
    "mcec95783f1e5",
+   "mced09a94c5ee",
    "mced4e3bf455e",
    "mcf02175caca4",
    "mcfc5532ca28d",
@@ -18431,6 +18434,69 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mced09a94c5ee",
+    "title": "具身大模型的就业场景，真是越来越广了……",
+    "original_title": "这年头具身大模型的就业面，属实有点广了啊...",
+    "summary": "自变量机器人与云深处科技合作，将通用具身大模型WALL-B用于电力运维，联合研发的四足移动操作机器人Quanxta Q1已在电力场景开展现场测试。团队还更新“衍进”平台，以MaaS方式向行业开放具身大模型能力。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=1&sn=898df3a94a4064d1c871911066cd9ff0",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mced09a94c5ee",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mced09a94c5ee.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-31T07:51:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m27d61a09e259",
+    "title": "不愧是国产模型生图第一！实测阿里Qwen-Image-3.5",
+    "original_title": "不愧是国模生图第一！实测阿里Qwen-Image-3.5",
+    "summary": "阿里Qwen-Image-3.5在Arena三大图像榜位列国产模型第一，据称支持连续编辑100轮以上且非修改区域保持像素级一致。文章用同一原图和提示词，对Qwen-Image-3.5与ChatGPT内置Images 2.6进行10轮改图对比。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=2&sn=03d1351f0a03712605e76615bec970cf",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m27d61a09e259",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m27d61a09e259.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-31T07:51:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m7c9fd795b738",
+    "title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
+    "original_title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
+    "summary": "厦门大学与Moxin Technology提出对比式视觉在线策略蒸馏框架CV-OPD，通过引入负向视觉教师来约束模型对关键视觉证据的依赖。该框架仅用6.2K条训练数据，便将Qwen3.5-4B在六项细粒度视觉评测上的平均准确率提升至78.24%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=3&sn=91ab83f2d96017c77305d9f12d840bc7",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7c9fd795b738",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7c9fd795b738.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2026-12-31T07:51:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
