@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T17:45:31Z",
+ "updated_at": "2026-12-31T17:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T17:45:31Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 816 条；从当前候选池保留的 816 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T17:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 819 条；从当前候选池保留的 819 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 816,
+    "new_items": 819,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.5,
+     "heat": 6.4,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1824,6 +1824,7 @@
    "m50511fb41252",
    "m50f50f92aa54",
    "m5114a3bbb341",
+   "m5121251c3903",
    "m5183ee64d674",
    "m51bc3d842c77",
    "m5219c1230d00",
@@ -2263,6 +2264,7 @@
    "mdc20f9da6902",
    "mdc42fe8bdcc4",
    "mdc4670976ea7",
+   "mdc98fe400d03",
    "mdcc19856cdc1",
    "mdce8820aa551",
    "mdcefd2c31928",
@@ -2279,6 +2281,7 @@
    "me05e6934d840",
    "me06d418a1bf3",
    "me0af63c0f316",
+   "me0e55d1d81b6",
    "me1d19e449c41",
    "me213018d4ceb",
    "me2258c868232",
@@ -19823,6 +19826,70 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "me0e55d1d81b6",
+    "title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+    "original_title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+    "summary": "Predicting the standard binding free energy ({Delta}G) of protein-protein complexes from three-dimensional structures remains a central challenge in molecular biophysics.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777537v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me0e55d1d81b6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me0e55d1d81b6.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 65.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m5121251c3903",
+    "title": "Why AI-designed protein binders look so acidic",
+    "original_title": "Why AI-designed protein binders look so acidic",
+    "summary": "AI-designed miniprotein binders look strikingly unusual: compared with natural proteins and antibodies, they are strongly acidic and depleted in aromatic residues.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777457v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5121251c3903",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5121251c3903.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 56.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mdc98fe400d03",
+    "title": "UCHL1-Mediated Deubiquitination Stabilizes PRRX1 to Sustain Tumor-Supporting Programs in Cancer-Associated Fibroblasts",
+    "original_title": "UCHL1-Mediated Deubiquitination Stabilizes PRRX1 to Sustain Tumor-Supporting Programs in Cancer-Associated Fibroblasts",
+    "summary": "Cancer-associated fibroblasts (CAFs) shape the solid tumor microenvironment and limit therapeutic response.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777616v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdc98fe400d03",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdc98fe400d03.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 48.6,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
