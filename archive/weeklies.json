@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T15:40:19Z",
+ "updated_at": "2026-12-31T15:50:26Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T15:40:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 780 条；从当前候选池保留的 780 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T15:50:26Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 784 条；从当前候选池保留的 784 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 780,
+    "new_items": 784,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.9,
+     "heat": 6.8,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1614,6 +1614,7 @@
    "m0ebd1592192c",
    "m0eccbad9782f",
    "m0f3ebd9ca54c",
+   "m0f49d1ef457c",
    "m0fcd7caea009",
    "m102afb850e94",
    "m1041983dccf0",
@@ -1902,6 +1903,7 @@
    "m6d1dc9a1d991",
    "m6d257743b6e5",
    "m6d6ffc351642",
+   "m6d8b975f36bb",
    "m6dd86a7826dc",
    "m6de8a3c97d86",
    "m6e3f515680ea",
@@ -2113,6 +2115,7 @@
    "mb0e86b45b77b",
    "mb1378f806f12",
    "mb1ae95caf09b",
+   "mb202927877c1",
    "mb2329eff6a76",
    "mb35d26731ea9",
    "mb36ba36b8b55",
@@ -2127,6 +2130,7 @@
    "mb5e5fd8eda36",
    "mb6375090af66",
    "mb656ad051cf6",
+   "mb6daa0bf7f0d",
    "mb6fd787786e0",
    "mb7254fcabe2e",
    "mb7755fa91069",
@@ -19015,6 +19019,90 @@
      "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m0f49d1ef457c",
+    "title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+    "original_title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+    "summary": "ASI启示录 2026-12-31 12:26 北京 新智元报道 年初的摩根大通医疗健康大会期间，黄仁勋抛出一个判断： AI 正在改变每一个行业，但影响最深远的，将是生命科学。 同一天，英伟达宣布与礼来共建AI药物发现联合创新实验室。黄仁勋说，他想不出比这更值得投入计算机科学的领域。 四个月后，DeepMind创始人哈萨比斯创办的Isomorphic Labs，宣布完成21亿美元B轮融资。公司使命只有六个字： 解决所有 疾病 。 两个站在AI行业最顶端的人，同时把筹码押向医疗—— 黄仁勋发布的是AI药物发现实验室…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=1&sn=99912d6733082df4a813f61ba8433902",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0f49d1ef457c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0f49d1ef457c.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-31T04:26:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.1,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb202927877c1",
+    "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
+    "original_title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
+    "summary": "新智元 2026-12-31 12:26 北京 新智元报道 同样是重度用AI干活，一线开发者与极客们的日常，正在悄然分化成两个完全不同的世界。 一边，是无数人每天都在经历的「人工监工地狱」：双屏挤满二三十个缩成一根针的终端黑窗，咖啡凉了三杯不敢离座——哪个窗口还在跑、哪个卡在等确认、哪个刚写完、哪个又把半小时前定好的规矩忘得一干二净，全靠人肉切屏来回翻找； 主力模型账号刚跑两天就限流甚至突然封号，另一台机子上的备用号天额度却还剩80%干放着过期；AI自己写完自己拍胸脯说「没问题」，一合并CI全红、半夜炸线上；下班…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=3&sn=56a9f9deb9f3d8dffb973c8c1de6ebe2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb202927877c1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb202927877c1.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-31T04:26:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 60.2,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m6d8b975f36bb",
+    "title": "Anthropic承认了：Claude「木马」已经入侵苹果和安卓手机",
+    "original_title": "Anthropic承认了：Claude「木马」已经入侵苹果和安卓手机",
+    "summary": "ASI启示录 2026-12-31 12:26 北京 新智元报道 更大的瓜，还在后面。 Anthropic悄然更新了官方支持页面，自曝了一个此前鲜为人知的事实： 被Claude悄悄「体检」的，远不止你的电脑。iPhone和安卓手机，也没能幸免。 此前，一名用户付费账号被封后，逆向拆解了Claude桌面端客户端，竟在里面挖出一个加密隐藏模块。在没有通知用户、不提供任何开关的情况下，它会等待服务器下发密钥，在后台悄悄扫描用户的电脑。 安全机构Symbolic Software甚至拆解出该模块具备多达185项侦测能力，…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=2&sn=7e7c8a841b3d4f8d2fbab8c27b1b89e1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6d8b975f36bb",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6d8b975f36bb.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2026-12-31T04:26:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 54.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mb6daa0bf7f0d",
+    "title": "RIPPLE predicts single-cell perturbation responses and infers molecular targets through regulatory networks",
+    "original_title": "RIPPLE predicts single-cell perturbation responses and infers molecular targets through regulatory networks",
+    "summary": "Single-cell perturbation screens have advanced our understanding of how cells respond to genetic perturbations, drugs and extracellular signals.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777149v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb6daa0bf7f0d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb6daa0bf7f0d.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 49.5,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "单细胞组学"
     ]
    }
   ]
