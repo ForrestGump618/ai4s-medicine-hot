@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T16:55:14Z",
+ "updated_at": "2026-12-31T17:05:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T16:55:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 804 条；从当前候选池保留的 804 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T17:05:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 806 条；从当前候选池保留的 806 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 804,
+    "new_items": 806,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1667,6 +1667,7 @@
    "m1a215dc9a36c",
    "m1a3ac211746a",
    "m1aff1535958f",
+   "m1bed9d6ab9a6",
    "m1cf50304410e",
    "m1d1e55142117",
    "m1d1fe1ec88c0",
@@ -2334,6 +2335,7 @@
    "mf4969e497d3c",
    "mf4a4e988604b",
    "mf52fc0779d9c",
+   "mf538b048ff93",
    "mf56532203679",
    "mf5be9d77d1d3",
    "mf6162be5450b",
@@ -19556,6 +19558,49 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m1bed9d6ab9a6",
+    "title": "In silico investigation of CACNA1C missense variant effects on dihydropyridine binding in L-type CaV1.2 channels",
+    "original_title": "In silico investigation of CACNA1C missense variant effects on dihydropyridine binding in L-type CaV1.2 channels",
+    "summary": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck.",
+    "url": "https://doi.org/10.64898/2026.12.29.777430",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1bed9d6ab9a6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1bed9d6ab9a6.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 66.5,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mf538b048ff93",
+    "title": "A multiscale biomolecular simulation framework balancing accuracy and efficiency",
+    "original_title": "A multiscale biomolecular simulation framework balancing accuracy and efficiency",
+    "summary": "Reconciling the accuracy required to simulate chemical reactions with the computational efficiency needed for biomolecular dynamics over long timescales has long proved difficult.",
+    "url": "https://doi.org/10.64898/2026.12.29.777452",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf538b048ff93",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf538b048ff93.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 56.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "蛋白质设计"
     ]
    }
   ]
