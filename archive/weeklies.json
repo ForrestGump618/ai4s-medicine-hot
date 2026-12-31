@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T23:15:13Z",
+ "updated_at": "2026-12-31T23:45:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T23:15:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 850 条；从当前候选池保留的 850 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T23:45:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 851 条；从当前候选池保留的 851 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 850,
+    "new_items": 851,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 5.5,
+     "heat": 5.4,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -2358,6 +2358,7 @@
    "meea17ce6b8ff",
    "meecc3634fa1b",
    "meeef004edabd",
+   "mef1cadd63ac2",
    "mef3048f6ba2f",
    "mef46aa2f2611",
    "mefa37df4d6a7",
@@ -20583,6 +20584,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mef1cadd63ac2",
+    "title": "Grok 5 and River-1-Base",
+    "original_title": "Grok 5 and River-1-Base",
+    "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just an…",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mef1cadd63ac2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mef1cadd63ac2.html",
+    "source_name": "Simon Willison · 博客",
+    "venue": "Simon Willison · 博客",
+    "published_at": "2026-12-31T23:33:36Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 70.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "神经网络"
     ]
    }
   ]
