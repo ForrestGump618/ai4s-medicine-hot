@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T17:36:10Z",
+ "updated_at": "2026-12-31T17:45:31Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T17:36:10Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 814 条；从当前候选池保留的 814 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T17:45:31Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 816 条；从当前候选池保留的 816 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 814,
+    "new_items": 816,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1628,6 +1628,7 @@
    "m11b1537dd106",
    "m11deb5bc8c7b",
    "m124dd9f4cab6",
+   "m12c7247d20d8",
    "m12c8fde0d17e",
    "m1332227ddfb1",
    "m1352ecb5fe23",
@@ -2103,6 +2104,7 @@
    "ma7732f2a85c6",
    "ma7ff7337acfc",
    "ma87021040ad1",
+   "ma8945c1f63f2",
    "ma98ef730c1ef",
    "maa7023d2acd8",
    "maaca262d8aca",
@@ -19779,6 +19781,48 @@
      "临床研究与真实世界证据",
      "队列研究",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m12c7247d20d8",
+    "title": "Using Model Disagreement to Guide Adaptive Verification and Uncertainty-Aware Melanoma Assessment",
+    "original_title": "Using Model Disagreement to Guide Adaptive Verification and Uncertainty-Aware Melanoma Assessment",
+    "summary": "Early melanoma detection is critical for improving patient survival, yet accurate recognition remains challenging because of heterogeneous lesion presentations and limitations of individual artificial intelligence (AI) models.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.31.26371825v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m12c7247d20d8",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m12c7247d20d8.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 57.8,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "ma8945c1f63f2",
+    "title": "Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies",
+    "original_title": "Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies",
+    "summary": "Objective To examine how large language models handled changes in causal assumptions and whether additional interpretations exceeded the evidence.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma8945c1f63f2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma8945c1f63f2.html",
+    "source_name": "medRxiv · Health Informatics",
+    "venue": "medRxiv · Health Informatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 57.7,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
