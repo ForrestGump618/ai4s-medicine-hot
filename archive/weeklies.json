@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T17:30:34Z",
+ "updated_at": "2026-12-31T17:35:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T17:30:34Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 811 条；从当前候选池保留的 811 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T17:35:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 812 条；从当前候选池保留的 812 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 811,
+    "new_items": 812,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2343,6 +2343,7 @@
    "mf538b048ff93",
    "mf56532203679",
    "mf5be9d77d1d3",
+   "mf5e86456b229",
    "mf6162be5450b",
    "mf61c4854943d",
    "mf62170874432",
@@ -19712,6 +19713,28 @@
      "预印本（未经同行评议）",
      "基础模型",
      "多模态模型"
+    ]
+   },
+   {
+    "id": "mf5e86456b229",
+    "title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
+    "original_title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
+    "summary": "Grapevine (Vitis spp.) research encompasses diverse disciplines, including cultivation, physiology, genetics, genomics, crop protection, ecology, breeding, and enology, yet relevant knowledge remains fragmented across scientific publications and specialized d…",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776728v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf5e86456b229",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf5e86456b229.html",
+    "source_name": "bioRxiv · Genomics",
+    "venue": "bioRxiv · Genomics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 63.3,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "基础模型"
     ]
    }
   ]
