@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T18:30:17Z",
+ "updated_at": "2026-12-31T19:10:58Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T18:30:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 828 条；从当前候选池保留的 828 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T19:10:58Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 829 条；从当前候选池保留的 829 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 828,
+    "new_items": 829,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.3,
+     "heat": 6.2,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -2281,6 +2281,7 @@
    "mdddefceeae1b",
    "mde1cea75148f",
    "mde50164d3422",
+   "mde83d36e0e72",
    "mdeba40d05c2f",
    "mdee8823d9d63",
    "mdef250313abc",
@@ -20090,6 +20091,27 @@
      "精准诊断与生物标志物",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "mde83d36e0e72",
+    "title": "Molecular and clinical heterogeneity across three shared genetic dimensions of cardiovascular disease",
+    "original_title": "Molecular and clinical heterogeneity across three shared genetic dimensions of cardiovascular disease",
+    "summary": "Cardiovascular diseases share genetic susceptibility, but how this overlap is structured and reflected in molecular and clinical phenotypes remains unclear.",
+    "url": "https://doi.org/10.64898/2026.12.30.26371810",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mde83d36e0e72",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mde83d36e0e72.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 55.7,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
