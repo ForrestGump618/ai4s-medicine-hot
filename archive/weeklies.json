@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T17:50:17Z",
+ "updated_at": "2026-12-31T18:00:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T17:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 819 条；从当前候选池保留的 819 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T18:00:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 824 条；从当前候选池保留的 824 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 819,
+    "new_items": 824,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1986,6 +1986,7 @@
    "m80d2908c29ad",
    "m81179b8ef97e",
    "m811a835566aa",
+   "m8125aa98d2e4",
    "m815b8ad694b6",
    "m8183aeee9172",
    "m8188a10f0771",
@@ -2000,6 +2001,7 @@
    "m83eae6d6e3eb",
    "m84731efc3ff7",
    "m855a93df8688",
+   "m855ad0e4f1d1",
    "m8560d310ad63",
    "m8584fcf7d773",
    "m85a042b2a5d4",
@@ -2150,6 +2152,7 @@
    "mb4ae4bf48701",
    "mb4cf655f7923",
    "mb501513fcd50",
+   "mb55f6d50a9ef",
    "mb5e5fd8eda36",
    "mb6375090af66",
    "mb656ad051cf6",
@@ -2201,6 +2204,7 @@
    "mc6fbd4fc5538",
    "mc82c89de5df0",
    "mc8fc7d3430ad",
+   "mc92d47253738",
    "mc92fb3ca8d03",
    "mc9386d730815",
    "mc960d3de49e6",
@@ -2283,6 +2287,7 @@
    "me0af63c0f316",
    "me0e55d1d81b6",
    "me1d19e449c41",
+   "me1fcfcee3770",
    "me213018d4ceb",
    "me2258c868232",
    "me2271d5277e2",
@@ -19890,6 +19895,111 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mc92d47253738",
+    "title": "Advancing drug target evaluation with multi-agent artificial intelligence and human genetics",
+    "original_title": "Advancing drug target evaluation with multi-agent artificial intelligence and human genetics",
+    "summary": "Choosing molecular traits that reflect drug action is central to drug-target Mendelian randomization.",
+    "url": "https://doi.org/10.64898/2026.12.30.26371800",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc92d47253738",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc92d47253738.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 61.3,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m8125aa98d2e4",
+    "title": "Biobank-scale Polygenic Risk Prediction with Nonlinear Estimators",
+    "original_title": "Biobank-scale Polygenic Risk Prediction with Nonlinear Estimators",
+    "summary": "Non-additive interactions amongst observed genetic variants, whether reflecting epistasis or apparent interactions induced by additive effects of unobserved variants, can capture genetic effects overlooked by linear models that assume observed variants contri…",
+    "url": "https://doi.org/10.64898/2026.12.30.26371790",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8125aa98d2e4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8125aa98d2e4.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 56.3,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mb55f6d50a9ef",
+    "title": "Mirabegron Use and Clinical Outcomes in Heart Failure: A Nationwide Cohort Study",
+    "original_title": "Mirabegron Use and Clinical Outcomes in Heart Failure: A Nationwide Cohort Study",
+    "summary": "Use of mirabegron was associated with lower risks of the primary endpoint (adjusted HR [95% CI], 0.35 [0.32 to 0.40]), MACE (0.50 [0.47 to 0.53]), and all-cause mortality (0.42 [0.40 to 0.44]; all p < 0.01).",
+    "url": "https://doi.org/10.64898/2026.12.31.26371702",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb55f6d50a9ef",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb55f6d50a9ef.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 55.2,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "me1fcfcee3770",
+    "title": "Three knobs and three nulls: best-of-K benchmarks cannot establish nascent-chain sequence specificity",
+    "original_title": "Three knobs and three nulls: best-of-K benchmarks cannot establish nascent-chain sequence specificity",
+    "summary": "A best-of-K score against one nascent-chain state is often read as evidence of sequence-specific co-translational knowledge, yet it depends on K, the null, MSA depth and target geometry.",
+    "url": "https://doi.org/10.64898/2026.12.30.777465",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me1fcfcee3770",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me1fcfcee3770.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 54.1,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m855ad0e4f1d1",
+    "title": "Comparative Genomic and Systems-Biology Characterisation of Neurobehavioural and Heat-Stress Candidate Genes (BDNF, HSPA2, CRH, CRHR2) Underlying Seasonal Nest-Building in the Baya Weaver (Ploceus philippinus)",
+    "original_title": "Comparative Genomic and Systems-Biology Characterisation of Neurobehavioural and Heat-Stress Candidate Genes (BDNF, HSPA2, CRH, CRHR2) Underlying Seasonal Nest-Building in the Baya Weaver (Ploceus philippinus)",
+    "summary": "Background and objective: The Baya Weaver (Ploceus philippinus) builds one of the most elaborate woven nests of any passerine, and it does so during the pre-monsoon and monsoon months (June-July), when ambient temperatures across its South Asian range approac…",
+    "url": "https://doi.org/10.64898/2026.12.30.777536",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m855ad0e4f1d1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m855ad0e4f1d1.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 53.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
