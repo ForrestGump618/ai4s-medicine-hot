@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T18:00:19Z",
+ "updated_at": "2026-12-31T18:20:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T18:00:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 824 条；从当前候选池保留的 824 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T18:20:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 826 条；从当前候选池保留的 826 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 824,
+    "new_items": 826,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -29,6 +29,28 @@
     {
      "name": "临床推理与决策支持",
      "items": [
+      {
+       "id": "m2e99cbd47f65",
+       "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
+       "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
+       "summary": "As generative AI tools become increasingly integrated into health care, their reliability and safety in providing personalized medication counseling have not been assessed.",
+       "url": "https://www.jmir.org/article/view/jmir_v28i1e91909",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e99cbd47f65",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e99cbd47f65.html",
+       "source_name": "Journal of Medical Internet Research",
+       "venue": "Journal of Medical Internet Research",
+       "published_at": "2026-12-31T00:00:00Z",
+       "group": "临床推理与决策支持",
+       "type": "paper",
+       "score": 94.6,
+       "score_label": "编辑精选",
+       "tags": [
+        "临床推理与决策支持",
+        "同行评议研究",
+        "大语言模型",
+        "生成式模型"
+       ]
+      },
       {
        "id": "me1d19e449c41",
        "title": "通用大语言模型用于心理健康支持：在线讨论的混合方法分析",
@@ -90,28 +112,6 @@
        "tags": [
         "临床推理与决策支持",
         "同行评议研究",
-        "Journal Article",
-        "大语言模型"
-       ]
-      },
-      {
-       "id": "me8348477f59f",
-       "title": "多模态大语言模型在鼻整形规划中的应用：一致性有限且人工智能存在系统性过度推荐",
-       "original_title": "Multimodal Large Language Models in Rhinoplasty Planning: Modest Concordance and Systematic Over-Recommendation by Artificial Intelligence.",
-       "summary": "回顾性纳入50例成人鼻整形咨询，以5名面部整形外科医生形成的专家共识为参照，比较7款多模态大模型在手术适应证判断与术式选择上的表现。模型对适应证的敏感度为100%但特异度仅0.11–0.35，术式选择宏平均F1为0.41–0.46，附临床照片仅带来有限提升，提示存在系统性过度推荐。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43251583/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me8348477f59f",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me8348477f59f.html",
-       "source_name": "PubMed 期刊论文",
-       "venue": "Facial Plast Surg Aesthet Med",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "临床推理与决策支持",
-       "type": "paper",
-       "score": 87.6,
-       "score_label": "期刊论文",
-       "tags": [
-        "临床推理与决策支持",
-        "回顾性研究",
         "Journal Article",
         "大语言模型"
        ]
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.4,
+     "heat": 6.3,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1728,6 +1728,7 @@
    "m2d1734160a52",
    "m2db2b79957a2",
    "m2e850258041d",
+   "m2e99cbd47f65",
    "m2edbcc9cff7c",
    "m2fb0f74d7019",
    "m301fdaca3304",
@@ -1761,6 +1762,7 @@
    "m382de6e7817d",
    "m3931d62a8e70",
    "m3b2c5faad6e2",
+   "m3c277be53123",
    "m3c38228ded11",
    "m3c9873f80e39",
    "m3d19a6c62627",
@@ -20000,6 +20002,50 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m2e99cbd47f65",
+    "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
+    "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis",
+    "summary": "As generative AI tools become increasingly integrated into health care, their reliability and safety in providing personalized medication counseling have not been assessed.",
+    "url": "https://www.jmir.org/article/view/jmir_v28i1e91909",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e99cbd47f65",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e99cbd47f65.html",
+    "source_name": "Journal of Medical Internet Research",
+    "venue": "Journal of Medical Internet Research",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 94.6,
+    "score_label": "编辑精选",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "大语言模型",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m3c277be53123",
+    "title": "Scope, Outcome Definition, and Baseline Comparison in Pediatric Urological Surgery Duration Prediction",
+    "original_title": "Scope, Outcome Definition, and Baseline Comparison in Pediatric Urological Surgery Duration Prediction",
+    "summary": "Zhao et al recently reported a multimodal deep learning framework for predicting the duration of pediatric urological surgery, combining structured patient, surgeon and procedure variables with large language model derived embeddings of electronic medical rec…",
+    "url": "https://medinform.jmir.org/2026/1/e108321/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c277be53123",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c277be53123.html",
+    "source_name": "JMIR Medical Informatics",
+    "venue": "JMIR Medical Informatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 65.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "大语言模型",
+     "深度学习"
     ]
    }
   ]
