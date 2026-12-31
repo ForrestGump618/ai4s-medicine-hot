@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T04:40:15Z",
+ "updated_at": "2026-12-31T04:50:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T04:40:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 702 条；从当前候选池保留的 702 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
+   "generated_at": "2026-12-31T04:50:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 703 条；从当前候选池保留的 703 条中精选 20 条，覆盖 9 个研究方向，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 702,
+    "new_items": 703,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1872,6 +1872,7 @@
    "m6b7537033206",
    "m6b8f42863d3f",
    "m6b9eec7eb4c8",
+   "m6bb2c9ff718a",
    "m6bd133ae6cee",
    "m6bdaa77082a2",
    "m6c7aafd72735",
@@ -17283,6 +17284,28 @@
      "同行评议研究",
      "Journal Article",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m6bb2c9ff718a",
+    "title": "FidOpt：面向生物医学成像的无摩擦研究交流平台",
+    "original_title": "FidOpt: A frictionless research exchange for biomedical imaging",
+    "summary": "作者指出，生物医学图像分析中数据划分与预处理不一致，MICCAI 2024和2025的111篇图像配准与合成论文中仅8篇与同任务另一篇使用相同数据划分，导致可重复性差、结果难以互信。为此提出AI智能体驱动的动态基准FidOpt，将公共数据集语料库、固定版本可复跑方法、不关闭的挑战赛、统一评分器与公开排行榜集于一处。",
+    "url": "https://arxiv.org/abs/2612.48856v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6bb2c9ff718a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6bb2c9ff718a.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-30T16:56:35Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 55.4,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "机器学习",
+     "科研智能体"
     ]
    }
   ]
