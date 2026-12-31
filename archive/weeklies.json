@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T12:10:19Z",
+ "updated_at": "2026-12-31T12:15:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T12:10:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 771 条；从当前候选池保留的 771 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T12:15:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 772 条；从当前候选池保留的 772 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 771,
+    "new_items": 772,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2121,6 +2121,7 @@
    "mb501513fcd50",
    "mb5e5fd8eda36",
    "mb6375090af66",
+   "mb656ad051cf6",
    "mb6fd787786e0",
    "mb7254fcabe2e",
    "mb7755fa91069",
@@ -18815,6 +18816,28 @@
      "临床研究与真实世界证据",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "mb656ad051cf6",
+    "title": "蛋白质接触网络生理角色预测的图机器学习：人类蛋白质组大规模比较研究",
+    "original_title": "Graph Machine Learning for Physiological Role Prediction in Protein Contact Networks: A Large-Scale Comparative Study on the Human Proteome",
+    "summary": "研究基于约4.8万个实验解析的人类蛋白质结构构建蛋白质接触网络，系统比较手工图嵌入、核方法与端到端图神经网络等多种图学习范式，用于预测蛋白质生理功能。任务包括酶与非酶的二分类及酶一级分类的多分类预测，并评估谱密度嵌入、单纯复形高阶拓扑表示及INDVAL特征选择等特征工程方案。",
+    "url": "https://doi.org/10.64898/2026.04.10.717657",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb656ad051cf6",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb656ad051cf6.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 70.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "图神经网络",
+     "机器学习"
     ]
    }
   ]
