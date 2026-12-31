@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T19:45:17Z",
+ "updated_at": "2026-12-31T20:20:51Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T19:45:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 838 条；从当前候选池保留的 838 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T20:20:51Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 839 条；从当前候选池保留的 839 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 838,
+    "new_items": 839,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 198
    },
    "sections": [
     {
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.1,
+     "heat": 6.0,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1578,6 +1578,7 @@
    "m03520a9c8c8c",
    "m03ad3f659fd5",
    "m0407d4092989",
+   "m045286754189",
    "m04ae7cb95f8c",
    "m05fdb625bf5c",
    "m06318087d79b",
@@ -20305,6 +20306,27 @@
     "tags": [
      "分子与药物设计",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m045286754189",
+    "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
+    "original_title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
+    "summary": "by Taixing Qiu, Senyu Tang, Jiaqi Deng, Jijun Tang, Xiaoyi Liu Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data.",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014988",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m045286754189",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m045286754189.html",
+    "source_name": "PLOS Computational Biology",
+    "venue": "PLOS Computational Biology",
+    "published_at": "2026-12-31T14:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 61.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "同行评议研究",
+     "深度学习"
     ]
    }
   ]
