@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T16:05:37Z",
+ "updated_at": "2026-12-31T16:20:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T16:05:37Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 784 条；从当前候选池保留的 784 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T16:20:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 788 条；从当前候选池保留的 788 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 784,
+    "new_items": 788,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-cc5054c1ab9f",
      "title": "vNeuro：脑电视觉模型的基础框架",
      "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 6.8,
+     "heat": 6.7,
      "importance": 59,
      "participant_count": 2,
      "update_count": 2,
@@ -1867,6 +1867,7 @@
    "m62745959865f",
    "m629a01c8555b",
    "m6326cdae47ec",
+   "m63586b072e1b",
    "m6381925c6cee",
    "m638552db6d90",
    "m6386671679b7",
@@ -2015,6 +2016,7 @@
    "m8f3a7b36ee50",
    "m8f98fbd36fca",
    "m8fc4b0d3ca3d",
+   "m90aae6e1f954",
    "m90b8e35f7bd9",
    "m914410d098b5",
    "m926e4ad4b4ad",
@@ -2092,6 +2094,7 @@
    "mab51648727b0",
    "mab7d0dbba9e4",
    "mabd9b55db14e",
+   "mac51a4631369",
    "mac71d3263004",
    "macbe1e6eb7f5",
    "mad0d7611b07d",
@@ -2145,6 +2148,7 @@
    "mba4f05be9017",
    "mbae05b15e643",
    "mbb2f774209ab",
+   "mbb66abd8ccc1",
    "mbbe85d3d59f2",
    "mbc6b78c0730c",
    "mbc8dd9ed4c7f",
@@ -19103,6 +19107,90 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m90aae6e1f954",
+    "title": "Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study",
+    "original_title": "Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study",
+    "summary": "Results: Fine-tuning substantially reduced transcription errors across all model sizes.",
+    "url": "https://medinform.jmir.org/2026/1/e99797/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m90aae6e1f954",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m90aae6e1f954.html",
+    "source_name": "JMIR Medical Informatics",
+    "venue": "JMIR Medical Informatics",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 68.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mbb66abd8ccc1",
+    "title": "Improving the Relevance and Usability of Infectious Disease Scenario Projections for Public Health Agencies: Human-Centered Design Study",
+    "original_title": "Improving the Relevance and Usability of Infectious Disease Scenario Projections for Public Health Agencies: Human-Centered Design Study",
+    "summary": "Infectious disease scenario projections can inform public health preparedness and response, but complex visualizations and limited attention to intended users’ needs can make these outputs difficult to interpret and apply in decision-making.",
+    "url": "https://publichealth.jmir.org/2026/1/e108752/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbb66abd8ccc1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbb66abd8ccc1.html",
+    "source_name": "JMIR Public Health and Surveillance",
+    "venue": "JMIR Public Health and Surveillance",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "paper",
+    "score": 63.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "卫生系统与健康政策",
+     "同行评议研究",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mac51a4631369",
+    "title": "Online Engagement With a Provincial CDC WeChat Official Account During and After the COVID-19 Pandemic (2017-2025): Interrupted Time-Series Analysis",
+    "original_title": "Online Engagement With a Provincial CDC WeChat Official Account During and After the COVID-19 Pandemic (2017-2025): Interrupted Time-Series Analysis",
+    "summary": "WeChat official accounts are an important channel through which Chinese provincial Centers for Disease Control and Prevention (CDC) communicate directly with the public.",
+    "url": "https://publichealth.jmir.org/2026/1/e111594/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mac51a4631369",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mac51a4631369.html",
+    "source_name": "JMIR Public Health and Surveillance",
+    "venue": "JMIR Public Health and Surveillance",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 61.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m63586b072e1b",
+    "title": "NeuronFlow: Volumetric image generation and segmentation for connectomics",
+    "original_title": "NeuronFlow: Volumetric image generation and segmentation for connectomics",
+    "summary": "Acquiring synapse-level neural circuits, connectomes, is currently limited by the quality of automated reconstruction methods and the resulting immense cost of manually correcting neuron segmentations of brain microscopy images.",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777319v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m63586b072e1b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m63586b072e1b.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "临床研究与真实世界证据",
+    "type": "preprint",
+    "score": 49.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床研究与真实世界证据",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
