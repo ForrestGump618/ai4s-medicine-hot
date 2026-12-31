@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T01:05:17Z",
+ "updated_at": "2026-12-31T01:10:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T01:05:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 679 条；从当前候选池保留的 679 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2026-12-31T01:10:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 682 条；从当前候选池保留的 682 条中精选 20 条，覆盖 10 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 679,
+    "new_items": 682,
     "total_items": 900,
     "selected_items": 20,
     "groups": 10,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 187
+    "sources_ok": 192
    },
    "sections": [
     {
@@ -1671,6 +1671,7 @@
    "m1ef11d0545cb",
    "m1f9de5d3ca51",
    "m200918916e2a",
+   "m202af7e31645",
    "m207fe70864d3",
    "m209884a34ad4",
    "m20db73709ce7",
@@ -1683,6 +1684,7 @@
    "m24338f1438ef",
    "m24a31cee5157",
    "m2531409c05a1",
+   "m259053703bb1",
    "m2604f0980608",
    "m268898b7b5a9",
    "m269c85309d80",
@@ -2080,6 +2082,7 @@
    "mbeb16c49ec9d",
    "mbed8c1da23e2",
    "mbf94160aec05",
+   "mbf961e729b11",
    "mc03bdc5b866f",
    "mc0ffa4f01bf6",
    "mc1fb69e3247d",
@@ -16753,6 +16756,69 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m259053703bb1",
+    "title": "智能体推理实现质谱引导的代谢暗物质发现",
+    "original_title": "Agentic reasoning enables mass spectrometry-guided discovery of metabolic dark matter",
+    "summary": "MetroScope是LLM驱动的多智能体框架，整合25种工具用于MS/MS代谢物发现，结合碎片分析与生化背景提出结构假设。在链霉菌基因组引导代谢组学中，它促进了新型复杂代谢物（如rapalipic acids）的表征。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777087v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m259053703bb1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m259053703bb1.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 59.3,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m202af7e31645",
+    "title": "修订版基于PCR的MacScore预测AML维奈克拉敏感性",
+    "original_title": "A revised, PCR-based MacScore to predict venetoclax sensitivity in AML",
+    "summary": "研究提出修订版PCR MacScore（rMacScore），整合BCL-2、BCL-xL和MCL-1表达以预测维奈克拉联合方案敏感性。在AML细胞系、BeatAML数据集及原代患者样本中验证其区分应答者与非应答者的能力。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775585v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m202af7e31645",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m202af7e31645.html",
+    "source_name": "bioRxiv · Cancer Biology",
+    "venue": "bioRxiv · Cancer Biology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 53.2,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mbf961e729b11",
+    "title": "评估通用语言模型的蛋白质重设计能力以服务生物安全",
+    "original_title": "Assessing protein redesign by general-purpose language models to inform biosecurity",
+    "summary": "研究开发两项无生物设计工具反馈的计算机评估，测试26个模型在保留结构相似性、溶解性和无序性的蛋白质突变设计能力。V1中10个模型的122个设计合规，领先模型得分0.942；V2中1430个设计槽位83个合规，14个同时满足溶解性和无序性标准。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.765766v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbf961e729b11",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbf961e729b11.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 49.4,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质设计"
     ]
    }
   ]
