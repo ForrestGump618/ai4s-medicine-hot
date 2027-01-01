@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T04:20:16Z",
+ "updated_at": "2027-01-01T04:35:11Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T04:20:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 867 条；从当前候选池保留的 867 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T04:35:11Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 869 条；从当前候选池保留的 869 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 867,
+    "new_items": 869,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2055,6 +2055,7 @@
    "m8cd9fea3dff9",
    "m8d109fc433ba",
    "m8db45c2a3b0a",
+   "m8e73f3f73b23",
    "m8f3a7b36ee50",
    "m8f98fbd36fca",
    "m8fc4b0d3ca3d",
@@ -2143,6 +2144,7 @@
    "maaf4527580c9",
    "mab51648727b0",
    "mab7d0dbba9e4",
+   "mabbfb28d9747",
    "mabd9b55db14e",
    "mabf9859fa4ec",
    "mac51a4631369",
@@ -20969,6 +20971,50 @@
      "预印本（未经同行评议）",
      "强化学习",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "m8e73f3f73b23",
+    "title": "CytoMemOmics：用于多组学细胞因子扰动响应预测的记忆增强虚拟细胞智能体",
+    "original_title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+    "summary": "CytoMemOmics是一种记忆增强虚拟细胞智能体，结合机制记忆与实验记忆，基于多模态Transformer联合预测转录组、表面蛋白质组和分泌组的细胞因子扰动响应。在七个数据集上表现优异，Parse10M的Pearson delta相关系数达0.862，优于所有评估基线。",
+    "url": "https://arxiv.org/abs/2612.50396v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8e73f3f73b23",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8e73f3f73b23.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-31T12:44:16Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 53.1,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "神经网络",
+     "虚拟细胞"
+    ]
+   },
+   {
+    "id": "mabbfb28d9747",
+    "title": "通用多模态大语言模型可直接应对多样化的时空转录组学任务",
+    "original_title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+    "summary": "研究在38项单细胞、空间和时空分析中测试通用多模态大语言模型，仅凭图表即可识别细胞、恢复脑切片解剖顺序并重建缺失组织图谱。模型无需专门训练或专用工具，展现出深度空间转录组学理解能力。",
+    "url": "https://arxiv.org/abs/2612.50643v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabbfb28d9747",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabbfb28d9747.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-30T18:47:51Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 72.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "多模态模型"
     ]
    }
   ]
