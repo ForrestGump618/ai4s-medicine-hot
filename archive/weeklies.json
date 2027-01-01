@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T16:10:14Z",
+ "updated_at": "2027-01-01T16:30:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T16:10:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 933 条；从当前候选池保留的 933 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T16:30:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 937 条；从当前候选池保留的 937 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 933,
+    "new_items": 937,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 192
+    "sources_ok": 195
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 6.7,
+     "heat": 6.6,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -1611,6 +1611,7 @@
    "m0d4a7cc70701",
    "m0d4babddbbe0",
    "m0dedcb6456c5",
+   "m0e06d40493f7",
    "m0e302231735e",
    "m0e6ecc72fe6e",
    "m0e7407856f8f",
@@ -1845,6 +1846,7 @@
    "m4c77abc93ab9",
    "m4c89d5569748",
    "m4cf4708f2452",
+   "m4d0127454f7d",
    "m4d1807f0c268",
    "m4d3b72d2e7c9",
    "m4df3189aa7d5",
@@ -2084,6 +2086,7 @@
    "m8d109fc433ba",
    "m8db45c2a3b0a",
    "m8e73f3f73b23",
+   "m8f26a9cb714b",
    "m8f3a7b36ee50",
    "m8f98fbd36fca",
    "m8fc4b0d3ca3d",
@@ -2154,6 +2157,7 @@
    "ma3359800f0d5",
    "ma347fa427f25",
    "ma37554e7c994",
+   "ma49bea1c681e",
    "ma4bf71c48a22",
    "ma4dcd2d73bbb",
    "ma4eb7b837dfb",
@@ -22444,6 +22448,94 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "ma49bea1c681e",
+    "title": "光学相干断层扫描：母体特征与视网膜层厚度的关联",
+    "original_title": "Optical coherence tomography: association of maternal characteristics with retinal layer thickness.",
+    "summary": "该前瞻性研究纳入4943名无糖尿病或高血压的单胎孕妇，于孕35+0至36+6周行双眼OCT检查，用深度学习自动分割8层视网膜。多变量分析显示，与白人女性相比，黑人、南亚、东亚及混合族裔女性的内层和外层视网膜显著更薄。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265377/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma49bea1c681e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma49bea1c681e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ultrasound Obstet Gynecol",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 65.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "前瞻性队列研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m8f26a9cb714b",
+    "title": "分布偏移下竞争风险生存模型的相干可迁移重校准",
+    "original_title": "Coherent Transportable Recalibration for Competing-Risks Survival Models Under Distribution Shift.",
+    "summary": "研究提出竞争风险相干可迁移重校准方法CTR-CR，通过按结局重加权事件类型与时间区间的联合分布，使校准保持相干性与单调性。在MIMIC-IV、eICU-CRD和SEER数据中，该方法将校准误差降低64%至88%，一致性损失不超过0.004。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265343/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m8f26a9cb714b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m8f26a9cb714b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Stat Med",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.3,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "模型验证研究",
+     "Journal Article",
+     "神经网络"
+    ]
+   },
+   {
+    "id": "m4d0127454f7d",
+    "title": "人工智能辅助数字形态学筛查原发性浆细胞白血病异常浆细胞：一例报告",
+    "original_title": "Artificial Intelligence-Assisted Digital Morphology Screening of Abnormal Plasma Cells in Primary Plasma Cell Leukemia: A Case Report.",
+    "summary": "报告一例77岁男性原发性浆细胞白血病，因高荧光细胞群触发血涂片复检，Mindray MC-80 AI系统自动分割并预分类200个有核细胞，报告33%异常细胞，经人工镜检确认。血清免疫固定电泳示IgG-λ单克隆蛋白，骨髓浆细胞占34.5%。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265132/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m4d0127454f7d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m4d0127454f7d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Case Rep Hematol",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 76.8,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m0e06d40493f7",
+    "title": "冷冻消融治疗晚期非小细胞肺癌肿瘤-宿主界面的多组学分析：整合影像组学与转录组学",
+    "original_title": "Multi-omics analysis of the tumor-host interface in cryoablation-treated advanced non-small cell lung cancer: Integrating radiomics and transcriptomics.",
+    "summary": "研究基于156例训练队列和100例前瞻性多中心外部测试队列，评估肿瘤及瘤周1-3 mm影像组学特征。2 mm瘤周区域预后价值最高（C指数0.690），影像组学-临床联合模型较临床模型增量C指数为+0.047。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265077/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0e06d40493f7",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0e06d40493f7.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Transl Int Med",
+    "published_at": "2026-12-31T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 76.4,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "前瞻性多中心研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
