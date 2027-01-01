@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T12:50:38Z",
+ "updated_at": "2027-01-01T13:05:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T12:50:38Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 930 条；从当前候选池保留的 930 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T13:05:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 932 条；从当前候选池保留的 932 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 930,
+    "new_items": 932,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 195
+    "sources_ok": 194
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 7.4,
+     "heat": 7.3,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -1577,6 +1577,7 @@
    "m0407d4092989",
    "m045286754189",
    "m04ae7cb95f8c",
+   "m05b32b5c8973",
    "m05fdb625bf5c",
    "m06318087d79b",
    "m069eb2ebea27",
@@ -2028,6 +2029,7 @@
    "m803924ab18b3",
    "m805983c77376",
    "m806b9eee03fa",
+   "m80788ef2cc2c",
    "m80c01ee8c80e",
    "m80d2908c29ad",
    "m81179b8ef97e",
@@ -22379,6 +22381,47 @@
     "score_label": "机构/产业动态",
     "tags": [
      "疾病管理与治疗决策",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m80788ef2cc2c",
+    "title": "2027年新科技法规一览",
+    "original_title": "Meet the new tech laws of 2027",
+    "summary": "美国多州自1月1日起实施新规，限制算法社交媒体信息流对儿童的影响、要求前沿AI模型公司提高透明度，并规范AI聊天机器人与儿童的互动。纽约州的算法信息流新规将于1月25日生效，这些法规也为评估其效果提供了数据。",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m80788ef2cc2c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m80788ef2cc2c.html",
+    "source_name": "The Verge · AI",
+    "venue": "The Verge · AI",
+    "published_at": "2027-01-01T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 58.7,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m05b32b5c8973",
+    "title": "Golden Helix任命Gabe Rudy为总裁兼首席执行官；Andreas Scherer博士任期结束",
+    "original_title": "Golden Helix Names Gabe Rudy President and CEO; Dr. Andreas Scherer Concludes Tenure",
+    "summary": "临床基因组学软件提供商Golden Helix宣布，董事会已任命Gabe Rudy为总裁兼首席执行官，自2027年1月1日起生效。他将接替任期结束的Andreas Scherer博士。",
+    "url": "https://www.prnewswire.com/news-releases/golden-helix-names-gabe-rudy-president-and-ceo-dr-andreas-scherer-concludes-tenure-302977101.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m05b32b5c8973",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m05b32b5c8973.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2027-01-01T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
      "公开新闻 / 机构动态"
     ]
    }
