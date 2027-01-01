@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T08:15:13Z",
+ "updated_at": "2027-01-01T08:20:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T08:15:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 925 条；从当前候选池保留的 925 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T08:20:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 928 条；从当前候选池保留的 928 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 925,
+    "new_items": 928,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1975,6 +1975,7 @@
    "m71c025fa5322",
    "m71e48a36b733",
    "m7204cbc36d02",
+   "m72658aad9e52",
    "m7393471523d9",
    "m73d6be72693e",
    "m73ddfa1900c8",
@@ -2116,6 +2117,7 @@
    "m9a8882c40ebb",
    "m9b81ad07068b",
    "m9bd08cd42d9a",
+   "m9c4b85a4f781",
    "m9c62593019e3",
    "m9c69113bb35c",
    "m9c7e9964a20f",
@@ -2389,6 +2391,7 @@
    "me672ae67b684",
    "me6772a8bd796",
    "me6bf92fe51e2",
+   "me6c96b683031",
    "me6e3e50de443",
    "me721dcde8282",
    "me7235a842751",
@@ -18645,13 +18648,13 @@
     "id": "m7c9fd795b738",
     "title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
     "original_title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
-    "summary": "厦门大学与Moxin Technology提出对比式视觉在线策略蒸馏框架CV-OPD，通过引入负向视觉教师来约束模型对关键视觉证据的依赖。该框架仅用6.2K条训练数据，便将Qwen3.5-4B在六项细粒度视觉评测上的平均准确率提升至78.24%。",
-    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975143&idx=3&sn=91ab83f2d96017c77305d9f12d840bc7",
+    "summary": "厦门大学与Moxin Technology提出对比式视觉在线策略蒸馏框架CV-OPD，引入负向视觉教师，仅用6.2K条数据将Qwen3.5-4B六项细粒度视觉评测平均准确率提升至78.24%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975313&idx=3&sn=ea550caafa7f7f8b2fc61ec41d22549a",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7c9fd795b738",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7c9fd795b738.html",
     "source_name": "微信公众号 · 量子位",
     "venue": "微信公众号 · 量子位",
-    "published_at": "2026-12-31T07:51:00Z",
+    "published_at": "2027-01-01T05:01:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 53.6,
@@ -22271,6 +22274,69 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m9c4b85a4f781",
+    "title": "开源第一！蚂蚁LLaDA3.0-Live实现全双工语音AI，扩散与自回归双轨并行",
+    "original_title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+    "summary": "蚂蚁开源语音模型LLaDA3.0-Live，支持全双工、中英双语及9种方言，可边对话边操控电脑。其在AAIndex全双工对话评测中获94.3分，三项平均延迟均低于1秒，均为开源第一。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247975313&idx=1&sn=dfdfc81ef09c1760e8567c1fbbaec036",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9c4b85a4f781",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9c4b85a4f781.html",
+    "source_name": "微信公众号 · 量子位",
+    "venue": "微信公众号 · 量子位",
+    "published_at": "2027-01-01T05:01:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m72658aad9e52",
+    "title": "OpenAI连发55篇论文，神秘AI挑战霍金赌局",
+    "original_title": "OpenAI连发55篇论文，神秘AI挑战霍金赌局",
+    "summary": "OpenAI在GitHub上传55篇由内部未发布AI模型生成的数学论文，横跨广义相对论、流体力学、经典力学与现代数论。其中一项成果声称真空引力波可产生裸奇点，挑战宇宙审查假说。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084494&idx=1&sn=dfec2d4d5729363da11b5b1d6f98092a",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m72658aad9e52",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m72658aad9e52.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2027-01-01T04:22:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 65.9,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "me6c96b683031",
+    "title": "Nature Scientific Data｜移动网络数据“求而不得”？清华、北邮团队基于生成式AI发布40城蜂窝网络数据集",
+    "original_title": "Nature Scientific Data｜移动网络数据「求而不得」？清华、北邮团队基于生成式AI发布40城蜂窝网络数据集",
+    "summary": "清华大学与北京邮电大学团队在Nature Scientific Data发布大规模合成蜂窝网络数据集MobileCN，用生成式AI刻画中国40个城市、超400万个500米网格的活跃用户数与下行流量。数据为网格级聚合，不含可识别个人信息。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084494&idx=2&sn=1eab3b23e5feb8a6f2666ddca4fdcf44",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me6c96b683031",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me6c96b683031.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2027-01-01T04:22:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 64.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "生成式模型"
     ]
    }
   ]
