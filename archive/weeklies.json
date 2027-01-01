@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T01:45:19Z",
+ "updated_at": "2027-01-01T02:05:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T01:45:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 860 条；从当前候选池保留的 860 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T02:05:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 861 条；从当前候选池保留的 861 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 860,
+    "new_items": 861,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -1562,6 +1562,7 @@
    "m0297c80b29aa",
    "m02c7b1e8d5e1",
    "m0339fd675fa9",
+   "m033bacdaf85d",
    "m03520a9c8c8c",
    "m03ad3f659fd5",
    "m0407d4092989",
@@ -20797,6 +20798,28 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m033bacdaf85d",
+    "title": "Grok 5 击败 Neon，助 SpaceXSI 重返前沿：综合第三，知识工作与 AI 研究第一",
+    "original_title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+    "summary": "Grok 5 在 Artificial Analysis 智能指数上较 Grok 4.7 提升 25 分，综合排名第三，并在知识工作与 AI 研究任务中居首。其在 FrontierRSI 的 24 项 AI 研究任务中得分 83.44，领先 Astra、Opus 5.6 与 Gemini 4 Neon。",
+    "url": "https://latent.space/p/ainews-grok-5/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m033bacdaf85d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m033bacdaf85d.html",
+    "source_name": "Latent Space",
+    "venue": "Latent Space",
+    "published_at": "2027-01-01T02:03:22Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 73.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "基础模型"
     ]
    }
   ]
