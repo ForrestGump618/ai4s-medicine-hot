@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T01:22:44Z",
+ "updated_at": "2027-01-01T01:25:37Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T01:22:44Z",
+   "generated_at": "2027-01-01T01:25:37Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 860 条；从当前候选池保留的 860 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 860,
@@ -23,7 +23,7 @@
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 191
+    "sources_ok": 190
    },
    "sections": [
     {
@@ -19454,9 +19454,9 @@
    },
    {
     "id": "m25c27ee738f1",
-    "title": "Towards an ideometrics-based general theory of human progress: A conceptual framework.",
+    "title": "迈向基于观念计量学的人类进步一般理论：一个概念框架",
     "original_title": "Towards an ideometrics-based general theory of human progress: A conceptual framework.",
-    "summary": "The ideometric formulation of human progress shifts the analytical focus from the outcomes conventionally associated with human progress towards the processes by which competing ideas are generated, evaluated, prioritised, implemented, and assessed.",
+    "summary": "本文提出以观念计量学为基础的人类进步一般理论，整合经济学、决策理论、演化、科学哲学与信息论，构建闭环框架。研究将人类进步界定为个体与社会生成、评估、排序并实施观念能力的可测量提升，并提出综合性的观念计量进步指数。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43261800/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m25c27ee738f1",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m25c27ee738f1.html",
@@ -19476,9 +19476,9 @@
    },
    {
     "id": "mb8d4b6870a2a",
-    "title": "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
+    "title": "MRI增强的p-tau217估计认知未受损成人tau负荷",
     "original_title": "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
-    "summary": "In the A4 placebo arm, the estimate was associated with faster 5-year cognitive decline beyond all covariates (p < 0.001), although the out-of-sample predictive gain was small and uncertain.",
+    "summary": "研究在ADNI训练深度学习模型，用T1加权MRI、形变图和血浆p-tau217重建tau-PET，并在A4与PREVENT-AD队列验证。A4中MRI增强估计与实测tau相关性（ρ=0.51）高于单用p-tau217（0.31），检测tau-PET阳性的AUC为0.72对0.65。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43260938/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb8d4b6870a2a",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb8d4b6870a2a.html",
@@ -19498,9 +19498,9 @@
    },
    {
     "id": "mabf9859fa4ec",
-    "title": "Comparison of Deep Learning-Reconstructed and Conventionally Reconstructed Multi-Arterial Phase Images in Gadoxetic Acid-Enhanced Liver MRI.",
+    "title": "钆塞酸增强肝脏MRI中深度学习重建与常规重建多动脉期图像比较",
     "original_title": "Comparison of Deep Learning-Reconstructed and Conventionally Reconstructed Multi-Arterial Phase Images in Gadoxetic Acid-Enhanced Liver MRI.",
-    "summary": "Deep learning-reconstructed arterial phases showed a more pronounced synthetic appearance.",
+    "summary": "该回顾性研究纳入146例患者258个病理确诊实性病灶，比较深度学习与常规重建的动脉期图像质量、病灶检出和定性。深度学习组合成外观更明显，肝脏信噪比和病灶-肝脏对比噪声比更高，两名阅片者敏感度分别为97.6%对90.4%和98.8%对95.7%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43261615/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mabf9859fa4ec",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mabf9859fa4ec.html",
@@ -19542,9 +19542,9 @@
    },
    {
     "id": "md40ee933dfda",
-    "title": "Cellery: a foundation model for cellular representation learning in histopathology",
+    "title": "Cellery：用于组织病理学细胞表征学习的基础模型",
     "original_title": "Cellery: a foundation model for cellular representation learning in histopathology",
-    "summary": "Many histopathological assessments rely on the morphology and spatial distribution of individual cells, yet most pathology foundation models generate representations of biologically-agnostic tissue patches, while conventional cellular analysis pipelines rely…",
+    "summary": "Cellery基于23469张全切片图像的2.5亿个细胞核中心H&E图像块自监督预训练，在13个数据集35项任务中线性探测均优于10个参考编码器。仅用10%标签即超过参考模型全标签表现，单细胞计算量较UNI2-h降低50倍以上。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777545v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md40ee933dfda",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md40ee933dfda.html",
@@ -19605,9 +19605,9 @@
    },
    {
     "id": "m1bed9d6ab9a6",
-    "title": "In silico investigation of CACNA1C missense variant effects on dihydropyridine binding in L-type CaV1.2 channels",
+    "title": "CACNA1C错义变异对L型CaV1.2通道二氢吡啶结合影响的计算机模拟研究",
     "original_title": "In silico investigation of CACNA1C missense variant effects on dihydropyridine binding in L-type CaV1.2 channels",
-    "summary": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck.",
+    "summary": "研究建立计算结构生物学流程，评估CACNA1C错义变异对二氢吡啶类钙通道阻滞剂结合的影响。结果显示Q1060M削弱贝尼地平对接并破坏极性氢键三联体，I1186T则引起S6III螺旋位移及胞内门控增宽。",
     "url": "https://doi.org/10.64898/2026.12.29.777430",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1bed9d6ab9a6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1bed9d6ab9a6.html",
@@ -19711,9 +19711,9 @@
    },
    {
     "id": "me2a276727b98",
-    "title": "CARS Cart Deployed with AI4Glioma Provides Point-of-Care Glioma Pathology",
+    "title": "搭载AI4Glioma的CARS推车提供床旁胶质瘤病理诊断",
     "original_title": "CARS Cart Deployed with AI4Glioma Provides Point-of-Care Glioma Pathology",
-    "summary": "In brain tumour surgeries, rapid intraoperative frozen-section haematoxylin and eosin (H&E) staining is a routine and indispensable standard for achieving safe resection of gliomas.",
+    "summary": "研究提出部署于无标记、无切片CARS推车的生成式AI框架AI4Glioma，可在数秒内生成诊断级虚拟H&E图像。模型以46例患者61张全切片脑组织的像素级配对CARS/H&E图像预训练，在21例患者24张切片盲法验证中核计数与面积准确率分别为92.2%和96.7%。",
     "url": "https://doi.org/10.64898/2026.12.23.26371323",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me2a276727b98",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me2a276727b98.html",
@@ -19732,9 +19732,9 @@
    },
    {
     "id": "mc161ba31e468",
-    "title": "System One Foundation Model for Multimodal Ultrasound Liver Understanding",
+    "title": "用于多模态超声肝脏理解的第一系统基础模型",
     "original_title": "System One Foundation Model for Multimodal Ultrasound Liver Understanding",
-    "summary": "Although B-mode ultrasonography is widely used to detect hepatic steatosis, discrepancies between sonographic findings and routine laboratory markers pose challenges in identifying patients with metabolic dysfunction-associated steatotic liver disease (MASLD)…",
+    "summary": "研究开发并评估SLUMA-CA多模态模型，直接从多视角灰阶超声和常规临床变量估计肝脂肪变、显著纤维化和MASH。在921例患者中，外部AUROC分别为0.924、0.902和0.834，优于五种通用及医学多模态模型。",
     "url": "https://doi.org/10.64898/2026.12.31.26371212",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc161ba31e468",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc161ba31e468.html",
@@ -19775,9 +19775,9 @@
    },
    {
     "id": "mf5e86456b229",
-    "title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
+    "title": "GrapeLLM 1.0：面向葡萄科学与育种的大语言模型",
     "original_title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
-    "summary": "Grapevine (Vitis spp.) research encompasses diverse disciplines, including cultivation, physiology, genetics, genomics, crop protection, ecology, breeding, and enology, yet relevant knowledge remains fragmented across scientific publications and specialized d…",
+    "summary": "研究推出整合领域大语言模型、文献检索和结构化生物资源的GrapeLLM 1.0平台。经继续预训练和指令微调后参考答案交叉熵由2.134降至1.668，检索增强使平均评分由42.4升至83.9。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776728v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf5e86456b229",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf5e86456b229.html",
@@ -19797,9 +19797,9 @@
    },
    {
     "id": "mf0347fd1e79d",
-    "title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources-Based Data Portal: Mixed Methods Study.",
+    "title": "联邦式FHIR数据门户中重新设计的可行性查询工具可用性评估：混合方法研究",
     "original_title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources-Based Data Portal: Mixed Methods Study.",
-    "summary": "The redesigned workflow-oriented interface demonstrates good usability among technical users while supporting interaction with a large ontology.",
+    "summary": "该研究以15名参与者开展远程混合方法可用性评估，考察德国健康研究数据门户重新设计的队列构建界面。系统可用性量表均分为72.5（SD 15.1），提示可用性高于平均水平，参与者对视觉设计、导航和搜索功能评价积极。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262375/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mf0347fd1e79d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mf0347fd1e79d.html",
@@ -19861,9 +19861,9 @@
    },
    {
     "id": "me0e55d1d81b6",
-    "title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+    "title": "基于结构的蛋白质语言模型用于蛋白质-蛋白质结合亲和力的可泛化预测",
     "original_title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
-    "summary": "Predicting the standard binding free energy ({Delta}G) of protein-protein complexes from three-dimensional structures remains a central challenge in molecular biophysics.",
+    "summary": "研究量化了基准数据泄漏对亲和力预测相关性的影响，并推出整合进化表征与界面几何的SIPPI模型。SIPPI在三个无重叠基准上取得最高总体点估计，并构建了人工核验的P33前瞻性基准。",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777537v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me0e55d1d81b6",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me0e55d1d81b6.html",
@@ -19925,9 +19925,9 @@
    },
    {
     "id": "mc92d47253738",
-    "title": "Advancing drug target evaluation with multi-agent artificial intelligence and human genetics",
+    "title": "以多智能体人工智能与人类遗传学推进药物靶点评估",
     "original_title": "Advancing drug target evaluation with multi-agent artificial intelligence and human genetics",
-    "summary": "Choosing molecular traits that reflect drug action is central to drug-target Mendelian randomization.",
+    "summary": "研究开发多智能体系统DTMR-Agent，将药物机制转化为可检验假设，并依据STROBE-MR验证可执行方案。在tezepelumab与哮喘的100次运行中94次完成全流程且结果一致，盲审确认432项预设事实均与存档记录相符。",
     "url": "https://doi.org/10.64898/2026.12.30.26371800",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc92d47253738",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc92d47253738.html",
@@ -20095,9 +20095,9 @@
    },
    {
     "id": "m0a44890d9bbd",
-    "title": "Multicenter Study Protocol of Sex-Specific Cancer Risk After Kidney Transplantation",
+    "title": "肾移植后性别特异性癌症风险的多中心研究方案",
     "original_title": "Multicenter Study Protocol of Sex-Specific Cancer Risk After Kidney Transplantation",
-    "summary": "GeGe4Nephro investigates whether risk factors for post-transplant malignancies (PTMs) differ between women and men after kidney transplantation.",
+    "summary": "GeGe4Nephro多中心纵向研究旨在探讨肾移植后恶性肿瘤风险因素是否存在性别差异，并评估分子标志物能否提升预测。临床数据集涵盖1998至2026年6569例受者，其中88例确诊透明细胞肾细胞癌。",
     "url": "https://doi.org/10.64898/2026.12.30.26371780",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0a44890d9bbd",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0a44890d9bbd.html",
