@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T01:05:18Z",
+ "updated_at": "2027-01-01T01:10:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T01:05:18Z",
+   "generated_at": "2027-01-01T01:10:16Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 858 条；从当前候选池保留的 858 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 858,
@@ -23,7 +23,7 @@
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 186
+    "sources_ok": 192
    },
    "sections": [
     {
@@ -31,9 +31,9 @@
      "items": [
       {
        "id": "m2e99cbd47f65",
-       "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
+       "title": "生成式人工智能用药咨询的可靠性与安全性：内容分析",
        "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
-       "summary": "Generative AI chatbots demonstrated variable performance in providing medication counseling across commonly prescribed medications.",
+       "summary": "本研究评估ChatGPT-4o mini、ChatGPT-4o、Gemini和Copilot对20种常用药生成用药咨询的可靠性、安全性和沟通质量，由2名药师按10项标准评分。ChatGPT-4o观察到的平均得分最高，其次为Gemini、ChatGPT-4o mini和Copilot。",
        "url": "https://pubmed.ncbi.nlm.nih.gov/43262313/",
        "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e99cbd47f65",
        "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e99cbd47f65.html",
@@ -19298,9 +19298,9 @@
    },
    {
     "id": "ma56b85342e06",
-    "title": "Artificial intelligence-assisted learning for continuous glucose monitoring interpretation among residents: a randomized controlled trial.",
+    "title": "人工智能辅助学习用于住院医师持续葡萄糖监测解读：一项随机对照试验",
     "original_title": "Artificial intelligence-assisted learning for continuous glucose monitoring interpretation among residents: a randomized controlled trial.",
-    "summary": "AI-assisted case-based learning improved residents' CGM interpretation at 8 weeks beyond a matched digital curriculum, though confidence intervals encompassed effects below the 5-point educational benchmark.",
+    "summary": "这项单中心随机对照试验将125名内科住院医师随机分配接受AI辅助或对照病例学习，主要结局为8周时4个新CGM病例的表现。AI辅助组T2评分高于对照组（71.42 vs 64.65，校正差值4.93分），并改善了即时课后成绩、模式识别和校准误差。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262195/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma56b85342e06",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma56b85342e06.html",
@@ -19752,9 +19752,9 @@
    },
    {
     "id": "m37186d919716",
-    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "title": "AI驱动的方法或可解锁用于聚变能的更强磁体",
     "original_title": "AI-powered approach could unlock more powerful magnets for fusion energy",
-    "summary": "For decades, building fusion power plants required building stadium-sized structures.",
+    "summary": "MIT研究人员开发了一种基于强化学习的AI方法，可快速模拟数千次实验，以提升超导磁体的电流密度。该方法模拟磁体中微观缺陷排列的影响，显示超导薄膜最大电流密度较随机缺陷配置提高15倍，或可加速相关设计。",
     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37186d919716",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37186d919716.html",
@@ -20028,9 +20028,9 @@
    },
    {
     "id": "m2e99cbd47f65",
-    "title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
+    "title": "生成式人工智能用药咨询的可靠性与安全性：内容分析",
     "original_title": "Reliability and Safety of Medication Counseling Through Generative AI: Content Analysis.",
-    "summary": "Generative AI chatbots demonstrated variable performance in providing medication counseling across commonly prescribed medications.",
+    "summary": "本研究评估ChatGPT-4o mini、ChatGPT-4o、Gemini和Copilot对20种常用药生成用药咨询的可靠性、安全性和沟通质量，由2名药师按10项标准评分。ChatGPT-4o观察到的平均得分最高，其次为Gemini、ChatGPT-4o mini和Copilot。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262313/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2e99cbd47f65",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2e99cbd47f65.html",
@@ -20135,9 +20135,9 @@
    },
    {
     "id": "m9a7f9bbce942",
-    "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
+    "title": "低秩稳态可塑性促进循环神经网络中的稳定活动",
     "original_title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
-    "summary": "by Camille Godin, Jean-Philippe Thivierge A central challenge in neuroscience is to explain how cortical circuits maintain stable responses to external inputs while preserving the rich, internally generated variability that underlies flexible behavior.",
+    "summary": "该研究提出群体水平的稳态可塑性扩展，将放电率设定点约束在共享的低维子空间中。在循环网络模型中，该约束产生了低维突触连接结构，在强输入下稳定网络响应、在弱驱动下保留内部生成变异性，且子空间维度决定网络的计算模式。",
     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015035",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9a7f9bbce942",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9a7f9bbce942.html",
@@ -20156,9 +20156,9 @@
    },
    {
     "id": "m33451f0a7ca4",
-    "title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+    "title": "用大脑编码模型刻画躯体、手和工具选择性视觉皮层的反应特征",
     "original_title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
-    "summary": "Hebart, Stefania Bracci Occipitotemporal cortex (OTC) contains multiple regions that respond preferentially to the same category.",
+    "summary": "研究采集3名被试6次扫描的fMRI数据，结合图像级分析与人工神经网络编码模型，刻画腹侧和外侧枕颞皮层中躯体、手和工具选择性区域的功能特征。模型可预测留出图像及数百万新图像，区域间比较揭示了与皮层位置和半球偏侧化相关的系统性差异。",
     "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015045",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m33451f0a7ca4",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m33451f0a7ca4.html",
@@ -20604,9 +20604,9 @@
    },
    {
     "id": "mba04fc95a8be",
-    "title": "AI and radiomics-driven clinical classification of cardiac sarcoidosis using myocardial FDG PET imaging.",
+    "title": "基于心肌FDG PET成像的AI与放射组学驱动心脏结节病临床分类",
     "original_title": "AI and radiomics-driven clinical classification of cardiac sarcoidosis using myocardial FDG PET imaging.",
-    "summary": "The study develops an innovative functional cardiac PET radiomics model to predict radiologist-interpreted cardiac sarcoidosis with promising accuracy.",
+    "summary": "本研究利用139例疑似心脏结节病患者的普通心肌FDG PET-CT数据，提取200个功能放射组学特征，并采用XGBoost与TPOT机器学习流程构建分类器。研究按70%/30%划分训练与测试集，使用Wilcoxon检验和层次聚类降维，并以10折交叉验证评估模型预测心脏结节病的能力。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262269/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba04fc95a8be",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba04fc95a8be.html",
@@ -20626,9 +20626,9 @@
    },
    {
     "id": "m1ac1aa94906d",
-    "title": "Bridging Morphology and AI: An XAI-Integrated Deep Learning Approach to Species Identification.",
+    "title": "连接形态学与人工智能：集成XAI的深度学习物种鉴定方法",
     "original_title": "Bridging Morphology and AI: An XAI-Integrated Deep Learning Approach to Species Identification.",
-    "summary": "The proposed framework provides a rapid and reproducible decision-support tool and serves as an internally validated proof-of-concept for osteological species identification, which will require external validation before broader deployment.",
+    "summary": "本研究基于92份羊与山羊骨骼标本的184张标准化照片，建立包含形态增强、背景去除和几何标准化的图像深度学习流程，并用ResNet50V2迁移学习分类。模型分组四折交叉验证平均准确率为0.9565、AUC为0.9863，Grad-CAM显示预测主要依据形态特征而非背景伪影。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43261963/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ac1aa94906d",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ac1aa94906d.html",
@@ -20648,9 +20648,9 @@
    },
    {
     "id": "m2c98a4097857",
-    "title": "Unpaired deep learning synthesis of photon-counting CT material basis maps from non-contrast energy-integrating abdominal CT images.",
+    "title": "从非增强能谱积分腹部CT图像无配对深度学习合成光子计数CT物质基图",
     "original_title": "Unpaired deep learning synthesis of photon-counting CT material basis maps from non-contrast energy-integrating abdominal CT images.",
-    "summary": "The proposed framework provides a feasible approach for synthesizing PCCT spectral material-basis images from conventional EID CT without requiring paired images.",
+    "summary": "本研究旨在利用少量光子计数CT（PCCT）训练数据，从非配对能量积分探测器（EID）腹部CT图像合成PCCT光谱物质基图。方法使用30例患者的2500幅EID CT切片和8例患者的2500幅PCCT切片，按患者划分训练、验证和测试集，并提出两步深度学习模型生成伪配对数据。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262266/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2c98a4097857",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2c98a4097857.html",
@@ -20670,9 +20670,9 @@
    },
    {
     "id": "maaf4527580c9",
-    "title": "An integrated diffusion-weighted imaging processing and interpretation platform for MR-guided radiotherapy.",
+    "title": "用于MR引导放疗的集成弥散加权成像处理与解读平台",
     "original_title": "An integrated diffusion-weighted imaging processing and interpretation platform for MR-guided radiotherapy.",
-    "summary": "The proposed platform unifies MR-Linac DWI post-processing and literature-linked reporting in one workflow, and expert review identified specific verification safeguards needed for large language model (LLM) outputs in radiation oncology.",
+    "summary": "该平台整合深度学习畸变校正、去噪、IVIM/ADC拟合、纵向ROI分析及检索增强生成解读模块，处理9例胶质母细胞瘤患者的多b值DWI。一位医学物理师和一位医师独立对报告评分，评价临床推理合理性、文献引用质量及整体临床效用。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262287/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maaf4527580c9",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maaf4527580c9.html",
@@ -20692,9 +20692,9 @@
    },
    {
     "id": "mbbc972673a9e",
-    "title": "Comparative evaluation of sagittal condylar inclination measured using a semi-adjustable articulator and artificial intelligence-assisted cephalometric tracings in dentate individuals: A cross-sectional study.",
+    "title": "有牙个体中半可调式架与AI辅助头影测量描记测量矢状髁导斜度的比较评估：横断面研究",
     "original_title": "Comparative evaluation of sagittal condylar inclination measured using a semi-adjustable articulator and artificial intelligence-assisted cephalometric tracings in dentate individuals: A cross-sectional study.",
-    "summary": "The AI-assisted cephalometric method showed good agreement and a very strong correlation with the clinical method for SCI assessment.",
+    "summary": "42名有牙参与者分别用Hanau Wide-Vue半可调式架和AI辅助头影测量软件（AudaxCeph Ultimate 6.0）测定SCI，临床均值35.06°±4.66°，影像均值36.66°±4.82°。影像SCI平均高1.59°，Bland-Altman 95%一致性界限为-4.00°至+0.82°。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262644/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbbc972673a9e",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbbc972673a9e.html",
@@ -20714,9 +20714,9 @@
    },
    {
     "id": "m952d61352c33",
-    "title": "Artificial intelligence-suggested HEp-2 IIF interpretation with human review: implications for autoantibody prediction and potential testing strategies.",
+    "title": "人工智能建议的HEp-2间接免疫荧光解读及人工审核：对自身抗体预测和潜在检测策略的意义",
     "original_title": "Artificial intelligence-suggested HEp-2 IIF interpretation with human review: implications for autoantibody prediction and potential testing strategies.",
-    "summary": "Human review resulted in higher NPA but lower PPA compared with AI-suggested interpretations.",
+    "summary": "该回顾性观察研究分析单中心2025年5月至2026年5月数据，将AI建议与人工审核的HEp-2 IIF解读同自身抗体数据关联。AI与人工阳性模式总体一致性60.7%；AI建议的PPA为80.9%、NPA为56.8%，人工审核为73.3%和70.5%。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262082/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m952d61352c33",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m952d61352c33.html",
@@ -20736,9 +20736,9 @@
    },
    {
     "id": "m37135cf86528",
-    "title": "Molecular, hematological, and computational structural characterization of two novel Iranian α-globin variants, Hb Khuzestan and Hb Shariati G, and a second report of Hb Leeuwarden.",
+    "title": "两种新型伊朗α-珠蛋白变异Hb Khuzestan与Hb Shariati G的分子、血液学及计算结构表征，并第二例报告Hb Leeuwarden",
     "original_title": "Molecular, hematological, and computational structural characterization of two novel Iranian α-globin variants, Hb Khuzestan and Hb Shariati G, and a second report of Hb Leeuwarden.",
-    "summary": "These findings expand the reported spectrum of α-globin variants identified in southwestern Iran.",
+    "summary": "伊朗筛查检出三种杂合α-珠蛋白错义变异：HBA1 c.208G>T(p.Ala70Ser)、HBA2 c.307A>T(p.Ser103Cys)和HBA2 c.277C>G(p.Arg93Gly，即Hb Leeuwarden)。前两种未见于数据库和文献，暂命名Hb Khuzestan和Hb Shariati G；计算分析提示p.Ala70Ser影响高度保守残基并预测蛋白不稳定。",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262232/",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37135cf86528",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37135cf86528.html",
