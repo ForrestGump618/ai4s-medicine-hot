@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T23:15:32Z",
+ "updated_at": "2027-01-01T23:50:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T23:15:32Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 943 条；从当前候选池保留的 943 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T23:50:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 944 条；从当前候选池保留的 944 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 943,
+    "new_items": 944,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -511,7 +511,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 5.5,
+     "heat": 5.4,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -1794,6 +1794,7 @@
    "m3c38228ded11",
    "m3c9873f80e39",
    "m3d19a6c62627",
+   "m3d56063f55ac",
    "m3d7530306dea",
    "m3da5eeca5066",
    "m3db09752a5f4",
@@ -22673,6 +22674,28 @@
      "同行评议研究",
      "Journal Article",
      "基础模型"
+    ]
+   },
+   {
+    "id": "m3d56063f55ac",
+    "title": "元细胞预训练加速并改进单细胞转录组表征学习",
+    "original_title": "Metacell pretraining accelerates and improves representation learning from single-cell transcriptomes",
+    "summary": "研究提出MetacellFormer，在聚合转录相似细胞的元细胞上预训练，降低稀疏性并增强标记信号，使功能扰动检索平均精度较全语料预训练提升约148%。该方法在多种架构上泛化，保持单细胞分类性能并提升噪声鲁棒性，三周期训练提速60.8倍。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775772v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3d56063f55ac",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3d56063f55ac.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 53.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "神经网络",
+     "单细胞组学"
     ]
    }
   ]
