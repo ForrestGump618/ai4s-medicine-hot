@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T02:50:17Z",
+ "updated_at": "2027-01-01T03:05:38Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T02:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 861 条；从当前候选池保留的 861 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T03:05:38Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 862 条；从当前候选池保留的 862 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 861,
+    "new_items": 862,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -2311,6 +2311,7 @@
    "me213018d4ceb",
    "me2258c868232",
    "me2271d5277e2",
+   "me26f3f7cae52",
    "me29b56e7a35f",
    "me2a276727b98",
    "me33414e7d587",
@@ -20820,6 +20821,27 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "基础模型"
+    ]
+   },
+   {
+    "id": "me26f3f7cae52",
+    "title": "跨年必读！马斯克、李飞飞转发的硅谷爆文！",
+    "original_title": "跨年必读！马斯克、李飞飞转发的硅谷爆文！",
+    "summary": "硅谷投资人Elad Gil撰文《AI 10X in 2027》，称AI能力指数级增长，而社会消化速度线性推进，形成“时间错位”。文章获马斯克、李飞飞转发，并提及AI在数学难题上的突破及OpenAI的Voyager计划。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732132&idx=1&sn=a9ddb4ca74142264fa1c0c27afc30825",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me26f3f7cae52",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me26f3f7cae52.html",
+    "source_name": "微信公众号 · Datawhale",
+    "venue": "微信公众号 · Datawhale",
+    "published_at": "2026-12-31T14:17:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 62.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
