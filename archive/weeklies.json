@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T03:05:38Z",
+ "updated_at": "2027-01-01T03:10:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T03:05:38Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 862 条；从当前候选池保留的 862 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T03:10:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 866 条；从当前候选池保留的 866 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 862,
+    "new_items": 866,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
-    "events": 0,
+    "events": 1,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -511,7 +511,20 @@
      ]
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "event_id": "evt-e33a74b15cb1",
+     "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
+     "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
+     "heat": 9.8,
+     "importance": 60,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58afbb517d6b",
+     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58afbb517d6b.html",
+     "url": "https://arxiv.org/abs/2612.49778v1"
+    }
+   ],
    "config": {
     "enabled": true,
     "timezone_offset_hours": 8,
@@ -1737,6 +1750,7 @@
    "m32c4c52907bd",
    "m32e8c04bb511",
    "m33221382861f",
+   "m3335716fe1e2",
    "m33451f0a7ca4",
    "m33508e11e94f",
    "m335e97d878fb",
@@ -1847,6 +1861,7 @@
    "m576c6fd65614",
    "m57b88adce8c8",
    "m5887887e2fc8",
+   "m58afbb517d6b",
    "m594bc088cd86",
    "m597fe5b3c7d4",
    "m599b424e4789",
@@ -2205,6 +2220,7 @@
    "mc1bcc77220c1",
    "mc1fb69e3247d",
    "mc26632962e99",
+   "mc2a9552edcdf",
    "mc2e5ea0e8cf1",
    "mc3024cd3e5d2",
    "mc324913d2d96",
@@ -2229,6 +2245,7 @@
    "mc97d50bfd8ab",
    "mc9bd2db72667",
    "mca16392d2eda",
+   "mcb01dbfbd6da",
    "mcb0238ab9375",
    "mcb408916cd47",
    "mcb5feae39e2b",
@@ -20842,6 +20859,93 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mc2a9552edcdf",
+    "title": "CellExam：评估大语言模型在五项单细胞任务中的表现",
+    "original_title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+    "summary": "CellExam构建了涵盖五项单细胞分析任务的6,803道题基准，评估十种大语言模型、两种单细胞基础模型和两种线性模型。结果显示最佳大语言模型在全部任务上优于随机选择，但线性模型在13个子任务中的9个领先，且大语言模型主要依据基因名称而非表达值作答。",
+    "url": "https://arxiv.org/abs/2612.49864v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc2a9552edcdf",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc2a9552edcdf.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-31T06:08:25Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 67.0,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "基础模型"
+    ]
+   },
+   {
+    "id": "mcb01dbfbd6da",
+    "title": "基于黎曼扩散桥的蛋白质-配体诱导契合深度生成建模",
+    "original_title": "Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges",
+    "summary": "Rifit是一种无需先验结合位点知识、从单体结构预测结合复合物的蛋白质-配体诱导契合生成模型，利用黎曼扩散桥调整双方构象。在两个回顾性基准上，其首选构象在PoseBusters中53.6%的复合物达到2埃以内，单链子集上联合成功率与AlphaFold 3相近。",
+    "url": "https://arxiv.org/abs/2612.49822v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mcb01dbfbd6da",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mcb01dbfbd6da.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-31T05:29:29Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 66.8,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "生成式模型"
+    ]
+   },
+   {
+    "id": "m58afbb517d6b",
+    "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
+    "original_title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+    "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
+    "url": "https://arxiv.org/abs/2612.49778v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m58afbb517d6b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m58afbb517d6b.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-31T04:35:59Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.2,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m3335716fe1e2",
+    "title": "GeneScholar：面向生物医学研究的LLM驱动基因摘要工具",
+    "original_title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+    "summary": "GeneScholar利用三个通用大语言模型实例从公开文献中提取、验证并聚合基因知识，生成每条陈述均附来源的摘要，无需任务特定微调。应用于19,323个人类基因后，其摘要的LLM评估总体质量评分高于NCBI Gene和UniProt的专家整理摘要，嵌入在下游任务中表现更优。",
+    "url": "https://arxiv.org/abs/2612.49539v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3335716fe1e2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3335716fe1e2.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-31T01:25:04Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 59.3,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "大语言模型",
+     "单细胞组学"
     ]
    }
   ]
