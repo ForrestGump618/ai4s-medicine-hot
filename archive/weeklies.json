@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T20:40:15Z",
+ "updated_at": "2027-01-01T22:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T20:40:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 939 条；从当前候选池保留的 939 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T22:40:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 943 条；从当前候选池保留的 943 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 939,
+    "new_items": 943,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -188,25 +188,25 @@
        ]
       },
       {
-       "id": "ma9af19434992",
-       "title": "乳腺癌分期中与肿瘤侵袭性相关的18F-FDG PET/MR影像生物标志物及影像组学特征",
-       "original_title": "Imaging biomarkers and radiomic features associated with tumor aggressiveness using 18F-FDG PET/MR in breast cancer staging.",
-       "summary": "研究纳入50例IIB–III期HER2阳性乳腺癌患者，评估治疗前18F-FDG PET/MRI定量影像与影像组学标志物对诊断时晚期病变的预测价值。专用乳腺PET/MRI对原发肿瘤检出率100%，全身检查在78%患者中检出淋巴结受累或转移。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43263434/",
-       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma9af19434992",
-       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma9af19434992.html",
+       "id": "m987ed9c26107",
+       "title": "FIMR-Net：基于FOLH1免疫组化全切片图像对胃窦肠化生进行风险分层的可追溯深度学习框架",
+       "original_title": "FIMR-Net: A Traceable Deep Learning Framework for Risk Stratification of Gastric Antral Intestinal Metaplasia from FOLH1 Immunohistochemistry Whole-Slide Images.",
+       "summary": "研究建立227例胃窦肠化生患者的多中心回顾性队列，开发基于FOLH1免疫组化全切片图像的FIMR-Net，自动完成图像裁剪、腺体检测计数及阈值分层。YOLOv12结合Focal Loss腺体识别最佳，mAP@0.5为0.851，F1为0.79。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43265416/",
+       "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m987ed9c26107",
+       "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m987ed9c26107.html",
        "source_name": "PubMed 期刊论文",
-       "venue": "Rev Esp Med Nucl Imagen Mol (Engl Ed)",
-       "published_at": "2026-12-31T00:00:00Z",
+       "venue": "IEEE J Biomed Health Inform",
+       "published_at": "2027-01-01T00:00:00Z",
        "group": "医学影像与计算病理",
        "type": "paper",
        "score": 89.6,
-       "score_label": "期刊论文",
+       "score_label": "编辑精选",
        "tags": [
         "医学影像与计算病理",
-        "外部验证研究",
+        "多中心研究",
         "Journal Article",
-        "机器学习"
+        "深度学习"
        ]
       }
      ]
@@ -511,7 +511,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 5.9,
+     "heat": 5.6,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -1948,6 +1948,7 @@
    "m693d61b9ba49",
    "m69884753ea08",
    "m69dc4cda3071",
+   "m69f6c56bef16",
    "m6a4ce9c84f8d",
    "m6ac66d9dcf2a",
    "m6b702cd1fc96",
@@ -2117,6 +2118,7 @@
    "m970b0a8f222c",
    "m97574e90cc09",
    "m97ed25754d3a",
+   "m987ed9c26107",
    "m9884eaa3079e",
    "m9962c931f29c",
    "m9997cdcfa22c",
@@ -2147,6 +2149,7 @@
    "m9fcd99ca26e4",
    "ma032231b8fbc",
    "ma0363e1e1b62",
+   "ma0fc11baf885",
    "ma11c95e31b84",
    "ma19224af2752",
    "ma1a1950e11db",
@@ -2351,6 +2354,7 @@
    "md8cbefa42875",
    "md9116edc89b4",
    "mda1affb10066",
+   "mda252d5422fc",
    "mda3b5e2c8ae9",
    "mda99a51db8fb",
    "mdad800faa704",
@@ -22581,6 +22585,94 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "科研智能体"
+    ]
+   },
+   {
+    "id": "m987ed9c26107",
+    "title": "FIMR-Net：基于FOLH1免疫组化全切片图像对胃窦肠化生进行风险分层的可追溯深度学习框架",
+    "original_title": "FIMR-Net: A Traceable Deep Learning Framework for Risk Stratification of Gastric Antral Intestinal Metaplasia from FOLH1 Immunohistochemistry Whole-Slide Images.",
+    "summary": "研究建立227例胃窦肠化生患者的多中心回顾性队列，开发基于FOLH1免疫组化全切片图像的FIMR-Net，自动完成图像裁剪、腺体检测计数及阈值分层。YOLOv12结合Focal Loss腺体识别最佳，mAP@0.5为0.851，F1为0.79。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265416/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m987ed9c26107",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m987ed9c26107.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "IEEE J Biomed Health Inform",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 89.6,
+    "score_label": "编辑精选",
+    "tags": [
+     "医学影像与计算病理",
+     "多中心研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m69f6c56bef16",
+    "title": "机器学习实现从电化学发光瞬态信号快速测定离子湮灭速率常数",
+    "original_title": "Machine Learning-Enabled Rapid Determination of Ion-Annihilation Rate Constants from Electrochemiluminescence Transients.",
+    "summary": "研究用模拟训练的卷积神经网络直接从实验电化学发光瞬态信号预测双分子离子湮灭速率常数，并融合同步电流信息。模型对ln kann的MAE为0.568、R2为0.959，可在亚秒内完成预测，无需迭代模拟。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265505/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m69f6c56bef16",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m69f6c56bef16.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Anal Chem",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 75.2,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "多模态模型"
+    ]
+   },
+   {
+    "id": "ma0fc11baf885",
+    "title": "低资源环境下利用小脑横径（TraCer工具）进行AI辅助孕龄估计：实施与效果",
+    "original_title": "AI-assisted gestational age estimation using transcerebellar diameter (TraCer tool) in low-resource settings: implementation and effects.",
+    "summary": "研究在肯尼亚和冈比亚开展前瞻性观察，评估AI超声工具TraCer利用小脑横径和头围估计孕龄，并与临床孕龄估计比较。旨在提高妊娠中晚期孕龄判断准确性，并评估其对早产或小于胎龄儿分类的影响。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265385/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/ma0fc11baf885",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/ma0fc11baf885.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Ultrasound Obstet Gynecol",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 73.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "mda252d5422fc",
+    "title": "基于SAM微调的血管性与色素性疾病数据集及基准",
+    "original_title": "Dataset and Benchmark for Vascular and Pigmentary Diseases with SAM Fine-tuning.",
+    "summary": "研究构建VPData数据集，含10种血管性疾病3007张图像和10种色素性疾病2689张图像，并提出基于SAM微调的SAM-VPD模型用于疾病分类和病灶分割。模型在完整测试集及两个疾病亚组上评估，报告平均Dice相似系数。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265414/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mda252d5422fc",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mda252d5422fc.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "IEEE J Biomed Health Inform",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 70.1,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "基础模型"
     ]
    }
   ]
