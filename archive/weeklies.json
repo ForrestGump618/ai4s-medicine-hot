@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T01:15:19Z",
+ "updated_at": "2027-01-01T01:20:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T01:15:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 858 条；从当前候选池保留的 858 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T01:20:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 860 条；从当前候选池保留的 860 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 858,
+    "new_items": 860,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 192
+    "sources_ok": 191
    },
    "sections": [
     {
@@ -1916,6 +1916,7 @@
    "m6b8f42863d3f",
    "m6b9eec7eb4c8",
    "m6bb2c9ff718a",
+   "m6bb5b9f25f3b",
    "m6bd133ae6cee",
    "m6bdaa77082a2",
    "m6c7aafd72735",
@@ -1928,6 +1929,7 @@
    "m6dd86a7826dc",
    "m6de8a3c97d86",
    "m6e3f515680ea",
+   "m6e4a76dc6ce2",
    "m6ec700bcdef3",
    "m6ee8c5d032df",
    "m6f15e3a424b3",
@@ -20754,6 +20756,47 @@
      "同行评议研究",
      "Journal Article",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m6e4a76dc6ce2",
+    "title": "医术演变的观察札记 医学人文的时代遐想",
+    "original_title": "医术演变的观察札记 医学人文的时代遐想",
+    "summary": "胡大一谈医说病 2027-01-01 07:56 河北 ▲ 《最年轻的科学：观察医学的札记》 作者： 刘易斯·托马斯 出版时间：1984年 撰写 / 游苏宁 ● ● ● 笔者是从自己的忘年挚友胡大一教授的书评中获悉刘易斯·托马斯撰写的《最年轻的科学：观察医学的札记》一书。鉴于该书是1984年在美国用英文出版，自己在旧书网上淘到了1986年三联书店发行的中文版。从这本13.8万字、近300页小书仅人民币1.45元的定价中，笔者感叹于亲身经历的在经济大跃进同时物价的飞涨。 作者是蜚声中外的美国科学院院士，作为医生、管…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247531008&idx=2&sn=6f07b5cf4236797057bc5a0033eab3b6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6e4a76dc6ce2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6e4a76dc6ce2.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-31T23:56:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 48.5,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m6bb5b9f25f3b",
+    "title": "胡大一：哪些因素会导致机体“坏”胆固醇升高？",
+    "original_title": "胡大一：哪些因素会导致机体“坏”胆固醇升高？",
+    "summary": "原创 胡大一大夫 2027-01-01 07:56 河北 高血脂与冠心病和卒中都有关系。 近年来， 缺血性卒中和外周动脉粥样硬化与冠心病统称为动脉粥样硬化性心血管病（ASCVD） ，胆固醇升高，尤其“坏”胆固醇（LDL-C）升高与ASCVD关系最密切。 全球进行了许多有关降低胆固醇防治冠心病的研究，结果明确表明，胆固醇降低 1% ，冠心病事件发生的危险性可降低 2% 。 以下因素会导致机体“坏”胆固醇（LDL-C）升高 : ★ 吃过多含饱和脂肪酸的食物，如动物源性食品、全脂类产品 ( 如全脂奶、奶油、奶酪、黄油、…",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247531008&idx=1&sn=cf03ea2474244f261b99ab81b71e9746",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6bb5b9f25f3b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6bb5b9f25f3b.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2026-12-31T23:56:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
