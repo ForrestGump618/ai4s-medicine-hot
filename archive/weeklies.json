@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T04:15:13Z",
+ "updated_at": "2027-01-01T04:20:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T04:15:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 866 条；从当前候选池保留的 866 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T04:20:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 867 条；从当前候选池保留的 867 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 866,
+    "new_items": 867,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
@@ -516,7 +516,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 9.5,
+     "heat": 9.4,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -2087,6 +2087,7 @@
    "m9a7f9bbce942",
    "m9a8882c40ebb",
    "m9b81ad07068b",
+   "m9bd08cd42d9a",
    "m9c62593019e3",
    "m9c69113bb35c",
    "m9c7e9964a20f",
@@ -20946,6 +20947,28 @@
      "预印本（未经同行评议）",
      "大语言模型",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "m9bd08cd42d9a",
+    "title": "跨虚拟与实体实验室的可验证自主实验",
+    "original_title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+    "summary": "研究提出Agent-Driven Lab平台，让智能体用统一接口操作模拟与实体仪器，并在60项跨学科任务中评估六个模型。模型在预设流程表现良好，但在实验反馈驱动的迭代探索和长程跨设备任务上普遍失败；强化学习训练使模拟任务平均分提升35.9%。",
+    "url": "https://arxiv.org/abs/2612.50691v1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9bd08cd42d9a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9bd08cd42d9a.html",
+    "source_name": "arXiv 预印本",
+    "venue": "arXiv",
+    "published_at": "2026-12-31T15:23:52Z",
+    "group": "智能实验与科研智能体",
+    "type": "preprint",
+    "score": 53.7,
+    "score_label": "预印本",
+    "tags": [
+     "智能实验与科研智能体",
+     "预印本（未经同行评议）",
+     "强化学习",
+     "科研智能体"
     ]
    }
   ]
