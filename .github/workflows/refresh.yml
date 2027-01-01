@@ -56,9 +56,12 @@ jobs:
           PYTHONIOENCODING: utf-8
           AI4S_SITE_URL: https://forrestgump618.github.io/ai4s-medicine-hot/
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CIYUAN_API_KEY: ${{ secrets.CIYUAN_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_TRANSLATE_LIMIT: "12"
 
+      - name: Minify static assets
+        run: npx --yes esbuild@0.28.1 web/assets/app.js web/assets/app.css --outdir=dist/assets --minify --charset=utf8 --target=es2022
       - name: Check generated site
         run: |
           test -s dist/index.html

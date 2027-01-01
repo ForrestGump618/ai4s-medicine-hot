@@ -176,6 +176,13 @@ def publish(data: dict[str, Any], dist_dir: Path, archive_dir: Path | None = Non
     # dist/feeds and at the dist root.
     if WEB_DIR.exists():
         shutil.copytree(WEB_DIR, dist_dir, dirs_exist_ok=True)
+        # 在样式表之前应用用户上次的主题，避免同步脚本阻塞首屏。
+        index = dist_dir / "index.html"
+        init = (WEB_DIR / "assets/theme-init.js").read_text(encoding="utf-8")
+        html = index.read_text(encoding="utf-8").replace(
+            '<script src="./assets/theme-init.js?v=20270101a"></script>', f"<script>{init}</script>"
+        )
+        index.write_text(html, encoding="utf-8")
     data_dir = dist_dir / "data"
     # v2 lazy storage: compact list index, sharded full details, sharded original
     # abstracts (also available outside detail), and a lazy search extras file.

@@ -446,7 +446,7 @@
   function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
     const meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#111111' : '#ffffff');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#101620' : '#ffffff');
     syncCommentTheme();
   }
   function toggleTheme() {
@@ -1020,6 +1020,11 @@
           <div class="metric"><span class="metric-value num">${num(stats.featured)}</span><span class="metric-label">本期精选</span></div>
           <div class="metric"><span class="metric-value num">${num(stats.topics_covered)}<small>/12</small></span><span class="metric-label">活跃研究方向</span></div>
         </div>
+        <svg class="echo-wave" viewBox="0 0 180 64" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M2 32C26 32 34 57 60 57S95 7 120 7 155 32 178 32" stroke="var(--green)" opacity=".6"/>
+          <path d="M2 32C26 32 34 7 60 7S95 57 120 57 155 32 178 32" stroke="var(--signal)"/>
+          <circle cx="178" cy="32" r="2.6" fill="var(--signal)"/>
+        </svg>
         <div class="hero-actions">
           <a class="btn btn-light" href="#/daily">${icon('daily', 16)}今日简报</a>
           <a class="btn btn-ghost watch-link" href="#/watch">研究追踪${unread ? ' · ' + num(unread) + ' 新' : icon('arrowRight', 16)}</a>

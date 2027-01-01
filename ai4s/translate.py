@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-import requests
+from .chat import Chat
 
 from .config import content_version, read_json, write_json
 
@@ -31,7 +31,7 @@ def _parse_json_content(text: str) -> Any:
     return json.loads(value)
 
 
-def _call_deepseek(api_key: str, base_url: str, model: str, batch: list[dict[str, Any]]) -> dict[str, dict[str, str]]:
+def _call_deepseek(chat: Chat, batch: list[dict[str, Any]]) -> dict[str, dict[str, str]]:
     system = (
         "你是严谨的生物医学 AI 编辑。把给定英文标题和摘要翻译成简体中文，忠实于原意，不要添加原文没有的结论。"
         "标题翻译不超过 60 个汉字；summary_zh 用 2 句中文概括研究/资讯要点，不超过 140 个汉字。"
@@ -41,27 +41,20 @@ def _call_deepseek(api_key: str, base_url: str, model: str, batch: list[dict[str
         {"id": x["id"], "title": x.get("title") or "", "abstract": (x.get("abstract") or "")[:1400]}
         for x in batch
     ]
-    endpoint = base_url.rstrip("/") + "/chat/completions"
-    response = requests.post(
-        endpoint,
-        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-        json={
-            "model": model, "temperature": 0.1, "max_tokens": 2400,
+    content = chat.complete({
+            "temperature": 0.1, "max_tokens": 2400,
             "response_format": {"type": "json_object"},
             "messages": [
                 {"role": "system", "content": system},
                 {"role": "user", "content": json.dumps({"items": payload_items}, ensure_ascii=False)},
             ],
-        },
-        timeout=(12, 110),
-    )
-    if response.status_code != 200:
-        raise RuntimeError(f"DeepSeek HTTP {response.status_code}")
-    content = ((response.json().get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+        }, timeout=(12, 110))
     parsed = _parse_json_content(content)
     out: dict[str, dict[str, str]] = {}
     for row in parsed.get("items") or []:
         iid = str(row.get("id") or "")
+        if iid not in {item["id"] for item in batch}:
+            continue
         title_zh = str(row.get("title_zh") or "").strip()
         summary_zh = str(row.get("summary_zh") or "").strip()
         if iid and title_zh:
@@ -75,19 +68,13 @@ def translate_and_attach(data: dict[str, Any], archive_dir: Path) -> int:
     Returns the number of items carrying a translation. Never raises on API
     failure: collection and publication must continue with English originals.
     """
-    key = (os.getenv("DEEPSEEK_API_KEY") or "").strip()
-    model = (os.getenv("DEEPSEEK_MODEL") or "deepseek-flash").strip()
-    base_url = (os.getenv("DEEPSEEK_BASE_URL") or "https://api.deepseek.com").strip()
+    chat = Chat()
     try:
         limit = max(0, int(os.getenv("DEEPSEEK_TRANSLATE_LIMIT") or "12"))
     except ValueError:
         limit = 12
     cache_path = archive_dir / "translations.json"
-    if not key:
-        # Still attach already-cached translations even when the key is rotated.
-        cached_doc = read_json(cache_path, {"items": {}}) if cache_path.exists() else {"items": {}}
-    else:
-        cached_doc = read_json(cache_path, {"items": {}}) if cache_path.exists() else {"items": {}}
+    cached_doc = read_json(cache_path, {"items": {}}) if cache_path.exists() else {"items": {}}
     cache = cached_doc.get("items") if isinstance(cached_doc, dict) else {}
     if not isinstance(cache, dict):
         cache = {}
@@ -105,7 +92,7 @@ def translate_and_attach(data: dict[str, Any], archive_dir: Path) -> int:
         else:
             candidates.append(item)
     translated_new = 0
-    if key and limit > 0 and candidates:
+    if chat.enabled and limit > 0 and candidates:
         # Prioritise curated research and fresh records; keep batches small to
         # stay within GitHub Actions runtime and per-run cost limits.
         order = {"paper": 0, "preprint": 1, "news": 2, "trial": 3, "repository": 4}
@@ -115,7 +102,7 @@ def translate_and_attach(data: dict[str, Any], archive_dir: Path) -> int:
         for start in range(0, len(chosen), 5):
             batch = chosen[start:start + 5]
             try:
-                result = _call_deepseek(key, base_url, model, batch)
+                result = _call_deepseek(chat, batch)
             except Exception as exc:
                 print(f"[ai4s] translation batch skipped: {type(exc).__name__}", flush=True)
                 break
@@ -125,12 +112,12 @@ def translate_and_attach(data: dict[str, Any], archive_dir: Path) -> int:
                     continue
                 record = {
                     "hash": _hash(item), "title_zh": row["title_zh"], "summary_zh": row.get("summary_zh") or "",
-                    "provider": "deepseek", "model": model, "translated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "provider": chat.provider, "model": chat.model, "translated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                 }
                 cache[item["id"]] = record
                 item["title_zh"] = record["title_zh"]
                 item["summary_zh"] = record["summary_zh"]
-                item["translation"] = {"provider": "deepseek", "model": model, "lang": "zh-CN"}
+                item["translation"] = {"provider": chat.provider, "model": chat.model, "lang": "zh-CN"}
                 attached += 1
                 translated_new += 1
             write_json(cache_path, {"version": 1, "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": cache})
