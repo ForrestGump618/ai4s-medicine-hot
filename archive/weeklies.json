@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T17:15:12Z",
+ "updated_at": "2027-01-01T17:50:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T17:15:12Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 938 条；从当前候选池保留的 938 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T17:50:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 939 条；从当前候选池保留的 939 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 938,
+    "new_items": 939,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 198
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 6.5,
+     "heat": 6.4,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -1597,6 +1597,7 @@
    "m09decf83e316",
    "m0a44890d9bbd",
    "m0a52bf851845",
+   "m0b01db2fff52",
    "m0b0e428f3858",
    "m0b3fb584c11e",
    "m0b7b16b98fe8",
@@ -22559,6 +22560,27 @@
      "公开新闻 / 机构动态",
      "深度学习",
      "神经网络"
+    ]
+   },
+   {
+    "id": "m0b01db2fff52",
+    "title": "AI让网络攻击更廉价、更易自动化，黑客假期忙不停",
+    "original_title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+    "summary": "假期期间数十起网络攻击波及企业和政府机构，法国当局被迫关闭公共服务，美国多州宣布紧急状态。微软研究显示，单个攻击者仅需约30美元即可让AI代理持续工作数天，且多数情况下只需利用已知安全漏洞。",
+    "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0b01db2fff52",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0b01db2fff52.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2027-01-01T17:12:50Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
     ]
    }
   ]
