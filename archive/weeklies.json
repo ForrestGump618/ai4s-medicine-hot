@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T18:20:40Z",
+ "updated_at": "2027-01-01T18:45:39Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T18:20:40Z",
+   "generated_at": "2027-01-01T18:45:39Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 939 条；从当前候选池保留的 939 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
     "new_items": 939,
@@ -511,7 +511,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 6.3,
+     "heat": 6.2,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -5312,9 +5312,9 @@
    },
    {
     "id": "m7724cef1dc47",
-    "title": "观点：我们教会美国人戒烟，也能用同样方法应对毒品",
+    "title": "观点：我们教会了美国人戒烟，也能对毒品做到同样的事",
     "original_title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-    "summary": "作者认为，仅靠逮捕和查获无法解决毒品危机，持久进展需要在使用毒品开始前就进行预防。预防始于让年轻人掌握事实信息，而除了公共服务宣传和学校项目，年轻人也会从他们信任和敬佩的人那里得出自己的结论。",
+    "summary": "前美国缉毒局官员指出，仅靠逮捕和查获无法解决毒品危机，持久进展需要从源头预防物质使用。预防始于让年轻人掌握做出知情决定所需的事实，既通过正式宣传，也通过他们信任和敬佩之人的言传身教。",
     "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7724cef1dc47",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7724cef1dc47.html",
