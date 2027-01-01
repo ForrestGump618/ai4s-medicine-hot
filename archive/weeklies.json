@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T15:00:39Z",
+ "updated_at": "2027-01-01T15:20:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T15:00:39Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 932 条；从当前候选池保留的 932 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T15:20:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 933 条；从当前候选池保留的 933 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 932,
+    "new_items": 933,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1597,6 +1597,7 @@
    "m09decf83e316",
    "m0a44890d9bbd",
    "m0a52bf851845",
+   "m0b0e428f3858",
    "m0b3fb584c11e",
    "m0b7b16b98fe8",
    "m0bc5fc1923d3",
@@ -22416,6 +22417,26 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2027-01-01T13:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0b0e428f3858",
+    "title": "益生菌科学领导者Florastor®携手ClassPass，倡导新年持久健康",
+    "original_title": "Florastor®, a Leader in Probiotic Science, Champions Wellness That's Built to Last This New Year in Collaboration with ClassPass",
+    "summary": "Florastor与ClassPass合作推出“Built to Last”活动，鼓励消费者超越短暂的健康潮流，投资经得起时间考验的习惯。该品牌专有菌株获130项临床研究支持，强调由内而外建立持久自信。",
+    "url": "https://www.prnewswire.com/news-releases/florastor-a-leader-in-probiotic-science-champions-wellness-thats-built-to-last-this-new-year-in-collaboration-with-classpass-302976661.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0b0e428f3858",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0b0e428f3858.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2027-01-01T15:14:00Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
