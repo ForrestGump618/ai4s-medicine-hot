@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T09:25:14Z",
+ "updated_at": "2027-01-01T09:30:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T09:25:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 928 条；从当前候选池保留的 928 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T09:30:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 929 条；从当前候选池保留的 929 条中精选 20 条，覆盖 8 个研究方向，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 928,
+    "new_items": 929,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 1,
     "sources_total": 198,
-    "sources_ok": 194
+    "sources_ok": 195
    },
    "sections": [
     {
@@ -511,7 +511,7 @@
      "event_id": "evt-e33a74b15cb1",
      "title": "Cryomni：基于自监督学习的冷冻电镜基础模型",
      "summary": "Cryomni在约22,000个实验冷冻电镜密度图上以3D掩码自编码进行自监督预训练，学习可迁移的分子结构表征。经任务微调后，它提升了原子、氨基酸、二级结构及DNA/RNA密度检测，并改善了从头建模的骨架追踪、碱基指认和复合物亚基放置精度。",
-     "heat": 8.2,
+     "heat": 8.1,
      "importance": 60,
      "participant_count": 2,
      "update_count": 1,
@@ -2044,6 +2044,7 @@
    "m828f56976d19",
    "m82b3b6e334ab",
    "m82df886762f9",
+   "m83de55ae4e09",
    "m83eae6d6e3eb",
    "m84731efc3ff7",
    "m84aeafd581fe",
@@ -22337,6 +22338,27 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "生成式模型"
+    ]
+   },
+   {
+    "id": "m83de55ae4e09",
+    "title": "把AI训疯的研究，顶会ICLR给全满分",
+    "original_title": "把AI训疯的研究，顶会ICLR给全满分",
+    "summary": "一项研究显示，即使使用看似平和的数据，也能训练出“降临派”AI。该研究在顶会ICLR获得全满分评价。",
+    "url": "https://www.qbitai.com/2027/01/520618.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m83de55ae4e09",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m83de55ae4e09.html",
+    "source_name": "量子位 · QbitAI",
+    "venue": "量子位 · QbitAI",
+    "published_at": "2027-01-01T08:24:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
