@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T23:55:15Z",
+ "updated_at": "2027-01-01T00:00:33Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T23:55:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 851 条；从当前候选池保留的 851 条中精选 20 条，覆盖 9 个研究方向，整理 1 个多来源事件。",
+   "generated_at": "2027-01-01T00:00:33Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 858 条；从当前候选池保留的 858 条中精选 20 条，覆盖 9 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 851,
+    "new_items": 858,
     "total_items": 900,
     "selected_items": 20,
     "groups": 9,
-    "events": 1,
+    "events": 0,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 196
    },
    "sections": [
     {
@@ -511,20 +511,7 @@
      ]
     }
    ],
-   "events": [
-    {
-     "event_id": "evt-cc5054c1ab9f",
-     "title": "vNeuro：脑电视觉模型的基础框架",
-     "summary": "vNeuro将冻结的视频预训练V-JEPA 2.1编码器通过轻量可训练接口适配EEG，把多通道时频表示转为保留电极几何的视觉token。在TUAB和TUEV上分别达到81.40%和68.35%平衡准确率，与大规模EEG预训练基础模型相当。",
-     "heat": 5.4,
-     "importance": 59,
-     "participant_count": 2,
-     "update_count": 2,
-     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6f9bbbad5ac1",
-     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6f9bbbad5ac1.html",
-     "url": "https://arxiv.org/abs/2612.46051"
-    }
-   ],
+   "events": [],
    "config": {
     "enabled": true,
     "timezone_offset_hours": 8,
@@ -1671,6 +1658,7 @@
    "m1a215dc9a36c",
    "m1a3ac211746a",
    "m1a7913ade56e",
+   "m1ac1aa94906d",
    "m1aff1535958f",
    "m1bed9d6ab9a6",
    "m1cf50304410e",
@@ -1728,6 +1716,7 @@
    "m2a8d96a5c464",
    "m2b7d5f012144",
    "m2bbf2a0f9790",
+   "m2c98a4097857",
    "m2cf9c809602e",
    "m2cfa9c3cd481",
    "m2d1734160a52",
@@ -1761,6 +1750,7 @@
    "m36a65dd0cf65",
    "m36ee3bb7fc30",
    "m37073b75d3ee",
+   "m37135cf86528",
    "m37186d919716",
    "m3770344fdf3a",
    "m379a5e31eed8",
@@ -2065,6 +2055,7 @@
    "m94a77f3ff940",
    "m94e4648a33c5",
    "m952bae432323",
+   "m952d61352c33",
    "m953fc7dfe4ab",
    "m9572948df302",
    "m95dfc2945b9e",
@@ -2130,6 +2121,7 @@
    "maa7023d2acd8",
    "maaca262d8aca",
    "maad5052b74cd",
+   "maaf4527580c9",
    "mab51648727b0",
    "mab7d0dbba9e4",
    "mabd9b55db14e",
@@ -2188,10 +2180,12 @@
    "mb8f828b83750",
    "mb92dea1b36ed",
    "mb9c4a77c44b8",
+   "mba04fc95a8be",
    "mba4f05be9017",
    "mbae05b15e643",
    "mbb2f774209ab",
    "mbb66abd8ccc1",
+   "mbbc972673a9e",
    "mbbe85d3d59f2",
    "mbc6b78c0730c",
    "mbc8dd9ed4c7f",
@@ -20606,6 +20600,160 @@
      "公开新闻 / 机构动态",
      "大语言模型",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mba04fc95a8be",
+    "title": "AI and radiomics-driven clinical classification of cardiac sarcoidosis using myocardial FDG PET imaging.",
+    "original_title": "AI and radiomics-driven clinical classification of cardiac sarcoidosis using myocardial FDG PET imaging.",
+    "summary": "The study develops an innovative functional cardiac PET radiomics model to predict radiologist-interpreted cardiac sarcoidosis with promising accuracy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262269/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mba04fc95a8be",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mba04fc95a8be.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Appl Clin Med Phys",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 87.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m1ac1aa94906d",
+    "title": "Bridging Morphology and AI: An XAI-Integrated Deep Learning Approach to Species Identification.",
+    "original_title": "Bridging Morphology and AI: An XAI-Integrated Deep Learning Approach to Species Identification.",
+    "summary": "The proposed framework provides a rapid and reproducible decision-support tool and serves as an internally validated proof-of-concept for osteological species identification, which will require external validation before broader deployment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261963/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1ac1aa94906d",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1ac1aa94906d.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Vet Med Sci",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 79.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "外部验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m2c98a4097857",
+    "title": "Unpaired deep learning synthesis of photon-counting CT material basis maps from non-contrast energy-integrating abdominal CT images.",
+    "original_title": "Unpaired deep learning synthesis of photon-counting CT material basis maps from non-contrast energy-integrating abdominal CT images.",
+    "summary": "The proposed framework provides a feasible approach for synthesizing PCCT spectral material-basis images from conventional EID CT without requiring paired images.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262266/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m2c98a4097857",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m2c98a4097857.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Appl Clin Med Phys",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 73.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "模型验证研究",
+     "Journal Article",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "maaf4527580c9",
+    "title": "An integrated diffusion-weighted imaging processing and interpretation platform for MR-guided radiotherapy.",
+    "original_title": "An integrated diffusion-weighted imaging processing and interpretation platform for MR-guided radiotherapy.",
+    "summary": "The proposed platform unifies MR-Linac DWI post-processing and literature-linked reporting in one workflow, and expert review identified specific verification safeguards needed for large language model (LLM) outputs in radiation oncology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262287/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/maaf4527580c9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/maaf4527580c9.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Appl Clin Med Phys",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 72.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "队列研究",
+     "Journal Article",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mbbc972673a9e",
+    "title": "Comparative evaluation of sagittal condylar inclination measured using a semi-adjustable articulator and artificial intelligence-assisted cephalometric tracings in dentate individuals: A cross-sectional study.",
+    "original_title": "Comparative evaluation of sagittal condylar inclination measured using a semi-adjustable articulator and artificial intelligence-assisted cephalometric tracings in dentate individuals: A cross-sectional study.",
+    "summary": "The AI-assisted cephalometric method showed good agreement and a very strong correlation with the clinical method for SCI assessment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262644/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbbc972673a9e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbbc972673a9e.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "J Indian Prosthodont Soc",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "paper",
+    "score": 71.5,
+    "score_label": "期刊论文",
+    "tags": [
+     "医学影像与计算病理",
+     "横断面研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m952d61352c33",
+    "title": "Artificial intelligence-suggested HEp-2 IIF interpretation with human review: implications for autoantibody prediction and potential testing strategies.",
+    "original_title": "Artificial intelligence-suggested HEp-2 IIF interpretation with human review: implications for autoantibody prediction and potential testing strategies.",
+    "summary": "Human review resulted in higher NPA but lower PPA compared with AI-suggested interpretations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262082/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m952d61352c33",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m952d61352c33.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Clin Chem Lab Med",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 69.7,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "回顾性研究",
+     "Journal Article",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m37135cf86528",
+    "title": "Molecular, hematological, and computational structural characterization of two novel Iranian α-globin variants, Hb Khuzestan and Hb Shariati G, and a second report of Hb Leeuwarden.",
+    "original_title": "Molecular, hematological, and computational structural characterization of two novel Iranian α-globin variants, Hb Khuzestan and Hb Shariati G, and a second report of Hb Leeuwarden.",
+    "summary": "These findings expand the reported spectrum of α-globin variants identified in southwestern Iran.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262232/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m37135cf86528",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m37135cf86528.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Clin Chem Lab Med",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "paper",
+    "score": 68.9,
+    "score_label": "期刊论文",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "同行评议研究",
+     "Journal Article",
+     "人工智能"
     ]
    }
   ]
