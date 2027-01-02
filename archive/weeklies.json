@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T15:35:15Z",
+ "updated_at": "2027-01-02T16:10:46Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T15:35:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 979 条；从当前候选池保留的 979 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T16:10:46Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 984 条；从当前候选池保留的 984 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 979,
+    "new_items": 984,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1752,6 +1752,7 @@
    "m30556f523cfe",
    "m30af4252c3f7",
    "m310bb2feae2b",
+   "m31adcb5a4a33",
    "m31dfa431fdf9",
    "m31e518c45010",
    "m32637da075f6",
@@ -1868,6 +1869,7 @@
    "m542f290c9d21",
    "m54721e25daf0",
    "m54a8ee44d2a5",
+   "m54ac33c2ed93",
    "m55197e431871",
    "m55a2f96c2009",
    "m55c733eb8d81",
@@ -2001,6 +2003,7 @@
    "m76a6a7018714",
    "m76c2b9305483",
    "m7724cef1dc47",
+   "m777337ea7bb3",
    "m777eceb61721",
    "m77a7d0a917c4",
    "m78086fab6797",
@@ -2070,6 +2073,7 @@
    "m85a042b2a5d4",
    "m85c97348e64a",
    "m85d50c725be3",
+   "m85df1973f6a4",
    "m85f231a2e6d6",
    "m863f6188d3a0",
    "m86a6455f47b8",
@@ -2109,6 +2113,7 @@
    "m9285ad2f5aa2",
    "m92be8ba66fc7",
    "m92ce6d1dc6e2",
+   "m936341221506",
    "m93995b477c99",
    "m93a728df2373",
    "m9400563e920e",
@@ -23459,6 +23464,110 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m936341221506",
+    "title": "中国生物医药革命：西方临床试验目的地如何成为2040亿美元药物发现强国",
+    "original_title": "Chinaâs Biopharma Revolution: How the Westâs Clinical Trial Destination Became a $204 Billion Drug Discovery Powerhouse",
+    "summary": "该资讯标题指出，中国已从西方临床试验目的地转变为规模达2040亿美元的药物发现强国。摘要未提供更多研究细节。",
+    "url": "https://trialsitenews.com/p/trialsitenews/chinas-biopharma-revolution-how-the-wests-clinical-trial-destination-became-a-204-billion-drug-discovery-powerhouse-895aff40",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m936341221506",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m936341221506.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2027-01-02T16:00:00Z",
+    "group": "药物发现与药理",
+    "type": "news",
+    "score": 47.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "药物发现与药理",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m777337ea7bb3",
+    "title": "EMPATH：面向病理报告临床忠实且情感贴切翻译的智能体AI系统",
+    "original_title": "EMPATH: An Agentic AI System for Clinically Faithful and Emotionally Attuned Translation of Pathology Reports",
+    "summary": "EMPATH多智能体系统从1169份病理报告生成3392份患者解释，共情水平对齐策略的严格事实支持率93.96%、临床事实覆盖率69.05%，均高于直接生成。人工评估中该策略获84.15%多数认可，且四种自动共情评估框架得分均显著更高。",
+    "url": "https://doi.org/10.64898/2026.12.31.26371856",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m777337ea7bb3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m777337ea7bb3.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "医学影像与计算病理",
+    "type": "preprint",
+    "score": 66.1,
+    "score_label": "预印本",
+    "tags": [
+     "医学影像与计算病理",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m54ac33c2ed93",
+    "title": "基于大语言模型的临床信息综合系统支持医院病情恶化响应的多中心前瞻性部署",
+    "original_title": "Prospective Multisite Deployment of an LLM-Based Clinical Information Synthesis System to Support Hospital Deterioration Response",
+    "summary": "该系统整合住院临床文档与FHIR数据生成14节标准化住院摘要，2026年4至8月在四个区域支持14516名患者、生成301274次成功响应，站点无效响应率2.0%–2.7%。优化上下文配置使信息不足响应从10.8%降至2.79%，100例样本中1399个节段输出成功评分，事实性均分3.81。",
+    "url": "https://doi.org/10.64898/2026.12.31.26371446",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m54ac33c2ed93",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m54ac33c2ed93.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 60.8,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m85df1973f6a4",
+    "title": "乌克兰1型糖尿病：共享易感位点、分化HLA频率谱、进口风险评分的局限与基于序列的替代方案",
+    "original_title": "Type 1 diabetes in Ukraine: shared susceptibility loci, a divergent HLA frequency spectrum, the limits of imported risk scores, and a sequence-based alternative",
+    "summary": "乌克兰8483例外显子组分析发现10个已知易感位点达全基因组显著，HLA等位基因频率与西欧参考不同，DR4高危亚型效应相差72倍。即使插补，GRS2x的AUC仅0.868，低于西欧验证的0.924–0.932；基于本地外显子变异的分类器在留出者中达0.948，尚待外部验证。",
+    "url": "https://doi.org/10.64898/2026.12.31.26371803",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85df1973f6a4",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85df1973f6a4.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 59.6,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m31adcb5a4a33",
+    "title": "一个预测模型应对复合终点的多种定义：急性肾损伤后主要不良肾脏事件的组分预测",
+    "original_title": "One Prediction Model for Many Definitions of a Composite Endpoint: Component-Based Prediction of Major Adverse Kidney Events after Acute Kidney Injury",
+    "summary": "研究基于39646例ICU急性肾损伤患者构建216种MAKE定义，MAKE发生率12.2%–34.6%，33.8%患者状态随定义改变。专用梯度提升模型在其他定义上中位损失0.035 AUROC，提示组分模型或可跨定义预测。",
+    "url": "https://doi.org/10.64898/2027.01.01.27371870",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m31adcb5a4a33",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m31adcb5a4a33.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "生理监测与数字健康",
+    "type": "preprint",
+    "score": 57.9,
+    "score_label": "预印本",
+    "tags": [
+     "生理监测与数字健康",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
