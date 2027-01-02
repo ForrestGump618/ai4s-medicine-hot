@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T18:00:14Z",
+ "updated_at": "2027-01-02T18:45:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T18:00:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 992 条；从当前候选池保留的 992 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T18:45:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 993 条；从当前候选池保留的 993 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 992,
+    "new_items": 993,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1869,6 +1869,7 @@
    "m5183ee64d674",
    "m51bc3d842c77",
    "m5219c1230d00",
+   "m5319ff46a1e5",
    "m53cb7d460dec",
    "m541c137ecdcb",
    "m542f290c9d21",
@@ -23745,6 +23746,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m5319ff46a1e5",
+    "title": "凌晨3点感到不适？AI能告诉你什么、不能告诉你什么",
+    "original_title": "Feeling sick at 3 a.m.? What AI can and can't tell you",
+    "summary": "文章以凌晨3点胸痛、口酸为例，描述患者向AI询问病情是否严重及该如何处理。文章探讨AI在健康咨询中能提供什么、不能提供什么。",
+    "url": "https://medicalxpress.com/news/2026-12-sick-ai.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m5319ff46a1e5",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m5319ff46a1e5.html",
+    "source_name": "Medical Xpress",
+    "venue": "Medical Xpress",
+    "published_at": "2027-01-02T18:40:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
