@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T12:45:12Z",
+ "updated_at": "2027-01-02T13:00:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T12:45:12Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 969 条；从当前候选池保留的 969 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T13:00:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 970 条；从当前候选池保留的 970 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 969,
+    "new_items": 970,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2030,6 +2030,7 @@
    "m7f27f2e4ec7b",
    "m7f2e5fb25fc3",
    "m7fa3a0738114",
+   "m800c55612ec9",
    "m8011c77fa3ca",
    "m803924ab18b3",
    "m805983c77376",
@@ -23234,6 +23235,26 @@
     "source_name": "TrialSite News · 临床试验",
     "venue": "TrialSite News · 临床试验",
     "published_at": "2027-01-02T12:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m800c55612ec9",
+    "title": "mRNA疫苗安全性谜题：科学家识别出八项可能促成严重不良反应的设计缺陷",
+    "original_title": "The mRNA Vaccine Safety Puzzle: Scientists Identify Eight Design Vulnerabilities That May Contribute to Serious Adverse Reactions",
+    "summary": "科学家针对mRNA疫苗安全性问题，识别出八项设计层面的潜在缺陷。这些缺陷可能促成严重不良反应，但原文未给出具体结论。",
+    "url": "https://trialsitenews.com/p/trialsitenews/the-mrna-vaccine-safety-puzzle-scientists-identify-eight-design-vulnerabilities-that-may-contribute-to-serious-adverse-reactions-1f5fbfaf",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m800c55612ec9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m800c55612ec9.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2027-01-02T13:00:01Z",
     "group": "临床推理与决策支持",
     "type": "news",
     "score": 43.4,
