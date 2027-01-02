@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T00:50:17Z",
+ "updated_at": "2027-01-02T01:05:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T00:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 946 条；从当前候选池保留的 946 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T01:05:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 948 条；从当前候选池保留的 948 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 946,
+    "new_items": 948,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 198
    },
    "sections": [
     {
@@ -1588,6 +1588,7 @@
    "m0b0e428f3858",
    "m0b3fb584c11e",
    "m0b7b16b98fe8",
+   "m0b8fb586a802",
    "m0bc5fc1923d3",
    "m0bcdffc7f66f",
    "m0c050f0867a4",
@@ -1619,6 +1620,7 @@
    "m10fc320ca653",
    "m114483932311",
    "m11700d4b4e3e",
+   "m1194e62c7235",
    "m11b1537dd106",
    "m11deb5bc8c7b",
    "m124dd9f4cab6",
@@ -22726,6 +22728,46 @@
      "基因组、单细胞与多组学",
      "预印本（未经同行评议）",
      "人工智能"
+    ]
+   },
+   {
+    "id": "m1194e62c7235",
+    "title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
+    "original_title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
+    "summary": "文章介绍动脉粥样硬化性心血管病一级预防，强调管住嘴、迈开腿、吃动平衡以维持健康体重。并详述运动、营养、戒烟限酒及精神心理/睡眠处方，指出焦虑抑郁可致躯体症状和血压波动。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247531012&idx=1&sn=51370eaed77e12e59d61f37c765622f6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1194e62c7235",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1194e62c7235.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m0b8fb586a802",
+    "title": "佩玛贝特是新一代降甘油三酯的贝特类药",
+    "original_title": "佩玛贝特是新一代降甘油三酯的贝特类药",
+    "summary": "佩玛贝特为高选择性PPARα调节剂，已获批用于非家族型高甘油三酯血症成人，降TG幅度优于非诺贝特。研究显示其可提升HDL-C、降低残余胆固醇，肝肾功能相关不良反应较少，与他汀联用需从小剂量开始并随访。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247531012&idx=2&sn=c732cc6353293e07be5f92b566407dbe",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0b8fb586a802",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0b8fb586a802.html",
+    "source_name": "微信公众号 · 胡大一大夫",
+    "venue": "微信公众号 · 胡大一大夫",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
