@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T02:35:31Z",
+ "updated_at": "2027-01-02T02:50:12Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T02:35:31Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 951 条；从当前候选池保留的 951 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T02:50:12Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 953 条；从当前候选池保留的 953 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 951,
+    "new_items": 953,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2061,6 +2061,7 @@
    "m863f6188d3a0",
    "m86a6455f47b8",
    "m86f4b0460beb",
+   "m86f643149fb3",
    "m879b107b65da",
    "m87badce76561",
    "m87ce55ccae2a",
@@ -2265,6 +2266,7 @@
    "mc1bcc77220c1",
    "mc1fb69e3247d",
    "mc26632962e99",
+   "mc28dcfa7abff",
    "mc2a9552edcdf",
    "mc2e5ea0e8cf1",
    "mc3024cd3e5d2",
@@ -22835,6 +22837,48 @@
      "预印本（未经同行评议）",
      "基础模型",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mc28dcfa7abff",
+    "title": "通过轨迹嵌入进行多组学特征分析",
+    "original_title": "Multi-omics feature analysis through Trajectory Embeddings",
+    "summary": "MATE框架将共表达基因模块和共丰度代谢物模块表示为时间轨迹，可识别同步、时滞及处理特异性关联，并利用跨时间协方差评估转录与代谢响应是否协调。应用于番茄falcarindiol生物合成时，四个通路相关基因在12小时对Cladosporium fulvum响应最强，而相关离子在48小时达峰。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776766v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc28dcfa7abff",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc28dcfa7abff.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 51.0,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m86f643149fb3",
+    "title": "miREvidence：为实验支持的miRNA-靶标相互作用提供有据可查的证据报告",
+    "original_title": "miREvidence: grounded and verifiable evidence reports for experimentally supported miRNA-target interactions",
+    "summary": "miREvidence是一个网络服务器，可将自然语言问题转为结构化筛选条件，从整合的1120万miRNA-基因对数据库中检索实验支持的相互作用，并按证据强度排序、标注证据等级及公开冲突记录。大语言模型仅依据检索事实和引文生成摘要，所有引文、基因名和数字均自动核验，并链接至文献、PubMed全文句子、时间线和组织背景。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775789v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m86f643149fb3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m86f643149fb3.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 49.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
