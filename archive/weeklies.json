@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T01:10:13Z",
+ "updated_at": "2027-01-02T01:20:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T01:10:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 949 条；从当前候选池保留的 949 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T01:20:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 950 条；从当前候选池保留的 950 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 949,
+    "new_items": 950,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1997,6 +1997,7 @@
    "m78303c83c306",
    "m786149b2adcb",
    "m78f13baf1d97",
+   "m795444ce9538",
    "m79d27d2cc742",
    "m7a238a79fad6",
    "m7a7d23ed974d",
@@ -22790,6 +22791,27 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m795444ce9538",
+    "title": "2026年大语言模型：循环中的工具之年",
+    "original_title": "2026 in LLMs: The year of tools in a loop",
+    "summary": "文章回顾2026年大语言模型的关键趋势，指出智能体已成为一类有用的软件，软件开发实践被几乎彻底改变，95%代码由AI编写已不令人意外。文中还讨论了AI实验室找到商业模式、开放权重模型仅落后3至6个月，以及递归自我改进的初步迹象。",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m795444ce9538",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m795444ce9538.html",
+    "source_name": "Simon Willison · 博客",
+    "venue": "Simon Willison · 博客",
+    "published_at": "2027-01-01T23:58:18Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 79.8,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
     ]
    }
   ]
