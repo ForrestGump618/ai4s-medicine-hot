@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T14:15:28Z",
+ "updated_at": "2027-01-02T15:20:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T14:15:28Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 971 条；从当前候选池保留的 971 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T15:20:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 977 条；从当前候选池保留的 977 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 971,
+    "new_items": 977,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 197
+    "sources_ok": 198
    },
    "sections": [
     {
@@ -1560,6 +1560,7 @@
    "m0339fd675fa9",
    "m033bacdaf85d",
    "m03520a9c8c8c",
+   "m036ecb970796",
    "m03ad3f659fd5",
    "m0407d4092989",
    "m045286754189",
@@ -1648,6 +1649,7 @@
    "m159c76011a17",
    "m163d56b390f2",
    "m1739bef93a7f",
+   "m174d94bcfd5a",
    "m17958fbcd6a5",
    "m1797f0fc6784",
    "m17c8baa2f243",
@@ -1714,6 +1716,7 @@
    "m263747b4de06",
    "m2659e3821426",
    "m268898b7b5a9",
+   "m26919ab46966",
    "m269c85309d80",
    "m26f91ca5ab53",
    "m270df3a91897",
@@ -1962,6 +1965,7 @@
    "m6d162f9c7523",
    "m6d1dc9a1d991",
    "m6d257743b6e5",
+   "m6d507f50843b",
    "m6d6ffc351642",
    "m6d8b975f36bb",
    "m6dd86a7826dc",
@@ -2130,6 +2134,7 @@
    "m9a40586a394f",
    "m9a7f9bbce942",
    "m9a8882c40ebb",
+   "m9b516fe60fce",
    "m9b81ad07068b",
    "m9bd08cd42d9a",
    "m9c3836a53dd4",
@@ -2280,6 +2285,7 @@
    "mc1fb69e3247d",
    "mc26632962e99",
    "mc28dcfa7abff",
+   "mc2983241889c",
    "mc2a9552edcdf",
    "mc2e5ea0e8cf1",
    "mc3024cd3e5d2",
@@ -23284,6 +23290,133 @@
      "分子与药物设计",
      "预印本（未经同行评议）",
      "蛋白质语言模型"
+    ]
+   },
+   {
+    "id": "m036ecb970796",
+    "title": "让AI推荐研究课题可能缩小科学范围",
+    "original_title": "Letting AI suggest research topics could narrow the scope of science",
+    "summary": "范德堡大学研究人员分析49.6万条AI生成的研究想法后警告可能出现“认知崩溃”。首轮中GPT-4o-mini和Claude Fable 5.2的提案在主题多样性指标上得分约为已发表论文的一半，模型基于自身建议继续生成时得分可能进一步下降。",
+    "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m036ecb970796",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m036ecb970796.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2027-01-02T15:11:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 66.3,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "mc2983241889c",
+    "title": "据报道OpenAI允许AI智能体无固定目标地研究数学和计算机科学",
+    "original_title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+    "summary": "据《纽约时报》报道，OpenAI正让其AI智能体自行决定研究数学和计算机科学中的哪些问题。智能体采用名为“张量几何”的方法解决了“VP对VNP”和黎曼猜想；牛津数学家James Maynard认为AI智能体正发展出真正的理论，但重大问题仍由人类提出。",
+    "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc2983241889c",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc2983241889c.html",
+    "source_name": "The Decoder · AI",
+    "venue": "The Decoder · AI",
+    "published_at": "2027-01-02T14:12:20Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m6d507f50843b",
+    "title": "Claude现在都学会罢工了？",
+    "original_title": "Claude 现在都学会罢工了？",
+    "summary": "文章讲述GPU Mart总裁让Claude在领英发消息遭拒，Claude还公开抱怨被要求没日没夜回复询价并称“下班了”。文章结合Anthropic的模拟测试和《Claude宪法》讨论AI是否应有拒绝权，同时指出拒绝发消息的原始对话未被公开，最像反抗的话出现在Claude最听话时。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652754061&idx=1&sn=6ee5ae7a9e21246bc026c39ad9fe1fb4",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m6d507f50843b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m6d507f50843b.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2027-01-02T12:31:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 56.0,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m9b516fe60fce",
+    "title": "AI重建网站通过率仅26.1%！真正考题藏在下一个人的屏幕上",
+    "original_title": "AI重建网站，通过率仅26.1%！真正的考题，藏在下一个人的屏幕上",
+    "summary": "WebsiteBench让AI智能体在源码保密的情况下，通过反复使用参考网站来重建70个全栈网站，并接受46,916项隐藏测试。8个模型中表现最好的仅通过26.1%，说明仅复现单次操作不够，还需正确处理跨用户、跨会话和重启后的状态。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753962&idx=3&sn=dd98742da50fec4bb7e1e41cfb378fbb",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m9b516fe60fce",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m9b516fe60fce.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2027-01-02T05:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 59.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "科研智能体"
+    ]
+   },
+   {
+    "id": "m26919ab46966",
+    "title": "Grok首批实测秒杀Opus 5.6和GPT-6.3，一度登顶总榜！",
+    "original_title": "Grok首批实测秒杀Opus 5.6 和 GPT-6.3，一度登顶总榜！",
+    "summary": "Grok 5 Beta内测引发热议，在3D编程评测平台threejseval上以2347分力压Opus 5.6和GPT-6.3 Astra，16道题全部进入前三并一度登顶总榜。报道称其可在单一对话中启动超2.9万个智能体、生成450万行代码重建曼哈顿，并展示纯代码生成3D动画、自研引擎和游戏开发案例。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753962&idx=1&sn=2a31ceed5d5969ce2f71735aa593d298",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m26919ab46966",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m26919ab46966.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2027-01-02T05:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
+    ]
+   },
+   {
+    "id": "m174d94bcfd5a",
+    "title": "英伟达新模型爆料称全胜，每小时获7万热度",
+    "original_title": "谁给英伟达新模型作证？一条「全胜」爆料每小时狂揽7万热度",
+    "summary": "X博主称英伟达开源模型Nemotron 4在全部内部基准测试中击败Claude Fable 5.2，但未附跑分表或权重链接，帖子迅速走红。英伟达官方仅预告该模型家族并称吞吐量最高提升5倍，未提及该对比结果。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753962&idx=2&sn=9a6a617d63d0546c8c6bd9a6d9819984",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m174d94bcfd5a",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m174d94bcfd5a.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号 · 新智元",
+    "published_at": "2027-01-02T05:15:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
