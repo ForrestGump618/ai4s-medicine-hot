@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T00:00:17Z",
+ "updated_at": "2027-01-02T00:05:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T00:00:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 944 条；从当前候选池保留的 944 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T00:05:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 945 条；从当前候选池保留的 945 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 944,
+    "new_items": 945,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2184,6 +2184,7 @@
    "mabd9b55db14e",
    "mabf9859fa4ec",
    "mac51a4631369",
+   "mac67119080ac",
    "mac71d3263004",
    "macbe1e6eb7f5",
    "mad0d7611b07d",
@@ -22683,6 +22684,26 @@
      "预印本（未经同行评议）",
      "神经网络",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mac67119080ac",
+    "title": "Core Nutritionals公司因未标注咖啡因召回Core葡萄糖处置剂膳食补充剂",
+    "original_title": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+    "summary": "Core Nutritionals公司召回一批Core Clinical Strength葡萄糖处置剂（GDA）膳食补充剂，规格为180粒植物胶囊装，原因是产品含有未标注的咖啡因。此次召回仅涉及批号0926094。",
+    "url": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mac67119080ac",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mac67119080ac.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
