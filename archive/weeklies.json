@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T11:35:13Z",
+ "updated_at": "2027-01-02T12:00:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T11:35:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 968 条；从当前候选池保留的 968 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T12:00:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 969 条；从当前候选池保留的 969 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 968,
+    "new_items": 969,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -2394,6 +2394,7 @@
    "me05e6934d840",
    "me06d418a1bf3",
    "me0745aa512e7",
+   "me07af4812600",
    "me0af63c0f316",
    "me0e55d1d81b6",
    "me1d19e449c41",
@@ -23220,6 +23221,26 @@
      "同行评议研究",
      "Journal Article",
      "机器学习"
+    ]
+   },
+   {
+    "id": "me07af4812600",
+    "title": "美国不断扩大的儿童疫苗接种计划：数据中遗漏了什么？",
+    "original_title": "America's Expanding Childhood Vaccine Schedule: What Are We Missing in the Data?",
+    "summary": "文章聚焦美国儿童疫苗接种计划持续扩展的现象，并追问现有数据中可能缺失的关键信息。标题以提问方式提示，需审视该计划相关数据是否存在遗漏。",
+    "url": "https://trialsitenews.com/p/trialsitenews/americas-expanding-childhood-vaccine-schedule-what-are-we-missing-in-the-data-e2fde9a6",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/me07af4812600",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/me07af4812600.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2027-01-02T12:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
