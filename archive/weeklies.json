@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T05:30:14Z",
+ "updated_at": "2027-01-02T05:35:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T05:30:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 961 条；从当前候选池保留的 961 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T05:35:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 963 条；从当前候选池保留的 963 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 961,
+    "new_items": 963,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1671,6 +1671,7 @@
    "m1ac1aa94906d",
    "m1aff1535958f",
    "m1bed9d6ab9a6",
+   "m1cd1152da001",
    "m1cf50304410e",
    "m1d1e55142117",
    "m1d1fe1ec88c0",
@@ -1768,6 +1769,7 @@
    "m363fb0877f6d",
    "m368087bd9e23",
    "m36a65dd0cf65",
+   "m36b1ffb4019b",
    "m36ee3bb7fc30",
    "m37073b75d3ee",
    "m37135cf86528",
@@ -23063,6 +23065,48 @@
      "回顾性研究",
      "Journal Article",
      "深度学习"
+    ]
+   },
+   {
+    "id": "m36b1ffb4019b",
+    "title": "8年心血险被AI截胡！韦神提前交卷422页论文",
+    "original_title": "8年心血险被AI截胡！韦神提前交卷422页论文",
+    "summary": "陈琦、Masmoudi、韦东奕、章志飞历时近8年证明管道泊肃叶流转捩阈值猜想，因AI生成论文抢先公开而被迫提前上传422页论文至arXiv。该AI论文由Dave Goel监督、多个模型完成，并引用了四人七年前的研究。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084541&idx=1&sn=79967b606f34b28fd99b588532420fdf",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m36b1ffb4019b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m36b1ffb4019b.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2027-01-02T04:18:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 68.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型"
+    ]
+   },
+   {
+    "id": "m1cd1152da001",
+    "title": "B300的FP64加速83倍！英伟达高精度计算有救了",
+    "original_title": "B300的FP64加速83倍！英伟达高精度计算有救了",
+    "summary": "英伟达B300原生FP64算力较B200骤降约26倍，科学计算面临原生算力枯竭。ETH Zurich研究者将低精度模拟建模为组合优化问题，用FP4张量核心模拟FP64矩阵乘法，在B300上最高快83倍。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084541&idx=2&sn=dd375631820e98875e34cca7109ea4dc",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1cd1152da001",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1cd1152da001.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号 · 机器之心",
+    "published_at": "2027-01-02T04:18:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 53.6,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "人工智能"
     ]
    }
   ]
