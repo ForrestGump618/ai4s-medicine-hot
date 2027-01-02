@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T16:10:46Z",
+ "updated_at": "2027-01-02T16:40:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T16:10:46Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 984 条；从当前候选池保留的 984 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T16:40:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 988 条；从当前候选池保留的 988 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 984,
+    "new_items": 988,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1638,6 +1638,7 @@
    "m13ce13e66501",
    "m13e16eea5096",
    "m13f8ce936593",
+   "m1411d909f222",
    "m142c45d3687e",
    "m14aad9a050f8",
    "m14b21bee3328",
@@ -1661,6 +1662,7 @@
    "m18ce6048f284",
    "m18fe296ca149",
    "m190fdfebe86c",
+   "m1961527ebd90",
    "m1967e12e08c6",
    "m1981d3059649",
    "m19825ef8256f",
@@ -1767,6 +1769,7 @@
    "m336a754e3a43",
    "m3375a911f272",
    "m33a3dbc83840",
+   "m342d8eaf2bc2",
    "m34515999969b",
    "m3465f38650ba",
    "m34f7b46d48ca",
@@ -2066,6 +2069,7 @@
    "m83eae6d6e3eb",
    "m84731efc3ff7",
    "m84aeafd581fe",
+   "m85534831c312",
    "m855a93df8688",
    "m855ad0e4f1d1",
    "m8560d310ad63",
@@ -23568,6 +23572,92 @@
      "生理监测与数字健康",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m85534831c312",
+    "title": "利用机器学习预测撒哈拉以南非洲的不良围产期结局：多国模型开发与验证研究",
+    "original_title": "Prediction of adverse perinatal outcomes using machine learning in sub-Saharan Africa: a multi-country model development and validation study",
+    "summary": "该研究基于ALERT围产期登记数据，纳入贝宁、马拉维、坦桑尼亚和乌干达16家医院的126127例分娩，开发并验证预测不良围产期结局的模型。复合结局发生率为15%，早产、产前出血、高血压疾病和多胎妊娠为最强预测因素，各模型区分度中等（AUC 0.60-0.73）。",
+    "url": "https://doi.org/10.64898/2027.01.01.26371334",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m85534831c312",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m85534831c312.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 62.8,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m342d8eaf2bc2",
+    "title": "开源胸部X线基础模型是否已准备好用于印度医院？基于公开AIIMS数据集的验证、校准与安全分诊",
+    "original_title": "Are Open-Source Chest X-Ray Foundation Models Ready for Indian Hospitals? Validation, Calibration, and Safe Triage Using the Public AIIMS Dataset",
+    "summary": "研究在印度AIIMS新德里7297张胸片上评估10种开源胸部X线模型，涵盖零样本、直接模型、冻结嵌入线性探针及特征融合等方案。适配后的Ark+在Core-5宏AUROC最高（0.887），优于融合模型、适配RAD-DINO、适配CheXzero及直接X-Raydar等。",
+    "url": "https://doi.org/10.64898/2027.01.01.27371874",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m342d8eaf2bc2",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m342d8eaf2bc2.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 61.2,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m1411d909f222",
+    "title": "尿量与基础模型预测急性肾损伤恢复：一项队列研究",
+    "original_title": "Urine Output and Foundation Models for Predicting Recovery from Acute Kidney Injury: A Cohort Study",
+    "summary": "研究纳入MIMIC-IV中ICU起病且持续48小时的急性肾损伤成人，比较参考逻辑回归与加入尿量特征、t0-alpha零样本预测、XGBoost及TabPFN、Mitra等模型的预测表现。测试集中参考模型AUROC为0.77，TabPFN达0.83，t0-alpha特征仅小幅改善逻辑回归，未提升TabPFN。",
+    "url": "https://doi.org/10.64898/2026.12.31.26371834",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1411d909f222",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1411d909f222.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 59.9,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m1961527ebd90",
+    "title": "利用Claude从头设计针对蝎毒素的蛋白结合剂",
+    "original_title": "De novo design of protein binders against scorpion toxins with Claude",
+    "summary": "研究评估Claude能否针对五种医学相关蝎钠通道毒素设计结合剂，共生成318484个设计并实验测试211个，其中17个符合质量标准。最紧的Cn2结合剂Cn2-B1具个位数纳摩尔或更强亲和力，但多毒素结合剂均未达标，且尚未测试中和活性。",
+    "url": "https://doi.org/10.64898/2026.11.29.770019",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m1961527ebd90",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m1961527ebd90.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "preprint",
+    "score": 51.1,
+    "score_label": "预印本",
+    "tags": [
+     "临床推理与决策支持",
+     "预印本（未经同行评议）",
+     "大语言模型"
     ]
    }
   ]
