@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T01:20:14Z",
+ "updated_at": "2027-01-02T02:10:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T01:20:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 950 条；从当前候选池保留的 950 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T02:10:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 951 条；从当前候选池保留的 951 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 950,
+    "new_items": 951,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 198
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -1584,6 +1584,7 @@
    "m09decf83e316",
    "m0a44890d9bbd",
    "m0a52bf851845",
+   "m0af1a70477c3",
    "m0b01db2fff52",
    "m0b0e428f3858",
    "m0b3fb584c11e",
@@ -22812,6 +22813,28 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "m0af1a70477c3",
+    "title": "原始计数嵌入与联合预训练提升单细胞基础模型",
+    "original_title": "Raw-count embeddings and joint pretraining improve single-cell foundation models",
+    "summary": "研究在9600万个人类细胞上比较九种输入与预训练策略，发现基因排序和文库大小归一化等预处理冗余且降低部分任务准确率。最佳模型Gene Intelligence直接嵌入log1p原始计数并联合预测掩码与计数，在基因级任务和双细胞检测中达最优，参数少10至25倍。",
+    "url": "https://doi.org/10.64898/2026.06.29.735389",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m0af1a70477c3",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m0af1a70477c3.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 66.1,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "基础模型",
+     "神经网络"
     ]
    }
   ]
