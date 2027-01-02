@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T17:10:11Z",
+ "updated_at": "2027-01-02T18:00:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T17:10:11Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 991 条；从当前候选池保留的 991 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T18:00:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 992 条；从当前候选池保留的 992 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 991,
+    "new_items": 992,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1794,6 +1794,7 @@
    "m3c277be53123",
    "m3c38228ded11",
    "m3c6a8e2ed0ae",
+   "m3c6de385302b",
    "m3c8f6e0c83f1",
    "m3c9873f80e39",
    "m3d19a6c62627",
@@ -23724,6 +23725,26 @@
      "卫生系统与健康政策",
      "预印本（未经同行评议）",
      "机器学习"
+    ]
+   },
+   {
+    "id": "m3c6de385302b",
+    "title": "糖尿病药物能否预防失明？有前景的证据出现，但随机试验给出不同结论",
+    "original_title": "Can Diabetes Drugs Protect Against Blindness? Promising Evidence Emerges, but Randomized Trials Tell a Different Story",
+    "summary": "该资讯探讨糖尿病药物是否具有预防失明的保护作用。观察性研究显示有前景的证据，但随机对照试验的结果与之不一致。",
+    "url": "https://trialsitenews.com/p/trialsitenews/can-diabetes-drugs-protect-against-blindness-promising-evidence-emerges-but-randomized-trials-tell-a-different-story-84131be2",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c6de385302b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c6de385302b.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2027-01-02T18:00:01Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
