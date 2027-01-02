@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T09:30:14Z",
+ "updated_at": "2027-01-02T09:40:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T09:30:14Z",
+   "generated_at": "2027-01-02T09:40:13Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 966 条；从当前候选池保留的 966 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
     "new_items": 966,
@@ -2540,9 +2540,9 @@
    },
    {
     "id": "md05a57e502fa",
-    "title": "通过表格基础模型适配进行ALS生存整合预测",
+    "title": "通过表格基础模型适配整合预测ALS生存期",
     "original_title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
-    "summary": "研究构建生存适配的表格基础模型PORTALS，整合临床特征与血浆蛋白组，在总共714例患者中外部验证，较传统模型C指数提高4.6–9.6%、IBS降低至多10.6%。补充蛋白使正确排序生存风险几率提高1.3–1.9倍，并实现跨Olink、SomaScan和质谱平台的蛋白组转化。",
+    "summary": "研究提出PORTALS，一种整合临床特征与血浆蛋白质组学的生存适配表格基础模型，在714例患者中外部验证，C指数提升4.6–9.6%，IBS最多降低10.6%。在临床特征和NfL风险相近但生存差异明显的患者中，加入其他蛋白使正确排序生存风险的几率提高1.3–1.9倍。",
     "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1?rss=1",
     "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md05a57e502fa",
     "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md05a57e502fa.html",
