@@ -1,6 +1,6 @@
 /* Network-first tiny service worker: fresh Pages snapshots when online,
    a readable cached copy when offline. All routes are hash routes. */
-const CACHE = 'ai4s-medicine-v23';
+const CACHE = 'ai4s-medicine-v24';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -34,9 +34,11 @@ self.addEventListener('fetch', (event) => {
   event.respondWith((async () => {
     const cache = await bucket;
     const cached = await cache?.match(req).catch(() => null);
-    if (cached) return cached;
+    // 页面优先取最新版，避免新旧布局混用。断网时仍可打开已保存的页面。
+    if (cached && req.mode !== 'navigate') return cached;
     try { return await network; }
     catch (err) {
+      if (cached) return cached;
       if (cache && req.mode === 'navigate') {
         const shell = await cache.match(self.registration.scope, { ignoreSearch: true })
           || await cache.match(new URL('./index.html', self.location.href).href);
