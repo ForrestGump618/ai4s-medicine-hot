@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T16:50:17Z",
+ "updated_at": "2027-01-02T17:10:11Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T16:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 990 条；从当前候选池保留的 990 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T17:10:11Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 991 条；从当前候选池保留的 991 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 990,
+    "new_items": 991,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1793,6 +1793,7 @@
    "m3bec53b922af",
    "m3c277be53123",
    "m3c38228ded11",
+   "m3c6a8e2ed0ae",
    "m3c8f6e0c83f1",
    "m3c9873f80e39",
    "m3d19a6c62627",
@@ -23702,6 +23703,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m3c6a8e2ed0ae",
+    "title": "ICU药师工作量、照护实施与临床结局：多中心无监督机器学习分析",
+    "original_title": "Pharmacist workload, care delivery, and clinical outcomes in the ICU: A multicenter unsupervised machine learning analysis",
+    "summary": "该研究对64个中心28,798例ICU成人患者进行k-means聚类，基于患者特征、药师工作量与照护实施及照护环境识别出4个亚组。其中3组病情严重程度与院内死亡率递增，而第4组药师工作量约为5倍、参与多学科查房更少，死亡率却与第1组相近。",
+    "url": "https://doi.org/10.64898/2026.12.31.26371843",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c6a8e2ed0ae",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c6a8e2ed0ae.html",
+    "source_name": "medrxiv 预印本",
+    "venue": "medRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "卫生系统与健康政策",
+    "type": "preprint",
+    "score": 61.1,
+    "score_label": "预印本",
+    "tags": [
+     "卫生系统与健康政策",
+     "预印本（未经同行评议）",
+     "机器学习"
     ]
    }
   ]
