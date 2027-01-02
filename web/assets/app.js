@@ -396,7 +396,7 @@
     const saved = {
       hash: location.hash || '#/', scrollY: Math.round(window.scrollY), filters: { ...state.filters },
       page: state.list?.page, unreadOnly: state.unreadOnly, watchLimit: state.watchLimit,
-      target: itemTarget(event.target), rails: $$('[data-edge-scroll]').map(el => el.scrollLeft)
+      target: itemTarget(event.target)
     };
     state.returnState = saved;
     try { history.replaceState({ ...history.state, radarList: saved }, ''); } catch (_) { /* 保留内存中的返回位置 */ }
@@ -429,7 +429,6 @@
     function place() {
       if (state.route !== route || saved.hash !== (location.hash || '#/')) return;
       scrollInstant(saved.scrollY);
-      $$('[data-edge-scroll]').forEach((el, i) => { if (saved.rails?.[i]) el.scrollLeft = saved.rails[i]; });
     }
     place();
     requestAnimationFrame(() => {
@@ -1040,11 +1039,7 @@
     </section>`;
     const topicsSection = `<section class="section">
       ${sectionHead('研究方向', `<a class="section-link" href="#/topics">全部方向${icon('arrowRight', 15)}</a>`)}
-      <div class="rail-shell topic-rail-shell">
-        <button class="rail-control rail-prev" data-action="rail-scroll" data-value="-1" type="button" aria-controls="home-topic-rail" aria-label="向左查看更多研究方向" title="向左查看更多" disabled>${icon('chevronRight', 16)}</button>
-        <div class="topic-rail" id="home-topic-rail" data-edge-scroll aria-label="研究方向横向列表">${allTracks.map(topicMiniCard).join('')}</div>
-        <button class="rail-control rail-next" data-action="rail-scroll" data-value="1" type="button" aria-controls="home-topic-rail" aria-label="向右查看更多研究方向" title="向右查看更多" disabled>${icon('chevronRight', 16)}</button>
-      </div>
+      <nav class="topic-rail" aria-label="研究方向">${allTracks.map(topicMiniCard).join('')}</nav>
     </section>`;
     const feedTitle = mode === 'featured' ? '最新精选' : '最新动态';
     const homeFeed = `<section class="section">
@@ -1084,26 +1079,36 @@
 
   function renderAll() {
     const f = state.filters;
-    let pool = state.items.slice();
-    if (f.allTopic !== 'all') pool = pool.filter((i) => i.topic_id === f.allTopic);
-    if (f.allType !== 'all') pool = pool.filter((i) => i.item_type === f.allType);
+    // 各方向数量来自同一类型筛选，切换方向时仍能比较其他方向。
+    const typed = state.items.filter(i => f.allType === 'all' || i.item_type === f.allType);
+    const counts = new Map();
+    for (const item of typed) counts.set(item.topic_id, (counts.get(item.topic_id) || 0) + 1);
+    const pool = f.allTopic === 'all' ? typed : typed.filter(i => i.topic_id === f.allTopic);
     pool.sort(f.allSort === 'heat' ? byHeat : byLatest);
     const total = pool.length;
     const visible = pool.slice(0, f.allLimit);
     const segType = [['all', '全部'], ['paper', '论文'], ['preprint', '预印本'], ['trial', '试验'], ['news', '动态'], ['repository', '项目']].map(([v, l]) => `<button class="seg-btn${f.allType === v ? ' active' : ''}" data-action="set-all-type" data-value="${v}" type="button" aria-pressed="${f.allType === v}">${l}</button>`).join('');
     const segSort = [['latest', '最新'], ['heat', '热度']].map(([v, l]) => `<button class="seg-btn${f.allSort === v ? ' active' : ''}" data-action="set-all-sort" data-value="${v}" type="button" aria-pressed="${f.allSort === v}">${l}</button>`).join('');
-    const topicChips = [`<button class="chip${f.allTopic === 'all' ? ' active' : ''}" data-action="set-all-topic" data-value="all" type="button" aria-pressed="${f.allTopic === 'all'}">全部方向<span class="chip-count">${state.items.length}</span></button>`]
-      .concat((state.meta.tracks || []).map((t) => `<button class="chip${f.allTopic === t.id ? ' active' : ''}" data-action="set-all-topic" data-value="${esc(t.id)}" type="button" aria-pressed="${f.allTopic === t.id}">${esc(t.short)}<span class="chip-count">${t.count}</span></button>`)).join('');
+    const direction = (id, label, count) => `<button class="chip${f.allTopic === id ? ' active' : ''}" data-action="set-all-topic" data-value="${esc(id)}" type="button" aria-pressed="${f.allTopic === id}"><span>${esc(label)}</span><span class="chip-count">${num(count)}</span></button>`;
+    const topicChips = (state.meta.tracks || []).map(t => direction(t.id, t.short || t.name, counts.get(t.id) || 0)).join('');
     const filters = `<div class="filter-panel">
-      <div class="filter-row"><div class="toolbar-group" role="group" aria-label="按内容类型筛选"><span class="toolbar-label">类型</span><div class="segmented">${segType}</div></div><div class="toolbar-group" role="group" aria-label="排序方式"><span class="toolbar-label">排序</span><div class="segmented">${segSort}</div></div></div>
-      <div class="filter-row filter-row-topics"><div class="chip-scroll" role="group" aria-label="按研究方向筛选">${topicChips}</div></div>
+      <div class="filter-row">
+        <div class="toolbar-group" role="group" aria-label="按内容类型筛选"><span class="toolbar-label">类型</span><div class="segmented">${segType}</div></div>
+        <div class="toolbar-group" role="group" aria-label="排序方式"><span class="toolbar-label">排序</span><div class="segmented">${segSort}</div></div>
+      </div>
+      <div class="directions" role="group" aria-label="按研究方向筛选">
+        <div class="directions-head"><span class="toolbar-label">研究方向</span>${direction('all', '全部方向', typed.length)}
+          <button class="clear-filters" type="button" data-action="reset-all-filters">${icon('refresh', 14)}重置筛选</button>
+        </div>
+        <div class="direction-grid">${topicChips}</div>
+      </div>
     </div>`;
     const list = visible.length ? `<div class="feed-list">${visible.map(feedCard).join('')}</div>` : emptyState('filter', '当前筛选下没有记录', '换个类型或方向。', '<button class="btn btn-secondary btn-sm" type="button" data-action="reset-all-filters">清除筛选</button>');
     const more = visible.length < total ? `<div class="load-more"><button class="btn btn-secondary btn-sm" type="button" data-action="load-more-all">再看 ${Math.min(12, total - visible.length)} 条${icon('chevronDown', 14)}</button></div>` : '';
     return `<div class="all-layout view-enter">
       <header class="page-header"><h1 class="page-title">全部动态</h1></header>
       ${filters}
-      <div class="feed-summary-line"><span>显示 ${Math.min(visible.length, total)} / ${num(total)} 条${f.allTopic !== 'all' ? ` · ${esc(trackOf(f.allTopic).name)}` : ''}</span></div>
+      <div class="feed-summary-line" role="status"><span>显示 ${Math.min(visible.length, total)} / ${num(total)} 条${f.allTopic !== 'all' ? ` · ${esc(trackOf(f.allTopic).name)}` : ''}</span></div>
       ${list}${more}
     </div>`;
   }
@@ -1597,7 +1602,6 @@
     }
     view.setAttribute('aria-busy', 'false');
     updateChrome();
-    initRails(view);
     revealCards(view, silent);
     setupComments(view);
   }
@@ -1664,94 +1668,6 @@
     }, {rootMargin: '45px 0px'});
     root.querySelectorAll('.spotlight-card, .rail-card, .track-card, .feed-card, .story-hot-card, .digest-row, .weekly-card').forEach(el => revealObserver.observe(el));
   }
-  const railUpdaters = [];
-  let railResizeTimer = 0;
-  function initRails(root) {
-    railUpdaters.length = 0;
-    const reduced = Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-    root.querySelectorAll('[data-edge-scroll]').forEach((rail) => {
-      const shell = rail.closest('.rail-shell');
-      if (!shell) return;
-      const controls = Array.from(shell.querySelectorAll('[data-action="rail-scroll"]'));
-      let dir = 0, strength = 0, raf = 0, lastTs = 0, dwellUntil = 0, hover = false;
-      const maxScroll = () => Math.max(0, rail.scrollWidth - rail.clientWidth);
-      const update = () => {
-        const max = maxScroll();
-        const overflow = max > 4;
-        const canPrev = overflow && rail.scrollLeft > 2;
-        const canNext = overflow && rail.scrollLeft < max - 2;
-        shell.classList.toggle('has-overflow', overflow);
-        shell.classList.toggle('can-prev', canPrev);
-        shell.classList.toggle('can-next', canNext);
-        shell.classList.toggle('is-pan-prev', hover && dir < 0);
-        shell.classList.toggle('is-pan-next', hover && dir > 0);
-        controls.forEach((btn) => {
-          const on = Number(btn.dataset.value) < 0 ? canPrev : canNext;
-          btn.disabled = !on;
-          btn.tabIndex = on ? 0 : -1;
-          btn.setAttribute('aria-hidden', on ? 'false' : 'true');
-        });
-      };
-      const stop = () => {
-        dir = 0; strength = 0; lastTs = 0;
-        if (raf) { cancelAnimationFrame(raf); raf = 0; }
-        shell.classList.remove('is-pan-prev', 'is-pan-next');
-      };
-      const step = (ts) => {
-        raf = 0;
-        if (!dir || !hover || document.hidden) return;
-        if (ts < dwellUntil) { raf = requestAnimationFrame(step); return; }
-        if (!lastTs) lastTs = ts;
-        const dt = Math.min(40, ts - lastTs); lastTs = ts;
-        const max = maxScroll();
-        if ((dir < 0 && rail.scrollLeft <= 0.5) || (dir > 0 && rail.scrollLeft >= max - 0.5)) {
-          stop(); update(); return;
-        }
-        const speed = 70 + 620 * Math.pow(strength, 1.35);
-        rail.scrollLeft = Math.max(0, Math.min(max, rail.scrollLeft + dir * speed * dt / 1000));
-        update();
-        if (dir) raf = requestAnimationFrame(step);
-      };
-      const onMove = (event) => {
-        if (reduced || event.pointerType === 'touch') return;
-        const rect = rail.getBoundingClientRect();
-        if (!rect.width) return;
-        hover = true;
-        const x = event.clientX - rect.left;
-        const zone = Math.min(76, Math.max(46, rect.width * 0.11));
-        let nextDir = 0, nextStrength = 0;
-        if (x <= zone) { nextDir = -1; nextStrength = (zone - Math.max(0, x)) / zone; }
-        else if (x >= rect.width - zone) { nextDir = 1; nextStrength = (Math.min(rect.width, x) - (rect.width - zone)) / zone; }
-        if (nextDir && nextDir !== dir) { dwellUntil = performance.now() + 120; lastTs = 0; }
-        dir = nextDir;
-        strength = Math.max(0, Math.min(1, nextStrength));
-        if (dir) { if (!raf) raf = requestAnimationFrame(step); }
-        else if (raf) { cancelAnimationFrame(raf); raf = 0; }
-        update();
-      };
-      const onLeave = () => { hover = false; stop(); update(); };
-      shell.addEventListener('pointermove', onMove);
-      shell.addEventListener('pointerenter', (event) => { if (event.pointerType !== 'touch') hover = true; });
-      shell.addEventListener('pointerleave', onLeave);
-      rail.addEventListener('pointerdown', stop);
-      rail.addEventListener('wheel', stop, { passive: true });
-      controls.forEach((btn) => btn.addEventListener('click', () => {
-        const card = rail.querySelector('.topic-mini-card');
-        const stepBy = Math.max(160, rail.clientWidth * 0.55, card ? card.getBoundingClientRect().width + 9 : 140);
-        const target = Number(btn.dataset.value) > 0 ? Math.min(maxScroll(), rail.scrollLeft + stepBy) : Math.max(0, rail.scrollLeft - stepBy);
-        if (reduced) { rail.scrollLeft = target; update(); }
-        else rail.scrollTo({ left: target, behavior: 'smooth' });
-      }));
-      rail.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-      railUpdaters.push(update);
-      requestAnimationFrame(update);
-    });
-  }
-  window.addEventListener('resize', () => {
-    clearTimeout(railResizeTimer);
-    railResizeTimer = setTimeout(() => railUpdaters.forEach((update) => update()), 120);
-  });
-
   /* ============================================================
      Search
      ============================================================ */
@@ -1924,10 +1840,17 @@
       requestAnimationFrame(() => window.scrollTo(0, scrollY));
     });
   }
+  function updateFilters(el) {
+    render({ silent: true });
+    const action = el.dataset.action;
+    const selected = action.startsWith('reset-')
+      ? $('.filter-panel .clear-filters, .topic-toolbar [aria-pressed=true]')
+      : $(`[data-action="${action}"][aria-pressed=true]`);
+    selected?.focus({ preventScroll: true });
+  }
   function handleAction(action, el) {
     const f = state.filters, value = el.dataset.value;
     if (['watch-more', 'show-unread', 'show-tracked', 'watch-read', 'toggle-watch'].includes(action)) return watchAction(action, value);
-    if (action === 'rail-scroll') return;
     if (action === 'calendar-month' && /^\d{4}-\d{2}$/.test(el.dataset.month || '')) {
       state.calendarMonth = el.dataset.month;
       const pop = document.querySelector('#daily-calendar-pop');
@@ -1965,17 +1888,17 @@
     if (action === 'retry-bookmarks') { refreshBookmarks(); return; }
     if (action === 'copy-link') { copyLink(); return; }
     if (action === 'go-back') { backToList(); return; }
-    if (action === 'set-home-mode' && ['featured', 'all'].includes(value)) { f.homeMode = value; render(); return; }
-    if (action === 'set-all-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.allType = value; f.allLimit = 12; render(); return; }
-    if (action === 'set-all-sort' && ['latest', 'heat'].includes(value)) { f.allSort = value; render(); return; }
-    if (action === 'set-all-topic') { f.allTopic = value === 'all' || state.trackMap[value] ? value : 'all'; f.allLimit = 12; render(); return; }
+    if (action === 'set-home-mode' && ['featured', 'all'].includes(value)) { f.homeMode = value; updateFilters(el); return; }
+    if (action === 'set-all-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.allType = value; f.allLimit = 12; updateFilters(el); return; }
+    if (action === 'set-all-sort' && ['latest', 'heat'].includes(value)) { f.allSort = value; updateFilters(el); return; }
+    if (action === 'set-all-topic') { f.allTopic = value === 'all' || state.trackMap[value] ? value : 'all'; f.allLimit = 12; updateFilters(el); return; }
     if (action === 'load-more-all') { f.allLimit += 12; renderMore('load-more-all'); return; }
-    if (action === 'reset-all-filters') { f.allType = 'all'; f.allTopic = 'all'; f.allSort = 'latest'; f.allLimit = 12; render(); return; }
-    if (action === 'set-topic-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.topicType = value; f.topicLimit = 10; render(); return; }
-    if (action === 'set-topic-sort' && ['latest', 'heat'].includes(value)) { f.topicSort = value; render(); return; }
+    if (action === 'reset-all-filters') { f.allType = 'all'; f.allTopic = 'all'; f.allSort = 'latest'; f.allLimit = 12; updateFilters(el); return; }
+    if (action === 'set-topic-type' && ['all', 'paper', 'preprint', 'trial', 'news', 'repository'].includes(value)) { f.topicType = value; f.topicLimit = 10; updateFilters(el); return; }
+    if (action === 'set-topic-sort' && ['latest', 'heat'].includes(value)) { f.topicSort = value; updateFilters(el); return; }
     if (action === 'load-more-topic') { f.topicLimit += 10; renderMore('load-more-topic'); return; }
-    if (action === 'reset-topic-filter') { f.topicType = 'all'; f.topicLimit = 10; render(); return; }
-    if (action === 'set-layer') { f.layer = value === 'all' || layerOf(value).id ? value : 'all'; render(); return; }
+    if (action === 'reset-topic-filter') { f.topicType = 'all'; f.topicLimit = 10; updateFilters(el); return; }
+    if (action === 'set-layer') { f.layer = value === 'all' || layerOf(value).id ? value : 'all'; updateFilters(el); return; }
   }
 
   /* ============================================================
