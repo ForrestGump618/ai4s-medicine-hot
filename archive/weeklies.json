@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T10:30:30Z",
+ "updated_at": "2027-01-02T10:40:14Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T10:30:30Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 966 条；从当前候选池保留的 966 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T10:40:14Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 968 条；从当前候选池保留的 968 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 966,
+    "new_items": 968,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1918,6 +1918,7 @@
    "m62534ee39868",
    "m62745959865f",
    "m629a01c8555b",
+   "m62eb7b371f0b",
    "m6326cdae47ec",
    "m63586b072e1b",
    "m6381925c6cee",
@@ -2263,6 +2264,7 @@
    "mbc6b78c0730c",
    "mbc8dd9ed4c7f",
    "mbc975d54581f",
+   "mbdb84a05ef31",
    "mbdc88d0bf6e7",
    "mbeb16c49ec9d",
    "mbecd66a2778b",
@@ -23174,6 +23176,50 @@
      "疾病管理与治疗决策",
      "预印本（未经同行评议）",
      "神经网络"
+    ]
+   },
+   {
+    "id": "mbdb84a05ef31",
+    "title": "通过可解释机器学习理解过渡金属修饰TiS2单层上的气体吸附机制",
+    "original_title": "Understanding Gas Adsorption Mechanisms on Transition-Metal-Decorated TiS2 Monolayers through Interpretable Machine Learning.",
+    "summary": "研究构建基于密度泛函理论的可解释机器学习框架，预测CO、NO、NO2和SO2在过渡金属修饰TiS2单层上的吸附能并解析机制。核岭回归表现最佳（R2=0.93），SHAP与SISSO分析识别出过渡金属d带中心等关键描述符。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265782/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mbdb84a05ef31",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mbdb84a05ef31.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Langmuir",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "临床推理与决策支持",
+    "type": "paper",
+    "score": 64.6,
+    "score_label": "期刊论文",
+    "tags": [
+     "临床推理与决策支持",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
+    ]
+   },
+   {
+    "id": "m62eb7b371f0b",
+    "title": "利用数字健康数据评估序贯效应的累积边际均值模型",
+    "original_title": "Cumulative Marginal Mean Model for Assessing Sequential Effects Using Digital Health Data.",
+    "summary": "提出双机器学习方法，在累积边际均值模型下估计数字表型数据中的时变异质性处理效应，分离即时效应与滞后延续效应。应用于帕金森病移动健康研究，发现治疗对年轻患者更有效。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43266574/",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m62eb7b371f0b",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m62eb7b371f0b.html",
+    "source_name": "PubMed 期刊论文",
+    "venue": "Stat Med",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "paper",
+    "score": 61.0,
+    "score_label": "期刊论文",
+    "tags": [
+     "疾病管理与治疗决策",
+     "同行评议研究",
+     "Journal Article",
+     "机器学习"
     ]
    }
   ]
