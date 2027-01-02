@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T01:05:13Z",
+ "updated_at": "2027-01-02T01:10:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T01:05:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 948 条；从当前候选池保留的 948 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T01:10:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 949 条；从当前候选池保留的 949 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 948,
+    "new_items": 949,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2355,6 +2355,7 @@
    "mdbe6efc90e17",
    "mdc20f9da6902",
    "mdc42fe8bdcc4",
+   "mdc45c579fe82",
    "mdc4670976ea7",
    "mdc98fe400d03",
    "mdcc19856cdc1",
@@ -22768,6 +22769,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "mdc45c579fe82",
+    "title": "利用AI蛋白质分析绘制可配体蛋白质组图谱",
+    "original_title": "Mapping Ligandable Proteomes with AI Protein Profiling",
+    "summary": "研究提出基于序列的多任务平台AiPP，利用ESMC蛋白质语言模型预测内在可配体半胱氨酸，并通过LatentLift整合化学蛋白质组学标签。应用该平台构建人类蛋白质组AiPP Atlas 1.0，展示其可指导FOXA1和PTPN6等难成药蛋白的共价配体发现。",
+    "url": "https://doi.org/10.1101/2025.09.07.670677",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mdc45c579fe82",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mdc45c579fe82.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 76.3,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
     ]
    }
   ]
