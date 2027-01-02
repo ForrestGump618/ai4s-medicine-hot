@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T00:40:47Z",
+ "updated_at": "2027-01-02T00:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T00:40:47Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 945 条；从当前候选池保留的 945 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T00:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 946 条；从当前候选池保留的 946 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 945,
+    "new_items": 946,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1779,6 +1779,7 @@
    "m3bec53b922af",
    "m3c277be53123",
    "m3c38228ded11",
+   "m3c8f6e0c83f1",
    "m3c9873f80e39",
    "m3d19a6c62627",
    "m3d56063f55ac",
@@ -22704,6 +22705,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m3c8f6e0c83f1",
+    "title": "狄利克雷（Alpha）-多项分布作为基因组学模型及人工智能在探索抑郁、焦虑和慢性疼痛的基因相互作用与表观遗传学中的效用：初步模型的建立",
+    "original_title": "The Dirichlet (Alpha)-Multinomial Distribution as a model in Genomics and the utility of Artificial Intelligence in exploring gene interaction and epigenetics of depression, anxiety and Chronic Pain: development of a preliminary model",
+    "summary": "本文聚焦中枢敏化的遗传学，提出用二项概率分布构建潜在多基因相互作用的数学模型，并扩展至Beta-二项及狄利克雷-多项分布，以解释高患病率疾病的流行病学事实。该模型经模拟数据检验显示稳健，并探讨人工智能在探索抑郁、焦虑和慢性疼痛的基因相互作用与表观遗传学中的效用。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775540v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m3c8f6e0c83f1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m3c8f6e0c83f1.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 56.3,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "人工智能"
     ]
    }
   ]
