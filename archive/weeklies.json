@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T16:40:14Z",
+ "updated_at": "2027-01-02T16:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T16:40:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 988 条；从当前候选池保留的 988 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T16:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 990 条；从当前候选池保留的 990 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 988,
+    "new_items": 990,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -1934,6 +1934,7 @@
    "m638552db6d90",
    "m6386671679b7",
    "m63aa7663098d",
+   "m63b5282e2a94",
    "m642a4a4b232f",
    "m64569d54ac40",
    "m64a31225f6f8",
@@ -2264,6 +2265,7 @@
    "mb7755fa91069",
    "mb7ba61d42296",
    "mb7db6f01091c",
+   "mb7fbeabc7e14",
    "mb8014baaa438",
    "mb826b83221d6",
    "mb89546a08998",
@@ -23658,6 +23660,48 @@
      "临床推理与决策支持",
      "预印本（未经同行评议）",
      "大语言模型"
+    ]
+   },
+   {
+    "id": "mb7fbeabc7e14",
+    "title": "ICLR 2027｜清华提出ForenEvolve：以大模型假说对照提升AI伪造图像检测准确率至94.34%",
+    "original_title": "ICLR 2027 | 清华提出ForenEvolve：让大模型写「假说」做对照，AI伪造图像检测平均准确率冲上94.34%",
+    "summary": "清华大学提出ForenEvolve框架，将大语言模型代码搜索升级为“假说注册—单变量对照—条件反馈—谱系延续”的科学实验闭环，用于AI生成图像检测。在12个公开基准上平均平衡准确率达94.34%，4个盲测基准均居第一（平均91.95%），平均平衡错误率较最优已发表方法降低55%。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668943&idx=1&sn=a5c76dc32a859dc1733a49349edae20e",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mb7fbeabc7e14",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mb7fbeabc7e14.html",
+    "source_name": "微信公众号 · 我爱计算机视觉",
+    "venue": "微信公众号 · 我爱计算机视觉",
+    "published_at": "2027-01-02T15:07:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 78.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态",
+     "大语言模型",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "m63b5282e2a94",
+    "title": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
+    "original_title": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
+    "summary": "上海市药监局通告，自2027年1月1日起对本市未纳入创新医疗器械特别审查程序的第三类医疗器械产品开展临床试验方案前置咨询服务。申请人可自愿申请，经市药监局初核后符合要求的报送国家药监局医疗器械技术审评中心。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490941&idx=1&sn=c1051b53d5afd5cd73993339842d7cbe",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m63b5282e2a94",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m63b5282e2a94.html",
+    "source_name": "微信公众号 · 上海器审",
+    "venue": "微信公众号 · 上海器审",
+    "published_at": "2027-01-02T00:50:00Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
