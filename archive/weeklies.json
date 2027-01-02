@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T07:15:24Z",
+ "updated_at": "2027-01-02T07:50:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T07:15:24Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 963 条；从当前候选池保留的 963 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T07:50:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 965 条；从当前候选池保留的 965 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 963,
+    "new_items": 965,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2295,6 +2295,7 @@
    "mc6fbd4fc5538",
    "mc82c89de5df0",
    "mc8fc7d3430ad",
+   "mc929926066f9",
    "mc92d47253738",
    "mc92fb3ca8d03",
    "mc9386d730815",
@@ -2342,6 +2343,7 @@
    "md3c635d95873",
    "md40ee933dfda",
    "md44132e0e86c",
+   "md482d212c440",
    "md49713763dd2",
    "md4d540079c56",
    "md508ce962a32",
@@ -23107,6 +23109,49 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "md482d212c440",
+    "title": "多模态响应QTL、三维染色质结构与深度学习揭示骨关节炎风险的调控机制",
+    "original_title": "Multimodal response QTLs, 3D chromatin structure, and deep learning reveal regulatory mechanisms underlying osteoarthritis risk",
+    "summary": "研究在21名供者原代软骨细胞中绘制静息及FN-f刺激下的染色质可及性QTL，并整合eQTL、sQTL与Hi-C数据，为339个骨关节炎风险信号中的121个提供机制解释。深度学习模型支持caQTL效应，另优先排序20个风险信号并识别转录因子基序改变。",
+    "url": "https://doi.org/10.64898/2026.12.27.776940",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/md482d212c440",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/md482d212c440.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 55.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "深度学习"
+    ]
+   },
+   {
+    "id": "mc929926066f9",
+    "title": "将光学切片与斑点检测解耦以实现定量三维smFISH",
+    "original_title": "Decoupling optical sectioning from spot detection for quantitative 3D smFISH",
+    "summary": "研究将背景去除与斑点检测、定量分离：darksecGPU可在4.3秒内完成三维图像切片，线性设置降低亮度依赖偏差；autoSpot3D无需人工标注即可从显微镜模拟中学习三维检测。宽场图像在有无背景去除时对暗斑点的召回率相近（信噪比4时为94%与93%），并可用本地部署的开源多模态语言模型自动完成图像评估与阈值选择。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775952v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mc929926066f9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mc929926066f9.html",
+    "source_name": "bioRxiv · Bioinformatics",
+    "venue": "bioRxiv · Bioinformatics",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "基因组、单细胞与多组学",
+    "type": "preprint",
+    "score": 50.6,
+    "score_label": "预印本",
+    "tags": [
+     "基因组、单细胞与多组学",
+     "预印本（未经同行评议）",
+     "多模态模型",
+     "单细胞组学"
     ]
    }
   ]
