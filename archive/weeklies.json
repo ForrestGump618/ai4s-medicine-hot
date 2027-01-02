@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T13:00:15Z",
+ "updated_at": "2027-01-02T13:05:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T13:00:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 970 条；从当前候选池保留的 970 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T13:05:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 971 条；从当前候选池保留的 971 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 970,
+    "new_items": 971,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
     "events": 0,
     "sources_total": 198,
-    "sources_ok": 196
+    "sources_ok": 197
    },
    "sections": [
     {
@@ -1664,6 +1664,7 @@
    "m19825ef8256f",
    "m19ab2fc025b9",
    "m19b53182b8a8",
+   "m19f749b2828e",
    "m1a0396198894",
    "m1a215dc9a36c",
    "m1a3ac211746a",
@@ -23262,6 +23263,27 @@
     "tags": [
      "临床推理与决策支持",
      "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m19f749b2828e",
+    "title": "蛋白质语言模型的机制可解释性揭示内在无序蛋白编码的结构与功能特性",
+    "original_title": "Mechanistic Interpretability of Protein Language Models Reveals Encoded Structural and Functional Properties of Intrinsically Disordered Proteins",
+    "summary": "ESM-2等蛋白质语言模型对无序区域的注意力降低，但仍编码有意义的生物学信号，并对疾病相关残基赋予更高注意力。模型的对数几率和嵌入可获取内在无序蛋白的回转半径与动态接触图等关键特征。",
+    "url": "https://doi.org/10.64898/2026.09.10.750691",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m19f749b2828e",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m19f749b2828e.html",
+    "source_name": "biorxiv 预印本",
+    "venue": "bioRxiv",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "分子与药物设计",
+    "type": "preprint",
+    "score": 60.7,
+    "score_label": "预印本",
+    "tags": [
+     "分子与药物设计",
+     "预印本（未经同行评议）",
+     "蛋白质语言模型"
     ]
    }
   ]
