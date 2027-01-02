@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T07:50:13Z",
+ "updated_at": "2027-01-02T08:20:12Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T07:50:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 965 条；从当前候选池保留的 965 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T08:20:12Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 966 条；从当前候选池保留的 966 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 965,
+    "new_items": 966,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2203,6 +2203,7 @@
    "macbe1e6eb7f5",
    "mad0d7611b07d",
    "mad70934aa4c2",
+   "mad7d6965985f",
    "madd47d731403",
    "mae6e60116454",
    "mae8f348c1a74",
@@ -23152,6 +23153,27 @@
      "预印本（未经同行评议）",
      "多模态模型",
      "单细胞组学"
+    ]
+   },
+   {
+    "id": "mad7d6965985f",
+    "title": "发育性感觉约束为大脑对齐视觉表征的形成提供支架",
+    "original_title": "Developmental sensory constraints scaffold the formation of brain-aligned visual representations",
+    "summary": "研究依据人类感觉成熟轨迹对神经网络施加约束，在识别准确率相当时，低层视觉信息约束增强了与高级视觉区（包括猕猴下颞叶皮层及人脸、身体、场景和文字选择性人脑区）的对齐。与人类视觉皮层的对齐出现较晚且呈更清晰的层级顺序，表征变化方向更接近婴儿至成年期人类腹侧视觉皮层，表明发育约束为学习大脑对齐表征提供了归纳偏置。",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776960v1?rss=1",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/mad7d6965985f",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/mad7d6965985f.html",
+    "source_name": "bioRxiv · Neuroscience",
+    "venue": "bioRxiv · Neuroscience",
+    "published_at": "2027-01-01T00:00:00Z",
+    "group": "疾病管理与治疗决策",
+    "type": "preprint",
+    "score": 54.3,
+    "score_label": "预印本",
+    "tags": [
+     "疾病管理与治疗决策",
+     "预印本（未经同行评议）",
+     "神经网络"
     ]
    }
   ]
