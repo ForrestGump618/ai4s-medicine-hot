@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T15:20:13Z",
+ "updated_at": "2027-01-02T15:35:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,10 +14,10 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T15:20:13Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 977 条；从当前候选池保留的 977 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T15:35:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 979 条；从当前候选池保留的 979 条中精选 20 条，覆盖 8 个研究方向，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 977,
+    "new_items": 979,
     "total_items": 900,
     "selected_items": 20,
     "groups": 8,
@@ -2022,6 +2022,7 @@
    "m7c22999029f1",
    "m7c568e44bf96",
    "m7c9fd795b738",
+   "m7cc536a930a9",
    "m7d29c347fbdb",
    "m7d3716353c49",
    "m7da665f0680b",
@@ -2213,6 +2214,7 @@
    "mad70934aa4c2",
    "mad7d6965985f",
    "madd47d731403",
+   "madf2e66873d1",
    "mae6e60116454",
    "mae8f348c1a74",
    "mae9bc2f4d797",
@@ -23417,6 +23419,46 @@
      "临床推理与决策支持",
      "公开新闻 / 机构动态",
      "人工智能"
+    ]
+   },
+   {
+    "id": "madf2e66873d1",
+    "title": "台湾化疗研究显示胰腺癌生存期近乎增至三倍——但证据是否站得住脚？",
+    "original_title": "Pancreatic Cancer Survival Nearly Triples in Taiwanese Chemotherapy StudyâBut Does the Evidence Hold Up?",
+    "summary": "一项台湾化疗研究显示胰腺癌患者生存期近乎增至三倍。但该研究证据是否可靠仍存疑问，需审慎评估。",
+    "url": "https://trialsitenews.com/p/trialsitenews/pancreatic-cancer-survival-nearly-triples-in-taiwanese-chemotherapy-studybut-does-the-evidence-hold-up-880a1cdc",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/madf2e66873d1",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/madf2e66873d1.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2027-01-02T15:32:59Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
+    ]
+   },
+   {
+    "id": "m7cc536a930a9",
+    "title": "中国2027年健康议程：疫苗强国、心理健康危机与预测下一场大流行的竞赛",
+    "original_title": "Chinaâs 2027 Health Agenda: A Vaccine Powerhouse, a Mental Health Crisis and the Race to Predict the Next Pandemic",
+    "summary": "中国2027年健康议程聚焦疫苗强国建设、心理健康危机应对，以及预测下一场大流行的竞赛。",
+    "url": "https://trialsitenews.com/p/trialsitenews/chinas-2027-health-agenda-a-vaccine-powerhouse-a-mental-health-crisis-and-the-race-to-predict-the-next-pandemic-2a14a8d5",
+    "app_url": "https://forrestgump618.github.io/ai4s-medicine-hot/#/item/m7cc536a930a9",
+    "static_url": "https://forrestgump618.github.io/ai4s-medicine-hot/items/m7cc536a930a9.html",
+    "source_name": "TrialSite News · 临床试验",
+    "venue": "TrialSite News · 临床试验",
+    "published_at": "2027-01-02T15:32:56Z",
+    "group": "临床推理与决策支持",
+    "type": "news",
+    "score": 43.4,
+    "score_label": "机构/产业动态",
+    "tags": [
+     "临床推理与决策支持",
+     "公开新闻 / 机构动态"
     ]
    }
   ]
